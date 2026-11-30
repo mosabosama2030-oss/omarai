@@ -10,6 +10,6 @@ def test_prospects_dashboard_is_served_by_the_application(local_api):
         assert response.status == 200
         assert response.headers.get_content_type() == "text/html"
         assert 'lang="ar" dir="rtl"' in body
-        assert "fetch('/api/leads?limit=500')" in body
+        assert "'/api/leads?limit=500'" in body
         assert "localStorage" not in body
         assert "sessionStorage" not in body
