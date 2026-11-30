@@ -4,7 +4,7 @@
 
 - الصفحة: **069**
 - سجلات الأسطر: **800**
-- النطاق: SRC-2C8F288796-L000229 إلى SRC-2C8F288796-L001028
+- النطاق: SRC-2C8F288796-L000111 إلى SRC-2C8F288796-L000910
 - الفهرس الرئيسي: [SOURCE LINES INDEX](../SOURCE_LINES_INDEX.md)
 
 ## واجهة الويب
@@ -16,6 +16,124 @@
 
 | كود السطر | السطر | النص الكامل للسطر | كود الوسم |
 |---|---:|---|---|
+| [SRC-2C8F288796-L000111](../../web/workspace.html#L111) | 111 | `".module-placeholder h2{font-size:18px;margin:8px 0}"` | — |
+| [SRC-2C8F288796-L000112](../../web/workspace.html#L112) | 112 | `".module-placeholder p{font-size:11px;line-height:2;color:var(--muted);max-width:650px}"` | — |
+| [SRC-2C8F288796-L000113](../../web/workspace.html#L113) | 113 | `".module-list{display:grid;gap:8px;margin-top:18px}"` | — |
+| [SRC-2C8F288796-L000114](../../web/workspace.html#L114) | 114 | `".module-step{padding:11px 13px;border-radius:12px;background:rgba(10,20,36,.7);border:1px solid var(--line);font-size:10px;color:#b9cbe0}"` | — |
+| [SRC-2C8F288796-L000115](../../web/workspace.html#L115) | 115 | `".footer{border-top:1px solid var(--line);margin-top:24px;padding:15px 0 0;color:#748aa6;font-size:9px;line-height:1.9}"` | — |
+| [SRC-2C8F288796-L000116](../../web/workspace.html#L116) | 116 | `".auth-gate{position:fixed;z-index:50;inset:0;display:none;place-items:center;padding:20px;background:rgba(3,9,17,.88);backdrop-filter:blur(18px)}"` | — |
+| [SRC-2C8F288796-L000117](../../web/workspace.html#L117) | 117 | `".auth-gate.open{display:grid}"` | — |
+| [SRC-2C8F288796-L000118](../../web/workspace.html#L118) | 118 | `".auth-card{width:min(430px,100%);padding:26px}"` | — |
+| [SRC-2C8F288796-L000119](../../web/workspace.html#L119) | 119 | `".auth-card h2{font-size:20px;margin:9px 0}"` | — |
+| [SRC-2C8F288796-L000120](../../web/workspace.html#L120) | 120 | `".auth-card p{font-size:11px;color:var(--muted);line-height:1.9}"` | — |
+| [SRC-2C8F288796-L000121](../../web/workspace.html#L121) | 121 | `".auth-error{color:var(--danger);font-size:10px;min-height:18px;margin-top:9px}"` | — |
+| [SRC-2C8F288796-L000122](../../web/workspace.html#L122) | 122 | `".mobile-brand{display:none}"` | — |
+| [SRC-2C8F288796-L000123](../../web/workspace.html#L123) | 123 | `"@media(max-width:1100px){.app{grid-template-columns:220px minmax(0,1fr)}.sidebar{padding-inline:12px}.content-grid{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}"` | — |
+| [SRC-2C8F288796-L000124](../../web/workspace.html#L124) | 124 | `"@media(max-width:760px){.app{display:block}.sidebar{position:relative;top:auto;height:auto;padding:12px 14px;border-left:0;border-bottom:1px solid var(--line);gap:10px}.brand{padding:0 3px 10px}.nav{display:flex;flex-direction:row;overflow:auto;padding-bottom:3px}.nav button{width:auto;min-width:max-content;padding:9px 11px}.nav-status,.workspace-label,.side-bottom,.side-links{display:none}.main{padding:13px 13px 26px}.topbar{padding-bottom:12px}.page-head{align-items:flex-start;flex-direction:column;margin:19px 0 14px}.stats{gap:8px}.stat{padding:13px}.stat-value{font-size:23px}.panel{padding:14px}.form-grid{grid-template-columns:1fr}.pipeline{grid-template-columns:1fr}.role-pill{display:none}}"` | — |
+| [SRC-2C8F288796-L000125](../../web/workspace.html#L125) | 125 | `"@media(max-width:420px){.stats{grid-template-columns:1fr 1fr}.top-actions{gap:6px}.button{padding:9px 10px}.page-head h1{font-size:24px}.bar-row{grid-template-columns:72px minmax(0,1fr) 22px}}"` | — |
+| [SRC-2C8F288796-L000126](../../web/workspace.html#L126) | 126 | `""` | — |
+| [SRC-2C8F288796-L000127](../../web/workspace.html#L127) | 127 | `"/* Approved direction: Neon Command — production workspace adaptation */"` | — |
+| [SRC-2C8F288796-L000128](../../web/workspace.html#L128) | 128 | `":root{--bg:#070d16;--panel:rgba(12,25,38,.88);--panel-2:rgba(9,20,32,.96);--line:rgba(74,216,255,.17);--text:#e7f7ff;--muted:#86a5b8;--teal:#52dfff;--cyan:#71eaff;--violet:#8d9bff;--coral:#ff9caa;--amber:#f4cc83;--green:#78e4b0;--danger:#ff899b;--radius:16px}"` | — |
+| [SRC-2C8F288796-L000129](../../web/workspace.html#L129) | 129 | `"body{background:radial-gradient(ellipse at 50% -20%,rgba(21,54,77,.8),transparent 55%),radial-gradient(ellipse at 100% 25%,rgba(34,39,92,.18),transparent 35%),#070d16}"` | — |
+| [SRC-2C8F288796-L000130](../../web/workspace.html#L130) | 130 | `".sidebar{background:rgba(5,13,22,.86);border-left-color:rgba(74,216,255,.18);backdrop-filter:blur(26px)}"` | — |
+| [SRC-2C8F288796-L000131](../../web/workspace.html#L131) | 131 | `".logo{background:linear-gradient(135deg,#52dfff,#8d9bff);box-shadow:0 0 28px rgba(82,223,255,.18)}"` | — |
+| [SRC-2C8F288796-L000132](../../web/workspace.html#L132) | 132 | `".brand-name{letter-spacing:.04em}"` | — |
+| [SRC-2C8F288796-L000133](../../web/workspace.html#L133) | 133 | `".nav button{border-radius:10px}"` | — |
+| [SRC-2C8F288796-L000134](../../web/workspace.html#L134) | 134 | `".nav button.active{background:linear-gradient(100deg,rgba(67,223,255,.13),rgba(91,113,255,.10));border-color:rgba(67,223,255,.28);box-shadow:inset 0 1px rgba(255,255,255,.035)}"` | — |
+| [SRC-2C8F288796-L000135](../../web/workspace.html#L135) | 135 | `".nav-icon{color:#71eaff}"` | — |
+| [SRC-2C8F288796-L000136](../../web/workspace.html#L136) | 136 | `".connection,.role-pill,.status-pill,.button,.small-button{border-color:rgba(57,207,255,.18);background:rgba(10,27,40,.78)}"` | — |
+| [SRC-2C8F288796-L000137](../../web/workspace.html#L137) | 137 | `".button.primary{background:linear-gradient(105deg,#52dfff,#a1b4ff);color:#061421;box-shadow:0 6px 24px rgba(82,223,255,.12)}"` | — |
+| [SRC-2C8F288796-L000138](../../web/workspace.html#L138) | 138 | `".glass{background:linear-gradient(145deg,rgba(16,35,52,.94),rgba(8,20,32,.92));border-color:rgba(74,216,255,.18);box-shadow:inset 0 1px rgba(255,255,255,.035),0 16px 42px rgba(0,0,0,.32);backdrop-filter:blur(22px)}"` | — |
+| [SRC-2C8F288796-L000139](../../web/workspace.html#L139) | 139 | `".stat{border-radius:15px;background:linear-gradient(145deg,rgba(16,35,52,.96),rgba(9,21,33,.94))}"` | — |
+| [SRC-2C8F288796-L000140](../../web/workspace.html#L140) | 140 | `".stat:after{background:rgba(82,223,255,.13)}"` | — |
+| [SRC-2C8F288796-L000141](../../web/workspace.html#L141) | 141 | `".stat.glow-teal:after{background:rgba(82,223,255,.15)}"` | — |
+| [SRC-2C8F288796-L000142](../../web/workspace.html#L142) | 142 | `".stat.glow-blue:after{background:rgba(113,234,255,.13)}"` | — |
+| [SRC-2C8F288796-L000143](../../web/workspace.html#L143) | 143 | `".stat.glow-amber:after{background:rgba(244,204,131,.13)}"` | — |
+| [SRC-2C8F288796-L000144](../../web/workspace.html#L144) | 144 | `".stat.glow-violet:after{background:rgba(141,155,255,.15)}"` | — |
+| [SRC-2C8F288796-L000145](../../web/workspace.html#L145) | 145 | `".stat-value{color:#71eaff;text-shadow:0 0 20px rgba(82,223,255,.10)}"` | — |
+| [SRC-2C8F288796-L000146](../../web/workspace.html#L146) | 146 | `".signal-card,.pipeline-col{background:rgba(5,16,27,.68);border-color:rgba(57,207,255,.14);border-radius:12px}"` | — |
+| [SRC-2C8F288796-L000147](../../web/workspace.html#L147) | 147 | `".signal-card{box-shadow:inset 0 1px rgba(255,255,255,.025)}"` | — |
+| [SRC-2C8F288796-L000148](../../web/workspace.html#L148) | 148 | `".tag{border-radius:8px;border-color:rgba(57,207,255,.19);background:rgba(10,29,43,.65)}"` | — |
+| [SRC-2C8F288796-L000149](../../web/workspace.html#L149) | 149 | `".tag.teal{color:#91f0ff;border-color:rgba(82,223,255,.28);background:rgba(28,113,143,.14)}"` | — |
+| [SRC-2C8F288796-L000150](../../web/workspace.html#L150) | 150 | `".bar-fill{background:linear-gradient(90deg,#52dfff,#8d9bff);box-shadow:0 0 12px rgba(82,223,255,.2)}"` | — |
+| [SRC-2C8F288796-L000151](../../web/workspace.html#L151) | 151 | `"input,textarea,select{background:rgba(5,15,25,.88);border-color:rgba(57,207,255,.2)}"` | — |
+| [SRC-2C8F288796-L000152](../../web/workspace.html#L152) | 152 | `".analysis-result{border-color:rgba(82,223,255,.22);background:rgba(22,100,124,.13)}"` | — |
+| [SRC-2C8F288796-L000153](../../web/workspace.html#L153) | 153 | `".pipeline-item{background:rgba(8,23,35,.9);border-color:rgba(57,207,255,.14);border-radius:10px}"` | — |
+| [SRC-2C8F288796-L000154](../../web/workspace.html#L154) | 154 | `".detail-panel{background:#081522;border-left-color:rgba(57,207,255,.2)}"` | — |
+| [SRC-2C8F288796-L000155](../../web/workspace.html#L155) | 155 | `".auth-gate{background:rgba(2,8,15,.9)}"` | — |
+| [SRC-2C8F288796-L000156](../../web/workspace.html#L156) | 156 | `".auth-card{background:linear-gradient(145deg,rgba(16,35,52,.98),rgba(8,20,32,.98));border-color:rgba(74,216,255,.22)}"` | — |
+| [SRC-2C8F288796-L000157](../../web/workspace.html#L157) | 157 | `".profile-panel{margin-bottom:14px}"` | — |
+| [SRC-2C8F288796-L000158](../../web/workspace.html#L158) | 158 | `".profile-note,.discovery-note{font-size:11px;line-height:1.9;color:var(--muted)}"` | — |
+| [SRC-2C8F288796-L000159](../../web/workspace.html#L159) | 159 | `".discovery-history,.query-list,.discovery-source-meta{display:flex;flex-wrap:wrap;gap:7px;margin:10px 0}"` | — |
+| [SRC-2C8F288796-L000160](../../web/workspace.html#L160) | 160 | `".discovery-source{border:1px solid var(--line);border-radius:12px;background:rgba(5,16,27,.68);padding:14px;display:grid;gap:9px}"` | — |
+| [SRC-2C8F288796-L000161](../../web/workspace.html#L161) | 161 | `".discovery-source.qualified{border-color:rgba(82,223,255,.35);box-shadow:inset 0 0 25px rgba(82,223,255,.035)}"` | — |
+| [SRC-2C8F288796-L000162](../../web/workspace.html#L162) | 162 | `".discovery-source h3{font-size:14px;line-height:1.7;margin:0;color:var(--text)}"` | — |
+| [SRC-2C8F288796-L000163](../../web/workspace.html#L163) | 163 | `".discovery-source p{font-size:12px;line-height:1.9;margin:0;color:#c5d5e7;white-space:pre-wrap;overflow-wrap:anywhere}"` | — |
+| [SRC-2C8F288796-L000164](../../web/workspace.html#L164) | 164 | `".discovery-source a{font-size:11px;color:var(--cyan);overflow-wrap:anywhere}"` | — |
+| [SRC-2C8F288796-L000165](../../web/workspace.html#L165) | 165 | `".query-list .tag{max-width:100%;white-space:normal;overflow-wrap:anywhere;line-height:1.7}"` | — |
+| [SRC-2C8F288796-L000166](../../web/workspace.html#L166) | 166 | `".consent-row{display:flex;align-items:flex-start;gap:10px;padding:12px;border:1px solid var(--line);border-radius:10px;background:rgba(5,16,27,.5);font-size:11px;line-height:1.8}"` | — |
+| [SRC-2C8F288796-L000167](../../web/workspace.html#L167) | 167 | `".consent-row input{width:18px;min-width:18px;height:18px;margin:2px 0 0;accent-color:#52dfff}"` | — |
+| [SRC-2C8F288796-L000168](../../web/workspace.html#L168) | 168 | `"@media(max-width:760px){"` | — |
+| [SRC-2C8F288796-L000169](../../web/workspace.html#L169) | 169 | `" .sidebar{background:rgba(5,13,22,.94);border-bottom-color:rgba(57,207,255,.18)}"` | — |
+| [SRC-2C8F288796-L000170](../../web/workspace.html#L170) | 170 | `" .nav{scrollbar-width:thin;scrollbar-color:rgba(82,223,255,.28) transparent}"` | — |
+| [SRC-2C8F288796-L000171](../../web/workspace.html#L171) | 171 | `" .nav button{min-height:42px}"` | — |
+| [SRC-2C8F288796-L000172](../../web/workspace.html#L172) | 172 | `" .main{padding-inline:12px}"` | — |
+| [SRC-2C8F288796-L000173](../../web/workspace.html#L173) | 173 | `" .topbar{align-items:flex-start}"` | — |
+| [SRC-2C8F288796-L000174](../../web/workspace.html#L174) | 174 | `" .top-actions{max-width:100%}"` | — |
+| [SRC-2C8F288796-L000175](../../web/workspace.html#L175) | 175 | `" .button,.small-button{min-height:40px}"` | — |
+| [SRC-2C8F288796-L000176](../../web/workspace.html#L176) | 176 | `" .glass{backdrop-filter:blur(16px)}"` | — |
+| [SRC-2C8F288796-L000177](../../web/workspace.html#L177) | 177 | `"}"` | — |
+| [SRC-2C8F288796-L000178](../../web/workspace.html#L178) | 178 | `"@media(max-width:420px){"` | — |
+| [SRC-2C8F288796-L000179](../../web/workspace.html#L179) | 179 | `" .stat{min-height:100px}"` | — |
+| [SRC-2C8F288796-L000180](../../web/workspace.html#L180) | 180 | `" .stat-value{font-size:22px}"` | — |
+| [SRC-2C8F288796-L000181](../../web/workspace.html#L181) | 181 | `" .signal-top{flex-direction:column}"` | — |
+| [SRC-2C8F288796-L000182](../../web/workspace.html#L182) | 182 | `" .signal-actions{align-items:stretch}"` | — |
+| [SRC-2C8F288796-L000183](../../web/workspace.html#L183) | 183 | `" .signal-actions .small-button{flex:1}"` | — |
+| [SRC-2C8F288796-L000184](../../web/workspace.html#L184) | 184 | `"}"` | — |
+| [SRC-2C8F288796-L000185](../../web/workspace.html#L185) | 185 | `"@media(prefers-reduced-motion:reduce){"` | — |
+| [SRC-2C8F288796-L000186](../../web/workspace.html#L186) | 186 | `" *,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}"` | — |
+| [SRC-2C8F288796-L000187](../../web/workspace.html#L187) | 187 | `"}"` | — |
+| [SRC-2C8F288796-L000188](../../web/workspace.html#L188) | 188 | `"@media(forced-colors:active){"` | — |
+| [SRC-2C8F288796-L000189](../../web/workspace.html#L189) | 189 | `" .glass,.stat,.signal-card,.pipeline-col,.button,.small-button{border:1px solid CanvasText;backdrop-filter:none}"` | — |
+| [SRC-2C8F288796-L000190](../../web/workspace.html#L190) | 190 | `" .nav button.active{outline:2px solid Highlight}"` | — |
+| [SRC-2C8F288796-L000191](../../web/workspace.html#L191) | 191 | `"}"` | — |
+| [SRC-2C8F288796-L000192](../../web/workspace.html#L192) | 192 | `""` | — |
+| [SRC-2C8F288796-L000193](../../web/workspace.html#L193) | 193 | `"/* Responsive glass performance indicators */"` | — |
+| [SRC-2C8F288796-L000194](../../web/workspace.html#L194) | 194 | `".side-links{display:flex;gap:8px;flex-wrap:wrap;padding:0 4px;align-items:center}"` | — |
+| [SRC-2C8F288796-L000195](../../web/workspace.html#L195) | 195 | `".side-links a,.side-link-button{font-size:10px;color:#92a8c4}"` | — |
+| [SRC-2C8F288796-L000196](../../web/workspace.html#L196) | 196 | `".side-link-button{border:0;background:transparent;padding:4px;cursor:pointer;font:inherit}"` | — |
+| [SRC-2C8F288796-L000197](../../web/workspace.html#L197) | 197 | `".side-link-button:hover,.side-links a:hover{color:var(--teal);text-decoration:underline}"` | — |
+| [SRC-2C8F288796-L000198](../../web/workspace.html#L198) | 198 | `".indicator-hero{display:flex;align-items:center;gap:24px;padding:22px;margin-bottom:14px;min-width:0}"` | — |
+| [SRC-2C8F288796-L000199](../../web/workspace.html#L199) | 199 | `".indicator-ring{width:154px;height:154px;flex:0 0 154px;border-radius:50%;display:grid;place-items:center;padding:10px;box-shadow:0 0 32px rgba(82,223,255,.08)}"` | — |
+| [SRC-2C8F288796-L000200](../../web/workspace.html#L200) | 200 | `".indicator-ring-inner{width:100%;height:100%;border:1px solid var(--line);border-radius:50%;background:linear-gradient(145deg,#102438,#091522);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px}"` | — |
+| [SRC-2C8F288796-L000201](../../web/workspace.html#L201) | 201 | `".indicator-ring-value{font-size:31px;font-weight:900;color:var(--green);font-variant-numeric:tabular-nums}"` | — |
+| [SRC-2C8F288796-L000202](../../web/workspace.html#L202) | 202 | `".indicator-ring-caption{font-size:10px;color:var(--muted)}"` | — |
+| [SRC-2C8F288796-L000203](../../web/workspace.html#L203) | 203 | `".indicator-hero-copy{min-width:0}"` | — |
+| [SRC-2C8F288796-L000204](../../web/workspace.html#L204) | 204 | `".indicator-hero-copy h2{font-size:19px;margin:8px 0}"` | — |
+| [SRC-2C8F288796-L000205](../../web/workspace.html#L205) | 205 | `".indicator-hero-copy p{font-size:11px;line-height:1.9;color:var(--muted);max-width:700px;margin:0}"` | — |
+| [SRC-2C8F288796-L000206](../../web/workspace.html#L206) | 206 | `".indicator-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:14px}"` | — |
+| [SRC-2C8F288796-L000207](../../web/workspace.html#L207) | 207 | `".indicator-layout{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(260px,.8fr);gap:14px}"` | — |
+| [SRC-2C8F288796-L000208](../../web/workspace.html#L208) | 208 | `".indicator-list{display:grid;gap:13px}"` | — |
+| [SRC-2C8F288796-L000209](../../web/workspace.html#L209) | 209 | `".indicator-row{display:grid;grid-template-columns:112px minmax(0,1fr) 34px;gap:10px;align-items:center;font-size:11px;color:var(--muted)}"` | — |
+| [SRC-2C8F288796-L000210](../../web/workspace.html#L210) | 210 | `".indicator-track{height:10px;border-radius:99px;background:rgba(132,156,190,.12);overflow:hidden}"` | — |
+| [SRC-2C8F288796-L000211](../../web/workspace.html#L211) | 211 | `".indicator-fill{height:100%;min-width:0;border-radius:99px}"` | — |
+| [SRC-2C8F288796-L000212](../../web/workspace.html#L212) | 212 | `".indicator-fill.cyan{background:linear-gradient(90deg,#45cfe9,#77dff0)}"` | — |
+| [SRC-2C8F288796-L000213](../../web/workspace.html#L213) | 213 | `".indicator-fill.green{background:linear-gradient(90deg,#3bbd91,#80e3b5)}"` | — |
+| [SRC-2C8F288796-L000214](../../web/workspace.html#L214) | 214 | `".indicator-fill.red{background:linear-gradient(90deg,#d95d77,#ff91a2)}"` | — |
+| [SRC-2C8F288796-L000215](../../web/workspace.html#L215) | 215 | `".indicator-fill.muted{background:linear-gradient(90deg,#647b92,#9aabba)}"` | — |
+| [SRC-2C8F288796-L000216](../../web/workspace.html#L216) | 216 | `".indicator-summary{display:grid;grid-template-columns:1fr 1fr;gap:9px}"` | — |
+| [SRC-2C8F288796-L000217](../../web/workspace.html#L217) | 217 | `".indicator-note{padding:12px;border:1px solid var(--line);border-radius:12px;background:rgba(5,16,27,.5);font-size:10px;line-height:1.8;color:var(--muted)}"` | — |
+| [SRC-2C8F288796-L000218](../../web/workspace.html#L218) | 218 | `".indicator-note-value{display:block;margin-top:5px;color:var(--text);font-size:21px;font-weight:850;font-variant-numeric:tabular-nums}"` | — |
+| [SRC-2C8F288796-L000219](../../web/workspace.html#L219) | 219 | `"@media(max-width:1100px){.indicator-layout{grid-template-columns:1fr}.indicator-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}"` | — |
+| [SRC-2C8F288796-L000220](../../web/workspace.html#L220) | 220 | `"@media(max-width:760px){"` | — |
+| [SRC-2C8F288796-L000221](../../web/workspace.html#L221) | 221 | `" .side-bottom{display:block;margin-top:0}"` | — |
+| [SRC-2C8F288796-L000222](../../web/workspace.html#L222) | 222 | `" .side-bottom .connection{display:none}"` | — |
+| [SRC-2C8F288796-L000223](../../web/workspace.html#L223) | 223 | `" .side-links{display:flex}"` | — |
+| [SRC-2C8F288796-L000224](../../web/workspace.html#L224) | 224 | `" .indicator-hero{gap:15px;padding:16px}"` | — |
+| [SRC-2C8F288796-L000225](../../web/workspace.html#L225) | 225 | `" .indicator-ring{width:126px;height:126px;flex-basis:126px}"` | — |
+| [SRC-2C8F288796-L000226](../../web/workspace.html#L226) | 226 | `" .indicator-ring-value{font-size:26px}"` | — |
+| [SRC-2C8F288796-L000227](../../web/workspace.html#L227) | 227 | `" .indicator-hero-copy h2{font-size:16px}"` | — |
+| [SRC-2C8F288796-L000228](../../web/workspace.html#L228) | 228 | `"}"` | — |
 | [SRC-2C8F288796-L000229](../../web/workspace.html#L229) | 229 | `"@media(max-width:520px){"` | — |
 | [SRC-2C8F288796-L000230](../../web/workspace.html#L230) | 230 | `" .indicator-hero{align-items:flex-start;flex-direction:column}"` | — |
 | [SRC-2C8F288796-L000231](../../web/workspace.html#L231) | 231 | `" .indicator-ring{width:112px;height:112px;flex-basis:112px;align-self:center}"` | — |
@@ -698,121 +816,3 @@
 | [SRC-2C8F288796-L000908](../../web/workspace.html#L908) | 908 | `"  cursor=marker.lastIndex;"` | — |
 | [SRC-2C8F288796-L000909](../../web/workspace.html#L909) | 909 | `" }"` | — |
 | [SRC-2C8F288796-L000910](../../web/workspace.html#L910) | 910 | `" container.append(document.createTextNode(value.slice(cursor)));"` | — |
-| [SRC-2C8F288796-L000911](../../web/workspace.html#L911) | 911 | `"}"` | — |
-| [SRC-2C8F288796-L000912](../../web/workspace.html#L912) | 912 | `"function chatMessageNode(item){"` | — |
-| [SRC-2C8F288796-L000913](../../web/workspace.html#L913) | 913 | `" const row=make(\"div\",\"chat-msg chat-\"+item.role);"` | — |
-| [SRC-2C8F288796-L000914](../../web/workspace.html#L914) | 914 | `" row.append(make(\"div\",\"chat-who\",item.role===\"user\"?\"أنت\":\"Omarai\"));"` | — |
-| [SRC-2C8F288796-L000915](../../web/workspace.html#L915) | 915 | `" const answer=make(\"div\",\"chat-text\");appendCitedAnswer(answer,item.text,item.sources);row.append(answer);"` | — |
-| [SRC-2C8F288796-L000916](../../web/workspace.html#L916) | 916 | `" if(item.role===\"assistant\"&&Array.isArray(item.sources)&&item.sources.length){"` | — |
-| [SRC-2C8F288796-L000917](../../web/workspace.html#L917) | 917 | `"  const list=make(\"ul\",\"chat-sources\");"` | — |
-| [SRC-2C8F288796-L000918](../../web/workspace.html#L918) | 918 | `"  item.sources.slice(0,8).forEach(src=>{"` | — |
-| [SRC-2C8F288796-L000919](../../web/workspace.html#L919) | 919 | `"   const href=src&&safeHttp(src.url);if(!href)return;"` | — |
-| [SRC-2C8F288796-L000920](../../web/workspace.html#L920) | 920 | `"   const li=make(\"li\");const a=make(\"a\",\"\",String(src.title\|\|href).slice(0,140));"` | — |
-| [SRC-2C8F288796-L000921](../../web/workspace.html#L921) | 921 | `"   a.href=href;a.target=\"_blank\";a.rel=\"noopener noreferrer\";li.append(a);list.append(li);"` | — |
-| [SRC-2C8F288796-L000922](../../web/workspace.html#L922) | 922 | `"  });"` | — |
-| [SRC-2C8F288796-L000923](../../web/workspace.html#L923) | 923 | `"  if(list.childNodes.length){row.append(make(\"div\",\"chat-who\",\"المصادر\"),list)}"` | — |
-| [SRC-2C8F288796-L000924](../../web/workspace.html#L924) | 924 | `" }"` | — |
-| [SRC-2C8F288796-L000925](../../web/workspace.html#L925) | 925 | `" if(item.role===\"assistant\"&&item.note)row.append(make(\"div\",\"chat-note\",item.note));"` | — |
-| [SRC-2C8F288796-L000926](../../web/workspace.html#L926) | 926 | `" return row;"` | — |
-| [SRC-2C8F288796-L000927](../../web/workspace.html#L927) | 927 | `"}"` | — |
-| [SRC-2C8F288796-L000928](../../web/workspace.html#L928) | 928 | `"function renderChat(){"` | — |
-| [SRC-2C8F288796-L000929](../../web/workspace.html#L929) | 929 | `" setPage(\"محادثة Omarai\",\"اسأل باللهجة المصرية أو الفصحى أو الإنجليزية. تُرسل الأسئلة إلى محركات البحث وقد تُرسل مقتطفات المصادر إلى مزود نموذج اللغة المضبوط.\",\"CHAT\");"` | — |
-| [SRC-2C8F288796-L000930](../../web/workspace.html#L930) | 930 | `" const chat=state.chat;"` | — |
-| [SRC-2C8F288796-L000931](../../web/workspace.html#L931) | 931 | `" const root=$(\"viewRoot\");root.replaceChildren();"` | — |
-| [SRC-2C8F288796-L000932](../../web/workspace.html#L932) | 932 | `" const panel=make(\"section\",\"glass panel chat-panel\");"` | — |
-| [SRC-2C8F288796-L000933](../../web/workspace.html#L933) | 933 | `" const ph=make(\"div\",\"panel-head\");const pt=make(\"div\");"` | — |
-| [SRC-2C8F288796-L000934](../../web/workspace.html#L934) | 934 | `" pt.append(make(\"h2\",\"\",\"المحادثة والبحث\"),make(\"p\",\"\",\"يتذكر آخر ٨ رسائل داخل هذه الجلسة. لا تضع كلمات مرور أو مفاتيح API أو بيانات شخصية سرية في السؤال.\"));"` | — |
-| [SRC-2C8F288796-L000935](../../web/workspace.html#L935) | 935 | `" const clear=action(\"محادثة جديدة\",\"ghost\",()=>{if(chat.busy)return;chat.messages=[];chat.history=[];renderChat()});"` | — |
-| [SRC-2C8F288796-L000936](../../web/workspace.html#L936) | 936 | `" ph.append(pt,clear);panel.append(ph);"` | — |
-| [SRC-2C8F288796-L000937](../../web/workspace.html#L937) | 937 | `""` | — |
-| [SRC-2C8F288796-L000938](../../web/workspace.html#L938) | 938 | `" const modeBar=make(\"div\",\"chat-modes\");"` | — |
-| [SRC-2C8F288796-L000939](../../web/workspace.html#L939) | 939 | `" chatModes.forEach(m=>{"` | — |
-| [SRC-2C8F288796-L000940](../../web/workspace.html#L940) | 940 | `"  const b=make(\"button\",\"button ghost\"+(chat.mode===m.id?\" chat-mode-active\":\"\"),m.label);"` | — |
-| [SRC-2C8F288796-L000941](../../web/workspace.html#L941) | 941 | `"  b.type=\"button\";b.setAttribute(\"aria-pressed\",chat.mode===m.id?\"true\":\"false\");b.disabled=chat.busy;"` | — |
-| [SRC-2C8F288796-L000942](../../web/workspace.html#L942) | 942 | `"  b.addEventListener(\"click\",()=>{chat.mode=m.id;renderChat()});modeBar.append(b);"` | — |
-| [SRC-2C8F288796-L000943](../../web/workspace.html#L943) | 943 | `" });"` | — |
-| [SRC-2C8F288796-L000944](../../web/workspace.html#L944) | 944 | `" panel.append(modeBar);"` | — |
-| [SRC-2C8F288796-L000945](../../web/workspace.html#L945) | 945 | `""` | — |
-| [SRC-2C8F288796-L000946](../../web/workspace.html#L946) | 946 | `" const list=make(\"div\",\"chat-list\");list.id=\"chatList\";list.setAttribute(\"aria-live\",\"polite\");"` | — |
-| [SRC-2C8F288796-L000947](../../web/workspace.html#L947) | 947 | `" if(!chat.messages.length){"` | — |
-| [SRC-2C8F288796-L000948](../../web/workspace.html#L948) | 948 | `"  list.append(make(\"div\",\"chat-empty\",\"اكتب سؤالك لبدء المحادثة. مثال: «ايه أفضل طريقة أوصل بيها لشركات محتاجة نظام إنذار حريق؟»\"));"` | — |
-| [SRC-2C8F288796-L000949](../../web/workspace.html#L949) | 949 | `" }else chat.messages.forEach(item=>list.append(chatMessageNode(item)));"` | — |
-| [SRC-2C8F288796-L000950](../../web/workspace.html#L950) | 950 | `" panel.append(list);"` | — |
-| [SRC-2C8F288796-L000951](../../web/workspace.html#L951) | 951 | `""` | — |
-| [SRC-2C8F288796-L000952](../../web/workspace.html#L952) | 952 | `" const form=make(\"div\",\"chat-form\");"` | — |
-| [SRC-2C8F288796-L000953](../../web/workspace.html#L953) | 953 | `" const input=make(\"textarea\");input.id=\"chatInput\";input.rows=2;input.maxLength=4000;input.placeholder=\"اكتب سؤالك هنا… (Enter للإرسال · Shift+Enter لسطر جديد)\";input.disabled=chat.busy;"` | — |
-| [SRC-2C8F288796-L000954](../../web/workspace.html#L954) | 954 | `" const send=action(chat.busy?\"يبحث…\":\"أرسل ←\",\"primary\",()=>sendChat());send.id=\"chatSend\";send.disabled=chat.busy;"` | — |
-| [SRC-2C8F288796-L000955](../../web/workspace.html#L955) | 955 | `" input.addEventListener(\"keydown\",e=>{if(e.key===\"Enter\"&&!e.shiftKey&&!e.isComposing){e.preventDefault();sendChat()}});"` | — |
-| [SRC-2C8F288796-L000956](../../web/workspace.html#L956) | 956 | `" form.append(input,send);panel.append(form);"` | — |
-| [SRC-2C8F288796-L000957](../../web/workspace.html#L957) | 957 | `" root.append(panel);"` | — |
-| [SRC-2C8F288796-L000958](../../web/workspace.html#L958) | 958 | `" list.scrollTop=list.scrollHeight;"` | — |
-| [SRC-2C8F288796-L000959](../../web/workspace.html#L959) | 959 | `" if(!chat.busy)input.focus();"` | — |
-| [SRC-2C8F288796-L000960](../../web/workspace.html#L960) | 960 | `"}"` | — |
-| [SRC-2C8F288796-L000961](../../web/workspace.html#L961) | 961 | `"async function sendChat(){"` | — |
-| [SRC-2C8F288796-L000962](../../web/workspace.html#L962) | 962 | `" const chat=state.chat;if(chat.busy)return;"` | — |
-| [SRC-2C8F288796-L000963](../../web/workspace.html#L963) | 963 | `" const requestSessionVersion=chat.sessionVersion;"` | — |
-| [SRC-2C8F288796-L000964](../../web/workspace.html#L964) | 964 | `" const input=$(\"chatInput\");const question=input?input.value.trim():\"\";"` | — |
-| [SRC-2C8F288796-L000965](../../web/workspace.html#L965) | 965 | `" if(!question)return;"` | — |
-| [SRC-2C8F288796-L000966](../../web/workspace.html#L966) | 966 | `" chat.messages.push({role:\"user\",text:question});chat.busy=true;renderChat();"` | — |
-| [SRC-2C8F288796-L000967](../../web/workspace.html#L967) | 967 | `" const controller=new AbortController();"` | — |
-| [SRC-2C8F288796-L000968](../../web/workspace.html#L968) | 968 | `" let requestTimedOut=false;"` | — |
-| [SRC-2C8F288796-L000969](../../web/workspace.html#L969) | 969 | `" const timeoutId=window.setTimeout(()=>{requestTimedOut=true;controller.abort();},135000);"` | — |
-| [SRC-2C8F288796-L000970](../../web/workspace.html#L970) | 970 | `" try{"` | — |
-| [SRC-2C8F288796-L000971](../../web/workspace.html#L971) | 971 | `"  const data=await api(\"/api/agent\",{method:\"POST\",signal:controller.signal,body:{question:question,history:chat.history.slice(-8),mode:chat.mode}});"` | — |
-| [SRC-2C8F288796-L000972](../../web/workspace.html#L972) | 972 | `"  if(state.chat.sessionVersion!==requestSessionVersion)return;"` | — |
-| [SRC-2C8F288796-L000973](../../web/workspace.html#L973) | 973 | `"  const answer=String(data.answer\|\|\"لم يرجع الخادم نص إجابة.\");"` | — |
-| [SRC-2C8F288796-L000974](../../web/workspace.html#L974) | 974 | `"  const note=data.kind===\"general_answer\"?\"إجابة معرفة عامة دون بحث ويب.\":(data.used_web_search===true?\"\":\"لم يُجرَ بحث ويب لهذه الإجابة.\");"` | — |
-| [SRC-2C8F288796-L000975](../../web/workspace.html#L975) | 975 | `"  chat.messages.push({role:\"assistant\",text:answer,sources:Array.isArray(data.sources)?data.sources:[],note:note});"` | — |
-| [SRC-2C8F288796-L000976](../../web/workspace.html#L976) | 976 | `"  chat.history.push({role:\"user\",content:question},{role:\"assistant\",content:answer});"` | — |
-| [SRC-2C8F288796-L000977](../../web/workspace.html#L977) | 977 | `"  chat.history=chat.history.slice(-16);"` | — |
-| [SRC-2C8F288796-L000978](../../web/workspace.html#L978) | 978 | `" }catch(error){"` | — |
-| [SRC-2C8F288796-L000979](../../web/workspace.html#L979) | 979 | `"  if(state.chat.sessionVersion===requestSessionVersion){"` | — |
-| [SRC-2C8F288796-L000980](../../web/workspace.html#L980) | 980 | `"   const timedOut=requestTimedOut\|\|(error&&error.name===\"AbortError\");"` | — |
-| [SRC-2C8F288796-L000981](../../web/workspace.html#L981) | 981 | `"   const message=timedOut"` | — |
-| [SRC-2C8F288796-L000982](../../web/workspace.html#L982) | 982 | `"    ?\"انتهى وقت انتظار الواجهة بعد 135 ثانية. قد يواصل الخادم إنهاء العملية ضمن ميزانية موارده.\""` | — |
-| [SRC-2C8F288796-L000983](../../web/workspace.html#L983) | 983 | `"    :\"تعذر إكمال الطلب: \"+escapeMessage(error&&error.message);"` | — |
-| [SRC-2C8F288796-L000984](../../web/workspace.html#L984) | 984 | `"   chat.messages.push({role:\"assistant\",text:message,sources:[],note:\"\"});"` | — |
-| [SRC-2C8F288796-L000985](../../web/workspace.html#L985) | 985 | `"  }"` | — |
-| [SRC-2C8F288796-L000986](../../web/workspace.html#L986) | 986 | `" }finally{"` | — |
-| [SRC-2C8F288796-L000987](../../web/workspace.html#L987) | 987 | `"  window.clearTimeout(timeoutId);"` | — |
-| [SRC-2C8F288796-L000988](../../web/workspace.html#L988) | 988 | `"  if(state.chat.sessionVersion===requestSessionVersion){"` | — |
-| [SRC-2C8F288796-L000989](../../web/workspace.html#L989) | 989 | `"   chat.busy=false;"` | — |
-| [SRC-2C8F288796-L000990](../../web/workspace.html#L990) | 990 | `"   if(state.activeView===\"chat\")renderChat();"` | — |
-| [SRC-2C8F288796-L000991](../../web/workspace.html#L991) | 991 | `"  }"` | — |
-| [SRC-2C8F288796-L000992](../../web/workspace.html#L992) | 992 | `" }"` | — |
-| [SRC-2C8F288796-L000993](../../web/workspace.html#L993) | 993 | `"}"` | — |
-| [SRC-2C8F288796-L000994](../../web/workspace.html#L994) | 994 | `""` | — |
-| [SRC-2C8F288796-L000995](../../web/workspace.html#L995) | 995 | `"function renderCurrent(){"` | — |
-| [SRC-2C8F288796-L000996](../../web/workspace.html#L996) | 996 | `" renderNav();"` | — |
-| [SRC-2C8F288796-L000997](../../web/workspace.html#L997) | 997 | `" if(state.activeView===\"overview\")renderOverview();"` | — |
-| [SRC-2C8F288796-L000998](../../web/workspace.html#L998) | 998 | `" else if(state.activeView===\"indicators\")renderIndicators();"` | — |
-| [SRC-2C8F288796-L000999](../../web/workspace.html#L999) | 999 | `" else if(state.activeView===\"offer\")renderProductProfile();"` | — |
-| [SRC-2C8F288796-L001000](../../web/workspace.html#L1000) | 1000 | `" else if(state.activeView===\"campaign\")renderDiscovery();"` | — |
-| [SRC-2C8F288796-L001001](../../web/workspace.html#L1001) | 1001 | `" else if(state.activeView===\"signals\")renderSignals();"` | — |
-| [SRC-2C8F288796-L001002](../../web/workspace.html#L1002) | 1002 | `" else if(state.activeView===\"pipeline\")renderPipeline();"` | — |
-| [SRC-2C8F288796-L001003](../../web/workspace.html#L1003) | 1003 | `" else if(state.activeView===\"chat\")renderChat();"` | — |
-| [SRC-2C8F288796-L001004](../../web/workspace.html#L1004) | 1004 | `" else if(state.activeView===\"system\")renderSystem();"` | — |
-| [SRC-2C8F288796-L001005](../../web/workspace.html#L1005) | 1005 | `" else renderPlaceholder(state.activeView);"` | — |
-| [SRC-2C8F288796-L001006](../../web/workspace.html#L1006) | 1006 | `" if(state.loadWarnings.length){"` | — |
-| [SRC-2C8F288796-L001007](../../web/workspace.html#L1007) | 1007 | `"  $(\"viewRoot\").prepend(make(\"p\",\"auth-error\",\"تم التحقق من الجلسة؛ تعذر تحميل بعض البيانات: \"+state.loadWarnings.join(\"، \")+\". قد تكون بعض القوائم والأرقام غير مكتملة.\"));"` | — |
-| [SRC-2C8F288796-L001008](../../web/workspace.html#L1008) | 1008 | `" }"` | — |
-| [SRC-2C8F288796-L001009](../../web/workspace.html#L1009) | 1009 | `"}"` | — |
-| [SRC-2C8F288796-L001010](../../web/workspace.html#L1010) | 1010 | `"function navigate(view){"` | — |
-| [SRC-2C8F288796-L001011](../../web/workspace.html#L1011) | 1011 | `" state.activeView=view;renderCurrent();"` | — |
-| [SRC-2C8F288796-L001012](../../web/workspace.html#L1012) | 1012 | `"}"` | — |
-| [SRC-2C8F288796-L001013](../../web/workspace.html#L1013) | 1013 | `"async function loadProductProfiles(){"` | — |
-| [SRC-2C8F288796-L001014](../../web/workspace.html#L1014) | 1014 | `" const data=await api(\"/api/product-profiles\");"` | — |
-| [SRC-2C8F288796-L001015](../../web/workspace.html#L1015) | 1015 | `" state.profiles=Array.isArray(data.profiles)?data.profiles:[];"` | — |
-| [SRC-2C8F288796-L001016](../../web/workspace.html#L1016) | 1016 | `" if(!state.profiles.some(item=>item.id===state.activeProfileId))state.activeProfileId=state.profiles[0]?.id\|\|null;"` | — |
-| [SRC-2C8F288796-L001017](../../web/workspace.html#L1017) | 1017 | `"}"` | — |
-| [SRC-2C8F288796-L001018](../../web/workspace.html#L1018) | 1018 | `"async function loadDiscoveryRuns(){"` | — |
-| [SRC-2C8F288796-L001019](../../web/workspace.html#L1019) | 1019 | `" const data=await api(\"/api/discoveries\");"` | — |
-| [SRC-2C8F288796-L001020](../../web/workspace.html#L1020) | 1020 | `" state.discoveryRuns=Array.isArray(data.runs)?data.runs:[];"` | — |
-| [SRC-2C8F288796-L001021](../../web/workspace.html#L1021) | 1021 | `"}"` | — |
-| [SRC-2C8F288796-L001022](../../web/workspace.html#L1022) | 1022 | `"async function loadLeads(){"` | — |
-| [SRC-2C8F288796-L001023](../../web/workspace.html#L1023) | 1023 | `" const data=await api(\"/api/leads?limit=500\");"` | — |
-| [SRC-2C8F288796-L001024](../../web/workspace.html#L1024) | 1024 | `" state.leads=Array.isArray(data.leads)?data.leads:[];"` | — |
-| [SRC-2C8F288796-L001025](../../web/workspace.html#L1025) | 1025 | `"}"` | — |
-| [SRC-2C8F288796-L001026](../../web/workspace.html#L1026) | 1026 | `"async function bootstrap(){"` | — |
-| [SRC-2C8F288796-L001027](../../web/workspace.html#L1027) | 1027 | `" let session;"` | — |
-| [SRC-2C8F288796-L001028](../../web/workspace.html#L1028) | 1028 | `" try{"` | — |

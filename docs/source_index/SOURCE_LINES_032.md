@@ -4,9 +4,20 @@
 
 - الصفحة: **032**
 - سجلات الأسطر: **800**
-- النطاق: SRC-8872CF2B16-L000004 إلى SRC-62CE5126F9-L000666
+- النطاق: SRC-B2C95EAEE1-L000117 إلى SRC-62CE5126F9-L000661
 - الفهرس الرئيسي: [SOURCE LINES INDEX](../SOURCE_LINES_INDEX.md)
 
+## وثائق وفهرسة
+
+### FILE-B2C95EAEE1 — [docs/OMARAI_POST_MERGE_VERIFICATION_2026-10-21_AR.md](../OMARAI_POST_MERGE_VERIFICATION_2026-10-21_AR.md#L1)
+
+- النوع: **Markdown**
+- نطاق الفهرسة: جرد الملف + عناوين Markdown
+
+| كود السطر | السطر | النص الكامل للسطر | كود الوسم |
+|---|---:|---|---|
+| [SRC-B2C95EAEE1-L000117](../OMARAI_POST_MERGE_VERIFICATION_2026-10-21_AR.md#L117) | 117 | `"- [Issue #68 — التدقيق المستقل](https://github.com/mosabosama2030-oss/omarai/issues/68)"` | — |
+| [SRC-B2C95EAEE1-L000118](../OMARAI_POST_MERGE_VERIFICATION_2026-10-21_AR.md#L118) | 118 | `"- [Issue #73 — خارطة الطريق المقترحة](https://github.com/mosabosama2030-oss/omarai/issues/73)"` | — |
 ## وثائق وفهرسة
 
 ### FILE-8872CF2B16 — [docs/OMARAI_PROJECT_STATUS_AND_DECISIONS_AR.md](../OMARAI_PROJECT_STATUS_AND_DECISIONS_AR.md#L1)
@@ -16,6 +27,9 @@
 
 | كود السطر | السطر | النص الكامل للسطر | كود الوسم |
 |---|---:|---|---|
+| [SRC-8872CF2B16-L000001](../OMARAI_PROJECT_STATUS_AND_DECISIONS_AR.md#L1) | 1 | `"# Omarai — حالة المشروع والقرارات الحاكمة"` | — |
+| [SRC-8872CF2B16-L000002](../OMARAI_PROJECT_STATUS_AND_DECISIONS_AR.md#L2) | 2 | `""` | — |
+| [SRC-8872CF2B16-L000003](../OMARAI_PROJECT_STATUS_AND_DECISIONS_AR.md#L3) | 3 | `"**تاريخ اللقطة:** 6 نوفمبر 2026  "` | — |
 | [SRC-8872CF2B16-L000004](../OMARAI_PROJECT_STATUS_AND_DECISIONS_AR.md#L4) | 4 | `"**المستودع:** [mosabosama2030-oss/omarai](https://github.com/mosabosama2030-oss/omarai)  "` | — |
 | [SRC-8872CF2B16-L000005](../OMARAI_PROJECT_STATUS_AND_DECISIONS_AR.md#L5) | 5 | ``"**الفرع المرجعي:** `main`  "`` | — |
 | [SRC-8872CF2B16-L000006](../OMARAI_PROJECT_STATUS_AND_DECISIONS_AR.md#L6) | 6 | ``"**SHA المرجعي:** `a297abd271d48f459effad083a9f424a1499cd39`  "`` | — |
@@ -820,8 +834,3 @@
 | [SRC-62CE5126F9-L000659](../OMARAI_REMEDIATION_REGISTER_AR.md#L659) | 659 | `"- كان ذكر «موقع» في سؤال جغرافي مثل «ما موقع مصر جغرافيًا؟» قد يصنّف المسار كتنقل إلى موقع ويب. وهذا قد يفعّل استثناء بحث صفحة واحدة بدل البحث العام المؤيد بأدلة متعددة."` | — |
 | [SRC-62CE5126F9-L000660](../OMARAI_REMEDIATION_REGISTER_AR.md#L660) | 660 | `"- أصبحت دلالة الموقع الجغرافي مميزة عن أفعال/علامات طلب عنوان ويب صريح، مع الإبقاء على اكتشاف «الموقع الرسمي» ورابط الويب."` | — |
 | [SRC-62CE5126F9-L000661](../OMARAI_REMEDIATION_REGISTER_AR.md#L661) | 661 | `"- أضيفت اختبارات انحدار للموقع الجغرافي، ولسؤال قدرة يتضمن بحثًا، ولعلامات الوصول إلى موقع ويب."` | — |
-| [SRC-62CE5126F9-L000662](../OMARAI_REMEDIATION_REGISTER_AR.md#L662) | 662 | `""` | — |
-| [SRC-62CE5126F9-L000663](../OMARAI_REMEDIATION_REGISTER_AR.md#L663) | 663 | `"### دليل الاختبار والحدود"` | — |
-| [SRC-62CE5126F9-L000664](../OMARAI_REMEDIATION_REGISTER_AR.md#L664) | 664 | `""` | — |
-| [SRC-62CE5126F9-L000665](../OMARAI_REMEDIATION_REGISTER_AR.md#L665) | 665 | ``"- الدليل المحلي هو تشغيل المجموعة الكاملة المذكور في OMR-SEARCH-004 على الفرع وSHA الأساس نفسيهما: **927 passed, 2 skipped**؛ Ruff و`git diff --check` ناجحان."`` | — |
-| [SRC-62CE5126F9-L000666](../OMARAI_REMEDIATION_REGISTER_AR.md#L666) | 666 | `"- **NOT_RUN:** اختبار النتائج الحية أو مراجعة بشرية لكل الصياغات العربية. يظل تصنيف اللغة الطبيعية بحاجة إلى corpus عربي موسوم ومراجعة فعلية."` | — |

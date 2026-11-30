@@ -4,7 +4,7 @@
 
 - الصفحة: **061**
 - سجلات الأسطر: **800**
-- النطاق: SRC-AFEDC2645A-L000742 إلى SRC-F725E90B2A-L000343
+- النطاق: SRC-AFEDC2645A-L000689 إلى SRC-F725E90B2A-L000290
 - الفهرس الرئيسي: [SOURCE LINES INDEX](../SOURCE_LINES_INDEX.md)
 
 ## اختبارات
@@ -16,6 +16,59 @@
 
 | كود السطر | السطر | النص الكامل للسطر | كود الوسم |
 |---|---:|---|---|
+| [SRC-AFEDC2645A-L000689](../../tests/test_task_understanding.py#L689) | 689 | `"            \"product\": \"iPhone 17\","` | — |
+| [SRC-AFEDC2645A-L000690](../../tests/test_task_understanding.py#L690) | 690 | `"            \"capacity\": \"256 جيجابايت\","` | — |
+| [SRC-AFEDC2645A-L000691](../../tests/test_task_understanding.py#L691) | 691 | `"            \"currency\": \"اليورو\","` | — |
+| [SRC-AFEDC2645A-L000692](../../tests/test_task_understanding.py#L692) | 692 | `"            \"aspect\": \"الضمان\","` | — |
+| [SRC-AFEDC2645A-L000693](../../tests/test_task_understanding.py#L693) | 693 | `"        },"` | — |
+| [SRC-AFEDC2645A-L000694](../../tests/test_task_understanding.py#L694) | 694 | `"        \"changed_slots\": [\"currency\", \"aspect\"],"` | — |
+| [SRC-AFEDC2645A-L000695](../../tests/test_task_understanding.py#L695) | 695 | `"        \"is_follow_up\": True,"` | — |
+| [SRC-AFEDC2645A-L000696](../../tests/test_task_understanding.py#L696) | 696 | `"        \"topic_shift\": False,"` | — |
+| [SRC-AFEDC2645A-L000697](../../tests/test_task_understanding.py#L697) | 697 | `"        \"needs_clarification\": False,"` | — |
+| [SRC-AFEDC2645A-L000698](../../tests/test_task_understanding.py#L698) | 698 | `"    }"` | — |
+| [SRC-AFEDC2645A-L000699](../../tests/test_task_understanding.py#L699) | 699 | `"    spec = build_task_spec("` | — |
+| [SRC-AFEDC2645A-L000700](../../tests/test_task_understanding.py#L700) | 700 | `"        question,"` | — |
+| [SRC-AFEDC2645A-L000701](../../tests/test_task_understanding.py#L701) | 701 | `"        mode=\"auto\","` | — |
+| [SRC-AFEDC2645A-L000702](../../tests/test_task_understanding.py#L702) | 702 | `"        intent_route=\"WEB_SIMPLE\","` | — |
+| [SRC-AFEDC2645A-L000703](../../tests/test_task_understanding.py#L703) | 703 | `"        dialogue_context=context,"` | — |
+| [SRC-AFEDC2645A-L000704](../../tests/test_task_understanding.py#L704) | 704 | `"    )"` | — |
+| [SRC-AFEDC2645A-L000705](../../tests/test_task_understanding.py#L705) | 705 | `""` | — |
+| [SRC-AFEDC2645A-L000706](../../tests/test_task_understanding.py#L706) | 706 | `"    rows = build_query_strategy_matrix("` | — |
+| [SRC-AFEDC2645A-L000707](../../tests/test_task_understanding.py#L707) | 707 | `"        question,"` | — |
+| [SRC-AFEDC2645A-L000708](../../tests/test_task_understanding.py#L708) | 708 | `"        spec,"` | — |
+| [SRC-AFEDC2645A-L000709](../../tests/test_task_understanding.py#L709) | 709 | `"        [\"iPhone 17 price 256GB EUR warranty\"],"` | — |
+| [SRC-AFEDC2645A-L000710](../../tests/test_task_understanding.py#L710) | 710 | `"        limit=8,"` | — |
+| [SRC-AFEDC2645A-L000711](../../tests/test_task_understanding.py#L711) | 711 | `"    )"` | — |
+| [SRC-AFEDC2645A-L000712](../../tests/test_task_understanding.py#L712) | 712 | `""` | — |
+| [SRC-AFEDC2645A-L000713](../../tests/test_task_understanding.py#L713) | 713 | `"    # The seed already contains English aliases for every inherited slot;"` | — |
+| [SRC-AFEDC2645A-L000714](../../tests/test_task_understanding.py#L714) | 714 | `"    # no redundant Arabic-only query should be added."` | — |
+| [SRC-AFEDC2645A-L000715](../../tests/test_task_understanding.py#L715) | 715 | `"    assert len(rows) >= 1"` | — |
+| [SRC-AFEDC2645A-L000716](../../tests/test_task_understanding.py#L716) | 716 | `"    assert all(\"اليورو\" not in row[\"query\"] for row in rows)"` | — |
+| [SRC-AFEDC2645A-L000717](../../tests/test_task_understanding.py#L717) | 717 | `"    assert all(\"256 جيجابايت\" not in row[\"query\"] for row in rows)"` | — |
+| [SRC-AFEDC2645A-L000718](../../tests/test_task_understanding.py#L718) | 718 | `"    assert all(\"الضمان\" not in row[\"query\"] for row in rows)"` | — |
+| [SRC-AFEDC2645A-L000719](../../tests/test_task_understanding.py#L719) | 719 | `""` | — |
+| [SRC-AFEDC2645A-L000720](../../tests/test_task_understanding.py#L720) | 720 | `""` | — |
+| [SRC-AFEDC2645A-L000721](../../tests/test_task_understanding.py#L721) | 721 | `"def test_query_strategy_matrix_does_not_inherit_semantic_slots_after_topic_shift():"` | — |
+| [SRC-AFEDC2645A-L000722](../../tests/test_task_understanding.py#L722) | 722 | `"    question = \"مواصفات لابتوب ديل\""` | — |
+| [SRC-AFEDC2645A-L000723](../../tests/test_task_understanding.py#L723) | 723 | `"    context = {"` | — |
+| [SRC-AFEDC2645A-L000724](../../tests/test_task_understanding.py#L724) | 724 | `"        \"resolved_question\": question,"` | — |
+| [SRC-AFEDC2645A-L000725](../../tests/test_task_understanding.py#L725) | 725 | `"        \"topic\": \"\","` | — |
+| [SRC-AFEDC2645A-L000726](../../tests/test_task_understanding.py#L726) | 726 | `"        \"entities\": [],"` | — |
+| [SRC-AFEDC2645A-L000727](../../tests/test_task_understanding.py#L727) | 727 | `"        \"slots\": {"` | — |
+| [SRC-AFEDC2645A-L000728](../../tests/test_task_understanding.py#L728) | 728 | `"            \"product\": \"iPhone 17\","` | — |
+| [SRC-AFEDC2645A-L000729](../../tests/test_task_understanding.py#L729) | 729 | `"            \"capacity\": \"256 جيجابايت\","` | — |
+| [SRC-AFEDC2645A-L000730](../../tests/test_task_understanding.py#L730) | 730 | `"            \"currency\": \"اليورو\","` | — |
+| [SRC-AFEDC2645A-L000731](../../tests/test_task_understanding.py#L731) | 731 | `"            \"aspect\": \"الضمان\","` | — |
+| [SRC-AFEDC2645A-L000732](../../tests/test_task_understanding.py#L732) | 732 | `"        },"` | — |
+| [SRC-AFEDC2645A-L000733](../../tests/test_task_understanding.py#L733) | 733 | `"        \"changed_slots\": [],"` | — |
+| [SRC-AFEDC2645A-L000734](../../tests/test_task_understanding.py#L734) | 734 | `"        \"is_follow_up\": False,"` | — |
+| [SRC-AFEDC2645A-L000735](../../tests/test_task_understanding.py#L735) | 735 | `"        \"topic_shift\": True,"` | — |
+| [SRC-AFEDC2645A-L000736](../../tests/test_task_understanding.py#L736) | 736 | `"        \"needs_clarification\": False,"` | — |
+| [SRC-AFEDC2645A-L000737](../../tests/test_task_understanding.py#L737) | 737 | `"    }"` | — |
+| [SRC-AFEDC2645A-L000738](../../tests/test_task_understanding.py#L738) | 738 | `"    spec = build_task_spec("` | — |
+| [SRC-AFEDC2645A-L000739](../../tests/test_task_understanding.py#L739) | 739 | `"        question,"` | — |
+| [SRC-AFEDC2645A-L000740](../../tests/test_task_understanding.py#L740) | 740 | `"        mode=\"auto\","` | — |
+| [SRC-AFEDC2645A-L000741](../../tests/test_task_understanding.py#L741) | 741 | `"        intent_route=\"WEB_SIMPLE\","` | — |
 | [SRC-AFEDC2645A-L000742](../../tests/test_task_understanding.py#L742) | 742 | `"        dialogue_context=context,"` | — |
 | [SRC-AFEDC2645A-L000743](../../tests/test_task_understanding.py#L743) | 743 | `"    )"` | — |
 | [SRC-AFEDC2645A-L000744](../../tests/test_task_understanding.py#L744) | 744 | `""` | — |
@@ -781,56 +834,3 @@
 | [SRC-F725E90B2A-L000288](../../tests/test_web_agent.py#L288) | 288 | `"        if \"bsky.app\" in url or \"public.api.bsky.app\" in url:"` | — |
 | [SRC-F725E90B2A-L000289](../../tests/test_web_agent.py#L289) | 289 | `"            return FakeResponse(data={"` | — |
 | [SRC-F725E90B2A-L000290](../../tests/test_web_agent.py#L290) | 290 | `"                \"posts\": [{"` | — |
-| [SRC-F725E90B2A-L000291](../../tests/test_web_agent.py#L291) | 291 | `"                    \"post\": {"` | — |
-| [SRC-F725E90B2A-L000292](../../tests/test_web_agent.py#L292) | 292 | `"                        \"uri\": \"at://did:plc:example/app.bsky.feed.post/rkey123\","` | — |
-| [SRC-F725E90B2A-L000293](../../tests/test_web_agent.py#L293) | 293 | `"                        \"indexedAt\": \"2026-10-12T10:00:00Z\","` | — |
-| [SRC-F725E90B2A-L000294](../../tests/test_web_agent.py#L294) | 294 | `"                        \"record\": {\"text\": \"استخدمت السيارة شهرًا\"},"` | — |
-| [SRC-F725E90B2A-L000295](../../tests/test_web_agent.py#L295) | 295 | `"                        \"author\": {\"handle\": \"driver.bsky.social\", \"displayName\": \"Driver\"},"` | — |
-| [SRC-F725E90B2A-L000296](../../tests/test_web_agent.py#L296) | 296 | `"                    }"` | — |
-| [SRC-F725E90B2A-L000297](../../tests/test_web_agent.py#L297) | 297 | `"                }]"` | — |
-| [SRC-F725E90B2A-L000298](../../tests/test_web_agent.py#L298) | 298 | `"            })"` | — |
-| [SRC-F725E90B2A-L000299](../../tests/test_web_agent.py#L299) | 299 | `"        raise AssertionError(f\"Unexpected URL: {url}\")"` | — |
-| [SRC-F725E90B2A-L000300](../../tests/test_web_agent.py#L300) | 300 | `""` | — |
-| [SRC-F725E90B2A-L000301](../../tests/test_web_agent.py#L301) | 301 | `"    monkeypatch.setattr("` | — |
-| [SRC-F725E90B2A-L000302](../../tests/test_web_agent.py#L302) | 302 | `"        \"agents.web_agent._bounded_http_request\","` | — |
-| [SRC-F725E90B2A-L000303](../../tests/test_web_agent.py#L303) | 303 | `"        lambda method, url, **kwargs: fake_get(url, **kwargs),"` | — |
-| [SRC-F725E90B2A-L000304](../../tests/test_web_agent.py#L304) | 304 | `"    )"` | — |
-| [SRC-F725E90B2A-L000305](../../tests/test_web_agent.py#L305) | 305 | `"    results, warnings = WebAgent()._search_social("` | — |
-| [SRC-F725E90B2A-L000306](../../tests/test_web_agent.py#L306) | 306 | `"        \"سيارة كهربائية\", [\"reddit\", \"bluesky\"]"` | — |
-| [SRC-F725E90B2A-L000307](../../tests/test_web_agent.py#L307) | 307 | `"    )"` | — |
-| [SRC-F725E90B2A-L000308](../../tests/test_web_agent.py#L308) | 308 | `"    assert warnings == []"` | — |
-| [SRC-F725E90B2A-L000309](../../tests/test_web_agent.py#L309) | 309 | `"    assert any(item[\"provider\"] == \"reddit_public_rss\" for item in results)"` | — |
-| [SRC-F725E90B2A-L000310](../../tests/test_web_agent.py#L310) | 310 | `"    bsky = next(item for item in results if item[\"provider\"] == \"bluesky_public_search\")"` | — |
-| [SRC-F725E90B2A-L000311](../../tests/test_web_agent.py#L311) | 311 | `"    assert bsky[\"url\"] == \"https://bsky.app/profile/driver.bsky.social/post/rkey123\""` | — |
-| [SRC-F725E90B2A-L000312](../../tests/test_web_agent.py#L312) | 312 | `"    assert bsky[\"snippet\"] == \"استخدمت السيارة شهرًا\""` | — |
-| [SRC-F725E90B2A-L000313](../../tests/test_web_agent.py#L313) | 313 | `""` | — |
-| [SRC-F725E90B2A-L000314](../../tests/test_web_agent.py#L314) | 314 | `""` | — |
-| [SRC-F725E90B2A-L000315](../../tests/test_web_agent.py#L315) | 315 | `"def test_research_collection_fuses_multiple_queries_and_reports_provenance(monkeypatch):"` | — |
-| [SRC-F725E90B2A-L000316](../../tests/test_web_agent.py#L316) | 316 | `"    agent = WebAgent()"` | — |
-| [SRC-F725E90B2A-L000317](../../tests/test_web_agent.py#L317) | 317 | `""` | — |
-| [SRC-F725E90B2A-L000318](../../tests/test_web_agent.py#L318) | 318 | `"    def search(query):"` | — |
-| [SRC-F725E90B2A-L000319](../../tests/test_web_agent.py#L319) | 319 | `"        if query == \"query one\":"` | — |
-| [SRC-F725E90B2A-L000320](../../tests/test_web_agent.py#L320) | 320 | `"            return ["` | — |
-| [SRC-F725E90B2A-L000321](../../tests/test_web_agent.py#L321) | 321 | `"                {\"title\": \"Shared\", \"url\": \"https://example.com/shared\", \"snippet\": \"Some evidence\", \"provider\": \"ddg\", \"provider_rank\": 1},"` | — |
-| [SRC-F725E90B2A-L000322](../../tests/test_web_agent.py#L322) | 322 | `"                {\"title\": \"Unique A\", \"url\": \"https://example.com/a\", \"snippet\": \"Evidence A\", \"provider\": \"ddg\", \"provider_rank\": 2},"` | — |
-| [SRC-F725E90B2A-L000323](../../tests/test_web_agent.py#L323) | 323 | `"            ]"` | — |
-| [SRC-F725E90B2A-L000324](../../tests/test_web_agent.py#L324) | 324 | `"        return ["` | — |
-| [SRC-F725E90B2A-L000325](../../tests/test_web_agent.py#L325) | 325 | `"            {\"title\": \"Shared item\", \"url\": \"https://example.com/shared\", \"snippet\": \"More evidence about this result\", \"provider\": \"bing\", \"provider_rank\": 1},"` | — |
-| [SRC-F725E90B2A-L000326](../../tests/test_web_agent.py#L326) | 326 | `"            {\"title\": \"Unique B\", \"url\": \"https://example.com/b\", \"snippet\": \"Evidence B\", \"provider\": \"bing\", \"provider_rank\": 2},"` | — |
-| [SRC-F725E90B2A-L000327](../../tests/test_web_agent.py#L327) | 327 | `"        ]"` | — |
-| [SRC-F725E90B2A-L000328](../../tests/test_web_agent.py#L328) | 328 | `""` | — |
-| [SRC-F725E90B2A-L000329](../../tests/test_web_agent.py#L329) | 329 | `"    monkeypatch.setattr(agent, \"_search_web\", search)"` | — |
-| [SRC-F725E90B2A-L000330](../../tests/test_web_agent.py#L330) | 330 | `"    monkeypatch.setattr(agent, \"_fetch_page\", lambda url: (\"Read title\", \"Extracted public page text\"))"` | — |
-| [SRC-F725E90B2A-L000331](../../tests/test_web_agent.py#L331) | 331 | `"    sources, warnings, report = agent._collect_research({"` | — |
-| [SRC-F725E90B2A-L000332](../../tests/test_web_agent.py#L332) | 332 | `"        \"queries\": [\"query one\", \"query two\"],"` | — |
-| [SRC-F725E90B2A-L000333](../../tests/test_web_agent.py#L333) | 333 | `"        \"social_focus\": False,"` | — |
-| [SRC-F725E90B2A-L000334](../../tests/test_web_agent.py#L334) | 334 | `"        \"freshness\": \"any\","` | — |
-| [SRC-F725E90B2A-L000335](../../tests/test_web_agent.py#L335) | 335 | `"        \"depth\": \"deep\","` | — |
-| [SRC-F725E90B2A-L000336](../../tests/test_web_agent.py#L336) | 336 | `"        \"planning_method\": \"test\","` | — |
-| [SRC-F725E90B2A-L000337](../../tests/test_web_agent.py#L337) | 337 | `"    })"` | — |
-| [SRC-F725E90B2A-L000338](../../tests/test_web_agent.py#L338) | 338 | `"    shared = next(item for item in sources if \"shared\" in item[\"url\"])"` | — |
-| [SRC-F725E90B2A-L000339](../../tests/test_web_agent.py#L339) | 339 | `"    assert warnings == []"` | — |
-| [SRC-F725E90B2A-L000340](../../tests/test_web_agent.py#L340) | 340 | `"    assert len(sources) == 3"` | — |
-| [SRC-F725E90B2A-L000341](../../tests/test_web_agent.py#L341) | 341 | `"    assert set(shared[\"providers\"]) == {\"ddg\", \"bing\"}"` | — |
-| [SRC-F725E90B2A-L000342](../../tests/test_web_agent.py#L342) | 342 | `"    assert {\"query one\", \"query two\"}.issubset(set(shared[\"queries\"]))"` | — |
-| [SRC-F725E90B2A-L000343](../../tests/test_web_agent.py#L343) | 343 | `"    assert len(shared[\"queries\"]) >= 2"` | — |

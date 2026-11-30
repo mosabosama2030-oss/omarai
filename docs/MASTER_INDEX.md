@@ -8,14 +8,14 @@
 
 ## ملخص الفهرسة
 
-- ملفات المستودع في الجرد: **152**
-- ملفات Python المحللة: **91**
-- تعريفات Python المفهرسة: **2192**
+- ملفات المستودع في الجرد: **154**
+- ملفات Python المحللة: **92**
+- تعريفات Python المفهرسة: **2195**
 - تعريفات Python موثقة بوجود Docstring: **315**
-- تعريفات Python بلا Docstring: **1452**
-- تعريفات لا ينطبق عليها Docstring: **425**
-- الرموز الساكنة الإضافية: **2978**
-- الأسطر النصية المفهرسة حرفيًا: **55265**
+- تعريفات Python بلا Docstring: **1454**
+- تعريفات لا ينطبق عليها Docstring: **426**
+- الرموز الساكنة الإضافية: **3135**
+- الأسطر النصية المفهرسة حرفيًا: **55383**
 - وسوم المراجعة/الإصلاح المسجلة: **0**
 
 - فهرس الأسطر الكامل: [SOURCE LINES INDEX](SOURCE_LINES_INDEX.md)
@@ -59,7 +59,7 @@
 | FILE-0799EEEB02 | الوكيل والمنطق | [agents/tool_execution_status.py](../agents/tool_execution_status.py#L1) | Python | 12163 | 311 | جرد الملف + AST Python |
 | FILE-1AE03B9EC3 | الوكيل والمنطق | [agents/web_agent.py](../agents/web_agent.py#L1) | Python | 401485 | 7573 | جرد الملف + AST Python |
 | FILE-D8438CDB65 | واجهات API | [api/__init__.py](../api/__init__.py#L1) | Python | 32 | 1 | جرد الملف + AST Python |
-| FILE-EEF2E6447C | واجهات API | [api/omarai.py](../api/omarai.py#L1) | Python | 62355 | 1307 | جرد الملف + AST Python |
+| FILE-EEF2E6447C | واجهات API | [api/omarai.py](../api/omarai.py#L1) | Python | 62687 | 1312 | جرد الملف + AST Python |
 | FILE-65AAF94960 | وثائق ونصوص | [artifacts/OMARAI-HOSTED-ACCEPTANCE-2026-10-27-AR.md](../artifacts/OMARAI-HOSTED-ACCEPTANCE-2026-10-27-AR.md#L1) | Markdown | 5586 | 41 | جرد الملف + عناوين Markdown |
 | FILE-14C6359E27 | واجهة سطر الأوامر | [cli/__init__.py](../cli/__init__.py#L1) | Python | 35 | 1 | جرد الملف + AST Python |
 | FILE-9C97DF51AC | واجهة سطر الأوامر | [cli/omarai.py](../cli/omarai.py#L1) | Python | 1635 | 41 | جرد الملف + AST Python |
@@ -154,6 +154,7 @@
 | FILE-4405E7912C | اختبارات | [tests/test_multitenant_api.py](../tests/test_multitenant_api.py#L1) | Python | 13012 | 393 | جرد الملف + AST Python |
 | FILE-44CDA52D01 | اختبارات | [tests/test_omarai.py](../tests/test_omarai.py#L1) | Python | 7479 | 206 | جرد الملف + AST Python |
 | FILE-851E7A87D6 | اختبارات | [tests/test_postgres_store.py](../tests/test_postgres_store.py#L1) | Python | 9537 | 243 | جرد الملف + AST Python |
+| FILE-8AC00E92F4 | اختبارات | [tests/test_prospects_dashboard.py](../tests/test_prospects_dashboard.py#L1) | Python | 1769 | 48 | جرد الملف + AST Python |
 | FILE-B106ADC5EF | اختبارات | [tests/test_proxy_origin.py](../tests/test_proxy_origin.py#L1) | Python | 3600 | 86 | جرد الملف + AST Python |
 | FILE-3D0DE98F65 | اختبارات | [tests/test_question_requirement_loop.py](../tests/test_question_requirement_loop.py#L1) | Python | 8804 | 215 | جرد الملف + AST Python |
 | FILE-C353AAAC10 | اختبارات | [tests/test_request_budget.py](../tests/test_request_budget.py#L1) | Python | 6732 | 191 | جرد الملف + AST Python |
@@ -179,6 +180,7 @@
 | FILE-F7BF7F2B46 | اختبارات | [tests/test_workspace_ui_regressions.py](../tests/test_workspace_ui_regressions.py#L1) | Python | 4375 | 100 | جرد الملف + AST Python |
 | FILE-DE7EABE998 | واجهة الويب | [web/agent.html](../web/agent.html#L1) | HTML | 72004 | 529 | جرد الملف + معرفات HTML والرموز داخل script/style |
 | FILE-A16FA6D4B5 | واجهة الويب | [web/dashboard.html](../web/dashboard.html#L1) | HTML | 17812 | 74 | جرد الملف + معرفات HTML والرموز داخل script/style |
+| FILE-C2504176C5 | واجهة الويب | [web/prospects.html](../web/prospects.html#L1) | HTML | 21730 | 65 | جرد الملف + معرفات HTML والرموز داخل script/style |
 | FILE-2C8F288796 | واجهة الويب | [web/workspace.html](../web/workspace.html#L1) | HTML | 85609 | 1093 | جرد الملف + معرفات HTML والرموز داخل script/style |
 
 ## تعريفات Python من AST
@@ -787,80 +789,81 @@
 | [api/omarai.py](../api/omarai.py#L26) | متغير/ثابت Python | AGENT_DASHBOARD | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 26 | [SRC-EEF2E6447C-L000026](../api/omarai.py#L26) |
 | [api/omarai.py](../api/omarai.py#L27) | متغير/ثابت Python | LEADS_DASHBOARD | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 27 | [SRC-EEF2E6447C-L000027](../api/omarai.py#L27) |
 | [api/omarai.py](../api/omarai.py#L28) | متغير/ثابت Python | WORKSPACE_DASHBOARD | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 28 | [SRC-EEF2E6447C-L000028](../api/omarai.py#L28) |
-| [api/omarai.py](../api/omarai.py#L29) | متغير/ثابت Python | MAX_REQUEST_BODY_BYTES | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 29 | [SRC-EEF2E6447C-L000029](../api/omarai.py#L29) |
-| [api/omarai.py](../api/omarai.py#L30) | متغير/ثابت Python | BROWSER_SESSION_COOKIE_MAX_AGE | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 30 | [SRC-EEF2E6447C-L000030](../api/omarai.py#L30) |
-| [api/omarai.py](../api/omarai.py#L31) | متغير/ثابت Python | BROWSER_SESSION_ID_RE | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 31 | [SRC-EEF2E6447C-L000031](../api/omarai.py#L31) |
-| [api/omarai.py](../api/omarai.py#L34) | دالة | _csp_hash_source | لا توجد Docstring. | ناقص | 34 | [SRC-EEF2E6447C-L000034](../api/omarai.py#L34) |
-| [api/omarai.py](../api/omarai.py#L40) | دالة | _content_security_policy | Allow only known inline blocks/attributes from the static first-party HTML. | موثق | 40 | [SRC-EEF2E6447C-L000040](../api/omarai.py#L40) |
-| [api/omarai.py](../api/omarai.py#L104) | متغير/ثابت Python | REQUEST_HEADER_READ_TIMEOUT_SECONDS | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 104 | [SRC-EEF2E6447C-L000104](../api/omarai.py#L104) |
-| [api/omarai.py](../api/omarai.py#L105) | متغير/ثابت Python | REQUEST_HEADER_IDLE_TIMEOUT_SECONDS | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 105 | [SRC-EEF2E6447C-L000105](../api/omarai.py#L105) |
-| [api/omarai.py](../api/omarai.py#L106) | متغير/ثابت Python | MAX_REQUEST_HEADER_READ_TIMEOUT_SECONDS | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 106 | [SRC-EEF2E6447C-L000106](../api/omarai.py#L106) |
-| [api/omarai.py](../api/omarai.py#L108) | متغير/ثابت Python | REQUEST_BODY_READ_TIMEOUT_SECONDS | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 108 | [SRC-EEF2E6447C-L000108](../api/omarai.py#L108) |
-| [api/omarai.py](../api/omarai.py#L109) | متغير/ثابت Python | REQUEST_BODY_IDLE_TIMEOUT_SECONDS | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 109 | [SRC-EEF2E6447C-L000109](../api/omarai.py#L109) |
-| [api/omarai.py](../api/omarai.py#L110) | متغير/ثابت Python | MAX_REQUEST_BODY_READ_TIMEOUT_SECONDS | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 110 | [SRC-EEF2E6447C-L000110](../api/omarai.py#L110) |
-| [api/omarai.py](../api/omarai.py#L111) | متغير/ثابت Python | REQUEST_BODY_READ_CHUNK_BYTES | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 111 | [SRC-EEF2E6447C-L000111](../api/omarai.py#L111) |
-| [api/omarai.py](../api/omarai.py#L115) | دالة | _lead_store_from_environment | Select managed PostgreSQL when configured; otherwise retain local SQLite. | موثق | 115 | [SRC-EEF2E6447C-L000115](../api/omarai.py#L115) |
-| [api/omarai.py](../api/omarai.py#L129) | دالة | _profile_terms | Validate bounded ProductProfile/MarketProfile string arrays. | موثق | 129 | [SRC-EEF2E6447C-L000129](../api/omarai.py#L129) |
-| [api/omarai.py](../api/omarai.py#L140) | دالة | _product_market_from_payload | لا توجد Docstring. | ناقص | 140 | [SRC-EEF2E6447C-L000140](../api/omarai.py#L140) |
-| [api/omarai.py](../api/omarai.py#L165) | كلاس | _DeadlineRequestReader | Read HTTP header lines with one absolute deadline across all fragments. | موثق | 165 | [SRC-EEF2E6447C-L000165](../api/omarai.py#L165) |
-| [api/omarai.py](../api/omarai.py#L174) | دالة | _DeadlineRequestReader.__init__ | لا توجد Docstring. | ناقص | 174 | [SRC-EEF2E6447C-L000174](../api/omarai.py#L174) |
-| [api/omarai.py](../api/omarai.py#L179) | دالة | _DeadlineRequestReader.readline | لا توجد Docstring. | ناقص | 179 | [SRC-EEF2E6447C-L000179](../api/omarai.py#L179) |
-| [api/omarai.py](../api/omarai.py#L230) | دالة | _DeadlineRequestReader.read1 | Read one chunk; body code applies its own idle and absolute deadlines. | موثق | 230 | [SRC-EEF2E6447C-L000230](../api/omarai.py#L230) |
-| [api/omarai.py](../api/omarai.py#L243) | دالة | _DeadlineRequestReader.close | لا توجد Docstring. | ناقص | 243 | [SRC-EEF2E6447C-L000243](../api/omarai.py#L243) |
-| [api/omarai.py](../api/omarai.py#L248) | دالة | _configured_agent_concurrency_limit | Return a process-local cap for expensive research and diagnostics operations. | موثق | 248 | [SRC-EEF2E6447C-L000248](../api/omarai.py#L248) |
-| [api/omarai.py](../api/omarai.py#L257) | متغير/ثابت Python | DEFAULT_HTTP_CONNECTION_LIMIT | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 257 | [SRC-EEF2E6447C-L000257](../api/omarai.py#L257) |
-| [api/omarai.py](../api/omarai.py#L258) | متغير/ثابت Python | MAX_HTTP_CONNECTION_LIMIT | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 258 | [SRC-EEF2E6447C-L000258](../api/omarai.py#L258) |
-| [api/omarai.py](../api/omarai.py#L261) | دالة | _configured_http_connection_limit | Return the bounded number of live HTTP handler threads for this process. | موثق | 261 | [SRC-EEF2E6447C-L000261](../api/omarai.py#L261) |
-| [api/omarai.py](../api/omarai.py#L270) | متغير/ثابت Python | BUILD_SHA_FILE | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 270 | [SRC-EEF2E6447C-L000270](../api/omarai.py#L270) |
-| [api/omarai.py](../api/omarai.py#L271) | متغير/ثابت Python | _PLATFORM_BUILD_SHA_ENVIRONMENTS | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 271 | [SRC-EEF2E6447C-L000271](../api/omarai.py#L271) |
-| [api/omarai.py](../api/omarai.py#L277) | دالة | _valid_build_sha | لا توجد Docstring. | ناقص | 277 | [SRC-EEF2E6447C-L000277](../api/omarai.py#L277) |
-| [api/omarai.py](../api/omarai.py#L282) | دالة | _build_identity | Prefer immutable image metadata, then documented hosting-provided Git SHAs. | موثق | 282 | [SRC-EEF2E6447C-L000282](../api/omarai.py#L282) |
-| [api/omarai.py](../api/omarai.py#L298) | دالة | _build_sha | Return a validated source SHA, or 'unknown' when no trusted build evidence exists. | موثق | 298 | [SRC-EEF2E6447C-L000298](../api/omarai.py#L298) |
-| [api/omarai.py](../api/omarai.py#L303) | كلاس | Handler | لا توجد Docstring. | ناقص | 303 | [SRC-EEF2E6447C-L000303](../api/omarai.py#L303) |
-| [api/omarai.py](../api/omarai.py#L304) | دالة | Handler.setup | Install a reader with a strict deadline for the request line and headers. | موثق | 304 | [SRC-EEF2E6447C-L000304](../api/omarai.py#L304) |
-| [api/omarai.py](../api/omarai.py#L313) | دالة | Handler.handle_one_request | لا توجد Docstring. | ناقص | 313 | [SRC-EEF2E6447C-L000313](../api/omarai.py#L313) |
-| [api/omarai.py](../api/omarai.py#L331) | دالة | Handler.parse_request | Reject ambiguous HTTP message framing before dispatching any handler. | موثق | 331 | [SRC-EEF2E6447C-L000331](../api/omarai.py#L331) |
-| [api/omarai.py](../api/omarai.py#L365) | متغير/ثابت Python | Handler.store | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 365 | [SRC-EEF2E6447C-L000365](../api/omarai.py#L365) |
-| [api/omarai.py](../api/omarai.py#L366) | متغير/ثابت Python | Handler._rate_lock | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 366 | [SRC-EEF2E6447C-L000366](../api/omarai.py#L366) |
-| [api/omarai.py](../api/omarai.py#L367) | متغير/ثابت Python | Handler._request_times | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 367 | [SRC-EEF2E6447C-L000367](../api/omarai.py#L367) |
-| [api/omarai.py](../api/omarai.py#L368) | متغير/ثابت Python | Handler._rate_last_cleanup | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 368 | [SRC-EEF2E6447C-L000368](../api/omarai.py#L368) |
-| [api/omarai.py](../api/omarai.py#L369) | متغير/ثابت Python | Handler.RATE_LIMIT_REQUESTS | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 369 | [SRC-EEF2E6447C-L000369](../api/omarai.py#L369) |
-| [api/omarai.py](../api/omarai.py#L370) | متغير/ثابت Python | Handler.RATE_LIMIT_WINDOW_SECONDS | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 370 | [SRC-EEF2E6447C-L000370](../api/omarai.py#L370) |
-| [api/omarai.py](../api/omarai.py#L371) | متغير/ثابت Python | Handler.RATE_LIMIT_CLEANUP_INTERVAL_SECONDS | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 371 | [SRC-EEF2E6447C-L000371](../api/omarai.py#L371) |
-| [api/omarai.py](../api/omarai.py#L373) | متغير/ثابت Python | Handler.MAX_RATE_LIMIT_CLIENT_BUCKETS | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 373 | [SRC-EEF2E6447C-L000373](../api/omarai.py#L373) |
-| [api/omarai.py](../api/omarai.py#L374) | متغير/ثابت Python | Handler.RATE_LIMIT_OVERFLOW_KEY | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 374 | [SRC-EEF2E6447C-L000374](../api/omarai.py#L374) |
-| [api/omarai.py](../api/omarai.py#L375) | متغير/ثابت Python | Handler.AGENT_CONCURRENCY_LIMIT | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 375 | [SRC-EEF2E6447C-L000375](../api/omarai.py#L375) |
-| [api/omarai.py](../api/omarai.py#L376) | متغير/ثابت Python | Handler._agent_semaphore | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 376 | [SRC-EEF2E6447C-L000376](../api/omarai.py#L376) |
-| [api/omarai.py](../api/omarai.py#L378) | دالة | Handler._run_bounded_agent_operation | Run an expensive operation only when a process-local slot is available. | موثق | 378 | [SRC-EEF2E6447C-L000378](../api/omarai.py#L378) |
-| [api/omarai.py](../api/omarai.py#L395) | دالة | Handler._session_cookie_name | Use the __Host- prefix on HTTPS public deployments. | موثق | 395 | [SRC-EEF2E6447C-L000395](../api/omarai.py#L395) |
-| [api/omarai.py](../api/omarai.py#L401) | دالة | Handler._session_cookie_header | لا توجد Docstring. | ناقص | 401 | [SRC-EEF2E6447C-L000401](../api/omarai.py#L401) |
-| [api/omarai.py](../api/omarai.py#L415) | دالة | Handler._clear_session_cookie_header | لا توجد Docstring. | ناقص | 415 | [SRC-EEF2E6447C-L000415](../api/omarai.py#L415) |
-| [api/omarai.py](../api/omarai.py#L427) | دالة | Handler._principal_for_access_token | لا توجد Docstring. | ناقص | 427 | [SRC-EEF2E6447C-L000427](../api/omarai.py#L427) |
-| [api/omarai.py](../api/omarai.py#L433) | متغير/ثابت Python | Handler._FORWARDING_HEADERS | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 433 | [SRC-EEF2E6447C-L000433](../api/omarai.py#L433) |
-| [api/omarai.py](../api/omarai.py#L438) | دالة | Handler._has_forwarding_headers | لا توجد Docstring. | ناقص | 438 | [SRC-EEF2E6447C-L000438](../api/omarai.py#L438) |
-| [api/omarai.py](../api/omarai.py#L441) | دالة | Handler._authorized | Resolve a verified bearer token or HttpOnly browser cookie. | موثق | 441 | [SRC-EEF2E6447C-L000441](../api/omarai.py#L441) |
-| [api/omarai.py](../api/omarai.py#L490) | دالة | Handler._allowed_origins | Return configured browser origins plus this service’s own origin. | موثق | 490 | [SRC-EEF2E6447C-L000490](../api/omarai.py#L490) |
-| [api/omarai.py](../api/omarai.py#L522) | دالة | Handler._origin_allowed | لا توجد Docstring. | ناقص | 522 | [SRC-EEF2E6447C-L000522](../api/omarai.py#L522) |
-| [api/omarai.py](../api/omarai.py#L525) | دالة | Handler._rate_limit_client_key | Choose a rate-limit identity without trusting spoofable proxy headers by default. | موثق | 525 | [SRC-EEF2E6447C-L000525](../api/omarai.py#L525) |
-| [api/omarai.py](../api/omarai.py#L541) | دالة | Handler._rate_limit_ok | لا توجد Docstring. | ناقص | 541 | [SRC-EEF2E6447C-L000541](../api/omarai.py#L541) |
-| [api/omarai.py](../api/omarai.py#L573) | دالة | Handler._read_request_body | Read a bounded body with both idle and absolute wall-clock deadlines. | موثق | 573 | [SRC-EEF2E6447C-L000573](../api/omarai.py#L573) |
-| [api/omarai.py](../api/omarai.py#L646) | دالة | Handler.end_headers | Apply defensive browser headers to successful and error responses alike. | موثق | 646 | [SRC-EEF2E6447C-L000646](../api/omarai.py#L646) |
-| [api/omarai.py](../api/omarai.py#L655) | دالة | Handler.respond | لا توجد Docstring. | ناقص | 655 | [SRC-EEF2E6447C-L000655](../api/omarai.py#L655) |
-| [api/omarai.py](../api/omarai.py#L676) | دالة | Handler.do_GET | لا توجد Docstring. | ناقص | 676 | [SRC-EEF2E6447C-L000676](../api/omarai.py#L676) |
-| [api/omarai.py](../api/omarai.py#L794) | دالة | Handler.do_POST | لا توجد Docstring. | ناقص | 794 | [SRC-EEF2E6447C-L000794](../api/omarai.py#L794) |
-| [api/omarai.py](../api/omarai.py#L1107) | دالة | Handler.do_OPTIONS | لا توجد Docstring. | ناقص | 1107 | [SRC-EEF2E6447C-L001107](../api/omarai.py#L1107) |
-| [api/omarai.py](../api/omarai.py#L1120) | دالة | Handler.log_message | لا توجد Docstring. | ناقص | 1120 | [SRC-EEF2E6447C-L001120](../api/omarai.py#L1120) |
-| [api/omarai.py](../api/omarai.py#L1124) | متغير/ثابت Python | _SAFE_CLIENT_VALIDATION_ERRORS | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 1124 | [SRC-EEF2E6447C-L001124](../api/omarai.py#L1124) |
-| [api/omarai.py](../api/omarai.py#L1157) | متغير/ثابت Python | _SAFE_PROFILE_TERM_FIELDS | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 1157 | [SRC-EEF2E6447C-L001157](../api/omarai.py#L1157) |
-| [api/omarai.py](../api/omarai.py#L1170) | دالة | _client_safe_error | Return only known validation messages; never echo arbitrary exception text. | موثق | 1170 | [SRC-EEF2E6447C-L001170](../api/omarai.py#L1170) |
-| [api/omarai.py](../api/omarai.py#L1195) | دالة | answer_question | Answer common operational questions from local records using explicit rules. | موثق | 1195 | [SRC-EEF2E6447C-L001195](../api/omarai.py#L1195) |
-| [api/omarai.py](../api/omarai.py#L1231) | كلاس | BoundedThreadingHTTPServer | Threaded HTTP server with a hard process-local ceiling on handler threads. | موثق | 1231 | [SRC-EEF2E6447C-L001231](../api/omarai.py#L1231) |
-| [api/omarai.py](../api/omarai.py#L1234) | متغير/ثابت Python | BoundedThreadingHTTPServer.daemon_threads | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 1234 | [SRC-EEF2E6447C-L001234](../api/omarai.py#L1234) |
-| [api/omarai.py](../api/omarai.py#L1235) | متغير/ثابت Python | BoundedThreadingHTTPServer.overload_response | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 1235 | [SRC-EEF2E6447C-L001235](../api/omarai.py#L1235) |
-| [api/omarai.py](../api/omarai.py#L1242) | دالة | BoundedThreadingHTTPServer.__init__ | لا توجد Docstring. | ناقص | 1242 | [SRC-EEF2E6447C-L001242](../api/omarai.py#L1242) |
-| [api/omarai.py](../api/omarai.py#L1260) | دالة | BoundedThreadingHTTPServer.process_request | Reject excess accepted sockets before creating another handler thread. | موثق | 1260 | [SRC-EEF2E6447C-L001260](../api/omarai.py#L1260) |
-| [api/omarai.py](../api/omarai.py#L1277) | دالة | BoundedThreadingHTTPServer.process_request_thread | Return a slot after the handler has shut down the accepted socket. | موثق | 1277 | [SRC-EEF2E6447C-L001277](../api/omarai.py#L1277) |
-| [api/omarai.py](../api/omarai.py#L1285) | دالة | serve | لا توجد Docstring. | ناقص | 1285 | [SRC-EEF2E6447C-L001285](../api/omarai.py#L1285) |
+| [api/omarai.py](../api/omarai.py#L29) | متغير/ثابت Python | PROSPECTS_DASHBOARD | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 29 | [SRC-EEF2E6447C-L000029](../api/omarai.py#L29) |
+| [api/omarai.py](../api/omarai.py#L30) | متغير/ثابت Python | MAX_REQUEST_BODY_BYTES | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 30 | [SRC-EEF2E6447C-L000030](../api/omarai.py#L30) |
+| [api/omarai.py](../api/omarai.py#L31) | متغير/ثابت Python | BROWSER_SESSION_COOKIE_MAX_AGE | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 31 | [SRC-EEF2E6447C-L000031](../api/omarai.py#L31) |
+| [api/omarai.py](../api/omarai.py#L32) | متغير/ثابت Python | BROWSER_SESSION_ID_RE | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 32 | [SRC-EEF2E6447C-L000032](../api/omarai.py#L32) |
+| [api/omarai.py](../api/omarai.py#L35) | دالة | _csp_hash_source | لا توجد Docstring. | ناقص | 35 | [SRC-EEF2E6447C-L000035](../api/omarai.py#L35) |
+| [api/omarai.py](../api/omarai.py#L41) | دالة | _content_security_policy | Allow only known inline blocks/attributes from the static first-party HTML. | موثق | 41 | [SRC-EEF2E6447C-L000041](../api/omarai.py#L41) |
+| [api/omarai.py](../api/omarai.py#L105) | متغير/ثابت Python | REQUEST_HEADER_READ_TIMEOUT_SECONDS | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 105 | [SRC-EEF2E6447C-L000105](../api/omarai.py#L105) |
+| [api/omarai.py](../api/omarai.py#L106) | متغير/ثابت Python | REQUEST_HEADER_IDLE_TIMEOUT_SECONDS | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 106 | [SRC-EEF2E6447C-L000106](../api/omarai.py#L106) |
+| [api/omarai.py](../api/omarai.py#L107) | متغير/ثابت Python | MAX_REQUEST_HEADER_READ_TIMEOUT_SECONDS | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 107 | [SRC-EEF2E6447C-L000107](../api/omarai.py#L107) |
+| [api/omarai.py](../api/omarai.py#L109) | متغير/ثابت Python | REQUEST_BODY_READ_TIMEOUT_SECONDS | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 109 | [SRC-EEF2E6447C-L000109](../api/omarai.py#L109) |
+| [api/omarai.py](../api/omarai.py#L110) | متغير/ثابت Python | REQUEST_BODY_IDLE_TIMEOUT_SECONDS | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 110 | [SRC-EEF2E6447C-L000110](../api/omarai.py#L110) |
+| [api/omarai.py](../api/omarai.py#L111) | متغير/ثابت Python | MAX_REQUEST_BODY_READ_TIMEOUT_SECONDS | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 111 | [SRC-EEF2E6447C-L000111](../api/omarai.py#L111) |
+| [api/omarai.py](../api/omarai.py#L112) | متغير/ثابت Python | REQUEST_BODY_READ_CHUNK_BYTES | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 112 | [SRC-EEF2E6447C-L000112](../api/omarai.py#L112) |
+| [api/omarai.py](../api/omarai.py#L116) | دالة | _lead_store_from_environment | Select managed PostgreSQL when configured; otherwise retain local SQLite. | موثق | 116 | [SRC-EEF2E6447C-L000116](../api/omarai.py#L116) |
+| [api/omarai.py](../api/omarai.py#L130) | دالة | _profile_terms | Validate bounded ProductProfile/MarketProfile string arrays. | موثق | 130 | [SRC-EEF2E6447C-L000130](../api/omarai.py#L130) |
+| [api/omarai.py](../api/omarai.py#L141) | دالة | _product_market_from_payload | لا توجد Docstring. | ناقص | 141 | [SRC-EEF2E6447C-L000141](../api/omarai.py#L141) |
+| [api/omarai.py](../api/omarai.py#L166) | كلاس | _DeadlineRequestReader | Read HTTP header lines with one absolute deadline across all fragments. | موثق | 166 | [SRC-EEF2E6447C-L000166](../api/omarai.py#L166) |
+| [api/omarai.py](../api/omarai.py#L175) | دالة | _DeadlineRequestReader.__init__ | لا توجد Docstring. | ناقص | 175 | [SRC-EEF2E6447C-L000175](../api/omarai.py#L175) |
+| [api/omarai.py](../api/omarai.py#L180) | دالة | _DeadlineRequestReader.readline | لا توجد Docstring. | ناقص | 180 | [SRC-EEF2E6447C-L000180](../api/omarai.py#L180) |
+| [api/omarai.py](../api/omarai.py#L231) | دالة | _DeadlineRequestReader.read1 | Read one chunk; body code applies its own idle and absolute deadlines. | موثق | 231 | [SRC-EEF2E6447C-L000231](../api/omarai.py#L231) |
+| [api/omarai.py](../api/omarai.py#L244) | دالة | _DeadlineRequestReader.close | لا توجد Docstring. | ناقص | 244 | [SRC-EEF2E6447C-L000244](../api/omarai.py#L244) |
+| [api/omarai.py](../api/omarai.py#L249) | دالة | _configured_agent_concurrency_limit | Return a process-local cap for expensive research and diagnostics operations. | موثق | 249 | [SRC-EEF2E6447C-L000249](../api/omarai.py#L249) |
+| [api/omarai.py](../api/omarai.py#L258) | متغير/ثابت Python | DEFAULT_HTTP_CONNECTION_LIMIT | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 258 | [SRC-EEF2E6447C-L000258](../api/omarai.py#L258) |
+| [api/omarai.py](../api/omarai.py#L259) | متغير/ثابت Python | MAX_HTTP_CONNECTION_LIMIT | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 259 | [SRC-EEF2E6447C-L000259](../api/omarai.py#L259) |
+| [api/omarai.py](../api/omarai.py#L262) | دالة | _configured_http_connection_limit | Return the bounded number of live HTTP handler threads for this process. | موثق | 262 | [SRC-EEF2E6447C-L000262](../api/omarai.py#L262) |
+| [api/omarai.py](../api/omarai.py#L271) | متغير/ثابت Python | BUILD_SHA_FILE | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 271 | [SRC-EEF2E6447C-L000271](../api/omarai.py#L271) |
+| [api/omarai.py](../api/omarai.py#L272) | متغير/ثابت Python | _PLATFORM_BUILD_SHA_ENVIRONMENTS | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 272 | [SRC-EEF2E6447C-L000272](../api/omarai.py#L272) |
+| [api/omarai.py](../api/omarai.py#L278) | دالة | _valid_build_sha | لا توجد Docstring. | ناقص | 278 | [SRC-EEF2E6447C-L000278](../api/omarai.py#L278) |
+| [api/omarai.py](../api/omarai.py#L283) | دالة | _build_identity | Prefer immutable image metadata, then documented hosting-provided Git SHAs. | موثق | 283 | [SRC-EEF2E6447C-L000283](../api/omarai.py#L283) |
+| [api/omarai.py](../api/omarai.py#L299) | دالة | _build_sha | Return a validated source SHA, or 'unknown' when no trusted build evidence exists. | موثق | 299 | [SRC-EEF2E6447C-L000299](../api/omarai.py#L299) |
+| [api/omarai.py](../api/omarai.py#L304) | كلاس | Handler | لا توجد Docstring. | ناقص | 304 | [SRC-EEF2E6447C-L000304](../api/omarai.py#L304) |
+| [api/omarai.py](../api/omarai.py#L305) | دالة | Handler.setup | Install a reader with a strict deadline for the request line and headers. | موثق | 305 | [SRC-EEF2E6447C-L000305](../api/omarai.py#L305) |
+| [api/omarai.py](../api/omarai.py#L314) | دالة | Handler.handle_one_request | لا توجد Docstring. | ناقص | 314 | [SRC-EEF2E6447C-L000314](../api/omarai.py#L314) |
+| [api/omarai.py](../api/omarai.py#L332) | دالة | Handler.parse_request | Reject ambiguous HTTP message framing before dispatching any handler. | موثق | 332 | [SRC-EEF2E6447C-L000332](../api/omarai.py#L332) |
+| [api/omarai.py](../api/omarai.py#L366) | متغير/ثابت Python | Handler.store | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 366 | [SRC-EEF2E6447C-L000366](../api/omarai.py#L366) |
+| [api/omarai.py](../api/omarai.py#L367) | متغير/ثابت Python | Handler._rate_lock | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 367 | [SRC-EEF2E6447C-L000367](../api/omarai.py#L367) |
+| [api/omarai.py](../api/omarai.py#L368) | متغير/ثابت Python | Handler._request_times | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 368 | [SRC-EEF2E6447C-L000368](../api/omarai.py#L368) |
+| [api/omarai.py](../api/omarai.py#L369) | متغير/ثابت Python | Handler._rate_last_cleanup | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 369 | [SRC-EEF2E6447C-L000369](../api/omarai.py#L369) |
+| [api/omarai.py](../api/omarai.py#L370) | متغير/ثابت Python | Handler.RATE_LIMIT_REQUESTS | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 370 | [SRC-EEF2E6447C-L000370](../api/omarai.py#L370) |
+| [api/omarai.py](../api/omarai.py#L371) | متغير/ثابت Python | Handler.RATE_LIMIT_WINDOW_SECONDS | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 371 | [SRC-EEF2E6447C-L000371](../api/omarai.py#L371) |
+| [api/omarai.py](../api/omarai.py#L372) | متغير/ثابت Python | Handler.RATE_LIMIT_CLEANUP_INTERVAL_SECONDS | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 372 | [SRC-EEF2E6447C-L000372](../api/omarai.py#L372) |
+| [api/omarai.py](../api/omarai.py#L374) | متغير/ثابت Python | Handler.MAX_RATE_LIMIT_CLIENT_BUCKETS | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 374 | [SRC-EEF2E6447C-L000374](../api/omarai.py#L374) |
+| [api/omarai.py](../api/omarai.py#L375) | متغير/ثابت Python | Handler.RATE_LIMIT_OVERFLOW_KEY | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 375 | [SRC-EEF2E6447C-L000375](../api/omarai.py#L375) |
+| [api/omarai.py](../api/omarai.py#L376) | متغير/ثابت Python | Handler.AGENT_CONCURRENCY_LIMIT | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 376 | [SRC-EEF2E6447C-L000376](../api/omarai.py#L376) |
+| [api/omarai.py](../api/omarai.py#L377) | متغير/ثابت Python | Handler._agent_semaphore | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 377 | [SRC-EEF2E6447C-L000377](../api/omarai.py#L377) |
+| [api/omarai.py](../api/omarai.py#L379) | دالة | Handler._run_bounded_agent_operation | Run an expensive operation only when a process-local slot is available. | موثق | 379 | [SRC-EEF2E6447C-L000379](../api/omarai.py#L379) |
+| [api/omarai.py](../api/omarai.py#L396) | دالة | Handler._session_cookie_name | Use the __Host- prefix on HTTPS public deployments. | موثق | 396 | [SRC-EEF2E6447C-L000396](../api/omarai.py#L396) |
+| [api/omarai.py](../api/omarai.py#L402) | دالة | Handler._session_cookie_header | لا توجد Docstring. | ناقص | 402 | [SRC-EEF2E6447C-L000402](../api/omarai.py#L402) |
+| [api/omarai.py](../api/omarai.py#L416) | دالة | Handler._clear_session_cookie_header | لا توجد Docstring. | ناقص | 416 | [SRC-EEF2E6447C-L000416](../api/omarai.py#L416) |
+| [api/omarai.py](../api/omarai.py#L428) | دالة | Handler._principal_for_access_token | لا توجد Docstring. | ناقص | 428 | [SRC-EEF2E6447C-L000428](../api/omarai.py#L428) |
+| [api/omarai.py](../api/omarai.py#L434) | متغير/ثابت Python | Handler._FORWARDING_HEADERS | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 434 | [SRC-EEF2E6447C-L000434](../api/omarai.py#L434) |
+| [api/omarai.py](../api/omarai.py#L439) | دالة | Handler._has_forwarding_headers | لا توجد Docstring. | ناقص | 439 | [SRC-EEF2E6447C-L000439](../api/omarai.py#L439) |
+| [api/omarai.py](../api/omarai.py#L442) | دالة | Handler._authorized | Resolve a verified bearer token or HttpOnly browser cookie. | موثق | 442 | [SRC-EEF2E6447C-L000442](../api/omarai.py#L442) |
+| [api/omarai.py](../api/omarai.py#L491) | دالة | Handler._allowed_origins | Return configured browser origins plus this service’s own origin. | موثق | 491 | [SRC-EEF2E6447C-L000491](../api/omarai.py#L491) |
+| [api/omarai.py](../api/omarai.py#L523) | دالة | Handler._origin_allowed | لا توجد Docstring. | ناقص | 523 | [SRC-EEF2E6447C-L000523](../api/omarai.py#L523) |
+| [api/omarai.py](../api/omarai.py#L526) | دالة | Handler._rate_limit_client_key | Choose a rate-limit identity without trusting spoofable proxy headers by default. | موثق | 526 | [SRC-EEF2E6447C-L000526](../api/omarai.py#L526) |
+| [api/omarai.py](../api/omarai.py#L542) | دالة | Handler._rate_limit_ok | لا توجد Docstring. | ناقص | 542 | [SRC-EEF2E6447C-L000542](../api/omarai.py#L542) |
+| [api/omarai.py](../api/omarai.py#L574) | دالة | Handler._read_request_body | Read a bounded body with both idle and absolute wall-clock deadlines. | موثق | 574 | [SRC-EEF2E6447C-L000574](../api/omarai.py#L574) |
+| [api/omarai.py](../api/omarai.py#L647) | دالة | Handler.end_headers | Apply defensive browser headers to successful and error responses alike. | موثق | 647 | [SRC-EEF2E6447C-L000647](../api/omarai.py#L647) |
+| [api/omarai.py](../api/omarai.py#L656) | دالة | Handler.respond | لا توجد Docstring. | ناقص | 656 | [SRC-EEF2E6447C-L000656](../api/omarai.py#L656) |
+| [api/omarai.py](../api/omarai.py#L677) | دالة | Handler.do_GET | لا توجد Docstring. | ناقص | 677 | [SRC-EEF2E6447C-L000677](../api/omarai.py#L677) |
+| [api/omarai.py](../api/omarai.py#L799) | دالة | Handler.do_POST | لا توجد Docstring. | ناقص | 799 | [SRC-EEF2E6447C-L000799](../api/omarai.py#L799) |
+| [api/omarai.py](../api/omarai.py#L1112) | دالة | Handler.do_OPTIONS | لا توجد Docstring. | ناقص | 1112 | [SRC-EEF2E6447C-L001112](../api/omarai.py#L1112) |
+| [api/omarai.py](../api/omarai.py#L1125) | دالة | Handler.log_message | لا توجد Docstring. | ناقص | 1125 | [SRC-EEF2E6447C-L001125](../api/omarai.py#L1125) |
+| [api/omarai.py](../api/omarai.py#L1129) | متغير/ثابت Python | _SAFE_CLIENT_VALIDATION_ERRORS | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 1129 | [SRC-EEF2E6447C-L001129](../api/omarai.py#L1129) |
+| [api/omarai.py](../api/omarai.py#L1162) | متغير/ثابت Python | _SAFE_PROFILE_TERM_FIELDS | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 1162 | [SRC-EEF2E6447C-L001162](../api/omarai.py#L1162) |
+| [api/omarai.py](../api/omarai.py#L1175) | دالة | _client_safe_error | Return only known validation messages; never echo arbitrary exception text. | موثق | 1175 | [SRC-EEF2E6447C-L001175](../api/omarai.py#L1175) |
+| [api/omarai.py](../api/omarai.py#L1200) | دالة | answer_question | Answer common operational questions from local records using explicit rules. | موثق | 1200 | [SRC-EEF2E6447C-L001200](../api/omarai.py#L1200) |
+| [api/omarai.py](../api/omarai.py#L1236) | كلاس | BoundedThreadingHTTPServer | Threaded HTTP server with a hard process-local ceiling on handler threads. | موثق | 1236 | [SRC-EEF2E6447C-L001236](../api/omarai.py#L1236) |
+| [api/omarai.py](../api/omarai.py#L1239) | متغير/ثابت Python | BoundedThreadingHTTPServer.daemon_threads | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 1239 | [SRC-EEF2E6447C-L001239](../api/omarai.py#L1239) |
+| [api/omarai.py](../api/omarai.py#L1240) | متغير/ثابت Python | BoundedThreadingHTTPServer.overload_response | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 1240 | [SRC-EEF2E6447C-L001240](../api/omarai.py#L1240) |
+| [api/omarai.py](../api/omarai.py#L1247) | دالة | BoundedThreadingHTTPServer.__init__ | لا توجد Docstring. | ناقص | 1247 | [SRC-EEF2E6447C-L001247](../api/omarai.py#L1247) |
+| [api/omarai.py](../api/omarai.py#L1265) | دالة | BoundedThreadingHTTPServer.process_request | Reject excess accepted sockets before creating another handler thread. | موثق | 1265 | [SRC-EEF2E6447C-L001265](../api/omarai.py#L1265) |
+| [api/omarai.py](../api/omarai.py#L1282) | دالة | BoundedThreadingHTTPServer.process_request_thread | Return a slot after the handler has shut down the accepted socket. | موثق | 1282 | [SRC-EEF2E6447C-L001282](../api/omarai.py#L1282) |
+| [api/omarai.py](../api/omarai.py#L1290) | دالة | serve | لا توجد Docstring. | ناقص | 1290 | [SRC-EEF2E6447C-L001290](../api/omarai.py#L1290) |
 | [cli/omarai.py](../cli/omarai.py#L9) | دالة | main | لا توجد Docstring. | ناقص | 9 | [SRC-9C97DF51AC-L000009](../cli/omarai.py#L9) |
 | [docs/generate_index.py](generate_index.py#L22) | متغير/ثابت Python | EXCLUDED_DIRECTORIES | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 22 | [SRC-E599346ABE-L000022](generate_index.py#L22) |
 | [docs/generate_index.py](generate_index.py#L43) | متغير/ثابت Python | SENSITIVE_FILENAMES | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 43 | [SRC-E599346ABE-L000043](generate_index.py#L43) |
@@ -1752,6 +1755,8 @@
 | [tests/test_postgres_store.py](../tests/test_postgres_store.py#L165) | دالة | test_postgres_database_url_rejects_unsupported_scheme | لا توجد Docstring. | ناقص | 165 | [SRC-851E7A87D6-L000165](../tests/test_postgres_store.py#L165) |
 | [tests/test_postgres_store.py](../tests/test_postgres_store.py#L170) | دالة | test_postgres_database_url_cannot_be_combined_with_sqlite_path | لا توجد Docstring. | ناقص | 170 | [SRC-851E7A87D6-L000170](../tests/test_postgres_store.py#L170) |
 | [tests/test_postgres_store.py](../tests/test_postgres_store.py#L174) | دالة | test_postgres_records_survive_a_new_python_process | لا توجد Docstring. | ناقص | 174 | [SRC-851E7A87D6-L000174](../tests/test_postgres_store.py#L174) |
+| [tests/test_prospects_dashboard.py](../tests/test_prospects_dashboard.py#L16) | دالة | prospects_api | لا توجد Docstring. | ناقص | 16 | [SRC-8AC00E92F4-L000016](../tests/test_prospects_dashboard.py#L16) |
+| [tests/test_prospects_dashboard.py](../tests/test_prospects_dashboard.py#L39) | دالة | test_prospects_dashboard_is_served_by_the_application | لا توجد Docstring. | ناقص | 39 | [SRC-8AC00E92F4-L000039](../tests/test_prospects_dashboard.py#L39) |
 | [tests/test_proxy_origin.py](../tests/test_proxy_origin.py#L10) | متغير/ثابت Python | TOKEN | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 10 | [SRC-B106ADC5EF-L000010](../tests/test_proxy_origin.py#L10) |
 | [tests/test_proxy_origin.py](../tests/test_proxy_origin.py#L11) | متغير/ثابت Python | PUBLIC_NAME | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 11 | [SRC-B106ADC5EF-L000011](../tests/test_proxy_origin.py#L11) |
 | [tests/test_proxy_origin.py](../tests/test_proxy_origin.py#L14) | دالة | port | لا توجد Docstring. | ناقص | 14 | [SRC-B106ADC5EF-L000014](../tests/test_proxy_origin.py#L14) |
@@ -2696,52 +2701,53 @@
 | [api/omarai.py](../api/omarai.py#L26) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | AGENT_DASHBOARD | 26 | [SRC-EEF2E6447C-L000026](../api/omarai.py#L26) |
 | [api/omarai.py](../api/omarai.py#L27) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | LEADS_DASHBOARD | 27 | [SRC-EEF2E6447C-L000027](../api/omarai.py#L27) |
 | [api/omarai.py](../api/omarai.py#L28) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | WORKSPACE_DASHBOARD | 28 | [SRC-EEF2E6447C-L000028](../api/omarai.py#L28) |
-| [api/omarai.py](../api/omarai.py#L29) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | MAX_REQUEST_BODY_BYTES | 29 | [SRC-EEF2E6447C-L000029](../api/omarai.py#L29) |
-| [api/omarai.py](../api/omarai.py#L30) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | BROWSER_SESSION_COOKIE_MAX_AGE | 30 | [SRC-EEF2E6447C-L000030](../api/omarai.py#L30) |
-| [api/omarai.py](../api/omarai.py#L31) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | BROWSER_SESSION_ID_RE | 31 | [SRC-EEF2E6447C-L000031](../api/omarai.py#L31) |
-| [api/omarai.py](../api/omarai.py#L104) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | REQUEST_HEADER_READ_TIMEOUT_SECONDS | 104 | [SRC-EEF2E6447C-L000104](../api/omarai.py#L104) |
-| [api/omarai.py](../api/omarai.py#L105) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | REQUEST_HEADER_IDLE_TIMEOUT_SECONDS | 105 | [SRC-EEF2E6447C-L000105](../api/omarai.py#L105) |
-| [api/omarai.py](../api/omarai.py#L106) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | MAX_REQUEST_HEADER_READ_TIMEOUT_SECONDS | 106 | [SRC-EEF2E6447C-L000106](../api/omarai.py#L106) |
-| [api/omarai.py](../api/omarai.py#L108) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | REQUEST_BODY_READ_TIMEOUT_SECONDS | 108 | [SRC-EEF2E6447C-L000108](../api/omarai.py#L108) |
-| [api/omarai.py](../api/omarai.py#L109) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | REQUEST_BODY_IDLE_TIMEOUT_SECONDS | 109 | [SRC-EEF2E6447C-L000109](../api/omarai.py#L109) |
-| [api/omarai.py](../api/omarai.py#L110) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | MAX_REQUEST_BODY_READ_TIMEOUT_SECONDS | 110 | [SRC-EEF2E6447C-L000110](../api/omarai.py#L110) |
-| [api/omarai.py](../api/omarai.py#L111) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | REQUEST_BODY_READ_CHUNK_BYTES | 111 | [SRC-EEF2E6447C-L000111](../api/omarai.py#L111) |
-| [api/omarai.py](../api/omarai.py#L118) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_DATABASE_URL | 118 | [SRC-EEF2E6447C-L000118](../api/omarai.py#L118) |
-| [api/omarai.py](../api/omarai.py#L119) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | DATABASE_URL | 119 | [SRC-EEF2E6447C-L000119](../api/omarai.py#L119) |
-| [api/omarai.py](../api/omarai.py#L121) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_DB_PATH | 121 | [SRC-EEF2E6447C-L000121](../api/omarai.py#L121) |
-| [api/omarai.py](../api/omarai.py#L251) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_MAX_CONCURRENT_AGENT_REQUESTS | 251 | [SRC-EEF2E6447C-L000251](../api/omarai.py#L251) |
-| [api/omarai.py](../api/omarai.py#L257) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | DEFAULT_HTTP_CONNECTION_LIMIT | 257 | [SRC-EEF2E6447C-L000257](../api/omarai.py#L257) |
-| [api/omarai.py](../api/omarai.py#L258) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | MAX_HTTP_CONNECTION_LIMIT | 258 | [SRC-EEF2E6447C-L000258](../api/omarai.py#L258) |
-| [api/omarai.py](../api/omarai.py#L264) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_MAX_CONCURRENT_HTTP_CONNECTIONS | 264 | [SRC-EEF2E6447C-L000264](../api/omarai.py#L264) |
-| [api/omarai.py](../api/omarai.py#L270) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | BUILD_SHA | 270 | [SRC-EEF2E6447C-L000270](../api/omarai.py#L270) |
-| [api/omarai.py](../api/omarai.py#L270) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | BUILD_SHA_FILE | 270 | [SRC-EEF2E6447C-L000270](../api/omarai.py#L270) |
-| [api/omarai.py](../api/omarai.py#L272) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | RAILWAY_GIT_COMMIT_SHA | 272 | [SRC-EEF2E6447C-L000272](../api/omarai.py#L272) |
-| [api/omarai.py](../api/omarai.py#L273) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | RENDER_GIT_COMMIT | 273 | [SRC-EEF2E6447C-L000273](../api/omarai.py#L273) |
-| [api/omarai.py](../api/omarai.py#L369) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | RATE_LIMIT_REQUESTS | 369 | [SRC-EEF2E6447C-L000369](../api/omarai.py#L369) |
-| [api/omarai.py](../api/omarai.py#L370) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | RATE_LIMIT_WINDOW_SECONDS | 370 | [SRC-EEF2E6447C-L000370](../api/omarai.py#L370) |
-| [api/omarai.py](../api/omarai.py#L371) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | RATE_LIMIT_CLEANUP_INTERVAL_SECONDS | 371 | [SRC-EEF2E6447C-L000371](../api/omarai.py#L371) |
-| [api/omarai.py](../api/omarai.py#L373) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | MAX_RATE_LIMIT_CLIENT_BUCKETS | 373 | [SRC-EEF2E6447C-L000373](../api/omarai.py#L373) |
-| [api/omarai.py](../api/omarai.py#L374) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | RATE_LIMIT_OVERFLOW_KEY | 374 | [SRC-EEF2E6447C-L000374](../api/omarai.py#L374) |
-| [api/omarai.py](../api/omarai.py#L375) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | AGENT_CONCURRENCY_LIMIT | 375 | [SRC-EEF2E6447C-L000375](../api/omarai.py#L375) |
-| [api/omarai.py](../api/omarai.py#L397) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_PUBLIC_DEPLOYMENT | 397 | [SRC-EEF2E6447C-L000397](../api/omarai.py#L397) |
-| [api/omarai.py](../api/omarai.py#L428) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_ACCESS_TOKEN | 428 | [SRC-EEF2E6447C-L000428](../api/omarai.py#L428) |
-| [api/omarai.py](../api/omarai.py#L479) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_ALLOW_LOOPBACK_AUTH | 479 | [SRC-EEF2E6447C-L000479](../api/omarai.py#L479) |
-| [api/omarai.py](../api/omarai.py#L493) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_ALLOWED_ORIGINS | 493 | [SRC-EEF2E6447C-L000493](../api/omarai.py#L493) |
-| [api/omarai.py](../api/omarai.py#L528) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_TRUST_PROXY_HEADERS | 528 | [SRC-EEF2E6447C-L000528](../api/omarai.py#L528) |
-| [api/omarai.py](../api/omarai.py#L686) | مسار API/واجهة محتمل | /leads | 686 | [SRC-EEF2E6447C-L000686](../api/omarai.py#L686) |
-| [api/omarai.py](../api/omarai.py#L690) | مسار API/واجهة محتمل | /api/health | 690 | [SRC-EEF2E6447C-L000690](../api/omarai.py#L690) |
-| [api/omarai.py](../api/omarai.py#L709) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_DB_PERSISTENT | 709 | [SRC-EEF2E6447C-L000709](../api/omarai.py#L709) |
-| [api/omarai.py](../api/omarai.py#L735) | مسار API/واجهة محتمل | /api/product-profiles | 735 | [SRC-EEF2E6447C-L000735](../api/omarai.py#L735) |
-| [api/omarai.py](../api/omarai.py#L744) | مسار API/واجهة محتمل | /api/discoveries | 744 | [SRC-EEF2E6447C-L000744](../api/omarai.py#L744) |
-| [api/omarai.py](../api/omarai.py#L768) | مسار API/واجهة محتمل | /api/session | 768 | [SRC-EEF2E6447C-L000768](../api/omarai.py#L768) |
-| [api/omarai.py](../api/omarai.py#L780) | مسار API/واجهة محتمل | /api/leads | 780 | [SRC-EEF2E6447C-L000780](../api/omarai.py#L780) |
-| [api/omarai.py](../api/omarai.py#L802) | مسار API/واجهة محتمل | /api/session/logout | 802 | [SRC-EEF2E6447C-L000802](../api/omarai.py#L802) |
-| [api/omarai.py](../api/omarai.py#L941) | مسار API/واجهة محتمل | /api/discoveries/ | 941 | [SRC-EEF2E6447C-L000941](../api/omarai.py#L941) |
-| [api/omarai.py](../api/omarai.py#L972) | مسار API/واجهة محتمل | /api/tokens/revoke | 972 | [SRC-EEF2E6447C-L000972](../api/omarai.py#L972) |
-| [api/omarai.py](../api/omarai.py#L995) | مسار API/واجهة محتمل | /api/diagnostics | 995 | [SRC-EEF2E6447C-L000995](../api/omarai.py#L995) |
-| [api/omarai.py](../api/omarai.py#L1036) | مسار API/واجهة محتمل | /api/agent | 1036 | [SRC-EEF2E6447C-L001036](../api/omarai.py#L1036) |
-| [api/omarai.py](../api/omarai.py#L1065) | مسار API/واجهة محتمل | /api/ask | 1065 | [SRC-EEF2E6447C-L001065](../api/omarai.py#L1065) |
-| [api/omarai.py](../api/omarai.py#L1072) | مسار API/واجهة محتمل | /api/analyze | 1072 | [SRC-EEF2E6447C-L001072](../api/omarai.py#L1072) |
+| [api/omarai.py](../api/omarai.py#L29) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | PROSPECTS_DASHBOARD | 29 | [SRC-EEF2E6447C-L000029](../api/omarai.py#L29) |
+| [api/omarai.py](../api/omarai.py#L30) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | MAX_REQUEST_BODY_BYTES | 30 | [SRC-EEF2E6447C-L000030](../api/omarai.py#L30) |
+| [api/omarai.py](../api/omarai.py#L31) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | BROWSER_SESSION_COOKIE_MAX_AGE | 31 | [SRC-EEF2E6447C-L000031](../api/omarai.py#L31) |
+| [api/omarai.py](../api/omarai.py#L32) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | BROWSER_SESSION_ID_RE | 32 | [SRC-EEF2E6447C-L000032](../api/omarai.py#L32) |
+| [api/omarai.py](../api/omarai.py#L105) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | REQUEST_HEADER_READ_TIMEOUT_SECONDS | 105 | [SRC-EEF2E6447C-L000105](../api/omarai.py#L105) |
+| [api/omarai.py](../api/omarai.py#L106) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | REQUEST_HEADER_IDLE_TIMEOUT_SECONDS | 106 | [SRC-EEF2E6447C-L000106](../api/omarai.py#L106) |
+| [api/omarai.py](../api/omarai.py#L107) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | MAX_REQUEST_HEADER_READ_TIMEOUT_SECONDS | 107 | [SRC-EEF2E6447C-L000107](../api/omarai.py#L107) |
+| [api/omarai.py](../api/omarai.py#L109) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | REQUEST_BODY_READ_TIMEOUT_SECONDS | 109 | [SRC-EEF2E6447C-L000109](../api/omarai.py#L109) |
+| [api/omarai.py](../api/omarai.py#L110) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | REQUEST_BODY_IDLE_TIMEOUT_SECONDS | 110 | [SRC-EEF2E6447C-L000110](../api/omarai.py#L110) |
+| [api/omarai.py](../api/omarai.py#L111) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | MAX_REQUEST_BODY_READ_TIMEOUT_SECONDS | 111 | [SRC-EEF2E6447C-L000111](../api/omarai.py#L111) |
+| [api/omarai.py](../api/omarai.py#L112) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | REQUEST_BODY_READ_CHUNK_BYTES | 112 | [SRC-EEF2E6447C-L000112](../api/omarai.py#L112) |
+| [api/omarai.py](../api/omarai.py#L119) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_DATABASE_URL | 119 | [SRC-EEF2E6447C-L000119](../api/omarai.py#L119) |
+| [api/omarai.py](../api/omarai.py#L120) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | DATABASE_URL | 120 | [SRC-EEF2E6447C-L000120](../api/omarai.py#L120) |
+| [api/omarai.py](../api/omarai.py#L122) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_DB_PATH | 122 | [SRC-EEF2E6447C-L000122](../api/omarai.py#L122) |
+| [api/omarai.py](../api/omarai.py#L252) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_MAX_CONCURRENT_AGENT_REQUESTS | 252 | [SRC-EEF2E6447C-L000252](../api/omarai.py#L252) |
+| [api/omarai.py](../api/omarai.py#L258) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | DEFAULT_HTTP_CONNECTION_LIMIT | 258 | [SRC-EEF2E6447C-L000258](../api/omarai.py#L258) |
+| [api/omarai.py](../api/omarai.py#L259) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | MAX_HTTP_CONNECTION_LIMIT | 259 | [SRC-EEF2E6447C-L000259](../api/omarai.py#L259) |
+| [api/omarai.py](../api/omarai.py#L265) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_MAX_CONCURRENT_HTTP_CONNECTIONS | 265 | [SRC-EEF2E6447C-L000265](../api/omarai.py#L265) |
+| [api/omarai.py](../api/omarai.py#L271) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | BUILD_SHA | 271 | [SRC-EEF2E6447C-L000271](../api/omarai.py#L271) |
+| [api/omarai.py](../api/omarai.py#L271) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | BUILD_SHA_FILE | 271 | [SRC-EEF2E6447C-L000271](../api/omarai.py#L271) |
+| [api/omarai.py](../api/omarai.py#L273) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | RAILWAY_GIT_COMMIT_SHA | 273 | [SRC-EEF2E6447C-L000273](../api/omarai.py#L273) |
+| [api/omarai.py](../api/omarai.py#L274) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | RENDER_GIT_COMMIT | 274 | [SRC-EEF2E6447C-L000274](../api/omarai.py#L274) |
+| [api/omarai.py](../api/omarai.py#L370) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | RATE_LIMIT_REQUESTS | 370 | [SRC-EEF2E6447C-L000370](../api/omarai.py#L370) |
+| [api/omarai.py](../api/omarai.py#L371) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | RATE_LIMIT_WINDOW_SECONDS | 371 | [SRC-EEF2E6447C-L000371](../api/omarai.py#L371) |
+| [api/omarai.py](../api/omarai.py#L372) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | RATE_LIMIT_CLEANUP_INTERVAL_SECONDS | 372 | [SRC-EEF2E6447C-L000372](../api/omarai.py#L372) |
+| [api/omarai.py](../api/omarai.py#L374) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | MAX_RATE_LIMIT_CLIENT_BUCKETS | 374 | [SRC-EEF2E6447C-L000374](../api/omarai.py#L374) |
+| [api/omarai.py](../api/omarai.py#L375) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | RATE_LIMIT_OVERFLOW_KEY | 375 | [SRC-EEF2E6447C-L000375](../api/omarai.py#L375) |
+| [api/omarai.py](../api/omarai.py#L376) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | AGENT_CONCURRENCY_LIMIT | 376 | [SRC-EEF2E6447C-L000376](../api/omarai.py#L376) |
+| [api/omarai.py](../api/omarai.py#L398) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_PUBLIC_DEPLOYMENT | 398 | [SRC-EEF2E6447C-L000398](../api/omarai.py#L398) |
+| [api/omarai.py](../api/omarai.py#L429) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_ACCESS_TOKEN | 429 | [SRC-EEF2E6447C-L000429](../api/omarai.py#L429) |
+| [api/omarai.py](../api/omarai.py#L480) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_ALLOW_LOOPBACK_AUTH | 480 | [SRC-EEF2E6447C-L000480](../api/omarai.py#L480) |
+| [api/omarai.py](../api/omarai.py#L494) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_ALLOWED_ORIGINS | 494 | [SRC-EEF2E6447C-L000494](../api/omarai.py#L494) |
+| [api/omarai.py](../api/omarai.py#L529) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_TRUST_PROXY_HEADERS | 529 | [SRC-EEF2E6447C-L000529](../api/omarai.py#L529) |
+| [api/omarai.py](../api/omarai.py#L691) | مسار API/واجهة محتمل | /leads | 691 | [SRC-EEF2E6447C-L000691](../api/omarai.py#L691) |
+| [api/omarai.py](../api/omarai.py#L695) | مسار API/واجهة محتمل | /api/health | 695 | [SRC-EEF2E6447C-L000695](../api/omarai.py#L695) |
+| [api/omarai.py](../api/omarai.py#L714) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_DB_PERSISTENT | 714 | [SRC-EEF2E6447C-L000714](../api/omarai.py#L714) |
+| [api/omarai.py](../api/omarai.py#L740) | مسار API/واجهة محتمل | /api/product-profiles | 740 | [SRC-EEF2E6447C-L000740](../api/omarai.py#L740) |
+| [api/omarai.py](../api/omarai.py#L749) | مسار API/واجهة محتمل | /api/discoveries | 749 | [SRC-EEF2E6447C-L000749](../api/omarai.py#L749) |
+| [api/omarai.py](../api/omarai.py#L773) | مسار API/واجهة محتمل | /api/session | 773 | [SRC-EEF2E6447C-L000773](../api/omarai.py#L773) |
+| [api/omarai.py](../api/omarai.py#L785) | مسار API/واجهة محتمل | /api/leads | 785 | [SRC-EEF2E6447C-L000785](../api/omarai.py#L785) |
+| [api/omarai.py](../api/omarai.py#L807) | مسار API/واجهة محتمل | /api/session/logout | 807 | [SRC-EEF2E6447C-L000807](../api/omarai.py#L807) |
+| [api/omarai.py](../api/omarai.py#L946) | مسار API/واجهة محتمل | /api/discoveries/ | 946 | [SRC-EEF2E6447C-L000946](../api/omarai.py#L946) |
+| [api/omarai.py](../api/omarai.py#L977) | مسار API/واجهة محتمل | /api/tokens/revoke | 977 | [SRC-EEF2E6447C-L000977](../api/omarai.py#L977) |
+| [api/omarai.py](../api/omarai.py#L1000) | مسار API/واجهة محتمل | /api/diagnostics | 1000 | [SRC-EEF2E6447C-L001000](../api/omarai.py#L1000) |
+| [api/omarai.py](../api/omarai.py#L1041) | مسار API/واجهة محتمل | /api/agent | 1041 | [SRC-EEF2E6447C-L001041](../api/omarai.py#L1041) |
+| [api/omarai.py](../api/omarai.py#L1070) | مسار API/واجهة محتمل | /api/ask | 1070 | [SRC-EEF2E6447C-L001070](../api/omarai.py#L1070) |
+| [api/omarai.py](../api/omarai.py#L1077) | مسار API/واجهة محتمل | /api/analyze | 1077 | [SRC-EEF2E6447C-L001077](../api/omarai.py#L1077) |
 | [artifacts/OMARAI-HOSTED-ACCEPTANCE-2026-10-27-AR.md](../artifacts/OMARAI-HOSTED-ACCEPTANCE-2026-10-27-AR.md#L1) | عنوان Markdown (H1) | تقرير قبول الاستضافة — Omarai | 1 | [SRC-65AAF94960-L000001](../artifacts/OMARAI-HOSTED-ACCEPTANCE-2026-10-27-AR.md#L1) |
 | [artifacts/OMARAI-HOSTED-ACCEPTANCE-2026-10-27-AR.md](../artifacts/OMARAI-HOSTED-ACCEPTANCE-2026-10-27-AR.md#L6) | عنوان Markdown (H2) | الملخص التنفيذي | 6 | [SRC-65AAF94960-L000006](../artifacts/OMARAI-HOSTED-ACCEPTANCE-2026-10-27-AR.md#L6) |
 | [artifacts/OMARAI-HOSTED-ACCEPTANCE-2026-10-27-AR.md](../artifacts/OMARAI-HOSTED-ACCEPTANCE-2026-10-27-AR.md#L11) | عنوان Markdown (H2) | أدلة القبول | 11 | [SRC-65AAF94960-L000011](../artifacts/OMARAI-HOSTED-ACCEPTANCE-2026-10-27-AR.md#L11) |
@@ -4528,6 +4534,8 @@
 | [tests/test_multitenant_api.py](../tests/test_multitenant_api.py#L227) | مسار API/واجهة محتمل | /api/diagnostics | 227 | [SRC-4405E7912C-L000227](../tests/test_multitenant_api.py#L227) |
 | [tests/test_multitenant_api.py](../tests/test_multitenant_api.py#L321) | مسار API/واجهة محتمل | /api/agent | 321 | [SRC-4405E7912C-L000321](../tests/test_multitenant_api.py#L321) |
 | [tests/test_postgres_store.py](../tests/test_postgres_store.py#L3) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_TEST_DATABASE_URL | 3 | [SRC-851E7A87D6-L000003](../tests/test_postgres_store.py#L3) |
+| [tests/test_prospects_dashboard.py](../tests/test_prospects_dashboard.py#L17) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_ALLOW_LOOPBACK_AUTH | 17 | [SRC-8AC00E92F4-L000017](../tests/test_prospects_dashboard.py#L17) |
+| [tests/test_prospects_dashboard.py](../tests/test_prospects_dashboard.py#L18) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_PUBLIC_DEPLOYMENT | 18 | [SRC-8AC00E92F4-L000018](../tests/test_prospects_dashboard.py#L18) |
 | [tests/test_proxy_origin.py](../tests/test_proxy_origin.py#L11) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | PUBLIC_NAME | 11 | [SRC-B106ADC5EF-L000011](../tests/test_proxy_origin.py#L11) |
 | [tests/test_proxy_origin.py](../tests/test_proxy_origin.py#L15) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_PUBLIC_DEPLOYMENT | 15 | [SRC-B106ADC5EF-L000015](../tests/test_proxy_origin.py#L15) |
 | [tests/test_proxy_origin.py](../tests/test_proxy_origin.py#L16) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_ACCESS_TOKEN | 16 | [SRC-B106ADC5EF-L000016](../tests/test_proxy_origin.py#L16) |
@@ -4979,6 +4987,160 @@
 | [web/dashboard.html](../web/dashboard.html#L73) | متغير JavaScript/TypeScript | result | 73 | [SRC-A16FA6D4B5-L000073](../web/dashboard.html#L73) |
 | [web/dashboard.html](../web/dashboard.html#L73) | متغير JavaScript/TypeScript | user | 73 | [SRC-A16FA6D4B5-L000073](../web/dashboard.html#L73) |
 | [web/dashboard.html](../web/dashboard.html#L73) | مسار API/واجهة محتمل | /api/ask | 73 | [SRC-A16FA6D4B5-L000073](../web/dashboard.html#L73) |
+| [web/prospects.html](../web/prospects.html#L4) | قيمة سمة HTML (name) | viewport | 4 | [SRC-C2504176C5-L000004](../web/prospects.html#L4) |
+| [web/prospects.html](../web/prospects.html#L5) | قيمة سمة HTML (name) | theme-color | 5 | [SRC-C2504176C5-L000005](../web/prospects.html#L5) |
+| [web/prospects.html](../web/prospects.html#L7) | متغير CSS مخصص | blue | 7 | [SRC-C2504176C5-L000007](../web/prospects.html#L7) |
+| [web/prospects.html](../web/prospects.html#L7) | متغير CSS مخصص | glass | 7 | [SRC-C2504176C5-L000007](../web/prospects.html#L7) |
+| [web/prospects.html](../web/prospects.html#L7) | متغير CSS مخصص | ink | 7 | [SRC-C2504176C5-L000007](../web/prospects.html#L7) |
+| [web/prospects.html](../web/prospects.html#L7) | متغير CSS مخصص | line | 7 | [SRC-C2504176C5-L000007](../web/prospects.html#L7) |
+| [web/prospects.html](../web/prospects.html#L7) | متغير CSS مخصص | muted | 7 | [SRC-C2504176C5-L000007](../web/prospects.html#L7) |
+| [web/prospects.html](../web/prospects.html#L7) | متغير CSS مخصص | shadow | 7 | [SRC-C2504176C5-L000007](../web/prospects.html#L7) |
+| [web/prospects.html](../web/prospects.html#L8) | محدد id في CSS | c9f1f0 | 8 | [SRC-C2504176C5-L000008](../web/prospects.html#L8) |
+| [web/prospects.html](../web/prospects.html#L8) | محدد id في CSS | d9d5ff | 8 | [SRC-C2504176C5-L000008](../web/prospects.html#L8) |
+| [web/prospects.html](../web/prospects.html#L8) | محدد id في CSS | eef6ff | 8 | [SRC-C2504176C5-L000008](../web/prospects.html#L8) |
+| [web/prospects.html](../web/prospects.html#L8) | محدد id في CSS | effcff | 8 | [SRC-C2504176C5-L000008](../web/prospects.html#L8) |
+| [web/prospects.html](../web/prospects.html#L8) | محدد id في CSS | f5f1ff | 8 | [SRC-C2504176C5-L000008](../web/prospects.html#L8) |
+| [web/prospects.html](../web/prospects.html#L9) | محدد class في CSS | app | 9 | [SRC-C2504176C5-L000009](../web/prospects.html#L9) |
+| [web/prospects.html](../web/prospects.html#L9) | محدد class في CSS | brand | 9 | [SRC-C2504176C5-L000009](../web/prospects.html#L9) |
+| [web/prospects.html](../web/prospects.html#L9) | محدد class في CSS | logo | 9 | [SRC-C2504176C5-L000009](../web/prospects.html#L9) |
+| [web/prospects.html](../web/prospects.html#L9) | محدد class في CSS | main | 9 | [SRC-C2504176C5-L000009](../web/prospects.html#L9) |
+| [web/prospects.html](../web/prospects.html#L9) | محدد class في CSS | nav | 9 | [SRC-C2504176C5-L000009](../web/prospects.html#L9) |
+| [web/prospects.html](../web/prospects.html#L9) | محدد class في CSS | nav-label | 9 | [SRC-C2504176C5-L000009](../web/prospects.html#L9) |
+| [web/prospects.html](../web/prospects.html#L9) | محدد class في CSS | profile | 9 | [SRC-C2504176C5-L000009](../web/prospects.html#L9) |
+| [web/prospects.html](../web/prospects.html#L9) | محدد class في CSS | sidebar | 9 | [SRC-C2504176C5-L000009](../web/prospects.html#L9) |
+| [web/prospects.html](../web/prospects.html#L9) | محدد class في CSS | tagline | 9 | [SRC-C2504176C5-L000009](../web/prospects.html#L9) |
+| [web/prospects.html](../web/prospects.html#L9) | محدد id في CSS | e2ebff | 9 | [SRC-C2504176C5-L000009](../web/prospects.html#L9) |
+| [web/prospects.html](../web/prospects.html#L10) | محدد class في CSS | actions | 10 | [SRC-C2504176C5-L000010](../web/prospects.html#L10) |
+| [web/prospects.html](../web/prospects.html#L10) | محدد class في CSS | badge | 10 | [SRC-C2504176C5-L000010](../web/prospects.html#L10) |
+| [web/prospects.html](../web/prospects.html#L10) | محدد class في CSS | btn | 10 | [SRC-C2504176C5-L000010](../web/prospects.html#L10) |
+| [web/prospects.html](../web/prospects.html#L10) | محدد class في CSS | glass | 10 | [SRC-C2504176C5-L000010](../web/prospects.html#L10) |
+| [web/prospects.html](../web/prospects.html#L10) | محدد class في CSS | head | 10 | [SRC-C2504176C5-L000010](../web/prospects.html#L10) |
+| [web/prospects.html](../web/prospects.html#L10) | محدد class في CSS | topline | 10 | [SRC-C2504176C5-L000010](../web/prospects.html#L10) |
+| [web/prospects.html](../web/prospects.html#L10) | محدد id في CSS | e4f7ee | 10 | [SRC-C2504176C5-L000010](../web/prospects.html#L10) |
+| [web/prospects.html](../web/prospects.html#L11) | محدد class في CSS | clear | 11 | [SRC-C2504176C5-L000011](../web/prospects.html#L11) |
+| [web/prospects.html](../web/prospects.html#L11) | محدد class في CSS | field | 11 | [SRC-C2504176C5-L000011](../web/prospects.html#L11) |
+| [web/prospects.html](../web/prospects.html#L11) | محدد class في CSS | filterrow | 11 | [SRC-C2504176C5-L000011](../web/prospects.html#L11) |
+| [web/prospects.html](../web/prospects.html#L11) | محدد class في CSS | filters | 11 | [SRC-C2504176C5-L000011](../web/prospects.html#L11) |
+| [web/prospects.html](../web/prospects.html#L11) | محدد class في CSS | kpi | 11 | [SRC-C2504176C5-L000011](../web/prospects.html#L11) |
+| [web/prospects.html](../web/prospects.html#L11) | محدد class في CSS | kpis | 11 | [SRC-C2504176C5-L000011](../web/prospects.html#L11) |
+| [web/prospects.html](../web/prospects.html#L11) | محدد id في CSS | e8efff | 11 | [SRC-C2504176C5-L000011](../web/prospects.html#L11) |
+| [web/prospects.html](../web/prospects.html#L12) | محدد class في CSS | muted | 12 | [SRC-C2504176C5-L000012](../web/prospects.html#L12) |
+| [web/prospects.html](../web/prospects.html#L12) | محدد class في CSS | results | 12 | [SRC-C2504176C5-L000012](../web/prospects.html#L12) |
+| [web/prospects.html](../web/prospects.html#L12) | محدد class في CSS | toggle | 12 | [SRC-C2504176C5-L000012](../web/prospects.html#L12) |
+| [web/prospects.html](../web/prospects.html#L12) | محدد id في CSS | ffffff9c | 12 | [SRC-C2504176C5-L000012](../web/prospects.html#L12) |
+| [web/prospects.html](../web/prospects.html#L13) | محدد class في CSS | card | 13 | [SRC-C2504176C5-L000013](../web/prospects.html#L13) |
+| [web/prospects.html](../web/prospects.html#L13) | محدد class في CSS | cards | 13 | [SRC-C2504176C5-L000013](../web/prospects.html#L13) |
+| [web/prospects.html](../web/prospects.html#L13) | محدد class في CSS | empty | 13 | [SRC-C2504176C5-L000013](../web/prospects.html#L13) |
+| [web/prospects.html](../web/prospects.html#L13) | محدد class في CSS | foot | 13 | [SRC-C2504176C5-L000013](../web/prospects.html#L13) |
+| [web/prospects.html](../web/prospects.html#L13) | محدد class في CSS | gray | 13 | [SRC-C2504176C5-L000013](../web/prospects.html#L13) |
+| [web/prospects.html](../web/prospects.html#L13) | محدد class في CSS | green | 13 | [SRC-C2504176C5-L000013](../web/prospects.html#L13) |
+| [web/prospects.html](../web/prospects.html#L13) | محدد class في CSS | link | 13 | [SRC-C2504176C5-L000013](../web/prospects.html#L13) |
+| [web/prospects.html](../web/prospects.html#L13) | محدد class في CSS | pill | 13 | [SRC-C2504176C5-L000013](../web/prospects.html#L13) |
+| [web/prospects.html](../web/prospects.html#L13) | محدد class في CSS | scroll | 13 | [SRC-C2504176C5-L000013](../web/prospects.html#L13) |
+| [web/prospects.html](../web/prospects.html#L13) | محدد class في CSS | sub | 13 | [SRC-C2504176C5-L000013](../web/prospects.html#L13) |
+| [web/prospects.html](../web/prospects.html#L13) | محدد class في CSS | tablebox | 13 | [SRC-C2504176C5-L000013](../web/prospects.html#L13) |
+| [web/prospects.html](../web/prospects.html#L13) | محدد class في CSS | yellow | 13 | [SRC-C2504176C5-L000013](../web/prospects.html#L13) |
+| [web/prospects.html](../web/prospects.html#L13) | محدد id في CSS | ad812b | 13 | [SRC-C2504176C5-L000013](../web/prospects.html#L13) |
+| [web/prospects.html](../web/prospects.html#L13) | محدد id في CSS | dce4f0a6 | 13 | [SRC-C2504176C5-L000013](../web/prospects.html#L13) |
+| [web/prospects.html](../web/prospects.html#L13) | محدد id في CSS | e4f5eb | 13 | [SRC-C2504176C5-L000013](../web/prospects.html#L13) |
+| [web/prospects.html](../web/prospects.html#L13) | محدد id في CSS | eaf0fb | 13 | [SRC-C2504176C5-L000013](../web/prospects.html#L13) |
+| [web/prospects.html](../web/prospects.html#L13) | محدد id في CSS | edf0f5 | 13 | [SRC-C2504176C5-L000013](../web/prospects.html#L13) |
+| [web/prospects.html](../web/prospects.html#L13) | محدد id في CSS | fff4dc | 13 | [SRC-C2504176C5-L000013](../web/prospects.html#L13) |
+| [web/prospects.html](../web/prospects.html#L14) | محدد class في CSS | detail | 14 | [SRC-C2504176C5-L000014](../web/prospects.html#L14) |
+| [web/prospects.html](../web/prospects.html#L14) | محدد class في CSS | error | 14 | [SRC-C2504176C5-L000014](../web/prospects.html#L14) |
+| [web/prospects.html](../web/prospects.html#L14) | محدد class في CSS | modal | 14 | [SRC-C2504176C5-L000014](../web/prospects.html#L14) |
+| [web/prospects.html](../web/prospects.html#L14) | محدد class في CSS | modalback | 14 | [SRC-C2504176C5-L000014](../web/prospects.html#L14) |
+| [web/prospects.html](../web/prospects.html#L14) | محدد class في CSS | modalfoot | 14 | [SRC-C2504176C5-L000014](../web/prospects.html#L14) |
+| [web/prospects.html](../web/prospects.html#L14) | محدد class في CSS | note | 14 | [SRC-C2504176C5-L000014](../web/prospects.html#L14) |
+| [web/prospects.html](../web/prospects.html#L14) | محدد class في CSS | toast | 14 | [SRC-C2504176C5-L000014](../web/prospects.html#L14) |
+| [web/prospects.html](../web/prospects.html#L14) | محدد id في CSS | bd6348 | 14 | [SRC-C2504176C5-L000014](../web/prospects.html#L14) |
+| [web/prospects.html](../web/prospects.html#L14) | محدد id في CSS | edf2fb | 14 | [SRC-C2504176C5-L000014](../web/prospects.html#L14) |
+| [web/prospects.html](../web/prospects.html#L14) | محدد id في CSS | fbfcffed | 14 | [SRC-C2504176C5-L000014](../web/prospects.html#L14) |
+| [web/prospects.html](../web/prospects.html#L14) | محدد id في CSS | fff | 14 | [SRC-C2504176C5-L000014](../web/prospects.html#L14) |
+| [web/prospects.html](../web/prospects.html#L16) | محدد id في CSS | dce4f0 | 16 | [SRC-C2504176C5-L000016](../web/prospects.html#L16) |
+| [web/prospects.html](../web/prospects.html#L24) | قيمة سمة HTML (id) | roleLabel | 24 | [SRC-C2504176C5-L000024](../web/prospects.html#L24) |
+| [web/prospects.html](../web/prospects.html#L26) | قيمة سمة HTML (id) | connection | 26 | [SRC-C2504176C5-L000026](../web/prospects.html#L26) |
+| [web/prospects.html](../web/prospects.html#L26) | قيمة سمة HTML (id) | refresh | 26 | [SRC-C2504176C5-L000026](../web/prospects.html#L26) |
+| [web/prospects.html](../web/prospects.html#L26) | قيمة سمة HTML (id) | searchNew | 26 | [SRC-C2504176C5-L000026](../web/prospects.html#L26) |
+| [web/prospects.html](../web/prospects.html#L27) | قيمة سمة HTML (id) | evidence | 27 | [SRC-C2504176C5-L000027](../web/prospects.html#L27) |
+| [web/prospects.html](../web/prospects.html#L27) | قيمة سمة HTML (id) | qualified | 27 | [SRC-C2504176C5-L000027](../web/prospects.html#L27) |
+| [web/prospects.html](../web/prospects.html#L27) | قيمة سمة HTML (id) | review | 27 | [SRC-C2504176C5-L000027](../web/prospects.html#L27) |
+| [web/prospects.html](../web/prospects.html#L27) | قيمة سمة HTML (id) | total | 27 | [SRC-C2504176C5-L000027](../web/prospects.html#L27) |
+| [web/prospects.html](../web/prospects.html#L28) | قيمة سمة HTML (id) | clear | 28 | [SRC-C2504176C5-L000028](../web/prospects.html#L28) |
+| [web/prospects.html](../web/prospects.html#L28) | قيمة سمة HTML (id) | query | 28 | [SRC-C2504176C5-L000028](../web/prospects.html#L28) |
+| [web/prospects.html](../web/prospects.html#L28) | قيمة سمة HTML (id) | signal | 28 | [SRC-C2504176C5-L000028](../web/prospects.html#L28) |
+| [web/prospects.html](../web/prospects.html#L28) | قيمة سمة HTML (id) | source | 28 | [SRC-C2504176C5-L000028](../web/prospects.html#L28) |
+| [web/prospects.html](../web/prospects.html#L28) | قيمة سمة HTML (id) | status | 28 | [SRC-C2504176C5-L000028](../web/prospects.html#L28) |
+| [web/prospects.html](../web/prospects.html#L29) | قيمة سمة HTML (id) | cardMode | 29 | [SRC-C2504176C5-L000029](../web/prospects.html#L29) |
+| [web/prospects.html](../web/prospects.html#L29) | قيمة سمة HTML (id) | count | 29 | [SRC-C2504176C5-L000029](../web/prospects.html#L29) |
+| [web/prospects.html](../web/prospects.html#L29) | قيمة سمة HTML (id) | tableMode | 29 | [SRC-C2504176C5-L000029](../web/prospects.html#L29) |
+| [web/prospects.html](../web/prospects.html#L30) | قيمة سمة HTML (id) | empty | 30 | [SRC-C2504176C5-L000030](../web/prospects.html#L30) |
+| [web/prospects.html](../web/prospects.html#L30) | قيمة سمة HTML (id) | footCount | 30 | [SRC-C2504176C5-L000030](../web/prospects.html#L30) |
+| [web/prospects.html](../web/prospects.html#L30) | قيمة سمة HTML (id) | rows | 30 | [SRC-C2504176C5-L000030](../web/prospects.html#L30) |
+| [web/prospects.html](../web/prospects.html#L30) | قيمة سمة HTML (id) | tableBox | 30 | [SRC-C2504176C5-L000030](../web/prospects.html#L30) |
+| [web/prospects.html](../web/prospects.html#L31) | قيمة سمة HTML (id) | cards | 31 | [SRC-C2504176C5-L000031](../web/prospects.html#L31) |
+| [web/prospects.html](../web/prospects.html#L34) | قيمة سمة HTML (id) | auth | 34 | [SRC-C2504176C5-L000034](../web/prospects.html#L34) |
+| [web/prospects.html](../web/prospects.html#L34) | قيمة سمة HTML (id) | authError | 34 | [SRC-C2504176C5-L000034](../web/prospects.html#L34) |
+| [web/prospects.html](../web/prospects.html#L34) | قيمة سمة HTML (id) | authTitle | 34 | [SRC-C2504176C5-L000034](../web/prospects.html#L34) |
+| [web/prospects.html](../web/prospects.html#L34) | قيمة سمة HTML (id) | login | 34 | [SRC-C2504176C5-L000034](../web/prospects.html#L34) |
+| [web/prospects.html](../web/prospects.html#L34) | قيمة سمة HTML (id) | loginButton | 34 | [SRC-C2504176C5-L000034](../web/prospects.html#L34) |
+| [web/prospects.html](../web/prospects.html#L34) | قيمة سمة HTML (id) | token | 34 | [SRC-C2504176C5-L000034](../web/prospects.html#L34) |
+| [web/prospects.html](../web/prospects.html#L35) | قيمة سمة HTML (id) | closeDetail | 35 | [SRC-C2504176C5-L000035](../web/prospects.html#L35) |
+| [web/prospects.html](../web/prospects.html#L35) | قيمة سمة HTML (id) | detail | 35 | [SRC-C2504176C5-L000035](../web/prospects.html#L35) |
+| [web/prospects.html](../web/prospects.html#L35) | قيمة سمة HTML (id) | detailBack | 35 | [SRC-C2504176C5-L000035](../web/prospects.html#L35) |
+| [web/prospects.html](../web/prospects.html#L35) | قيمة سمة HTML (id) | statusEditor | 35 | [SRC-C2504176C5-L000035](../web/prospects.html#L35) |
+| [web/prospects.html](../web/prospects.html#L35) | قيمة سمة HTML (id) | toast | 35 | [SRC-C2504176C5-L000035](../web/prospects.html#L35) |
+| [web/prospects.html](../web/prospects.html#L38) | دالة JavaScript/TypeScript | $ | 38 | [SRC-C2504176C5-L000038](../web/prospects.html#L38) |
+| [web/prospects.html](../web/prospects.html#L38) | متغير JavaScript/TypeScript | toastTimer | 38 | [SRC-C2504176C5-L000038](../web/prospects.html#L38) |
+| [web/prospects.html](../web/prospects.html#L39) | دالة JavaScript/TypeScript | toast | 39 | [SRC-C2504176C5-L000039](../web/prospects.html#L39) |
+| [web/prospects.html](../web/prospects.html#L40) | دالة JavaScript/TypeScript | text | 40 | [SRC-C2504176C5-L000040](../web/prospects.html#L40) |
+| [web/prospects.html](../web/prospects.html#L41) | دالة JavaScript/TypeScript | date | 41 | [SRC-C2504176C5-L000041](../web/prospects.html#L41) |
+| [web/prospects.html](../web/prospects.html#L41) | متغير JavaScript/TypeScript | d | 41 | [SRC-C2504176C5-L000041](../web/prospects.html#L41) |
+| [web/prospects.html](../web/prospects.html#L42) | دالة JavaScript/TypeScript | label | 42 | [SRC-C2504176C5-L000042](../web/prospects.html#L42) |
+| [web/prospects.html](../web/prospects.html#L43) | دالة JavaScript/TypeScript | assessment | 43 | [SRC-C2504176C5-L000043](../web/prospects.html#L43) |
+| [web/prospects.html](../web/prospects.html#L43) | متغير JavaScript/TypeScript | a | 43 | [SRC-C2504176C5-L000043](../web/prospects.html#L43) |
+| [web/prospects.html](../web/prospects.html#L44) | دالة JavaScript/TypeScript | cls | 44 | [SRC-C2504176C5-L000044](../web/prospects.html#L44) |
+| [web/prospects.html](../web/prospects.html#L45) | دالة JavaScript/TypeScript | safeUrl | 45 | [SRC-C2504176C5-L000045](../web/prospects.html#L45) |
+| [web/prospects.html](../web/prospects.html#L45) | متغير JavaScript/TypeScript | u | 45 | [SRC-C2504176C5-L000045](../web/prospects.html#L45) |
+| [web/prospects.html](../web/prospects.html#L46) | دالة JavaScript/TypeScript | api | 46 | [SRC-C2504176C5-L000046](../web/prospects.html#L46) |
+| [web/prospects.html](../web/prospects.html#L46) | متغير JavaScript/TypeScript | r | 46 | [SRC-C2504176C5-L000046](../web/prospects.html#L46) |
+| [web/prospects.html](../web/prospects.html#L47) | دالة JavaScript/TypeScript | connection | 47 | [SRC-C2504176C5-L000047](../web/prospects.html#L47) |
+| [web/prospects.html](../web/prospects.html#L48) | دالة JavaScript/TypeScript | render | 48 | [SRC-C2504176C5-L000048](../web/prospects.html#L48) |
+| [web/prospects.html](../web/prospects.html#L48) | متغير JavaScript/TypeScript | q | 48 | [SRC-C2504176C5-L000048](../web/prospects.html#L48) |
+| [web/prospects.html](../web/prospects.html#L50) | متغير JavaScript/TypeScript | n | 50 | [SRC-C2504176C5-L000050](../web/prospects.html#L50) |
+| [web/prospects.html](../web/prospects.html#L51) | دالة JavaScript/TypeScript | td | 51 | [SRC-C2504176C5-L000051](../web/prospects.html#L51) |
+| [web/prospects.html](../web/prospects.html#L51) | متغير JavaScript/TypeScript | aCell | 51 | [SRC-C2504176C5-L000051](../web/prospects.html#L51) |
+| [web/prospects.html](../web/prospects.html#L51) | متغير JavaScript/TypeScript | b | 51 | [SRC-C2504176C5-L000051](../web/prospects.html#L51) |
+| [web/prospects.html](../web/prospects.html#L51) | متغير JavaScript/TypeScript | dateCell | 51 | [SRC-C2504176C5-L000051](../web/prospects.html#L51) |
+| [web/prospects.html](../web/prospects.html#L51) | متغير JavaScript/TypeScript | ev | 51 | [SRC-C2504176C5-L000051](../web/prospects.html#L51) |
+| [web/prospects.html](../web/prospects.html#L51) | متغير JavaScript/TypeScript | first | 51 | [SRC-C2504176C5-L000051](../web/prospects.html#L51) |
+| [web/prospects.html](../web/prospects.html#L51) | متغير JavaScript/TypeScript | pill | 51 | [SRC-C2504176C5-L000051](../web/prospects.html#L51) |
+| [web/prospects.html](../web/prospects.html#L51) | متغير JavaScript/TypeScript | statusCell | 51 | [SRC-C2504176C5-L000051](../web/prospects.html#L51) |
+| [web/prospects.html](../web/prospects.html#L51) | متغير JavaScript/TypeScript | stCell | 51 | [SRC-C2504176C5-L000051](../web/prospects.html#L51) |
+| [web/prospects.html](../web/prospects.html#L51) | متغير JavaScript/TypeScript | sub | 51 | [SRC-C2504176C5-L000051](../web/prospects.html#L51) |
+| [web/prospects.html](../web/prospects.html#L51) | متغير JavaScript/TypeScript | tbody | 51 | [SRC-C2504176C5-L000051](../web/prospects.html#L51) |
+| [web/prospects.html](../web/prospects.html#L51) | متغير JavaScript/TypeScript | tr | 51 | [SRC-C2504176C5-L000051](../web/prospects.html#L51) |
+| [web/prospects.html](../web/prospects.html#L51) | متغير JavaScript/TypeScript | x | 51 | [SRC-C2504176C5-L000051](../web/prospects.html#L51) |
+| [web/prospects.html](../web/prospects.html#L53) | دالة JavaScript/TypeScript | renderCards | 53 | [SRC-C2504176C5-L000053](../web/prospects.html#L53) |
+| [web/prospects.html](../web/prospects.html#L53) | متغير JavaScript/TypeScript | c | 53 | [SRC-C2504176C5-L000053](../web/prospects.html#L53) |
+| [web/prospects.html](../web/prospects.html#L53) | متغير JavaScript/TypeScript | h | 53 | [SRC-C2504176C5-L000053](../web/prospects.html#L53) |
+| [web/prospects.html](../web/prospects.html#L53) | متغير JavaScript/TypeScript | p | 53 | [SRC-C2504176C5-L000053](../web/prospects.html#L53) |
+| [web/prospects.html](../web/prospects.html#L53) | متغير JavaScript/TypeScript | root | 53 | [SRC-C2504176C5-L000053](../web/prospects.html#L53) |
+| [web/prospects.html](../web/prospects.html#L54) | دالة JavaScript/TypeScript | openLead | 54 | [SRC-C2504176C5-L000054](../web/prospects.html#L54) |
+| [web/prospects.html](../web/prospects.html#L54) | متغير JavaScript/TypeScript | url | 54 | [SRC-C2504176C5-L000054](../web/prospects.html#L54) |
+| [web/prospects.html](../web/prospects.html#L55) | متغير JavaScript/TypeScript | editor | 55 | [SRC-C2504176C5-L000055](../web/prospects.html#L55) |
+| [web/prospects.html](../web/prospects.html#L55) | متغير JavaScript/TypeScript | o | 55 | [SRC-C2504176C5-L000055](../web/prospects.html#L55) |
+| [web/prospects.html](../web/prospects.html#L55) | متغير JavaScript/TypeScript | save | 55 | [SRC-C2504176C5-L000055](../web/prospects.html#L55) |
+| [web/prospects.html](../web/prospects.html#L55) | متغير JavaScript/TypeScript | sel | 55 | [SRC-C2504176C5-L000055](../web/prospects.html#L55) |
+| [web/prospects.html](../web/prospects.html#L55) | مسار API/واجهة محتمل | /api/leads/ | 55 | [SRC-C2504176C5-L000055](../web/prospects.html#L55) |
+| [web/prospects.html](../web/prospects.html#L56) | دالة JavaScript/TypeScript | load | 56 | [SRC-C2504176C5-L000056](../web/prospects.html#L56) |
+| [web/prospects.html](../web/prospects.html#L56) | متغير JavaScript/TypeScript | select | 56 | [SRC-C2504176C5-L000056](../web/prospects.html#L56) |
+| [web/prospects.html](../web/prospects.html#L56) | متغير JavaScript/TypeScript | sources | 56 | [SRC-C2504176C5-L000056](../web/prospects.html#L56) |
+| [web/prospects.html](../web/prospects.html#L57) | دالة JavaScript/TypeScript | bootstrap | 57 | [SRC-C2504176C5-L000057](../web/prospects.html#L57) |
+| [web/prospects.html](../web/prospects.html#L57) | متغير JavaScript/TypeScript | s | 57 | [SRC-C2504176C5-L000057](../web/prospects.html#L57) |
+| [web/prospects.html](../web/prospects.html#L57) | مسار API/واجهة محتمل | /api/session | 57 | [SRC-C2504176C5-L000057](../web/prospects.html#L57) |
+| [web/prospects.html](../web/prospects.html#L58) | متغير JavaScript/TypeScript | btn | 58 | [SRC-C2504176C5-L000058](../web/prospects.html#L58) |
+| [web/prospects.html](../web/prospects.html#L61) | دالة JavaScript/TypeScript | view | 61 | [SRC-C2504176C5-L000061](../web/prospects.html#L61) |
 | [web/workspace.html](../web/workspace.html#L5) | قيمة سمة HTML (name) | viewport | 5 | [SRC-2C8F288796-L000005](../web/workspace.html#L5) |
 | [web/workspace.html](../web/workspace.html#L6) | قيمة سمة HTML (name) | theme-color | 6 | [SRC-2C8F288796-L000006](../web/workspace.html#L6) |
 | [web/workspace.html](../web/workspace.html#L9) | متغير CSS مخصص | amber | 9 | [SRC-2C8F288796-L000009](../web/workspace.html#L9) |

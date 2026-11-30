@@ -4,9 +4,52 @@
 
 - الصفحة: **060**
 - سجلات الأسطر: **800**
-- النطاق: SRC-8FDC8527E5-L000020 إلى SRC-AFEDC2645A-L000741
+- النطاق: SRC-1C0D3D1206-L000072 إلى SRC-AFEDC2645A-L000688
 - الفهرس الرئيسي: [SOURCE LINES INDEX](../SOURCE_LINES_INDEX.md)
 
+## اختبارات
+
+### FILE-1C0D3D1206 — [tests/test_sqlite_backup_restore.py](../../tests/test_sqlite_backup_restore.py#L1)
+
+- النوع: **Python**
+- نطاق الفهرسة: جرد الملف + AST Python
+
+| كود السطر | السطر | النص الكامل للسطر | كود الوسم |
+|---|---:|---|---|
+| [SRC-1C0D3D1206-L000072](../../tests/test_sqlite_backup_restore.py#L72) | 72 | `""` | — |
+| [SRC-1C0D3D1206-L000073](../../tests/test_sqlite_backup_restore.py#L73) | 73 | `""` | — |
+| [SRC-1C0D3D1206-L000074](../../tests/test_sqlite_backup_restore.py#L74) | 74 | `"def test_backup_rejects_same_source_and_destination(tmp_path):"` | — |
+| [SRC-1C0D3D1206-L000075](../../tests/test_sqlite_backup_restore.py#L75) | 75 | `"    source_path = tmp_path / \"source.sqlite3\""` | — |
+| [SRC-1C0D3D1206-L000076](../../tests/test_sqlite_backup_restore.py#L76) | 76 | `"    LeadStore(source_path)"` | — |
+| [SRC-1C0D3D1206-L000077](../../tests/test_sqlite_backup_restore.py#L77) | 77 | `""` | — |
+| [SRC-1C0D3D1206-L000078](../../tests/test_sqlite_backup_restore.py#L78) | 78 | `"    with pytest.raises(BackupError, match=\"different paths\"):"` | — |
+| [SRC-1C0D3D1206-L000079](../../tests/test_sqlite_backup_restore.py#L79) | 79 | `"        backup_database(source_path, source_path)"` | — |
+| [SRC-1C0D3D1206-L000080](../../tests/test_sqlite_backup_restore.py#L80) | 80 | `""` | — |
+| [SRC-1C0D3D1206-L000081](../../tests/test_sqlite_backup_restore.py#L81) | 81 | `""` | — |
+| [SRC-1C0D3D1206-L000082](../../tests/test_sqlite_backup_restore.py#L82) | 82 | `"def test_restore_rejects_corrupt_backup_without_overwriting_source(tmp_path):"` | — |
+| [SRC-1C0D3D1206-L000083](../../tests/test_sqlite_backup_restore.py#L83) | 83 | `"    backup_path = tmp_path / \"corrupt.sqlite3\""` | — |
+| [SRC-1C0D3D1206-L000084](../../tests/test_sqlite_backup_restore.py#L84) | 84 | `"    backup_path.write_bytes(b\"not a sqlite database\")"` | — |
+| [SRC-1C0D3D1206-L000085](../../tests/test_sqlite_backup_restore.py#L85) | 85 | `"    destination = tmp_path / \"restore.sqlite3\""` | — |
+| [SRC-1C0D3D1206-L000086](../../tests/test_sqlite_backup_restore.py#L86) | 86 | `""` | — |
+| [SRC-1C0D3D1206-L000087](../../tests/test_sqlite_backup_restore.py#L87) | 87 | `"    with pytest.raises(BackupError):"` | — |
+| [SRC-1C0D3D1206-L000088](../../tests/test_sqlite_backup_restore.py#L88) | 88 | `"        restore_database(backup_path, destination)"` | — |
+| [SRC-1C0D3D1206-L000089](../../tests/test_sqlite_backup_restore.py#L89) | 89 | `""` | — |
+| [SRC-1C0D3D1206-L000090](../../tests/test_sqlite_backup_restore.py#L90) | 90 | `"    assert backup_path.read_bytes() == b\"not a sqlite database\""` | — |
+| [SRC-1C0D3D1206-L000091](../../tests/test_sqlite_backup_restore.py#L91) | 91 | `"    assert not destination.exists()"` | — |
+| [SRC-1C0D3D1206-L000092](../../tests/test_sqlite_backup_restore.py#L92) | 92 | `""` | — |
+| [SRC-1C0D3D1206-L000093](../../tests/test_sqlite_backup_restore.py#L93) | 93 | `"def test_backup_rejects_dangling_symlink_destination(tmp_path):"` | — |
+| [SRC-1C0D3D1206-L000094](../../tests/test_sqlite_backup_restore.py#L94) | 94 | `"    source_path = tmp_path / \"source.sqlite3\""` | — |
+| [SRC-1C0D3D1206-L000095](../../tests/test_sqlite_backup_restore.py#L95) | 95 | `"    LeadStore(source_path)"` | — |
+| [SRC-1C0D3D1206-L000096](../../tests/test_sqlite_backup_restore.py#L96) | 96 | `"    target_path = tmp_path / \"target.sqlite3\""` | — |
+| [SRC-1C0D3D1206-L000097](../../tests/test_sqlite_backup_restore.py#L97) | 97 | `"    destination_link = tmp_path / \"backup-link.sqlite3\""` | — |
+| [SRC-1C0D3D1206-L000098](../../tests/test_sqlite_backup_restore.py#L98) | 98 | `"    destination_link.symlink_to(target_path)"` | — |
+| [SRC-1C0D3D1206-L000099](../../tests/test_sqlite_backup_restore.py#L99) | 99 | `""` | — |
+| [SRC-1C0D3D1206-L000100](../../tests/test_sqlite_backup_restore.py#L100) | 100 | `"    with pytest.raises(FileExistsError):"` | — |
+| [SRC-1C0D3D1206-L000101](../../tests/test_sqlite_backup_restore.py#L101) | 101 | `"        backup_database(source_path, destination_link)"` | — |
+| [SRC-1C0D3D1206-L000102](../../tests/test_sqlite_backup_restore.py#L102) | 102 | `""` | — |
+| [SRC-1C0D3D1206-L000103](../../tests/test_sqlite_backup_restore.py#L103) | 103 | `"    assert destination_link.is_symlink()"` | — |
+| [SRC-1C0D3D1206-L000104](../../tests/test_sqlite_backup_restore.py#L104) | 104 | `"    assert not target_path.exists()"` | — |
+| [SRC-1C0D3D1206-L000105](../../tests/test_sqlite_backup_restore.py#L105) | 105 | `""` | — |
 ## اختبارات
 
 ### FILE-8FDC8527E5 — [tests/test_storage_restart.py](../../tests/test_storage_restart.py#L1)
@@ -16,6 +59,25 @@
 
 | كود السطر | السطر | النص الكامل للسطر | كود الوسم |
 |---|---:|---|---|
+| [SRC-8FDC8527E5-L000001](../../tests/test_storage_restart.py#L1) | 1 | `"from __future__ import annotations"` | — |
+| [SRC-8FDC8527E5-L000002](../../tests/test_storage_restart.py#L2) | 2 | `""` | — |
+| [SRC-8FDC8527E5-L000003](../../tests/test_storage_restart.py#L3) | 3 | `"import json"` | — |
+| [SRC-8FDC8527E5-L000004](../../tests/test_storage_restart.py#L4) | 4 | `"import subprocess"` | — |
+| [SRC-8FDC8527E5-L000005](../../tests/test_storage_restart.py#L5) | 5 | `"import sys"` | — |
+| [SRC-8FDC8527E5-L000006](../../tests/test_storage_restart.py#L6) | 6 | `"from pathlib import Path"` | — |
+| [SRC-8FDC8527E5-L000007](../../tests/test_storage_restart.py#L7) | 7 | `""` | — |
+| [SRC-8FDC8527E5-L000008](../../tests/test_storage_restart.py#L8) | 8 | `"from agents.omarai import LeadStore"` | — |
+| [SRC-8FDC8527E5-L000009](../../tests/test_storage_restart.py#L9) | 9 | `""` | — |
+| [SRC-8FDC8527E5-L000010](../../tests/test_storage_restart.py#L10) | 10 | `""` | — |
+| [SRC-8FDC8527E5-L000011](../../tests/test_storage_restart.py#L11) | 11 | `"def test_sqlite_records_survive_a_new_python_process(tmp_path):"` | — |
+| [SRC-8FDC8527E5-L000012](../../tests/test_storage_restart.py#L12) | 12 | `"    database_path = tmp_path / \"omarai.sqlite3\""` | — |
+| [SRC-8FDC8527E5-L000013](../../tests/test_storage_restart.py#L13) | 13 | `"    marker = \"sqlite-restart-\" + tmp_path.name"` | — |
+| [SRC-8FDC8527E5-L000014](../../tests/test_storage_restart.py#L14) | 14 | `"    store = LeadStore(database_path)"` | — |
+| [SRC-8FDC8527E5-L000015](../../tests/test_storage_restart.py#L15) | 15 | `"    tenant_id = store.create_tenant(f\"SQLite restart {marker}\", marker)"` | — |
+| [SRC-8FDC8527E5-L000016](../../tests/test_storage_restart.py#L16) | 16 | `"    user_id = store.create_user(f\"{marker}@example.invalid\", f\"SQLite {marker}\")"` | — |
+| [SRC-8FDC8527E5-L000017](../../tests/test_storage_restart.py#L17) | 17 | `"    store.add_membership(tenant_id, user_id, \"owner\")"` | — |
+| [SRC-8FDC8527E5-L000018](../../tests/test_storage_restart.py#L18) | 18 | `""` | — |
+| [SRC-8FDC8527E5-L000019](../../tests/test_storage_restart.py#L19) | 19 | `"    lead, created = store.add("` | — |
 | [SRC-8FDC8527E5-L000020](../../tests/test_storage_restart.py#L20) | 20 | `"        f\"نحتاج موردًا لنظام إنذار حريق {marker}\","` | — |
 | [SRC-8FDC8527E5-L000021](../../tests/test_storage_restart.py#L21) | 21 | `"        f\"https://example.invalid/demand/{marker}\","` | — |
 | [SRC-8FDC8527E5-L000022](../../tests/test_storage_restart.py#L22) | 22 | `"        tenant_id=tenant_id,"` | — |
@@ -772,56 +834,3 @@
 | [SRC-AFEDC2645A-L000686](../../tests/test_task_understanding.py#L686) | 686 | `"        \"topic\": \"سعر iPhone 17\","` | — |
 | [SRC-AFEDC2645A-L000687](../../tests/test_task_understanding.py#L687) | 687 | `"        \"entities\": [\"iPhone 17\"],"` | — |
 | [SRC-AFEDC2645A-L000688](../../tests/test_task_understanding.py#L688) | 688 | `"        \"slots\": {"` | — |
-| [SRC-AFEDC2645A-L000689](../../tests/test_task_understanding.py#L689) | 689 | `"            \"product\": \"iPhone 17\","` | — |
-| [SRC-AFEDC2645A-L000690](../../tests/test_task_understanding.py#L690) | 690 | `"            \"capacity\": \"256 جيجابايت\","` | — |
-| [SRC-AFEDC2645A-L000691](../../tests/test_task_understanding.py#L691) | 691 | `"            \"currency\": \"اليورو\","` | — |
-| [SRC-AFEDC2645A-L000692](../../tests/test_task_understanding.py#L692) | 692 | `"            \"aspect\": \"الضمان\","` | — |
-| [SRC-AFEDC2645A-L000693](../../tests/test_task_understanding.py#L693) | 693 | `"        },"` | — |
-| [SRC-AFEDC2645A-L000694](../../tests/test_task_understanding.py#L694) | 694 | `"        \"changed_slots\": [\"currency\", \"aspect\"],"` | — |
-| [SRC-AFEDC2645A-L000695](../../tests/test_task_understanding.py#L695) | 695 | `"        \"is_follow_up\": True,"` | — |
-| [SRC-AFEDC2645A-L000696](../../tests/test_task_understanding.py#L696) | 696 | `"        \"topic_shift\": False,"` | — |
-| [SRC-AFEDC2645A-L000697](../../tests/test_task_understanding.py#L697) | 697 | `"        \"needs_clarification\": False,"` | — |
-| [SRC-AFEDC2645A-L000698](../../tests/test_task_understanding.py#L698) | 698 | `"    }"` | — |
-| [SRC-AFEDC2645A-L000699](../../tests/test_task_understanding.py#L699) | 699 | `"    spec = build_task_spec("` | — |
-| [SRC-AFEDC2645A-L000700](../../tests/test_task_understanding.py#L700) | 700 | `"        question,"` | — |
-| [SRC-AFEDC2645A-L000701](../../tests/test_task_understanding.py#L701) | 701 | `"        mode=\"auto\","` | — |
-| [SRC-AFEDC2645A-L000702](../../tests/test_task_understanding.py#L702) | 702 | `"        intent_route=\"WEB_SIMPLE\","` | — |
-| [SRC-AFEDC2645A-L000703](../../tests/test_task_understanding.py#L703) | 703 | `"        dialogue_context=context,"` | — |
-| [SRC-AFEDC2645A-L000704](../../tests/test_task_understanding.py#L704) | 704 | `"    )"` | — |
-| [SRC-AFEDC2645A-L000705](../../tests/test_task_understanding.py#L705) | 705 | `""` | — |
-| [SRC-AFEDC2645A-L000706](../../tests/test_task_understanding.py#L706) | 706 | `"    rows = build_query_strategy_matrix("` | — |
-| [SRC-AFEDC2645A-L000707](../../tests/test_task_understanding.py#L707) | 707 | `"        question,"` | — |
-| [SRC-AFEDC2645A-L000708](../../tests/test_task_understanding.py#L708) | 708 | `"        spec,"` | — |
-| [SRC-AFEDC2645A-L000709](../../tests/test_task_understanding.py#L709) | 709 | `"        [\"iPhone 17 price 256GB EUR warranty\"],"` | — |
-| [SRC-AFEDC2645A-L000710](../../tests/test_task_understanding.py#L710) | 710 | `"        limit=8,"` | — |
-| [SRC-AFEDC2645A-L000711](../../tests/test_task_understanding.py#L711) | 711 | `"    )"` | — |
-| [SRC-AFEDC2645A-L000712](../../tests/test_task_understanding.py#L712) | 712 | `""` | — |
-| [SRC-AFEDC2645A-L000713](../../tests/test_task_understanding.py#L713) | 713 | `"    # The seed already contains English aliases for every inherited slot;"` | — |
-| [SRC-AFEDC2645A-L000714](../../tests/test_task_understanding.py#L714) | 714 | `"    # no redundant Arabic-only query should be added."` | — |
-| [SRC-AFEDC2645A-L000715](../../tests/test_task_understanding.py#L715) | 715 | `"    assert len(rows) >= 1"` | — |
-| [SRC-AFEDC2645A-L000716](../../tests/test_task_understanding.py#L716) | 716 | `"    assert all(\"اليورو\" not in row[\"query\"] for row in rows)"` | — |
-| [SRC-AFEDC2645A-L000717](../../tests/test_task_understanding.py#L717) | 717 | `"    assert all(\"256 جيجابايت\" not in row[\"query\"] for row in rows)"` | — |
-| [SRC-AFEDC2645A-L000718](../../tests/test_task_understanding.py#L718) | 718 | `"    assert all(\"الضمان\" not in row[\"query\"] for row in rows)"` | — |
-| [SRC-AFEDC2645A-L000719](../../tests/test_task_understanding.py#L719) | 719 | `""` | — |
-| [SRC-AFEDC2645A-L000720](../../tests/test_task_understanding.py#L720) | 720 | `""` | — |
-| [SRC-AFEDC2645A-L000721](../../tests/test_task_understanding.py#L721) | 721 | `"def test_query_strategy_matrix_does_not_inherit_semantic_slots_after_topic_shift():"` | — |
-| [SRC-AFEDC2645A-L000722](../../tests/test_task_understanding.py#L722) | 722 | `"    question = \"مواصفات لابتوب ديل\""` | — |
-| [SRC-AFEDC2645A-L000723](../../tests/test_task_understanding.py#L723) | 723 | `"    context = {"` | — |
-| [SRC-AFEDC2645A-L000724](../../tests/test_task_understanding.py#L724) | 724 | `"        \"resolved_question\": question,"` | — |
-| [SRC-AFEDC2645A-L000725](../../tests/test_task_understanding.py#L725) | 725 | `"        \"topic\": \"\","` | — |
-| [SRC-AFEDC2645A-L000726](../../tests/test_task_understanding.py#L726) | 726 | `"        \"entities\": [],"` | — |
-| [SRC-AFEDC2645A-L000727](../../tests/test_task_understanding.py#L727) | 727 | `"        \"slots\": {"` | — |
-| [SRC-AFEDC2645A-L000728](../../tests/test_task_understanding.py#L728) | 728 | `"            \"product\": \"iPhone 17\","` | — |
-| [SRC-AFEDC2645A-L000729](../../tests/test_task_understanding.py#L729) | 729 | `"            \"capacity\": \"256 جيجابايت\","` | — |
-| [SRC-AFEDC2645A-L000730](../../tests/test_task_understanding.py#L730) | 730 | `"            \"currency\": \"اليورو\","` | — |
-| [SRC-AFEDC2645A-L000731](../../tests/test_task_understanding.py#L731) | 731 | `"            \"aspect\": \"الضمان\","` | — |
-| [SRC-AFEDC2645A-L000732](../../tests/test_task_understanding.py#L732) | 732 | `"        },"` | — |
-| [SRC-AFEDC2645A-L000733](../../tests/test_task_understanding.py#L733) | 733 | `"        \"changed_slots\": [],"` | — |
-| [SRC-AFEDC2645A-L000734](../../tests/test_task_understanding.py#L734) | 734 | `"        \"is_follow_up\": False,"` | — |
-| [SRC-AFEDC2645A-L000735](../../tests/test_task_understanding.py#L735) | 735 | `"        \"topic_shift\": True,"` | — |
-| [SRC-AFEDC2645A-L000736](../../tests/test_task_understanding.py#L736) | 736 | `"        \"needs_clarification\": False,"` | — |
-| [SRC-AFEDC2645A-L000737](../../tests/test_task_understanding.py#L737) | 737 | `"    }"` | — |
-| [SRC-AFEDC2645A-L000738](../../tests/test_task_understanding.py#L738) | 738 | `"    spec = build_task_spec("` | — |
-| [SRC-AFEDC2645A-L000739](../../tests/test_task_understanding.py#L739) | 739 | `"        question,"` | — |
-| [SRC-AFEDC2645A-L000740](../../tests/test_task_understanding.py#L740) | 740 | `"        mode=\"auto\","` | — |
-| [SRC-AFEDC2645A-L000741](../../tests/test_task_understanding.py#L741) | 741 | `"        intent_route=\"WEB_SIMPLE\","` | — |

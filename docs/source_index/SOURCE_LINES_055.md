@@ -4,7 +4,7 @@
 
 - الصفحة: **055**
 - سجلات الأسطر: **800**
-- النطاق: SRC-4405E7912C-L000346 إلى SRC-C353AAAC10-L000002
+- النطاق: SRC-4405E7912C-L000341 إلى SRC-3D0DE98F65-L000164
 - الفهرس الرئيسي: [SOURCE LINES INDEX](../SOURCE_LINES_INDEX.md)
 
 ## اختبارات
@@ -16,6 +16,11 @@
 
 | كود السطر | السطر | النص الكامل للسطر | كود الوسم |
 |---|---:|---|---|
+| [SRC-4405E7912C-L000341](../../tests/test_multitenant_api.py#L341) | 341 | `"    observed = {}"` | — |
+| [SRC-4405E7912C-L000342](../../tests/test_multitenant_api.py#L342) | 342 | `""` | — |
+| [SRC-4405E7912C-L000343](../../tests/test_multitenant_api.py#L343) | 343 | `"    def fake_answer(self, question, history=None, mode=\"auto\", *, budget_profile=\"default\"):"` | — |
+| [SRC-4405E7912C-L000344](../../tests/test_multitenant_api.py#L344) | 344 | `"        observed.update({"` | — |
+| [SRC-4405E7912C-L000345](../../tests/test_multitenant_api.py#L345) | 345 | `"            \"question\": question,"` | — |
 | [SRC-4405E7912C-L000346](../../tests/test_multitenant_api.py#L346) | 346 | `"            \"history\": history,"` | — |
 | [SRC-4405E7912C-L000347](../../tests/test_multitenant_api.py#L347) | 347 | `"            \"mode\": mode,"` | — |
 | [SRC-4405E7912C-L000348](../../tests/test_multitenant_api.py#L348) | 348 | `"            \"budget_profile\": budget_profile,"` | — |
@@ -533,6 +538,63 @@
 | [SRC-851E7A87D6-L000243](../../tests/test_postgres_store.py#L243) | 243 | `"    assert persisted[\"run_ids\"] == [run[\"id\"]]"` | — |
 ## اختبارات
 
+### FILE-8AC00E92F4 — [tests/test_prospects_dashboard.py](../../tests/test_prospects_dashboard.py#L1)
+
+- النوع: **Python**
+- نطاق الفهرسة: جرد الملف + AST Python
+
+| كود السطر | السطر | النص الكامل للسطر | كود الوسم |
+|---|---:|---|---|
+| [SRC-8AC00E92F4-L000001](../../tests/test_prospects_dashboard.py#L1) | 1 | `"\"\"\"HTTP route regression tests for the live prospects dashboard.\"\"\""` | — |
+| [SRC-8AC00E92F4-L000002](../../tests/test_prospects_dashboard.py#L2) | 2 | `"from __future__ import annotations"` | — |
+| [SRC-8AC00E92F4-L000003](../../tests/test_prospects_dashboard.py#L3) | 3 | `""` | — |
+| [SRC-8AC00E92F4-L000004](../../tests/test_prospects_dashboard.py#L4) | 4 | `"import threading"` | — |
+| [SRC-8AC00E92F4-L000005](../../tests/test_prospects_dashboard.py#L5) | 5 | `"from collections import defaultdict, deque"` | — |
+| [SRC-8AC00E92F4-L000006](../../tests/test_prospects_dashboard.py#L6) | 6 | `"from http.server import ThreadingHTTPServer"` | — |
+| [SRC-8AC00E92F4-L000007](../../tests/test_prospects_dashboard.py#L7) | 7 | `"from urllib.request import urlopen"` | — |
+| [SRC-8AC00E92F4-L000008](../../tests/test_prospects_dashboard.py#L8) | 8 | `""` | — |
+| [SRC-8AC00E92F4-L000009](../../tests/test_prospects_dashboard.py#L9) | 9 | `"import pytest"` | — |
+| [SRC-8AC00E92F4-L000010](../../tests/test_prospects_dashboard.py#L10) | 10 | `""` | — |
+| [SRC-8AC00E92F4-L000011](../../tests/test_prospects_dashboard.py#L11) | 11 | `"from agents.omarai import LeadStore"` | — |
+| [SRC-8AC00E92F4-L000012](../../tests/test_prospects_dashboard.py#L12) | 12 | `"from api.omarai import Handler"` | — |
+| [SRC-8AC00E92F4-L000013](../../tests/test_prospects_dashboard.py#L13) | 13 | `""` | — |
+| [SRC-8AC00E92F4-L000014](../../tests/test_prospects_dashboard.py#L14) | 14 | `""` | — |
+| [SRC-8AC00E92F4-L000015](../../tests/test_prospects_dashboard.py#L15) | 15 | `"@pytest.fixture"` | — |
+| [SRC-8AC00E92F4-L000016](../../tests/test_prospects_dashboard.py#L16) | 16 | `"def prospects_api(tmp_path, monkeypatch):"` | — |
+| [SRC-8AC00E92F4-L000017](../../tests/test_prospects_dashboard.py#L17) | 17 | `"    monkeypatch.setenv(\"OMARAI_ALLOW_LOOPBACK_AUTH\", \"1\")"` | — |
+| [SRC-8AC00E92F4-L000018](../../tests/test_prospects_dashboard.py#L18) | 18 | `"    monkeypatch.delenv(\"OMARAI_PUBLIC_DEPLOYMENT\", raising=False)"` | — |
+| [SRC-8AC00E92F4-L000019](../../tests/test_prospects_dashboard.py#L19) | 19 | `"    previous_store = Handler.store"` | — |
+| [SRC-8AC00E92F4-L000020](../../tests/test_prospects_dashboard.py#L20) | 20 | `"    previous_times = Handler._request_times"` | — |
+| [SRC-8AC00E92F4-L000021](../../tests/test_prospects_dashboard.py#L21) | 21 | `"    previous_cleanup = Handler._rate_last_cleanup"` | — |
+| [SRC-8AC00E92F4-L000022](../../tests/test_prospects_dashboard.py#L22) | 22 | `"    Handler.store = LeadStore(tmp_path / \"prospects.sqlite3\")"` | — |
+| [SRC-8AC00E92F4-L000023](../../tests/test_prospects_dashboard.py#L23) | 23 | `"    Handler._request_times = defaultdict(deque)"` | — |
+| [SRC-8AC00E92F4-L000024](../../tests/test_prospects_dashboard.py#L24) | 24 | `"    Handler._rate_last_cleanup = 0.0"` | — |
+| [SRC-8AC00E92F4-L000025](../../tests/test_prospects_dashboard.py#L25) | 25 | `"    server = ThreadingHTTPServer((\"127.0.0.1\", 0), Handler)"` | — |
+| [SRC-8AC00E92F4-L000026](../../tests/test_prospects_dashboard.py#L26) | 26 | `"    thread = threading.Thread(target=server.serve_forever, daemon=True)"` | — |
+| [SRC-8AC00E92F4-L000027](../../tests/test_prospects_dashboard.py#L27) | 27 | `"    thread.start()"` | — |
+| [SRC-8AC00E92F4-L000028](../../tests/test_prospects_dashboard.py#L28) | 28 | `"    try:"` | — |
+| [SRC-8AC00E92F4-L000029](../../tests/test_prospects_dashboard.py#L29) | 29 | `"        yield f\"http://127.0.0.1:{server.server_port}\""` | — |
+| [SRC-8AC00E92F4-L000030](../../tests/test_prospects_dashboard.py#L30) | 30 | `"    finally:"` | — |
+| [SRC-8AC00E92F4-L000031](../../tests/test_prospects_dashboard.py#L31) | 31 | `"        server.shutdown()"` | — |
+| [SRC-8AC00E92F4-L000032](../../tests/test_prospects_dashboard.py#L32) | 32 | `"        server.server_close()"` | — |
+| [SRC-8AC00E92F4-L000033](../../tests/test_prospects_dashboard.py#L33) | 33 | `"        thread.join(timeout=3)"` | — |
+| [SRC-8AC00E92F4-L000034](../../tests/test_prospects_dashboard.py#L34) | 34 | `"        Handler.store = previous_store"` | — |
+| [SRC-8AC00E92F4-L000035](../../tests/test_prospects_dashboard.py#L35) | 35 | `"        Handler._request_times = previous_times"` | — |
+| [SRC-8AC00E92F4-L000036](../../tests/test_prospects_dashboard.py#L36) | 36 | `"        Handler._rate_last_cleanup = previous_cleanup"` | — |
+| [SRC-8AC00E92F4-L000037](../../tests/test_prospects_dashboard.py#L37) | 37 | `""` | — |
+| [SRC-8AC00E92F4-L000038](../../tests/test_prospects_dashboard.py#L38) | 38 | `""` | — |
+| [SRC-8AC00E92F4-L000039](../../tests/test_prospects_dashboard.py#L39) | 39 | `"def test_prospects_dashboard_is_served_by_the_application(prospects_api):"` | — |
+| [SRC-8AC00E92F4-L000040](../../tests/test_prospects_dashboard.py#L40) | 40 | `"    with urlopen(prospects_api + \"/prospects\", timeout=3) as response:"` | — |
+| [SRC-8AC00E92F4-L000041](../../tests/test_prospects_dashboard.py#L41) | 41 | `"        body = response.read().decode(\"utf-8\")"` | — |
+| [SRC-8AC00E92F4-L000042](../../tests/test_prospects_dashboard.py#L42) | 42 | `"        assert response.status == 200"` | — |
+| [SRC-8AC00E92F4-L000043](../../tests/test_prospects_dashboard.py#L43) | 43 | `"        assert response.headers.get_content_type() == \"text/html\""` | — |
+| [SRC-8AC00E92F4-L000044](../../tests/test_prospects_dashboard.py#L44) | 44 | `"        assert 'lang=\"ar\" dir=\"rtl\"' in body"` | — |
+| [SRC-8AC00E92F4-L000045](../../tests/test_prospects_dashboard.py#L45) | 45 | `"        assert \"'/api/leads?limit=500'\" in body"` | — |
+| [SRC-8AC00E92F4-L000046](../../tests/test_prospects_dashboard.py#L46) | 46 | `"        assert \"localStorage\" not in body"` | — |
+| [SRC-8AC00E92F4-L000047](../../tests/test_prospects_dashboard.py#L47) | 47 | `"        assert \"sessionStorage\" not in body"` | — |
+| [SRC-8AC00E92F4-L000048](../../tests/test_prospects_dashboard.py#L48) | 48 | `"        assert \"fonts.googleapis.com\" not in body"` | — |
+## اختبارات
+
 ### FILE-B106ADC5EF — [tests/test_proxy_origin.py](../../tests/test_proxy_origin.py#L1)
 
 - النوع: **Python**
@@ -799,65 +861,3 @@
 | [SRC-3D0DE98F65-L000162](../../tests/test_question_requirement_loop.py#L162) | 162 | `"    assert len(sources) <= 18"` | — |
 | [SRC-3D0DE98F65-L000163](../../tests/test_question_requirement_loop.py#L163) | 163 | `"    for item in requirement_queries:"` | — |
 | [SRC-3D0DE98F65-L000164](../../tests/test_question_requirement_loop.py#L164) | 164 | `"        matched = ["` | — |
-| [SRC-3D0DE98F65-L000165](../../tests/test_question_requirement_loop.py#L165) | 165 | `"            source for source in sources"` | — |
-| [SRC-3D0DE98F65-L000166](../../tests/test_question_requirement_loop.py#L166) | 166 | `"            if item[\"query\"] in source.get(\"queries\", [])"` | — |
-| [SRC-3D0DE98F65-L000167](../../tests/test_question_requirement_loop.py#L167) | 167 | `"        ]"` | — |
-| [SRC-3D0DE98F65-L000168](../../tests/test_question_requirement_loop.py#L168) | 168 | `"        assert matched, f\"criterion query lost from final source pool: {item['target']}\""` | — |
-| [SRC-3D0DE98F65-L000169](../../tests/test_question_requirement_loop.py#L169) | 169 | `"        assert any(item[\"target\"] in source[\"title\"] for source in matched[:2])"` | — |
-| [SRC-3D0DE98F65-L000170](../../tests/test_question_requirement_loop.py#L170) | 170 | `"    assert report[\"queries_planned\"] == 4"` | — |
-| [SRC-3D0DE98F65-L000171](../../tests/test_question_requirement_loop.py#L171) | 171 | `"    assert report[\"queries_attempted\"] == 4"` | — |
-| [SRC-3D0DE98F65-L000172](../../tests/test_question_requirement_loop.py#L172) | 172 | `""` | — |
-| [SRC-3D0DE98F65-L000173](../../tests/test_question_requirement_loop.py#L173) | 173 | `""` | — |
-| [SRC-3D0DE98F65-L000174](../../tests/test_question_requirement_loop.py#L174) | 174 | `"def test_answer_integrity_exposes_requirement_evidence_separately_from_word_overlap() -> None:"` | — |
-| [SRC-3D0DE98F65-L000175](../../tests/test_question_requirement_loop.py#L175) | 175 | `"    plan = fallback_plan(QUESTION)"` | — |
-| [SRC-3D0DE98F65-L000176](../../tests/test_question_requirement_loop.py#L176) | 176 | `"    price_query = next(item[\"query\"] for item in plan[\"requirement_queries\"] if item[\"target\"] == \"السعر\")"` | — |
-| [SRC-3D0DE98F65-L000177](../../tests/test_question_requirement_loop.py#L177) | 177 | `"    sources = ["` | — |
-| [SRC-3D0DE98F65-L000178](../../tests/test_question_requirement_loop.py#L178) | 178 | `"        {"` | — |
-| [SRC-3D0DE98F65-L000179](../../tests/test_question_requirement_loop.py#L179) | 179 | `"            \"url\": \"https://example.com/price\","` | — |
-| [SRC-3D0DE98F65-L000180](../../tests/test_question_requirement_loop.py#L180) | 180 | `"            \"title\": \"Phone pricing\","` | — |
-| [SRC-3D0DE98F65-L000181](../../tests/test_question_requirement_loop.py#L181) | 181 | `"            \"snippet\": \"The price is 100 EGP.\","` | — |
-| [SRC-3D0DE98F65-L000182](../../tests/test_question_requirement_loop.py#L182) | 182 | `"            \"page_fetched\": False,"` | — |
-| [SRC-3D0DE98F65-L000183](../../tests/test_question_requirement_loop.py#L183) | 183 | `"            \"queries\": [price_query],"` | — |
-| [SRC-3D0DE98F65-L000184](../../tests/test_question_requirement_loop.py#L184) | 184 | `"        }"` | — |
-| [SRC-3D0DE98F65-L000185](../../tests/test_question_requirement_loop.py#L185) | 185 | `"    ]"` | — |
-| [SRC-3D0DE98F65-L000186](../../tests/test_question_requirement_loop.py#L186) | 186 | `""` | — |
-| [SRC-3D0DE98F65-L000187](../../tests/test_question_requirement_loop.py#L187) | 187 | `"    result = audit_answer_integrity("` | — |
-| [SRC-3D0DE98F65-L000188](../../tests/test_question_requirement_loop.py#L188) | 188 | `"        QUESTION,"` | — |
-| [SRC-3D0DE98F65-L000189](../../tests/test_question_requirement_loop.py#L189) | 189 | `"        \"السعر غير محسوم والبطارية غير محسومة والكاميرا غير محسومة.\","` | — |
-| [SRC-3D0DE98F65-L000190](../../tests/test_question_requirement_loop.py#L190) | 190 | `"        sources,"` | — |
-| [SRC-3D0DE98F65-L000191](../../tests/test_question_requirement_loop.py#L191) | 191 | `"        plan[\"coverage_targets\"],"` | — |
-| [SRC-3D0DE98F65-L000192](../../tests/test_question_requirement_loop.py#L192) | 192 | `"        plan[\"requirement_queries\"],"` | — |
-| [SRC-3D0DE98F65-L000193](../../tests/test_question_requirement_loop.py#L193) | 193 | `"    )"` | — |
-| [SRC-3D0DE98F65-L000194](../../tests/test_question_requirement_loop.py#L194) | 194 | `""` | — |
-| [SRC-3D0DE98F65-L000195](../../tests/test_question_requirement_loop.py#L195) | 195 | `"    evidence = {item[\"target\"]: item for item in result[\"requirement_evidence\"]}"` | — |
-| [SRC-3D0DE98F65-L000196](../../tests/test_question_requirement_loop.py#L196) | 196 | `"    assert evidence[\"السعر\"][\"status\"] == \"candidate_evidence_found_not_verified\""` | — |
-| [SRC-3D0DE98F65-L000197](../../tests/test_question_requirement_loop.py#L197) | 197 | `"    assert evidence[\"البطارية\"][\"status\"] == \"no_candidate_evidence_found\""` | — |
-| [SRC-3D0DE98F65-L000198](../../tests/test_question_requirement_loop.py#L198) | 198 | `"    assert result[\"semantic_verification\"] is False"` | — |
-| [SRC-3D0DE98F65-L000199](../../tests/test_question_requirement_loop.py#L199) | 199 | `"    assert result[\"requirements_without_candidate_evidence_count\"] == 2"` | — |
-| [SRC-3D0DE98F65-L000200](../../tests/test_question_requirement_loop.py#L200) | 200 | `"    assert result[\"target_coverage\"][0][\"evidence\"][\"status\"] == \"candidate_evidence_found_not_verified\""` | — |
-| [SRC-3D0DE98F65-L000201](../../tests/test_question_requirement_loop.py#L201) | 201 | `""` | — |
-| [SRC-3D0DE98F65-L000202](../../tests/test_question_requirement_loop.py#L202) | 202 | `""` | — |
-| [SRC-3D0DE98F65-L000203](../../tests/test_question_requirement_loop.py#L203) | 203 | `"def test_general_compound_factual_question_creates_one_requirement_per_aspect() -> None:"` | — |
-| [SRC-3D0DE98F65-L000204](../../tests/test_question_requirement_loop.py#L204) | 204 | `"    question = \"اذكر عاصمة مصر وعدد سكان القاهرة، مع مصدر وتاريخ لكل معلومة\""` | — |
-| [SRC-3D0DE98F65-L000205](../../tests/test_question_requirement_loop.py#L205) | 205 | `"    targets = extract_question_coverage_targets(question)"` | — |
-| [SRC-3D0DE98F65-L000206](../../tests/test_question_requirement_loop.py#L206) | 206 | `"    assert targets == [\"العاصمة\", \"عدد السكان\"]"` | — |
-| [SRC-3D0DE98F65-L000207](../../tests/test_question_requirement_loop.py#L207) | 207 | `""` | — |
-| [SRC-3D0DE98F65-L000208](../../tests/test_question_requirement_loop.py#L208) | 208 | `""` | — |
-| [SRC-3D0DE98F65-L000209](../../tests/test_question_requirement_loop.py#L209) | 209 | `"def test_general_compound_factual_fallback_plan_keeps_separate_requirement_queries() -> None:"` | — |
-| [SRC-3D0DE98F65-L000210](../../tests/test_question_requirement_loop.py#L210) | 210 | `"    question = \"اذكر عاصمة مصر وعدد سكان القاهرة، مع مصدر وتاريخ لكل معلومة\""` | — |
-| [SRC-3D0DE98F65-L000211](../../tests/test_question_requirement_loop.py#L211) | 211 | `"    plan = fallback_plan(question)"` | — |
-| [SRC-3D0DE98F65-L000212](../../tests/test_question_requirement_loop.py#L212) | 212 | `"    targets = [item[\"target\"] for item in plan[\"requirement_queries\"]]"` | — |
-| [SRC-3D0DE98F65-L000213](../../tests/test_question_requirement_loop.py#L213) | 213 | `"    assert targets == [\"العاصمة\", \"عدد السكان\"]"` | — |
-| [SRC-3D0DE98F65-L000214](../../tests/test_question_requirement_loop.py#L214) | 214 | `"    assert all(item[\"query\"] in plan[\"queries\"] for item in plan[\"requirement_queries\"])"` | — |
-| [SRC-3D0DE98F65-L000215](../../tests/test_question_requirement_loop.py#L215) | 215 | `"    assert len(plan[\"queries\"]) <= MAX_PLAN_QUERIES"` | — |
-## اختبارات
-
-### FILE-C353AAAC10 — [tests/test_request_budget.py](../../tests/test_request_budget.py#L1)
-
-- النوع: **Python**
-- نطاق الفهرسة: جرد الملف + AST Python
-
-| كود السطر | السطر | النص الكامل للسطر | كود الوسم |
-|---|---:|---|---|
-| [SRC-C353AAAC10-L000001](../../tests/test_request_budget.py#L1) | 1 | `"\"\"\"Unit tests for Omarai's per-request resource budget.\"\"\""` | — |
-| [SRC-C353AAAC10-L000002](../../tests/test_request_budget.py#L2) | 2 | `"from __future__ import annotations"` | — |

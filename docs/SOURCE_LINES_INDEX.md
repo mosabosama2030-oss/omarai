@@ -9,9 +9,9 @@
 
 ## ملخص التغطية
 
-- الملفات في جرد المستودع: **152**
-- الملفات النصية المفهرسة سطرًا بسطر: **152**
-- الأسطر المفهرسة: **55265**
+- الملفات في جرد المستودع: **154**
+- الملفات النصية المفهرسة سطرًا بسطر: **154**
+- الأسطر المفهرسة: **55383**
 - وسوم المراجعة/الإصلاح المسجلة: **0**
 - صفحات الأسطر: **70**
 
@@ -42,53 +42,53 @@
 | [SOURCE_LINES_021](source_index/SOURCE_LINES_021.md) | 800 | SRC-1AE03B9EC3-L006153 | SRC-1AE03B9EC3-L006952 |
 | [SOURCE_LINES_022](source_index/SOURCE_LINES_022.md) | 800 | SRC-1AE03B9EC3-L006953 | SRC-EEF2E6447C-L000178 |
 | [SOURCE_LINES_023](source_index/SOURCE_LINES_023.md) | 800 | SRC-EEF2E6447C-L000179 | SRC-EEF2E6447C-L000978 |
-| [SOURCE_LINES_024](source_index/SOURCE_LINES_024.md) | 800 | SRC-EEF2E6447C-L000979 | SRC-C4C6C55E1A-L000136 |
-| [SOURCE_LINES_025](source_index/SOURCE_LINES_025.md) | 800 | SRC-C4C6C55E1A-L000137 | SRC-E599346ABE-L000087 |
-| [SOURCE_LINES_026](source_index/SOURCE_LINES_026.md) | 800 | SRC-E599346ABE-L000088 | SRC-E599346ABE-L000887 |
-| [SOURCE_LINES_027](source_index/SOURCE_LINES_027.md) | 800 | SRC-E599346ABE-L000888 | SRC-E599346ABE-L001687 |
-| [SOURCE_LINES_028](source_index/SOURCE_LINES_028.md) | 800 | SRC-E599346ABE-L001688 | SRC-21D5D044E2-L000060 |
-| [SOURCE_LINES_029](source_index/SOURCE_LINES_029.md) | 800 | SRC-21D5D044E2-L000061 | SRC-E73001D9AC-L000761 |
-| [SOURCE_LINES_030](source_index/SOURCE_LINES_030.md) | 800 | SRC-E73001D9AC-L000762 | SRC-D17CE3D12F-L000639 |
-| [SOURCE_LINES_031](source_index/SOURCE_LINES_031.md) | 800 | SRC-D17CE3D12F-L000640 | SRC-8872CF2B16-L000003 |
-| [SOURCE_LINES_032](source_index/SOURCE_LINES_032.md) | 800 | SRC-8872CF2B16-L000004 | SRC-62CE5126F9-L000666 |
-| [SOURCE_LINES_033](source_index/SOURCE_LINES_033.md) | 800 | SRC-62CE5126F9-L000667 | SRC-65551FB29F-L000477 |
-| [SOURCE_LINES_034](source_index/SOURCE_LINES_034.md) | 800 | SRC-65551FB29F-L000478 | SRC-0F910493E8-L000156 |
-| [SOURCE_LINES_035](source_index/SOURCE_LINES_035.md) | 800 | SRC-0F910493E8-L000157 | SRC-61B24BEFCC-L000102 |
-| [SOURCE_LINES_036](source_index/SOURCE_LINES_036.md) | 800 | SRC-61B24BEFCC-L000103 | SRC-676B69CB6C-L000011 |
-| [SOURCE_LINES_037](source_index/SOURCE_LINES_037.md) | 800 | SRC-676B69CB6C-L000012 | SRC-70795F4B61-L000102 |
-| [SOURCE_LINES_038](source_index/SOURCE_LINES_038.md) | 800 | SRC-70795F4B61-L000103 | SRC-A8360B1B03-L000371 |
-| [SOURCE_LINES_039](source_index/SOURCE_LINES_039.md) | 800 | SRC-A8360B1B03-L000372 | SRC-4FFD5AFC54-L000525 |
-| [SOURCE_LINES_040](source_index/SOURCE_LINES_040.md) | 800 | SRC-4FFD5AFC54-L000526 | SRC-90FAA34ADE-L000208 |
-| [SOURCE_LINES_041](source_index/SOURCE_LINES_041.md) | 800 | SRC-90FAA34ADE-L000209 | SRC-90FAA34ADE-L001008 |
-| [SOURCE_LINES_042](source_index/SOURCE_LINES_042.md) | 800 | SRC-90FAA34ADE-L001009 | SRC-6A7519AC10-L000022 |
-| [SOURCE_LINES_043](source_index/SOURCE_LINES_043.md) | 800 | SRC-6A7519AC10-L000023 | SRC-B3062EB677-L000104 |
-| [SOURCE_LINES_044](source_index/SOURCE_LINES_044.md) | 800 | SRC-B3062EB677-L000105 | SRC-3451CC474D-L000085 |
-| [SOURCE_LINES_045](source_index/SOURCE_LINES_045.md) | 800 | SRC-3451CC474D-L000086 | SRC-3451CC474D-L000885 |
-| [SOURCE_LINES_046](source_index/SOURCE_LINES_046.md) | 800 | SRC-3451CC474D-L000886 | SRC-6CBA87B20C-L000090 |
-| [SOURCE_LINES_047](source_index/SOURCE_LINES_047.md) | 800 | SRC-6CBA87B20C-L000091 | SRC-3D0A619359-L000204 |
-| [SOURCE_LINES_048](source_index/SOURCE_LINES_048.md) | 800 | SRC-3D0A619359-L000205 | SRC-6BCB799CEC-L000015 |
-| [SOURCE_LINES_049](source_index/SOURCE_LINES_049.md) | 800 | SRC-6BCB799CEC-L000016 | SRC-FA4E1423C3-L000155 |
-| [SOURCE_LINES_050](source_index/SOURCE_LINES_050.md) | 800 | SRC-FA4E1423C3-L000156 | SRC-829A979985-L000480 |
-| [SOURCE_LINES_051](source_index/SOURCE_LINES_051.md) | 800 | SRC-829A979985-L000481 | SRC-1A176AD4F0-L000281 |
-| [SOURCE_LINES_052](source_index/SOURCE_LINES_052.md) | 800 | SRC-1A176AD4F0-L000282 | SRC-EA6EC52573-L000303 |
-| [SOURCE_LINES_053](source_index/SOURCE_LINES_053.md) | 800 | SRC-EA6EC52573-L000304 | SRC-D67DCEB693-L000145 |
-| [SOURCE_LINES_054](source_index/SOURCE_LINES_054.md) | 800 | SRC-D67DCEB693-L000146 | SRC-4405E7912C-L000345 |
-| [SOURCE_LINES_055](source_index/SOURCE_LINES_055.md) | 800 | SRC-4405E7912C-L000346 | SRC-C353AAAC10-L000002 |
-| [SOURCE_LINES_056](source_index/SOURCE_LINES_056.md) | 800 | SRC-C353AAAC10-L000003 | SRC-AFFCF23BD4-L000172 |
-| [SOURCE_LINES_057](source_index/SOURCE_LINES_057.md) | 800 | SRC-AFFCF23BD4-L000173 | SRC-96F6863E3C-L000135 |
-| [SOURCE_LINES_058](source_index/SOURCE_LINES_058.md) | 800 | SRC-96F6863E3C-L000136 | SRC-86913A3106-L000046 |
-| [SOURCE_LINES_059](source_index/SOURCE_LINES_059.md) | 800 | SRC-86913A3106-L000047 | SRC-8FDC8527E5-L000019 |
-| [SOURCE_LINES_060](source_index/SOURCE_LINES_060.md) | 800 | SRC-8FDC8527E5-L000020 | SRC-AFEDC2645A-L000741 |
-| [SOURCE_LINES_061](source_index/SOURCE_LINES_061.md) | 800 | SRC-AFEDC2645A-L000742 | SRC-F725E90B2A-L000343 |
-| [SOURCE_LINES_062](source_index/SOURCE_LINES_062.md) | 800 | SRC-F725E90B2A-L000344 | SRC-F725E90B2A-L001143 |
-| [SOURCE_LINES_063](source_index/SOURCE_LINES_063.md) | 800 | SRC-F725E90B2A-L001144 | SRC-F725E90B2A-L001943 |
-| [SOURCE_LINES_064](source_index/SOURCE_LINES_064.md) | 800 | SRC-F725E90B2A-L001944 | SRC-F725E90B2A-L002743 |
-| [SOURCE_LINES_065](source_index/SOURCE_LINES_065.md) | 800 | SRC-F725E90B2A-L002744 | SRC-F725E90B2A-L003543 |
-| [SOURCE_LINES_066](source_index/SOURCE_LINES_066.md) | 800 | SRC-F725E90B2A-L003544 | SRC-F725E90B2A-L004343 |
-| [SOURCE_LINES_067](source_index/SOURCE_LINES_067.md) | 800 | SRC-F725E90B2A-L004344 | SRC-DE7EABE998-L000031 |
-| [SOURCE_LINES_068](source_index/SOURCE_LINES_068.md) | 800 | SRC-DE7EABE998-L000032 | SRC-2C8F288796-L000228 |
-| [SOURCE_LINES_069](source_index/SOURCE_LINES_069.md) | 800 | SRC-2C8F288796-L000229 | SRC-2C8F288796-L001028 |
-| [SOURCE_LINES_070](source_index/SOURCE_LINES_070.md) | 65 | SRC-2C8F288796-L001029 | SRC-2C8F288796-L001093 |
+| [SOURCE_LINES_024](source_index/SOURCE_LINES_024.md) | 800 | SRC-EEF2E6447C-L000979 | SRC-C4C6C55E1A-L000131 |
+| [SOURCE_LINES_025](source_index/SOURCE_LINES_025.md) | 800 | SRC-C4C6C55E1A-L000132 | SRC-E599346ABE-L000082 |
+| [SOURCE_LINES_026](source_index/SOURCE_LINES_026.md) | 800 | SRC-E599346ABE-L000083 | SRC-E599346ABE-L000882 |
+| [SOURCE_LINES_027](source_index/SOURCE_LINES_027.md) | 800 | SRC-E599346ABE-L000883 | SRC-E599346ABE-L001682 |
+| [SOURCE_LINES_028](source_index/SOURCE_LINES_028.md) | 800 | SRC-E599346ABE-L001683 | SRC-21D5D044E2-L000055 |
+| [SOURCE_LINES_029](source_index/SOURCE_LINES_029.md) | 800 | SRC-21D5D044E2-L000056 | SRC-E73001D9AC-L000756 |
+| [SOURCE_LINES_030](source_index/SOURCE_LINES_030.md) | 800 | SRC-E73001D9AC-L000757 | SRC-D17CE3D12F-L000634 |
+| [SOURCE_LINES_031](source_index/SOURCE_LINES_031.md) | 800 | SRC-D17CE3D12F-L000635 | SRC-B2C95EAEE1-L000116 |
+| [SOURCE_LINES_032](source_index/SOURCE_LINES_032.md) | 800 | SRC-B2C95EAEE1-L000117 | SRC-62CE5126F9-L000661 |
+| [SOURCE_LINES_033](source_index/SOURCE_LINES_033.md) | 800 | SRC-62CE5126F9-L000662 | SRC-65551FB29F-L000472 |
+| [SOURCE_LINES_034](source_index/SOURCE_LINES_034.md) | 800 | SRC-65551FB29F-L000473 | SRC-0F910493E8-L000151 |
+| [SOURCE_LINES_035](source_index/SOURCE_LINES_035.md) | 800 | SRC-0F910493E8-L000152 | SRC-61B24BEFCC-L000097 |
+| [SOURCE_LINES_036](source_index/SOURCE_LINES_036.md) | 800 | SRC-61B24BEFCC-L000098 | SRC-676B69CB6C-L000006 |
+| [SOURCE_LINES_037](source_index/SOURCE_LINES_037.md) | 800 | SRC-676B69CB6C-L000007 | SRC-70795F4B61-L000097 |
+| [SOURCE_LINES_038](source_index/SOURCE_LINES_038.md) | 800 | SRC-70795F4B61-L000098 | SRC-A8360B1B03-L000366 |
+| [SOURCE_LINES_039](source_index/SOURCE_LINES_039.md) | 800 | SRC-A8360B1B03-L000367 | SRC-4FFD5AFC54-L000520 |
+| [SOURCE_LINES_040](source_index/SOURCE_LINES_040.md) | 800 | SRC-4FFD5AFC54-L000521 | SRC-90FAA34ADE-L000203 |
+| [SOURCE_LINES_041](source_index/SOURCE_LINES_041.md) | 800 | SRC-90FAA34ADE-L000204 | SRC-90FAA34ADE-L001003 |
+| [SOURCE_LINES_042](source_index/SOURCE_LINES_042.md) | 800 | SRC-90FAA34ADE-L001004 | SRC-6A7519AC10-L000017 |
+| [SOURCE_LINES_043](source_index/SOURCE_LINES_043.md) | 800 | SRC-6A7519AC10-L000018 | SRC-B3062EB677-L000099 |
+| [SOURCE_LINES_044](source_index/SOURCE_LINES_044.md) | 800 | SRC-B3062EB677-L000100 | SRC-3451CC474D-L000080 |
+| [SOURCE_LINES_045](source_index/SOURCE_LINES_045.md) | 800 | SRC-3451CC474D-L000081 | SRC-3451CC474D-L000880 |
+| [SOURCE_LINES_046](source_index/SOURCE_LINES_046.md) | 800 | SRC-3451CC474D-L000881 | SRC-6CBA87B20C-L000085 |
+| [SOURCE_LINES_047](source_index/SOURCE_LINES_047.md) | 800 | SRC-6CBA87B20C-L000086 | SRC-3D0A619359-L000199 |
+| [SOURCE_LINES_048](source_index/SOURCE_LINES_048.md) | 800 | SRC-3D0A619359-L000200 | SRC-6BCB799CEC-L000010 |
+| [SOURCE_LINES_049](source_index/SOURCE_LINES_049.md) | 800 | SRC-6BCB799CEC-L000011 | SRC-FA4E1423C3-L000150 |
+| [SOURCE_LINES_050](source_index/SOURCE_LINES_050.md) | 800 | SRC-FA4E1423C3-L000151 | SRC-829A979985-L000475 |
+| [SOURCE_LINES_051](source_index/SOURCE_LINES_051.md) | 800 | SRC-829A979985-L000476 | SRC-1A176AD4F0-L000276 |
+| [SOURCE_LINES_052](source_index/SOURCE_LINES_052.md) | 800 | SRC-1A176AD4F0-L000277 | SRC-EA6EC52573-L000298 |
+| [SOURCE_LINES_053](source_index/SOURCE_LINES_053.md) | 800 | SRC-EA6EC52573-L000299 | SRC-D67DCEB693-L000140 |
+| [SOURCE_LINES_054](source_index/SOURCE_LINES_054.md) | 800 | SRC-D67DCEB693-L000141 | SRC-4405E7912C-L000340 |
+| [SOURCE_LINES_055](source_index/SOURCE_LINES_055.md) | 800 | SRC-4405E7912C-L000341 | SRC-3D0DE98F65-L000164 |
+| [SOURCE_LINES_056](source_index/SOURCE_LINES_056.md) | 800 | SRC-3D0DE98F65-L000165 | SRC-AFFCF23BD4-L000119 |
+| [SOURCE_LINES_057](source_index/SOURCE_LINES_057.md) | 800 | SRC-AFFCF23BD4-L000120 | SRC-96F6863E3C-L000082 |
+| [SOURCE_LINES_058](source_index/SOURCE_LINES_058.md) | 800 | SRC-96F6863E3C-L000083 | SRC-888168CDEB-L000120 |
+| [SOURCE_LINES_059](source_index/SOURCE_LINES_059.md) | 800 | SRC-888168CDEB-L000121 | SRC-1C0D3D1206-L000071 |
+| [SOURCE_LINES_060](source_index/SOURCE_LINES_060.md) | 800 | SRC-1C0D3D1206-L000072 | SRC-AFEDC2645A-L000688 |
+| [SOURCE_LINES_061](source_index/SOURCE_LINES_061.md) | 800 | SRC-AFEDC2645A-L000689 | SRC-F725E90B2A-L000290 |
+| [SOURCE_LINES_062](source_index/SOURCE_LINES_062.md) | 800 | SRC-F725E90B2A-L000291 | SRC-F725E90B2A-L001090 |
+| [SOURCE_LINES_063](source_index/SOURCE_LINES_063.md) | 800 | SRC-F725E90B2A-L001091 | SRC-F725E90B2A-L001890 |
+| [SOURCE_LINES_064](source_index/SOURCE_LINES_064.md) | 800 | SRC-F725E90B2A-L001891 | SRC-F725E90B2A-L002690 |
+| [SOURCE_LINES_065](source_index/SOURCE_LINES_065.md) | 800 | SRC-F725E90B2A-L002691 | SRC-F725E90B2A-L003490 |
+| [SOURCE_LINES_066](source_index/SOURCE_LINES_066.md) | 800 | SRC-F725E90B2A-L003491 | SRC-F725E90B2A-L004290 |
+| [SOURCE_LINES_067](source_index/SOURCE_LINES_067.md) | 800 | SRC-F725E90B2A-L004291 | SRC-F7BF7F2B46-L000078 |
+| [SOURCE_LINES_068](source_index/SOURCE_LINES_068.md) | 800 | SRC-F7BF7F2B46-L000079 | SRC-2C8F288796-L000110 |
+| [SOURCE_LINES_069](source_index/SOURCE_LINES_069.md) | 800 | SRC-2C8F288796-L000111 | SRC-2C8F288796-L000910 |
+| [SOURCE_LINES_070](source_index/SOURCE_LINES_070.md) | 183 | SRC-2C8F288796-L000911 | SRC-2C8F288796-L001093 |
 
 ## جرد الملفات والوصول حسب الاسم
 
@@ -139,9 +139,10 @@
 | FILE-4405E7912C | اختبارات | [tests/test_multitenant_api.py](../tests/test_multitenant_api.py#L1) | 393 | [SOURCE_LINES_054](source_index/SOURCE_LINES_054.md), [SOURCE_LINES_055](source_index/SOURCE_LINES_055.md) |
 | FILE-44CDA52D01 | اختبارات | [tests/test_omarai.py](../tests/test_omarai.py#L1) | 206 | [SOURCE_LINES_055](source_index/SOURCE_LINES_055.md) |
 | FILE-851E7A87D6 | اختبارات | [tests/test_postgres_store.py](../tests/test_postgres_store.py#L1) | 243 | [SOURCE_LINES_055](source_index/SOURCE_LINES_055.md) |
+| FILE-8AC00E92F4 | اختبارات | [tests/test_prospects_dashboard.py](../tests/test_prospects_dashboard.py#L1) | 48 | [SOURCE_LINES_055](source_index/SOURCE_LINES_055.md) |
 | FILE-B106ADC5EF | اختبارات | [tests/test_proxy_origin.py](../tests/test_proxy_origin.py#L1) | 86 | [SOURCE_LINES_055](source_index/SOURCE_LINES_055.md) |
-| FILE-3D0DE98F65 | اختبارات | [tests/test_question_requirement_loop.py](../tests/test_question_requirement_loop.py#L1) | 215 | [SOURCE_LINES_055](source_index/SOURCE_LINES_055.md) |
-| FILE-C353AAAC10 | اختبارات | [tests/test_request_budget.py](../tests/test_request_budget.py#L1) | 191 | [SOURCE_LINES_055](source_index/SOURCE_LINES_055.md), [SOURCE_LINES_056](source_index/SOURCE_LINES_056.md) |
+| FILE-3D0DE98F65 | اختبارات | [tests/test_question_requirement_loop.py](../tests/test_question_requirement_loop.py#L1) | 215 | [SOURCE_LINES_055](source_index/SOURCE_LINES_055.md), [SOURCE_LINES_056](source_index/SOURCE_LINES_056.md) |
+| FILE-C353AAAC10 | اختبارات | [tests/test_request_budget.py](../tests/test_request_budget.py#L1) | 191 | [SOURCE_LINES_056](source_index/SOURCE_LINES_056.md) |
 | FILE-50E7F53B84 | اختبارات | [tests/test_requirement_evidence.py](../tests/test_requirement_evidence.py#L1) | 59 | [SOURCE_LINES_056](source_index/SOURCE_LINES_056.md) |
 | FILE-6BF96689A8 | اختبارات | [tests/test_research.py](../tests/test_research.py#L1) | 380 | [SOURCE_LINES_056](source_index/SOURCE_LINES_056.md) |
 | FILE-AFFCF23BD4 | اختبارات | [tests/test_research_completion.py](../tests/test_research_completion.py#L1) | 348 | [SOURCE_LINES_056](source_index/SOURCE_LINES_056.md), [SOURCE_LINES_057](source_index/SOURCE_LINES_057.md) |
@@ -150,18 +151,18 @@
 | FILE-35B5619B4F | اختبارات | [tests/test_safe_xml.py](../tests/test_safe_xml.py#L1) | 29 | [SOURCE_LINES_058](source_index/SOURCE_LINES_058.md) |
 | FILE-2822F30DAD | اختبارات | [tests/test_sales_domain.py](../tests/test_sales_domain.py#L1) | 388 | [SOURCE_LINES_058](source_index/SOURCE_LINES_058.md) |
 | FILE-2614DCB6FB | اختبارات | [tests/test_search_code.py](../tests/test_search_code.py#L1) | 133 | [SOURCE_LINES_058](source_index/SOURCE_LINES_058.md) |
-| FILE-888168CDEB | اختبارات | [tests/test_search_connector_boundaries.py](../tests/test_search_connector_boundaries.py#L1) | 127 | [SOURCE_LINES_058](source_index/SOURCE_LINES_058.md) |
-| FILE-86913A3106 | اختبارات | [tests/test_search_relevance_mixed_results.py](../tests/test_search_relevance_mixed_results.py#L1) | 302 | [SOURCE_LINES_058](source_index/SOURCE_LINES_058.md), [SOURCE_LINES_059](source_index/SOURCE_LINES_059.md) |
+| FILE-888168CDEB | اختبارات | [tests/test_search_connector_boundaries.py](../tests/test_search_connector_boundaries.py#L1) | 127 | [SOURCE_LINES_058](source_index/SOURCE_LINES_058.md), [SOURCE_LINES_059](source_index/SOURCE_LINES_059.md) |
+| FILE-86913A3106 | اختبارات | [tests/test_search_relevance_mixed_results.py](../tests/test_search_relevance_mixed_results.py#L1) | 302 | [SOURCE_LINES_059](source_index/SOURCE_LINES_059.md) |
 | FILE-AC9D8384E8 | اختبارات | [tests/test_semantic_claim_verifier.py](../tests/test_semantic_claim_verifier.py#L1) | 331 | [SOURCE_LINES_059](source_index/SOURCE_LINES_059.md) |
 | FILE-D033B34F41 | اختبارات | [tests/test_source_metadata_audit.py](../tests/test_source_metadata_audit.py#L1) | 89 | [SOURCE_LINES_059](source_index/SOURCE_LINES_059.md) |
-| FILE-1C0D3D1206 | اختبارات | [tests/test_sqlite_backup_restore.py](../tests/test_sqlite_backup_restore.py#L1) | 105 | [SOURCE_LINES_059](source_index/SOURCE_LINES_059.md) |
-| FILE-8FDC8527E5 | اختبارات | [tests/test_storage_restart.py](../tests/test_storage_restart.py#L1) | 78 | [SOURCE_LINES_059](source_index/SOURCE_LINES_059.md), [SOURCE_LINES_060](source_index/SOURCE_LINES_060.md) |
+| FILE-1C0D3D1206 | اختبارات | [tests/test_sqlite_backup_restore.py](../tests/test_sqlite_backup_restore.py#L1) | 105 | [SOURCE_LINES_059](source_index/SOURCE_LINES_059.md), [SOURCE_LINES_060](source_index/SOURCE_LINES_060.md) |
+| FILE-8FDC8527E5 | اختبارات | [tests/test_storage_restart.py](../tests/test_storage_restart.py#L1) | 78 | [SOURCE_LINES_060](source_index/SOURCE_LINES_060.md) |
 | FILE-AFEDC2645A | اختبارات | [tests/test_task_understanding.py](../tests/test_task_understanding.py#L1) | 1049 | [SOURCE_LINES_060](source_index/SOURCE_LINES_060.md), [SOURCE_LINES_061](source_index/SOURCE_LINES_061.md) |
 | FILE-FBDC61DA0B | اختبارات | [tests/test_tool_execution_status.py](../tests/test_tool_execution_status.py#L1) | 149 | [SOURCE_LINES_061](source_index/SOURCE_LINES_061.md) |
 | FILE-F725E90B2A | اختبارات | [tests/test_web_agent.py](../tests/test_web_agent.py#L1) | 4599 | [SOURCE_LINES_061](source_index/SOURCE_LINES_061.md), [SOURCE_LINES_062](source_index/SOURCE_LINES_062.md), [SOURCE_LINES_063](source_index/SOURCE_LINES_063.md), [SOURCE_LINES_064](source_index/SOURCE_LINES_064.md), [SOURCE_LINES_065](source_index/SOURCE_LINES_065.md), [SOURCE_LINES_066](source_index/SOURCE_LINES_066.md), [SOURCE_LINES_067](source_index/SOURCE_LINES_067.md) |
 | FILE-8C13B81AB4 | اختبارات | [tests/test_web_agent_nlu_integration.py](../tests/test_web_agent_nlu_integration.py#L1) | 143 | [SOURCE_LINES_067](source_index/SOURCE_LINES_067.md) |
 | FILE-E3EEC2014A | اختبارات | [tests/test_workspace_discovery.py](../tests/test_workspace_discovery.py#L1) | 270 | [SOURCE_LINES_067](source_index/SOURCE_LINES_067.md) |
-| FILE-F7BF7F2B46 | اختبارات | [tests/test_workspace_ui_regressions.py](../tests/test_workspace_ui_regressions.py#L1) | 100 | [SOURCE_LINES_067](source_index/SOURCE_LINES_067.md) |
+| FILE-F7BF7F2B46 | اختبارات | [tests/test_workspace_ui_regressions.py](../tests/test_workspace_ui_regressions.py#L1) | 100 | [SOURCE_LINES_067](source_index/SOURCE_LINES_067.md), [SOURCE_LINES_068](source_index/SOURCE_LINES_068.md) |
 | FILE-E120A62E2E | الوكيل والمنطق | [agents/__init__.py](../agents/__init__.py#L1) | 5 | [SOURCE_LINES_001](source_index/SOURCE_LINES_001.md) |
 | FILE-138992B1FC | الوكيل والمنطق | [agents/answer_validation.py](../agents/answer_validation.py#L1) | 532 | [SOURCE_LINES_001](source_index/SOURCE_LINES_001.md), [SOURCE_LINES_002](source_index/SOURCE_LINES_002.md) |
 | FILE-01273BA196 | الوكيل والمنطق | [agents/aspect_planning.py](../agents/aspect_planning.py#L1) | 272 | [SOURCE_LINES_002](source_index/SOURCE_LINES_002.md) |
@@ -193,9 +194,10 @@
 | FILE-03FF422A16 | ملفات أخرى | [scripts/score_answer_quality_reviews.py](../scripts/score_answer_quality_reviews.py#L1) | 245 | [SOURCE_LINES_040](source_index/SOURCE_LINES_040.md) |
 | FILE-547CAF1FE3 | ملفات أخرى | [scripts/sqlite_backup_restore.py](../scripts/sqlite_backup_restore.py#L1) | 152 | [SOURCE_LINES_040](source_index/SOURCE_LINES_040.md) |
 | FILE-D8438CDB65 | واجهات API | [api/__init__.py](../api/__init__.py#L1) | 1 | [SOURCE_LINES_022](source_index/SOURCE_LINES_022.md) |
-| FILE-EEF2E6447C | واجهات API | [api/omarai.py](../api/omarai.py#L1) | 1307 | [SOURCE_LINES_022](source_index/SOURCE_LINES_022.md), [SOURCE_LINES_023](source_index/SOURCE_LINES_023.md), [SOURCE_LINES_024](source_index/SOURCE_LINES_024.md) |
-| FILE-DE7EABE998 | واجهة الويب | [web/agent.html](../web/agent.html#L1) | 529 | [SOURCE_LINES_067](source_index/SOURCE_LINES_067.md), [SOURCE_LINES_068](source_index/SOURCE_LINES_068.md) |
+| FILE-EEF2E6447C | واجهات API | [api/omarai.py](../api/omarai.py#L1) | 1312 | [SOURCE_LINES_022](source_index/SOURCE_LINES_022.md), [SOURCE_LINES_023](source_index/SOURCE_LINES_023.md), [SOURCE_LINES_024](source_index/SOURCE_LINES_024.md) |
+| FILE-DE7EABE998 | واجهة الويب | [web/agent.html](../web/agent.html#L1) | 529 | [SOURCE_LINES_068](source_index/SOURCE_LINES_068.md) |
 | FILE-A16FA6D4B5 | واجهة الويب | [web/dashboard.html](../web/dashboard.html#L1) | 74 | [SOURCE_LINES_068](source_index/SOURCE_LINES_068.md) |
+| FILE-C2504176C5 | واجهة الويب | [web/prospects.html](../web/prospects.html#L1) | 65 | [SOURCE_LINES_068](source_index/SOURCE_LINES_068.md) |
 | FILE-2C8F288796 | واجهة الويب | [web/workspace.html](../web/workspace.html#L1) | 1093 | [SOURCE_LINES_068](source_index/SOURCE_LINES_068.md), [SOURCE_LINES_069](source_index/SOURCE_LINES_069.md), [SOURCE_LINES_070](source_index/SOURCE_LINES_070.md) |
 | FILE-14C6359E27 | واجهة سطر الأوامر | [cli/__init__.py](../cli/__init__.py#L1) | 1 | [SOURCE_LINES_024](source_index/SOURCE_LINES_024.md) |
 | FILE-9C97DF51AC | واجهة سطر الأوامر | [cli/omarai.py](../cli/omarai.py#L1) | 41 | [SOURCE_LINES_024](source_index/SOURCE_LINES_024.md) |
@@ -219,8 +221,8 @@
 | FILE-E1EAC11EFE | وثائق وفهرسة | [docs/OMARAI_HANDOFF_CHECKLIST_AR.md](OMARAI_HANDOFF_CHECKLIST_AR.md#L1) | 90 | [SOURCE_LINES_031](source_index/SOURCE_LINES_031.md) |
 | FILE-D3418B07FF | وثائق وفهرسة | [docs/OMARAI_MODEL_PROVIDER_FAILOVER_AR.md](OMARAI_MODEL_PROVIDER_FAILOVER_AR.md#L1) | 47 | [SOURCE_LINES_031](source_index/SOURCE_LINES_031.md) |
 | FILE-9A0DFA994E | وثائق وفهرسة | [docs/OMARAI_NATURAL_LANGUAGE_UNDERSTANDING_AR.md](OMARAI_NATURAL_LANGUAGE_UNDERSTANDING_AR.md#L1) | 146 | [SOURCE_LINES_031](source_index/SOURCE_LINES_031.md) |
-| FILE-B2C95EAEE1 | وثائق وفهرسة | [docs/OMARAI_POST_MERGE_VERIFICATION_2026-10-21_AR.md](OMARAI_POST_MERGE_VERIFICATION_2026-10-21_AR.md#L1) | 118 | [SOURCE_LINES_031](source_index/SOURCE_LINES_031.md) |
-| FILE-8872CF2B16 | وثائق وفهرسة | [docs/OMARAI_PROJECT_STATUS_AND_DECISIONS_AR.md](OMARAI_PROJECT_STATUS_AND_DECISIONS_AR.md#L1) | 137 | [SOURCE_LINES_031](source_index/SOURCE_LINES_031.md), [SOURCE_LINES_032](source_index/SOURCE_LINES_032.md) |
+| FILE-B2C95EAEE1 | وثائق وفهرسة | [docs/OMARAI_POST_MERGE_VERIFICATION_2026-10-21_AR.md](OMARAI_POST_MERGE_VERIFICATION_2026-10-21_AR.md#L1) | 118 | [SOURCE_LINES_031](source_index/SOURCE_LINES_031.md), [SOURCE_LINES_032](source_index/SOURCE_LINES_032.md) |
+| FILE-8872CF2B16 | وثائق وفهرسة | [docs/OMARAI_PROJECT_STATUS_AND_DECISIONS_AR.md](OMARAI_PROJECT_STATUS_AND_DECISIONS_AR.md#L1) | 137 | [SOURCE_LINES_032](source_index/SOURCE_LINES_032.md) |
 | FILE-62CE5126F9 | وثائق وفهرسة | [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L1) | 697 | [SOURCE_LINES_032](source_index/SOURCE_LINES_032.md), [SOURCE_LINES_033](source_index/SOURCE_LINES_033.md) |
 | FILE-B9C3015420 | وثائق وفهرسة | [docs/OMARAI_REQUIREMENTS_REGISTER.md](OMARAI_REQUIREMENTS_REGISTER.md#L1) | 292 | [SOURCE_LINES_033](source_index/SOURCE_LINES_033.md) |
 | FILE-65551FB29F | وثائق وفهرسة | [docs/OMARAI_REQUIREMENTS_TRACEABILITY_AND_MATURITY_MODEL_AR.md](OMARAI_REQUIREMENTS_TRACEABILITY_AND_MATURITY_MODEL_AR.md#L1) | 575 | [SOURCE_LINES_033](source_index/SOURCE_LINES_033.md), [SOURCE_LINES_034](source_index/SOURCE_LINES_034.md) |

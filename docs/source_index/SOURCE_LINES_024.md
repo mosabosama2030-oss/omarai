@@ -4,7 +4,7 @@
 
 - الصفحة: **024**
 - سجلات الأسطر: **800**
-- النطاق: SRC-EEF2E6447C-L000979 إلى SRC-C4C6C55E1A-L000136
+- النطاق: SRC-EEF2E6447C-L000979 إلى SRC-C4C6C55E1A-L000131
 - الفهرس الرئيسي: [SOURCE LINES INDEX](../SOURCE_LINES_INDEX.md)
 
 ## واجهات API
@@ -16,335 +16,340 @@
 
 | كود السطر | السطر | النص الكامل للسطر | كود الوسم |
 |---|---:|---|---|
-| [SRC-EEF2E6447C-L000979](../../api/omarai.py#L979) | 979 | `"                        {"` | — |
-| [SRC-EEF2E6447C-L000980](../../api/omarai.py#L980) | 980 | `"                            \"error\": ("` | — |
-| [SRC-EEF2E6447C-L000981](../../api/omarai.py#L981) | 981 | `"                                \"shared application token must be rotated by the operator \""` | — |
-| [SRC-EEF2E6447C-L000982](../../api/omarai.py#L982) | 982 | `"                                \"through the deployment configuration\""` | — |
-| [SRC-EEF2E6447C-L000983](../../api/omarai.py#L983) | 983 | `"                            )"` | — |
-| [SRC-EEF2E6447C-L000984](../../api/omarai.py#L984) | 984 | `"                        },"` | — |
-| [SRC-EEF2E6447C-L000985](../../api/omarai.py#L985) | 985 | `"                    )"` | — |
-| [SRC-EEF2E6447C-L000986](../../api/omarai.py#L986) | 986 | `"                revoked = self.store.revoke_api_token("` | — |
-| [SRC-EEF2E6447C-L000987](../../api/omarai.py#L987) | 987 | `"                    token,"` | — |
-| [SRC-EEF2E6447C-L000988](../../api/omarai.py#L988) | 988 | `"                    tenant_id=self._authenticated_principal[\"tenant_id\"],"` | — |
-| [SRC-EEF2E6447C-L000989](../../api/omarai.py#L989) | 989 | `"                    user_id=self._authenticated_principal[\"user_id\"],"` | — |
-| [SRC-EEF2E6447C-L000990](../../api/omarai.py#L990) | 990 | `"                )"` | — |
-| [SRC-EEF2E6447C-L000991](../../api/omarai.py#L991) | 991 | `"                if not revoked:"` | — |
-| [SRC-EEF2E6447C-L000992](../../api/omarai.py#L992) | 992 | `"                    return self.respond(404, {\"error\": \"token not found\"})"` | — |
-| [SRC-EEF2E6447C-L000993](../../api/omarai.py#L993) | 993 | `"                return self.respond(200, {\"revoked\": True})"` | — |
-| [SRC-EEF2E6447C-L000994](../../api/omarai.py#L994) | 994 | `""` | — |
-| [SRC-EEF2E6447C-L000995](../../api/omarai.py#L995) | 995 | `"            if path == \"/api/diagnostics\":"` | — |
-| [SRC-EEF2E6447C-L000996](../../api/omarai.py#L996) | 996 | `"                test_model = data.get(\"test_model\", False)"` | — |
-| [SRC-EEF2E6447C-L000997](../../api/omarai.py#L997) | 997 | `"                test_social = data.get(\"test_social\", False)"` | — |
-| [SRC-EEF2E6447C-L000998](../../api/omarai.py#L998) | 998 | `"                allow_provider_usage = data.get(\"allow_provider_usage\", False)"` | — |
-| [SRC-EEF2E6447C-L000999](../../api/omarai.py#L999) | 999 | `"                if ("` | — |
-| [SRC-EEF2E6447C-L001000](../../api/omarai.py#L1000) | 1000 | `"                    not isinstance(test_model, bool)"` | — |
-| [SRC-EEF2E6447C-L001001](../../api/omarai.py#L1001) | 1001 | `"                    or not isinstance(test_social, bool)"` | — |
-| [SRC-EEF2E6447C-L001002](../../api/omarai.py#L1002) | 1002 | `"                    or not isinstance(allow_provider_usage, bool)"` | — |
-| [SRC-EEF2E6447C-L001003](../../api/omarai.py#L1003) | 1003 | `"                ):"` | — |
-| [SRC-EEF2E6447C-L001004](../../api/omarai.py#L1004) | 1004 | `"                    return self.respond("` | — |
-| [SRC-EEF2E6447C-L001005](../../api/omarai.py#L1005) | 1005 | `"                        400,"` | — |
-| [SRC-EEF2E6447C-L001006](../../api/omarai.py#L1006) | 1006 | `"                        {"` | — |
-| [SRC-EEF2E6447C-L001007](../../api/omarai.py#L1007) | 1007 | `"                            \"error\": ("` | — |
-| [SRC-EEF2E6447C-L001008](../../api/omarai.py#L1008) | 1008 | `"                                \"test_model, test_social, and allow_provider_usage \""` | — |
-| [SRC-EEF2E6447C-L001009](../../api/omarai.py#L1009) | 1009 | `"                                \"must be booleans\""` | — |
-| [SRC-EEF2E6447C-L001010](../../api/omarai.py#L1010) | 1010 | `"                            )"` | — |
-| [SRC-EEF2E6447C-L001011](../../api/omarai.py#L1011) | 1011 | `"                        },"` | — |
-| [SRC-EEF2E6447C-L001012](../../api/omarai.py#L1012) | 1012 | `"                    )"` | — |
-| [SRC-EEF2E6447C-L001013](../../api/omarai.py#L1013) | 1013 | `"                if not allow_provider_usage:"` | — |
-| [SRC-EEF2E6447C-L001014](../../api/omarai.py#L1014) | 1014 | `"                    return self.respond("` | — |
-| [SRC-EEF2E6447C-L001015](../../api/omarai.py#L1015) | 1015 | `"                        403,"` | — |
-| [SRC-EEF2E6447C-L001016](../../api/omarai.py#L1016) | 1016 | `"                        {"` | — |
-| [SRC-EEF2E6447C-L001017](../../api/omarai.py#L1017) | 1017 | `"                            \"error\": ("` | — |
-| [SRC-EEF2E6447C-L001018](../../api/omarai.py#L1018) | 1018 | `"                                \"live diagnostics perform outbound search and may consume \""` | — |
-| [SRC-EEF2E6447C-L001019](../../api/omarai.py#L1019) | 1019 | `"                                \"provider quota or incur charges; set allow_provider_usage=true \""` | — |
-| [SRC-EEF2E6447C-L001020](../../api/omarai.py#L1020) | 1020 | `"                                \"only after explicit owner approval\""` | — |
-| [SRC-EEF2E6447C-L001021](../../api/omarai.py#L1021) | 1021 | `"                            )"` | — |
-| [SRC-EEF2E6447C-L001022](../../api/omarai.py#L1022) | 1022 | `"                        },"` | — |
-| [SRC-EEF2E6447C-L001023](../../api/omarai.py#L1023) | 1023 | `"                    )"` | — |
-| [SRC-EEF2E6447C-L001024](../../api/omarai.py#L1024) | 1024 | `"                if self._authenticated_principal.get(\"role\") != \"owner\":"` | — |
-| [SRC-EEF2E6447C-L001025](../../api/omarai.py#L1025) | 1025 | `"                    return self.respond("` | — |
-| [SRC-EEF2E6447C-L001026](../../api/omarai.py#L1026) | 1026 | `"                        403,"` | — |
-| [SRC-EEF2E6447C-L001027](../../api/omarai.py#L1027) | 1027 | `"                        {\"error\": \"فحص الموصلات الحي واستهلاك الحصص متاح لمالك مساحة العمل فقط.\"},"` | — |
+| [SRC-EEF2E6447C-L000979](../../api/omarai.py#L979) | 979 | `"                token = supplied[7:].strip() if supplied.startswith(\"Bearer \") else \"\""` | — |
+| [SRC-EEF2E6447C-L000980](../../api/omarai.py#L980) | 980 | `"                shared_token = os.getenv(\"OMARAI_ACCESS_TOKEN\", \"\").strip()"` | — |
+| [SRC-EEF2E6447C-L000981](../../api/omarai.py#L981) | 981 | `"                if shared_token and hmac.compare_digest(token, shared_token):"` | — |
+| [SRC-EEF2E6447C-L000982](../../api/omarai.py#L982) | 982 | `"                    return self.respond("` | — |
+| [SRC-EEF2E6447C-L000983](../../api/omarai.py#L983) | 983 | `"                        409,"` | — |
+| [SRC-EEF2E6447C-L000984](../../api/omarai.py#L984) | 984 | `"                        {"` | — |
+| [SRC-EEF2E6447C-L000985](../../api/omarai.py#L985) | 985 | `"                            \"error\": ("` | — |
+| [SRC-EEF2E6447C-L000986](../../api/omarai.py#L986) | 986 | `"                                \"shared application token must be rotated by the operator \""` | — |
+| [SRC-EEF2E6447C-L000987](../../api/omarai.py#L987) | 987 | `"                                \"through the deployment configuration\""` | — |
+| [SRC-EEF2E6447C-L000988](../../api/omarai.py#L988) | 988 | `"                            )"` | — |
+| [SRC-EEF2E6447C-L000989](../../api/omarai.py#L989) | 989 | `"                        },"` | — |
+| [SRC-EEF2E6447C-L000990](../../api/omarai.py#L990) | 990 | `"                    )"` | — |
+| [SRC-EEF2E6447C-L000991](../../api/omarai.py#L991) | 991 | `"                revoked = self.store.revoke_api_token("` | — |
+| [SRC-EEF2E6447C-L000992](../../api/omarai.py#L992) | 992 | `"                    token,"` | — |
+| [SRC-EEF2E6447C-L000993](../../api/omarai.py#L993) | 993 | `"                    tenant_id=self._authenticated_principal[\"tenant_id\"],"` | — |
+| [SRC-EEF2E6447C-L000994](../../api/omarai.py#L994) | 994 | `"                    user_id=self._authenticated_principal[\"user_id\"],"` | — |
+| [SRC-EEF2E6447C-L000995](../../api/omarai.py#L995) | 995 | `"                )"` | — |
+| [SRC-EEF2E6447C-L000996](../../api/omarai.py#L996) | 996 | `"                if not revoked:"` | — |
+| [SRC-EEF2E6447C-L000997](../../api/omarai.py#L997) | 997 | `"                    return self.respond(404, {\"error\": \"token not found\"})"` | — |
+| [SRC-EEF2E6447C-L000998](../../api/omarai.py#L998) | 998 | `"                return self.respond(200, {\"revoked\": True})"` | — |
+| [SRC-EEF2E6447C-L000999](../../api/omarai.py#L999) | 999 | `""` | — |
+| [SRC-EEF2E6447C-L001000](../../api/omarai.py#L1000) | 1000 | `"            if path == \"/api/diagnostics\":"` | — |
+| [SRC-EEF2E6447C-L001001](../../api/omarai.py#L1001) | 1001 | `"                test_model = data.get(\"test_model\", False)"` | — |
+| [SRC-EEF2E6447C-L001002](../../api/omarai.py#L1002) | 1002 | `"                test_social = data.get(\"test_social\", False)"` | — |
+| [SRC-EEF2E6447C-L001003](../../api/omarai.py#L1003) | 1003 | `"                allow_provider_usage = data.get(\"allow_provider_usage\", False)"` | — |
+| [SRC-EEF2E6447C-L001004](../../api/omarai.py#L1004) | 1004 | `"                if ("` | — |
+| [SRC-EEF2E6447C-L001005](../../api/omarai.py#L1005) | 1005 | `"                    not isinstance(test_model, bool)"` | — |
+| [SRC-EEF2E6447C-L001006](../../api/omarai.py#L1006) | 1006 | `"                    or not isinstance(test_social, bool)"` | — |
+| [SRC-EEF2E6447C-L001007](../../api/omarai.py#L1007) | 1007 | `"                    or not isinstance(allow_provider_usage, bool)"` | — |
+| [SRC-EEF2E6447C-L001008](../../api/omarai.py#L1008) | 1008 | `"                ):"` | — |
+| [SRC-EEF2E6447C-L001009](../../api/omarai.py#L1009) | 1009 | `"                    return self.respond("` | — |
+| [SRC-EEF2E6447C-L001010](../../api/omarai.py#L1010) | 1010 | `"                        400,"` | — |
+| [SRC-EEF2E6447C-L001011](../../api/omarai.py#L1011) | 1011 | `"                        {"` | — |
+| [SRC-EEF2E6447C-L001012](../../api/omarai.py#L1012) | 1012 | `"                            \"error\": ("` | — |
+| [SRC-EEF2E6447C-L001013](../../api/omarai.py#L1013) | 1013 | `"                                \"test_model, test_social, and allow_provider_usage \""` | — |
+| [SRC-EEF2E6447C-L001014](../../api/omarai.py#L1014) | 1014 | `"                                \"must be booleans\""` | — |
+| [SRC-EEF2E6447C-L001015](../../api/omarai.py#L1015) | 1015 | `"                            )"` | — |
+| [SRC-EEF2E6447C-L001016](../../api/omarai.py#L1016) | 1016 | `"                        },"` | — |
+| [SRC-EEF2E6447C-L001017](../../api/omarai.py#L1017) | 1017 | `"                    )"` | — |
+| [SRC-EEF2E6447C-L001018](../../api/omarai.py#L1018) | 1018 | `"                if not allow_provider_usage:"` | — |
+| [SRC-EEF2E6447C-L001019](../../api/omarai.py#L1019) | 1019 | `"                    return self.respond("` | — |
+| [SRC-EEF2E6447C-L001020](../../api/omarai.py#L1020) | 1020 | `"                        403,"` | — |
+| [SRC-EEF2E6447C-L001021](../../api/omarai.py#L1021) | 1021 | `"                        {"` | — |
+| [SRC-EEF2E6447C-L001022](../../api/omarai.py#L1022) | 1022 | `"                            \"error\": ("` | — |
+| [SRC-EEF2E6447C-L001023](../../api/omarai.py#L1023) | 1023 | `"                                \"live diagnostics perform outbound search and may consume \""` | — |
+| [SRC-EEF2E6447C-L001024](../../api/omarai.py#L1024) | 1024 | `"                                \"provider quota or incur charges; set allow_provider_usage=true \""` | — |
+| [SRC-EEF2E6447C-L001025](../../api/omarai.py#L1025) | 1025 | `"                                \"only after explicit owner approval\""` | — |
+| [SRC-EEF2E6447C-L001026](../../api/omarai.py#L1026) | 1026 | `"                            )"` | — |
+| [SRC-EEF2E6447C-L001027](../../api/omarai.py#L1027) | 1027 | `"                        },"` | — |
 | [SRC-EEF2E6447C-L001028](../../api/omarai.py#L1028) | 1028 | `"                    )"` | — |
-| [SRC-EEF2E6447C-L001029](../../api/omarai.py#L1029) | 1029 | `"                return self._run_bounded_agent_operation("` | — |
-| [SRC-EEF2E6447C-L001030](../../api/omarai.py#L1030) | 1030 | `"                    lambda: WebAgent().diagnostics("` | — |
-| [SRC-EEF2E6447C-L001031](../../api/omarai.py#L1031) | 1031 | `"                        test_model=test_model,"` | — |
-| [SRC-EEF2E6447C-L001032](../../api/omarai.py#L1032) | 1032 | `"                        test_social=test_social,"` | — |
+| [SRC-EEF2E6447C-L001029](../../api/omarai.py#L1029) | 1029 | `"                if self._authenticated_principal.get(\"role\") != \"owner\":"` | — |
+| [SRC-EEF2E6447C-L001030](../../api/omarai.py#L1030) | 1030 | `"                    return self.respond("` | — |
+| [SRC-EEF2E6447C-L001031](../../api/omarai.py#L1031) | 1031 | `"                        403,"` | — |
+| [SRC-EEF2E6447C-L001032](../../api/omarai.py#L1032) | 1032 | `"                        {\"error\": \"فحص الموصلات الحي واستهلاك الحصص متاح لمالك مساحة العمل فقط.\"},"` | — |
 | [SRC-EEF2E6447C-L001033](../../api/omarai.py#L1033) | 1033 | `"                    )"` | — |
-| [SRC-EEF2E6447C-L001034](../../api/omarai.py#L1034) | 1034 | `"                )"` | — |
-| [SRC-EEF2E6447C-L001035](../../api/omarai.py#L1035) | 1035 | `""` | — |
-| [SRC-EEF2E6447C-L001036](../../api/omarai.py#L1036) | 1036 | `"            if path == \"/api/agent\":"` | — |
-| [SRC-EEF2E6447C-L001037](../../api/omarai.py#L1037) | 1037 | `"                if self._authenticated_principal.get(\"role\") == \"viewer\":"` | — |
-| [SRC-EEF2E6447C-L001038](../../api/omarai.py#L1038) | 1038 | `"                    return self.respond("` | — |
-| [SRC-EEF2E6447C-L001039](../../api/omarai.py#L1039) | 1039 | `"                        403,"` | — |
-| [SRC-EEF2E6447C-L001040](../../api/omarai.py#L1040) | 1040 | `"                        {\"error\": \"عضوية viewer لا تملك صلاحية تشغيل البحث أو النموذج.\"},"` | — |
-| [SRC-EEF2E6447C-L001041](../../api/omarai.py#L1041) | 1041 | `"                    )"` | — |
-| [SRC-EEF2E6447C-L001042](../../api/omarai.py#L1042) | 1042 | `"                question = data.get(\"question\", \"\")"` | — |
-| [SRC-EEF2E6447C-L001043](../../api/omarai.py#L1043) | 1043 | `"                if not isinstance(question, str) or not question.strip():"` | — |
-| [SRC-EEF2E6447C-L001044](../../api/omarai.py#L1044) | 1044 | `"                    return self.respond(400, {\"error\": \"question must be a non-empty string\"})"` | — |
-| [SRC-EEF2E6447C-L001045](../../api/omarai.py#L1045) | 1045 | `"                request_profile = data.get(\"request_profile\", \"default\")"` | — |
-| [SRC-EEF2E6447C-L001046](../../api/omarai.py#L1046) | 1046 | `"                if not isinstance(request_profile, str) or request_profile not in {"` | — |
-| [SRC-EEF2E6447C-L001047](../../api/omarai.py#L1047) | 1047 | `"                    \"default\", \"hosted_smoke\""` | — |
-| [SRC-EEF2E6447C-L001048](../../api/omarai.py#L1048) | 1048 | `"                }:"` | — |
-| [SRC-EEF2E6447C-L001049](../../api/omarai.py#L1049) | 1049 | `"                    return self.respond(400, {\"error\": \"request_profile must be default or hosted_smoke\"})"` | — |
-| [SRC-EEF2E6447C-L001050](../../api/omarai.py#L1050) | 1050 | `"                agent = WebAgent()"` | — |
-| [SRC-EEF2E6447C-L001051](../../api/omarai.py#L1051) | 1051 | `"                history = data.get(\"history\", [])"` | — |
-| [SRC-EEF2E6447C-L001052](../../api/omarai.py#L1052) | 1052 | `"                if \"mode\" not in data:"` | — |
-| [SRC-EEF2E6447C-L001053](../../api/omarai.py#L1053) | 1053 | `"                    return self._run_bounded_agent_operation("` | — |
-| [SRC-EEF2E6447C-L001054](../../api/omarai.py#L1054) | 1054 | `"                        lambda: agent.answer("` | — |
-| [SRC-EEF2E6447C-L001055](../../api/omarai.py#L1055) | 1055 | `"                            question, history, budget_profile=request_profile"` | — |
-| [SRC-EEF2E6447C-L001056](../../api/omarai.py#L1056) | 1056 | `"                        )"` | — |
-| [SRC-EEF2E6447C-L001057](../../api/omarai.py#L1057) | 1057 | `"                    )"` | — |
-| [SRC-EEF2E6447C-L001058](../../api/omarai.py#L1058) | 1058 | `"                return self._run_bounded_agent_operation("` | — |
-| [SRC-EEF2E6447C-L001059](../../api/omarai.py#L1059) | 1059 | `"                    lambda: agent.answer("` | — |
-| [SRC-EEF2E6447C-L001060](../../api/omarai.py#L1060) | 1060 | `"                        question, history, data.get(\"mode\"),"` | — |
-| [SRC-EEF2E6447C-L001061](../../api/omarai.py#L1061) | 1061 | `"                        budget_profile=request_profile,"` | — |
+| [SRC-EEF2E6447C-L001034](../../api/omarai.py#L1034) | 1034 | `"                return self._run_bounded_agent_operation("` | — |
+| [SRC-EEF2E6447C-L001035](../../api/omarai.py#L1035) | 1035 | `"                    lambda: WebAgent().diagnostics("` | — |
+| [SRC-EEF2E6447C-L001036](../../api/omarai.py#L1036) | 1036 | `"                        test_model=test_model,"` | — |
+| [SRC-EEF2E6447C-L001037](../../api/omarai.py#L1037) | 1037 | `"                        test_social=test_social,"` | — |
+| [SRC-EEF2E6447C-L001038](../../api/omarai.py#L1038) | 1038 | `"                    )"` | — |
+| [SRC-EEF2E6447C-L001039](../../api/omarai.py#L1039) | 1039 | `"                )"` | — |
+| [SRC-EEF2E6447C-L001040](../../api/omarai.py#L1040) | 1040 | `""` | — |
+| [SRC-EEF2E6447C-L001041](../../api/omarai.py#L1041) | 1041 | `"            if path == \"/api/agent\":"` | — |
+| [SRC-EEF2E6447C-L001042](../../api/omarai.py#L1042) | 1042 | `"                if self._authenticated_principal.get(\"role\") == \"viewer\":"` | — |
+| [SRC-EEF2E6447C-L001043](../../api/omarai.py#L1043) | 1043 | `"                    return self.respond("` | — |
+| [SRC-EEF2E6447C-L001044](../../api/omarai.py#L1044) | 1044 | `"                        403,"` | — |
+| [SRC-EEF2E6447C-L001045](../../api/omarai.py#L1045) | 1045 | `"                        {\"error\": \"عضوية viewer لا تملك صلاحية تشغيل البحث أو النموذج.\"},"` | — |
+| [SRC-EEF2E6447C-L001046](../../api/omarai.py#L1046) | 1046 | `"                    )"` | — |
+| [SRC-EEF2E6447C-L001047](../../api/omarai.py#L1047) | 1047 | `"                question = data.get(\"question\", \"\")"` | — |
+| [SRC-EEF2E6447C-L001048](../../api/omarai.py#L1048) | 1048 | `"                if not isinstance(question, str) or not question.strip():"` | — |
+| [SRC-EEF2E6447C-L001049](../../api/omarai.py#L1049) | 1049 | `"                    return self.respond(400, {\"error\": \"question must be a non-empty string\"})"` | — |
+| [SRC-EEF2E6447C-L001050](../../api/omarai.py#L1050) | 1050 | `"                request_profile = data.get(\"request_profile\", \"default\")"` | — |
+| [SRC-EEF2E6447C-L001051](../../api/omarai.py#L1051) | 1051 | `"                if not isinstance(request_profile, str) or request_profile not in {"` | — |
+| [SRC-EEF2E6447C-L001052](../../api/omarai.py#L1052) | 1052 | `"                    \"default\", \"hosted_smoke\""` | — |
+| [SRC-EEF2E6447C-L001053](../../api/omarai.py#L1053) | 1053 | `"                }:"` | — |
+| [SRC-EEF2E6447C-L001054](../../api/omarai.py#L1054) | 1054 | `"                    return self.respond(400, {\"error\": \"request_profile must be default or hosted_smoke\"})"` | — |
+| [SRC-EEF2E6447C-L001055](../../api/omarai.py#L1055) | 1055 | `"                agent = WebAgent()"` | — |
+| [SRC-EEF2E6447C-L001056](../../api/omarai.py#L1056) | 1056 | `"                history = data.get(\"history\", [])"` | — |
+| [SRC-EEF2E6447C-L001057](../../api/omarai.py#L1057) | 1057 | `"                if \"mode\" not in data:"` | — |
+| [SRC-EEF2E6447C-L001058](../../api/omarai.py#L1058) | 1058 | `"                    return self._run_bounded_agent_operation("` | — |
+| [SRC-EEF2E6447C-L001059](../../api/omarai.py#L1059) | 1059 | `"                        lambda: agent.answer("` | — |
+| [SRC-EEF2E6447C-L001060](../../api/omarai.py#L1060) | 1060 | `"                            question, history, budget_profile=request_profile"` | — |
+| [SRC-EEF2E6447C-L001061](../../api/omarai.py#L1061) | 1061 | `"                        )"` | — |
 | [SRC-EEF2E6447C-L001062](../../api/omarai.py#L1062) | 1062 | `"                    )"` | — |
-| [SRC-EEF2E6447C-L001063](../../api/omarai.py#L1063) | 1063 | `"                )"` | — |
-| [SRC-EEF2E6447C-L001064](../../api/omarai.py#L1064) | 1064 | `""` | — |
-| [SRC-EEF2E6447C-L001065](../../api/omarai.py#L1065) | 1065 | `"            if path == \"/api/ask\":"` | — |
-| [SRC-EEF2E6447C-L001066](../../api/omarai.py#L1066) | 1066 | `"                question = data.get(\"question\", \"\")"` | — |
-| [SRC-EEF2E6447C-L001067](../../api/omarai.py#L1067) | 1067 | `"                if not isinstance(question, str) or not question.strip():"` | — |
-| [SRC-EEF2E6447C-L001068](../../api/omarai.py#L1068) | 1068 | `"                    return self.respond(400, {\"error\": \"question must be a non-empty string\"})"` | — |
-| [SRC-EEF2E6447C-L001069](../../api/omarai.py#L1069) | 1069 | `"                if len(question) > 1000:"` | — |
-| [SRC-EEF2E6447C-L001070](../../api/omarai.py#L1070) | 1070 | `"                    return self.respond(400, {\"error\": \"question must be at most 1000 characters\"})"` | — |
-| [SRC-EEF2E6447C-L001071](../../api/omarai.py#L1071) | 1071 | `"                return self.respond(200, answer_question(question, self.store, tenant_id=self._authenticated_principal[\"tenant_id\"]))"` | — |
-| [SRC-EEF2E6447C-L001072](../../api/omarai.py#L1072) | 1072 | `"            if path == \"/api/analyze\":"` | — |
-| [SRC-EEF2E6447C-L001073](../../api/omarai.py#L1073) | 1073 | `"                return self.respond("` | — |
-| [SRC-EEF2E6447C-L001074](../../api/omarai.py#L1074) | 1074 | `"                    200,"` | — |
-| [SRC-EEF2E6447C-L001075](../../api/omarai.py#L1075) | 1075 | `"                    analyze("` | — |
-| [SRC-EEF2E6447C-L001076](../../api/omarai.py#L1076) | 1076 | `"                        data.get(\"text\", \"\"),"` | — |
-| [SRC-EEF2E6447C-L001077](../../api/omarai.py#L1077) | 1077 | `"                        data.get(\"product_terms\", []),"` | — |
-| [SRC-EEF2E6447C-L001078](../../api/omarai.py#L1078) | 1078 | `"                        data.get(\"location_terms\", []),"` | — |
-| [SRC-EEF2E6447C-L001079](../../api/omarai.py#L1079) | 1079 | `"                    ),"` | — |
-| [SRC-EEF2E6447C-L001080](../../api/omarai.py#L1080) | 1080 | `"                )"` | — |
-| [SRC-EEF2E6447C-L001081](../../api/omarai.py#L1081) | 1081 | `"            if path == \"/api/leads\":"` | — |
-| [SRC-EEF2E6447C-L001082](../../api/omarai.py#L1082) | 1082 | `"                if self._authenticated_principal[\"role\"] == \"viewer\":"` | — |
-| [SRC-EEF2E6447C-L001083](../../api/omarai.py#L1083) | 1083 | `"                    return self.respond(403, {\"error\": \"هذه العضوية للقراءة فقط.\"})"` | — |
-| [SRC-EEF2E6447C-L001084](../../api/omarai.py#L1084) | 1084 | `"                lead, created = self.store.add("` | — |
-| [SRC-EEF2E6447C-L001085](../../api/omarai.py#L1085) | 1085 | `"                    data.get(\"text\", \"\"),"` | — |
-| [SRC-EEF2E6447C-L001086](../../api/omarai.py#L1086) | 1086 | `"                    data.get(\"source_url\", \"\"),"` | — |
-| [SRC-EEF2E6447C-L001087](../../api/omarai.py#L1087) | 1087 | `"                    data.get(\"platform\", \"manual\"),"` | — |
-| [SRC-EEF2E6447C-L001088](../../api/omarai.py#L1088) | 1088 | `"                    data.get(\"observed_at\"),"` | — |
-| [SRC-EEF2E6447C-L001089](../../api/omarai.py#L1089) | 1089 | `"                    data.get(\"note\", \"\"),"` | — |
-| [SRC-EEF2E6447C-L001090](../../api/omarai.py#L1090) | 1090 | `"                    data.get(\"product_terms\", []),"` | — |
-| [SRC-EEF2E6447C-L001091](../../api/omarai.py#L1091) | 1091 | `"                    data.get(\"location_terms\", []),"` | — |
-| [SRC-EEF2E6447C-L001092](../../api/omarai.py#L1092) | 1092 | `"                    tenant_id=self._authenticated_principal[\"tenant_id\"],"` | — |
-| [SRC-EEF2E6447C-L001093](../../api/omarai.py#L1093) | 1093 | `"                )"` | — |
-| [SRC-EEF2E6447C-L001094](../../api/omarai.py#L1094) | 1094 | `"                return self.respond(201 if created else 200, {\"lead\": lead, \"created\": created})"` | — |
-| [SRC-EEF2E6447C-L001095](../../api/omarai.py#L1095) | 1095 | `"            route = path.split(\"/\")"` | — |
-| [SRC-EEF2E6447C-L001096](../../api/omarai.py#L1096) | 1096 | `"            if len(route) == 5 and route[1:3] == [\"api\", \"leads\"] and route[4] == \"status\":"` | — |
-| [SRC-EEF2E6447C-L001097](../../api/omarai.py#L1097) | 1097 | `"                if self._authenticated_principal[\"role\"] == \"viewer\":"` | — |
-| [SRC-EEF2E6447C-L001098](../../api/omarai.py#L1098) | 1098 | `"                    return self.respond(403, {\"error\": \"هذه العضوية للقراءة فقط.\"})"` | — |
-| [SRC-EEF2E6447C-L001099](../../api/omarai.py#L1099) | 1099 | `"                lead = self.store.update_status(route[3], data.get(\"status\", \"new\"), tenant_id=self._authenticated_principal[\"tenant_id\"])"` | — |
-| [SRC-EEF2E6447C-L001100](../../api/omarai.py#L1100) | 1100 | `"                return self.respond(200, {\"lead\": lead}) if lead else self.respond(404, {\"error\": \"lead not found\"})"` | — |
-| [SRC-EEF2E6447C-L001101](../../api/omarai.py#L1101) | 1101 | `"            return self.respond(404, {\"error\": \"not found\"})"` | — |
-| [SRC-EEF2E6447C-L001102](../../api/omarai.py#L1102) | 1102 | `"        except (ValueError, TypeError, json.JSONDecodeError) as exc:"` | — |
-| [SRC-EEF2E6447C-L001103](../../api/omarai.py#L1103) | 1103 | `"            return self.respond(400, {\"error\": _client_safe_error(exc)})"` | — |
-| [SRC-EEF2E6447C-L001104](../../api/omarai.py#L1104) | 1104 | `"        except Exception:  # noqa: BLE001 — keep unexpected details out of API responses"` | — |
-| [SRC-EEF2E6447C-L001105](../../api/omarai.py#L1105) | 1105 | `"            return self.respond(500, {\"error\": \"internal server error\"})"` | — |
-| [SRC-EEF2E6447C-L001106](../../api/omarai.py#L1106) | 1106 | `""` | — |
-| [SRC-EEF2E6447C-L001107](../../api/omarai.py#L1107) | 1107 | `"    def do_OPTIONS(self):"` | — |
-| [SRC-EEF2E6447C-L001108](../../api/omarai.py#L1108) | 1108 | `"        origin = self.headers.get(\"Origin\")"` | — |
-| [SRC-EEF2E6447C-L001109](../../api/omarai.py#L1109) | 1109 | `"        if not origin or not self._origin_allowed(origin):"` | — |
-| [SRC-EEF2E6447C-L001110](../../api/omarai.py#L1110) | 1110 | `"            return self.respond(403, {\"error\": \"cross-origin requests are not allowed\"})"` | — |
-| [SRC-EEF2E6447C-L001111](../../api/omarai.py#L1111) | 1111 | `"        self.send_response(204)"` | — |
-| [SRC-EEF2E6447C-L001112](../../api/omarai.py#L1112) | 1112 | `"        self.send_header(\"Access-Control-Allow-Origin\", origin)"` | — |
-| [SRC-EEF2E6447C-L001113](../../api/omarai.py#L1113) | 1113 | `"        self.send_header(\"Vary\", \"Origin\")"` | — |
-| [SRC-EEF2E6447C-L001114](../../api/omarai.py#L1114) | 1114 | `"        self.send_header(\"Access-Control-Allow-Methods\", \"GET, POST, OPTIONS\")"` | — |
-| [SRC-EEF2E6447C-L001115](../../api/omarai.py#L1115) | 1115 | `"        self.send_header(\"Access-Control-Allow-Headers\", \"Authorization, Content-Type\")"` | — |
-| [SRC-EEF2E6447C-L001116](../../api/omarai.py#L1116) | 1116 | `"        self.send_header(\"Access-Control-Max-Age\", \"600\")"` | — |
-| [SRC-EEF2E6447C-L001117](../../api/omarai.py#L1117) | 1117 | `"        self.send_header(\"Content-Length\", \"0\")"` | — |
-| [SRC-EEF2E6447C-L001118](../../api/omarai.py#L1118) | 1118 | `"        self.end_headers()"` | — |
-| [SRC-EEF2E6447C-L001119](../../api/omarai.py#L1119) | 1119 | `""` | — |
-| [SRC-EEF2E6447C-L001120](../../api/omarai.py#L1120) | 1120 | `"    def log_message(self, *args):"` | — |
-| [SRC-EEF2E6447C-L001121](../../api/omarai.py#L1121) | 1121 | `"        pass"` | — |
-| [SRC-EEF2E6447C-L001122](../../api/omarai.py#L1122) | 1122 | `""` | — |
-| [SRC-EEF2E6447C-L001123](../../api/omarai.py#L1123) | 1123 | `""` | — |
-| [SRC-EEF2E6447C-L001124](../../api/omarai.py#L1124) | 1124 | `"_SAFE_CLIENT_VALIDATION_ERRORS = frozenset({"` | — |
-| [SRC-EEF2E6447C-L001125](../../api/omarai.py#L1125) | 1125 | `"    \"text must not be empty\","` | — |
-| [SRC-EEF2E6447C-L001126](../../api/omarai.py#L1126) | 1126 | `"    \"text is required\","` | — |
-| [SRC-EEF2E6447C-L001127](../../api/omarai.py#L1127) | 1127 | `"    \"text is too long\","` | — |
-| [SRC-EEF2E6447C-L001128](../../api/omarai.py#L1128) | 1128 | `"    \"source_url must be an absolute http(s) URL without embedded credentials\","` | — |
-| [SRC-EEF2E6447C-L001129](../../api/omarai.py#L1129) | 1129 | `"    \"source_url is too long\","` | — |
-| [SRC-EEF2E6447C-L001130](../../api/omarai.py#L1130) | 1130 | `"    \"tenant_id is invalid\","` | — |
-| [SRC-EEF2E6447C-L001131](../../api/omarai.py#L1131) | 1131 | `"    \"tenant name is required\","` | — |
-| [SRC-EEF2E6447C-L001132](../../api/omarai.py#L1132) | 1132 | `"    \"tenant slug is invalid\","` | — |
-| [SRC-EEF2E6447C-L001133](../../api/omarai.py#L1133) | 1133 | `"    \"valid email and display name are required\","` | — |
-| [SRC-EEF2E6447C-L001134](../../api/omarai.py#L1134) | 1134 | `"    \"unsupported membership role\","` | — |
-| [SRC-EEF2E6447C-L001135](../../api/omarai.py#L1135) | 1135 | `"    \"active tenant and user are required\","` | — |
-| [SRC-EEF2E6447C-L001136](../../api/omarai.py#L1136) | 1136 | `"    \"expires_at must be an ISO-8601 timestamp with a timezone\","` | — |
-| [SRC-EEF2E6447C-L001137](../../api/omarai.py#L1137) | 1137 | `"    \"expires_at must include an explicit timezone\","` | — |
-| [SRC-EEF2E6447C-L001138](../../api/omarai.py#L1138) | 1138 | `"    \"expires_at must be in the future\","` | — |
-| [SRC-EEF2E6447C-L001139](../../api/omarai.py#L1139) | 1139 | `"    \"API token must contain at least 32 characters\","` | — |
-| [SRC-EEF2E6447C-L001140](../../api/omarai.py#L1140) | 1140 | `"    \"active tenant membership is required\","` | — |
-| [SRC-EEF2E6447C-L001141](../../api/omarai.py#L1141) | 1141 | `"    \"browser session lifetime must be between 60 seconds and 24 hours\","` | — |
-| [SRC-EEF2E6447C-L001142](../../api/omarai.py#L1142) | 1142 | `"    \"unsupported status\","` | — |
-| [SRC-EEF2E6447C-L001143](../../api/omarai.py#L1143) | 1143 | `"    \"profile must be an object\","` | — |
-| [SRC-EEF2E6447C-L001144](../../api/omarai.py#L1144) | 1144 | `"    \"product profile is required\","` | — |
-| [SRC-EEF2E6447C-L001145](../../api/omarai.py#L1145) | 1145 | `"    \"product name is required and must be at most 240 characters\","` | — |
-| [SRC-EEF2E6447C-L001146](../../api/omarai.py#L1146) | 1146 | `"    \"product name is invalid\","` | — |
-| [SRC-EEF2E6447C-L001147](../../api/omarai.py#L1147) | 1147 | `"    \"product profile is too large\","` | — |
-| [SRC-EEF2E6447C-L001148](../../api/omarai.py#L1148) | 1148 | `"    \"active tenant is required\","` | — |
-| [SRC-EEF2E6447C-L001149](../../api/omarai.py#L1149) | 1149 | `"    \"discovery source URL is not public\","` | — |
-| [SRC-EEF2E6447C-L001150](../../api/omarai.py#L1150) | 1150 | `"    \"discovery result exceeds the storage limit\","` | — |
-| [SRC-EEF2E6447C-L001151](../../api/omarai.py#L1151) | 1151 | `"    \"discovery run must be an object\","` | — |
-| [SRC-EEF2E6447C-L001152](../../api/omarai.py#L1152) | 1152 | `"    \"CSV must contain text,source_url,platform columns\","` | — |
-| [SRC-EEF2E6447C-L001153](../../api/omarai.py#L1153) | 1153 | `"    \"product and market objects are required\","` | — |
-| [SRC-EEF2E6447C-L001154](../../api/omarai.py#L1154) | 1154 | `"    \"locale must be auto, ar, en, or mixed\","` | — |
-| [SRC-EEF2E6447C-L001155](../../api/omarai.py#L1155) | 1155 | `"    \"browser access token has an unsupported format\","` | — |
-| [SRC-EEF2E6447C-L001156](../../api/omarai.py#L1156) | 1156 | `"})"` | — |
-| [SRC-EEF2E6447C-L001157](../../api/omarai.py#L1157) | 1157 | `"_SAFE_PROFILE_TERM_FIELDS = frozenset({"` | — |
-| [SRC-EEF2E6447C-L001158](../../api/omarai.py#L1158) | 1158 | `"    \"aliases\","` | — |
-| [SRC-EEF2E6447C-L001159](../../api/omarai.py#L1159) | 1159 | `"    \"category_path\","` | — |
-| [SRC-EEF2E6447C-L001160](../../api/omarai.py#L1160) | 1160 | `"    \"use_cases\","` | — |
-| [SRC-EEF2E6447C-L001161](../../api/omarai.py#L1161) | 1161 | `"    \"problems_solved\","` | — |
-| [SRC-EEF2E6447C-L001162](../../api/omarai.py#L1162) | 1162 | `"    \"locations\","` | — |
-| [SRC-EEF2E6447C-L001163](../../api/omarai.py#L1163) | 1163 | `"    \"industries\","` | — |
-| [SRC-EEF2E6447C-L001164](../../api/omarai.py#L1164) | 1164 | `"    \"customer_types\","` | — |
-| [SRC-EEF2E6447C-L001165](../../api/omarai.py#L1165) | 1165 | `"    \"decision_roles\","` | — |
-| [SRC-EEF2E6447C-L001166](../../api/omarai.py#L1166) | 1166 | `"    \"exclusions\","` | — |
-| [SRC-EEF2E6447C-L001167](../../api/omarai.py#L1167) | 1167 | `"})"` | — |
-| [SRC-EEF2E6447C-L001168](../../api/omarai.py#L1168) | 1168 | `""` | — |
-| [SRC-EEF2E6447C-L001169](../../api/omarai.py#L1169) | 1169 | `""` | — |
-| [SRC-EEF2E6447C-L001170](../../api/omarai.py#L1170) | 1170 | `"def _client_safe_error(exc: BaseException) -> str:"` | — |
-| [SRC-EEF2E6447C-L001171](../../api/omarai.py#L1171) | 1171 | `"    \"\"\"Return only known validation messages; never echo arbitrary exception text."` | — |
-| [SRC-EEF2E6447C-L001172](../../api/omarai.py#L1172) | 1172 | `""` | — |
-| [SRC-EEF2E6447C-L001173](../../api/omarai.py#L1173) | 1173 | `"    API route handlers can receive exceptions from parsers, storage drivers, and"` | — |
-| [SRC-EEF2E6447C-L001174](../../api/omarai.py#L1174) | 1174 | `"    user-controlled values. A short message is not evidence that it is safe:"` | — |
-| [SRC-EEF2E6447C-L001175](../../api/omarai.py#L1175) | 1175 | `"    secrets, SQL fragments, hostnames, and internal paths can all be short."` | — |
-| [SRC-EEF2E6447C-L001176](../../api/omarai.py#L1176) | 1176 | `"    \"\"\""` | — |
-| [SRC-EEF2E6447C-L001177](../../api/omarai.py#L1177) | 1177 | `"    if isinstance(exc, json.JSONDecodeError):"` | — |
-| [SRC-EEF2E6447C-L001178](../../api/omarai.py#L1178) | 1178 | `"        return \"request body is not valid JSON\""` | — |
-| [SRC-EEF2E6447C-L001179](../../api/omarai.py#L1179) | 1179 | `"    message = str(exc).strip()"` | — |
-| [SRC-EEF2E6447C-L001180](../../api/omarai.py#L1180) | 1180 | `"    if message in _SAFE_CLIENT_VALIDATION_ERRORS:"` | — |
-| [SRC-EEF2E6447C-L001181](../../api/omarai.py#L1181) | 1181 | `"        return message"` | — |
-| [SRC-EEF2E6447C-L001182](../../api/omarai.py#L1182) | 1182 | `"    if isinstance(exc, ValueError) and re.fullmatch("` | — |
-| [SRC-EEF2E6447C-L001183](../../api/omarai.py#L1183) | 1183 | `"        r\"text must be at most [0-9]{1,8} characters\", message"` | — |
-| [SRC-EEF2E6447C-L001184](../../api/omarai.py#L1184) | 1184 | `"    ):"` | — |
-| [SRC-EEF2E6447C-L001185](../../api/omarai.py#L1185) | 1185 | `"        return message"` | — |
-| [SRC-EEF2E6447C-L001186](../../api/omarai.py#L1186) | 1186 | `"    profile_error = re.fullmatch("` | — |
-| [SRC-EEF2E6447C-L001187](../../api/omarai.py#L1187) | 1187 | `"        r\"([a-z_]+) (must be a list of at most 40 strings\|items must be strings of at most 240 characters)\","` | — |
-| [SRC-EEF2E6447C-L001188](../../api/omarai.py#L1188) | 1188 | `"        message,"` | — |
-| [SRC-EEF2E6447C-L001189](../../api/omarai.py#L1189) | 1189 | `"    )"` | — |
-| [SRC-EEF2E6447C-L001190](../../api/omarai.py#L1190) | 1190 | `"    if profile_error and profile_error.group(1) in _SAFE_PROFILE_TERM_FIELDS:"` | — |
-| [SRC-EEF2E6447C-L001191](../../api/omarai.py#L1191) | 1191 | `"        return message"` | — |
-| [SRC-EEF2E6447C-L001192](../../api/omarai.py#L1192) | 1192 | `"    return \"invalid request\""` | — |
-| [SRC-EEF2E6447C-L001193](../../api/omarai.py#L1193) | 1193 | `""` | — |
-| [SRC-EEF2E6447C-L001194](../../api/omarai.py#L1194) | 1194 | `""` | — |
-| [SRC-EEF2E6447C-L001195](../../api/omarai.py#L1195) | 1195 | `"def answer_question(question, store, *, tenant_id=None):"` | — |
-| [SRC-EEF2E6447C-L001196](../../api/omarai.py#L1196) | 1196 | `"    \"\"\"Answer common operational questions from local records using explicit rules.\"\"\""` | — |
-| [SRC-EEF2E6447C-L001197](../../api/omarai.py#L1197) | 1197 | `"    normalized = normalize(question)"` | — |
-| [SRC-EEF2E6447C-L001198](../../api/omarai.py#L1198) | 1198 | `"    leads = store.list(limit=500, tenant_id=tenant_id)"` | — |
-| [SRC-EEF2E6447C-L001199](../../api/omarai.py#L1199) | 1199 | `"    active = [lead for lead in leads if lead[\"status\"] not in {\"rejected\", \"converted\"}]"` | — |
-| [SRC-EEF2E6447C-L001200](../../api/omarai.py#L1200) | 1200 | `"    if any(term in normalized for term in (\"افضل عميل\", \"احسن عميل\", \"افضل اشارة\", \"احسن اشارة\", \"اشارة اراجعها\", \"مين افضل\", \"مين اتابع\", \"اتابع مين\", \"اهم عميل\")):"` | — |
-| [SRC-EEF2E6447C-L001201](../../api/omarai.py#L1201) | 1201 | `"        if not active:"` | — |
-| [SRC-EEF2E6447C-L001202](../../api/omarai.py#L1202) | 1202 | `"            return {\"answer\": \"لا توجد إشارة نشطة محفوظة بعد. حلّل نصًا من مصدر مسموح واحفظه أولًا، ثم اسألني مرة أخرى.\", \"kind\": \"no_data\", \"lead_id\": None}"` | — |
-| [SRC-EEF2E6447C-L001203](../../api/omarai.py#L1203) | 1203 | `"        lead = max(active, key=lambda item: (item[\"assessment\"][\"score\"], item[\"updated_at\"]))"` | — |
-| [SRC-EEF2E6447C-L001204](../../api/omarai.py#L1204) | 1204 | `"        assessment = lead[\"assessment\"]"` | — |
-| [SRC-EEF2E6447C-L001205](../../api/omarai.py#L1205) | 1205 | `"        answer = \"الأولوية المقترحة للمراجعة هي الإشارة \" + lead[\"id\"][:8] + \" بدرجة قواعد \" + str(assessment[\"score\"]) + \"/100. السبب: \" + assessment[\"summary\"] + \" المصدر: \" + lead[\"source_url\"] + \". هذه أولوية مراجعة وليست تأكيدًا أن صاحبه سيشتري.\""` | — |
-| [SRC-EEF2E6447C-L001206](../../api/omarai.py#L1206) | 1206 | `"        return {\"answer\": answer, \"kind\": \"lead_recommendation\", \"lead_id\": lead[\"id\"]}"` | — |
-| [SRC-EEF2E6447C-L001207](../../api/omarai.py#L1207) | 1207 | `"    if any(term in normalized for term in (\"كام عميل\", \"كم عميل\", \"عدد العملاء\", \"عدد الاشارات\", \"الاحصائيات\", \"احصائيات\")):"` | — |
-| [SRC-EEF2E6447C-L001208](../../api/omarai.py#L1208) | 1208 | `"        keys = (\"new\", \"qualified\", \"contacted\", \"converted\", \"needs_review\", \"rejected\")"` | — |
-| [SRC-EEF2E6447C-L001209](../../api/omarai.py#L1209) | 1209 | `"        by_status = {key: sum(lead[\"status\"] == key for lead in leads) for key in keys}"` | — |
-| [SRC-EEF2E6447C-L001210](../../api/omarai.py#L1210) | 1210 | `"        high = sum(lead[\"assessment\"][\"label\"] == \"high_intent\" for lead in leads)"` | — |
-| [SRC-EEF2E6447C-L001211](../../api/omarai.py#L1211) | 1211 | `"        answer = \"في السجل المحلي \" + str(len(leads)) + \" إشارة، منها \" + str(high) + \" بإشارة قوية نسبيًا وفق القواعد. الحالات: جديد \" + str(by_status[\"new\"]) + \"، مؤهل \" + str(by_status[\"qualified\"]) + \"، تم التواصل \" + str(by_status[\"contacted\"]) + \"، تم البيع \" + str(by_status[\"converted\"]) + \"، تحتاج مراجعة \" + str(by_status[\"needs_review\"]) + \"، مرفوض \" + str(by_status[\"rejected\"]) + \".\""` | — |
-| [SRC-EEF2E6447C-L001212](../../api/omarai.py#L1212) | 1212 | `"        return {\"answer\": answer, \"kind\": \"local_statistics\", \"lead_id\": None}"` | — |
-| [SRC-EEF2E6447C-L001213](../../api/omarai.py#L1213) | 1213 | `"    if any(term in normalized for term in (\"ليه الدرجه\", \"سبب الدرجه\", \"طريقة التقييم\", \"بتقيم ازاي\", \"معيار التقييم\")):"` | — |
-| [SRC-EEF2E6447C-L001214](../../api/omarai.py#L1214) | 1214 | `"        latest = max(leads, key=lambda item: item[\"updated_at\"], default=None)"` | — |
-| [SRC-EEF2E6447C-L001215](../../api/omarai.py#L1215) | 1215 | `"        if latest:"` | — |
-| [SRC-EEF2E6447C-L001216](../../api/omarai.py#L1216) | 1216 | `"            signals = \"، \".join(signal[\"phrase\"] for signal in latest[\"assessment\"][\"matched_signals\"]) or \"لم تُطابق عبارات معروفة\""` | — |
-| [SRC-EEF2E6447C-L001217](../../api/omarai.py#L1217) | 1217 | `"            answer = \"الإشارة الأحدث درجتها \" + str(latest[\"assessment\"][\"score\"]) + \"/100 لأن القواعد طابقت: \" + signals + \". الدرجة ليست احتمالًا إحصائيًا ولا تثبت نية الكاتب.\""` | — |
-| [SRC-EEF2E6447C-L001218](../../api/omarai.py#L1218) | 1218 | `"        else:"` | — |
-| [SRC-EEF2E6447C-L001219](../../api/omarai.py#L1219) | 1219 | `"            answer = \"أحسب الدرجة بقواعد واضحة: تعبير الشراء، خطوة تجارية تالية، السعر أو الميزانية، وسياق المنتج والمكان. كل فئة تحتسب مرة واحدة فقط.\""` | — |
-| [SRC-EEF2E6447C-L001220](../../api/omarai.py#L1220) | 1220 | `"        return {\"answer\": answer, \"kind\": \"scoring_explanation\", \"lead_id\": latest[\"id\"] if latest else None}"` | — |
-| [SRC-EEF2E6447C-L001221](../../api/omarai.py#L1221) | 1221 | `"    if any(term in normalized for term in (\"اكتب رساله\", \"اكتب رسالة\", \"رساله تواصل\", \"رسالة تواصل\", \"ابعتله\", \"اتواصل ازاي\")):"` | — |
-| [SRC-EEF2E6447C-L001222](../../api/omarai.py#L1222) | 1222 | `"        if not active:"` | — |
-| [SRC-EEF2E6447C-L001223](../../api/omarai.py#L1223) | 1223 | `"            answer = \"لا توجد إشارة محفوظة أخصص مسودة لها بعد. أدخل نصًا ومصدرًا أولًا.\""` | — |
-| [SRC-EEF2E6447C-L001224](../../api/omarai.py#L1224) | 1224 | `"        else:"` | — |
-| [SRC-EEF2E6447C-L001225](../../api/omarai.py#L1225) | 1225 | `"            lead = max(active, key=lambda item: (item[\"assessment\"][\"score\"], item[\"updated_at\"]))"` | — |
-| [SRC-EEF2E6447C-L001226](../../api/omarai.py#L1226) | 1226 | `"            answer = \"مسودة للمراجعة البشرية فقط: «أهلًا، لاحظت سؤالك المنشور عن العقار/الوحدة. لو ما زلت مهتمًا، هل تحب الاطلاع على التفاصيل المتاحة وخيارات المعاينة؟» مرتبطة بالإشارة \" + lead[\"id\"][:8] + \". لم يتم إرسال أي رسالة.\""` | — |
-| [SRC-EEF2E6447C-L001227](../../api/omarai.py#L1227) | 1227 | `"        return {\"answer\": answer, \"kind\": \"message_draft\", \"lead_id\": active[0][\"id\"] if active else None}"` | — |
-| [SRC-EEF2E6447C-L001228](../../api/omarai.py#L1228) | 1228 | `"    return {\"answer\": \"أنا المساعد المحلي الخاص بسجل العملاء. استخدم وكيل البحث العام من المسار /agent لطرح أسئلة مفتوحة والبحث في الويب.\", \"kind\": \"help\", \"lead_id\": None}"` | — |
-| [SRC-EEF2E6447C-L001229](../../api/omarai.py#L1229) | 1229 | `""` | — |
-| [SRC-EEF2E6447C-L001230](../../api/omarai.py#L1230) | 1230 | `""` | — |
-| [SRC-EEF2E6447C-L001231](../../api/omarai.py#L1231) | 1231 | `"class BoundedThreadingHTTPServer(ThreadingHTTPServer):"` | — |
-| [SRC-EEF2E6447C-L001232](../../api/omarai.py#L1232) | 1232 | `"    \"\"\"Threaded HTTP server with a hard process-local ceiling on handler threads.\"\"\""` | — |
-| [SRC-EEF2E6447C-L001233](../../api/omarai.py#L1233) | 1233 | `""` | — |
-| [SRC-EEF2E6447C-L001234](../../api/omarai.py#L1234) | 1234 | `"    daemon_threads = True"` | — |
-| [SRC-EEF2E6447C-L001235](../../api/omarai.py#L1235) | 1235 | `"    overload_response = ("` | — |
-| [SRC-EEF2E6447C-L001236](../../api/omarai.py#L1236) | 1236 | `"        b\"HTTP/1.1 503 Service Unavailable\\r\\n\""` | — |
-| [SRC-EEF2E6447C-L001237](../../api/omarai.py#L1237) | 1237 | `"        b\"Connection: close\\r\\n\""` | — |
-| [SRC-EEF2E6447C-L001238](../../api/omarai.py#L1238) | 1238 | `"        b\"Retry-After: 5\\r\\n\""` | — |
-| [SRC-EEF2E6447C-L001239](../../api/omarai.py#L1239) | 1239 | `"        b\"Content-Length: 0\\r\\n\\r\\n\""` | — |
-| [SRC-EEF2E6447C-L001240](../../api/omarai.py#L1240) | 1240 | `"    )"` | — |
-| [SRC-EEF2E6447C-L001241](../../api/omarai.py#L1241) | 1241 | `""` | — |
-| [SRC-EEF2E6447C-L001242](../../api/omarai.py#L1242) | 1242 | `"    def __init__("` | — |
-| [SRC-EEF2E6447C-L001243](../../api/omarai.py#L1243) | 1243 | `"        self,"` | — |
-| [SRC-EEF2E6447C-L001244](../../api/omarai.py#L1244) | 1244 | `"        server_address,"` | — |
-| [SRC-EEF2E6447C-L001245](../../api/omarai.py#L1245) | 1245 | `"        request_handler_class,"` | — |
-| [SRC-EEF2E6447C-L001246](../../api/omarai.py#L1246) | 1246 | `"        bind_and_activate: bool = True,"` | — |
-| [SRC-EEF2E6447C-L001247](../../api/omarai.py#L1247) | 1247 | `"        *,"` | — |
-| [SRC-EEF2E6447C-L001248](../../api/omarai.py#L1248) | 1248 | `"        max_concurrent_connections: int \| None = None,"` | — |
-| [SRC-EEF2E6447C-L001249](../../api/omarai.py#L1249) | 1249 | `"    ):"` | — |
-| [SRC-EEF2E6447C-L001250](../../api/omarai.py#L1250) | 1250 | `"        super().__init__(server_address, request_handler_class, bind_and_activate)"` | — |
-| [SRC-EEF2E6447C-L001251](../../api/omarai.py#L1251) | 1251 | `"        configured = ("` | — |
-| [SRC-EEF2E6447C-L001252](../../api/omarai.py#L1252) | 1252 | `"            _configured_http_connection_limit()"` | — |
-| [SRC-EEF2E6447C-L001253](../../api/omarai.py#L1253) | 1253 | `"            if max_concurrent_connections is None"` | — |
-| [SRC-EEF2E6447C-L001254](../../api/omarai.py#L1254) | 1254 | `"            else int(max_concurrent_connections)"` | — |
-| [SRC-EEF2E6447C-L001255](../../api/omarai.py#L1255) | 1255 | `"        )"` | — |
-| [SRC-EEF2E6447C-L001256](../../api/omarai.py#L1256) | 1256 | `"        limit = max(1, min(configured, MAX_HTTP_CONNECTION_LIMIT))"` | — |
-| [SRC-EEF2E6447C-L001257](../../api/omarai.py#L1257) | 1257 | `"        self.max_concurrent_connections = limit"` | — |
-| [SRC-EEF2E6447C-L001258](../../api/omarai.py#L1258) | 1258 | `"        self._connection_slots = threading.BoundedSemaphore(limit)"` | — |
-| [SRC-EEF2E6447C-L001259](../../api/omarai.py#L1259) | 1259 | `""` | — |
-| [SRC-EEF2E6447C-L001260](../../api/omarai.py#L1260) | 1260 | `"    def process_request(self, request, client_address):"` | — |
-| [SRC-EEF2E6447C-L001261](../../api/omarai.py#L1261) | 1261 | `"        \"\"\"Reject excess accepted sockets before creating another handler thread.\"\"\""` | — |
-| [SRC-EEF2E6447C-L001262](../../api/omarai.py#L1262) | 1262 | `"        if not self._connection_slots.acquire(blocking=False):"` | — |
-| [SRC-EEF2E6447C-L001263](../../api/omarai.py#L1263) | 1263 | `"            try:"` | — |
-| [SRC-EEF2E6447C-L001264](../../api/omarai.py#L1264) | 1264 | `"                request.sendall(self.overload_response)"` | — |
-| [SRC-EEF2E6447C-L001265](../../api/omarai.py#L1265) | 1265 | `"            except OSError:"` | — |
-| [SRC-EEF2E6447C-L001266](../../api/omarai.py#L1266) | 1266 | `"                pass"` | — |
-| [SRC-EEF2E6447C-L001267](../../api/omarai.py#L1267) | 1267 | `"            finally:"` | — |
-| [SRC-EEF2E6447C-L001268](../../api/omarai.py#L1268) | 1268 | `"                self.shutdown_request(request)"` | — |
-| [SRC-EEF2E6447C-L001269](../../api/omarai.py#L1269) | 1269 | `"            return"` | — |
-| [SRC-EEF2E6447C-L001270](../../api/omarai.py#L1270) | 1270 | `"        try:"` | — |
-| [SRC-EEF2E6447C-L001271](../../api/omarai.py#L1271) | 1271 | `"            super().process_request(request, client_address)"` | — |
-| [SRC-EEF2E6447C-L001272](../../api/omarai.py#L1272) | 1272 | `"        except BaseException:"` | — |
-| [SRC-EEF2E6447C-L001273](../../api/omarai.py#L1273) | 1273 | `"            # Thread creation can fail before a worker owns the reserved slot."` | — |
-| [SRC-EEF2E6447C-L001274](../../api/omarai.py#L1274) | 1274 | `"            self._connection_slots.release()"` | — |
-| [SRC-EEF2E6447C-L001275](../../api/omarai.py#L1275) | 1275 | `"            raise"` | — |
-| [SRC-EEF2E6447C-L001276](../../api/omarai.py#L1276) | 1276 | `""` | — |
-| [SRC-EEF2E6447C-L001277](../../api/omarai.py#L1277) | 1277 | `"    def process_request_thread(self, request, client_address):"` | — |
-| [SRC-EEF2E6447C-L001278](../../api/omarai.py#L1278) | 1278 | `"        \"\"\"Return a slot after the handler has shut down the accepted socket.\"\"\""` | — |
-| [SRC-EEF2E6447C-L001279](../../api/omarai.py#L1279) | 1279 | `"        try:"` | — |
-| [SRC-EEF2E6447C-L001280](../../api/omarai.py#L1280) | 1280 | `"            super().process_request_thread(request, client_address)"` | — |
-| [SRC-EEF2E6447C-L001281](../../api/omarai.py#L1281) | 1281 | `"        finally:"` | — |
-| [SRC-EEF2E6447C-L001282](../../api/omarai.py#L1282) | 1282 | `"            self._connection_slots.release()"` | — |
-| [SRC-EEF2E6447C-L001283](../../api/omarai.py#L1283) | 1283 | `""` | — |
-| [SRC-EEF2E6447C-L001284](../../api/omarai.py#L1284) | 1284 | `""` | — |
-| [SRC-EEF2E6447C-L001285](../../api/omarai.py#L1285) | 1285 | `"def serve(host=\"127.0.0.1\", port=8765):"` | — |
-| [SRC-EEF2E6447C-L001286](../../api/omarai.py#L1286) | 1286 | `"    public_deployment = os.getenv(\"OMARAI_PUBLIC_DEPLOYMENT\", \"\").strip() == \"1\""` | — |
-| [SRC-EEF2E6447C-L001287](../../api/omarai.py#L1287) | 1287 | `"    access_token = os.getenv(\"OMARAI_ACCESS_TOKEN\", \"\").strip()"` | — |
-| [SRC-EEF2E6447C-L001288](../../api/omarai.py#L1288) | 1288 | `"    if host not in (\"127.0.0.1\", \"localhost\", \"::1\") and ("` | — |
-| [SRC-EEF2E6447C-L001289](../../api/omarai.py#L1289) | 1289 | `"        not public_deployment or len(access_token) < 32"` | — |
-| [SRC-EEF2E6447C-L001290](../../api/omarai.py#L1290) | 1290 | `"    ):"` | — |
-| [SRC-EEF2E6447C-L001291](../../api/omarai.py#L1291) | 1291 | `"        raise ValueError("` | — |
-| [SRC-EEF2E6447C-L001292](../../api/omarai.py#L1292) | 1292 | `"                \"Public binding requires OMARAI_PUBLIC_DEPLOYMENT=1 and \""` | — |
-| [SRC-EEF2E6447C-L001293](../../api/omarai.py#L1293) | 1293 | `"                \"a private OMARAI_ACCESS_TOKEN of at least 32 characters.\""` | — |
-| [SRC-EEF2E6447C-L001294](../../api/omarai.py#L1294) | 1294 | `"            )"` | — |
-| [SRC-EEF2E6447C-L001295](../../api/omarai.py#L1295) | 1295 | `"    server = BoundedThreadingHTTPServer((host, port), Handler)"` | — |
-| [SRC-EEF2E6447C-L001296](../../api/omarai.py#L1296) | 1296 | `"    print(f\"Omarai running at http://{host}:{port} — Ctrl+C to stop\")"` | — |
-| [SRC-EEF2E6447C-L001297](../../api/omarai.py#L1297) | 1297 | `"    print(\"Web research agent: /   \|   Lead workspace: /leads\")"` | — |
-| [SRC-EEF2E6447C-L001298](../../api/omarai.py#L1298) | 1298 | `"    try:"` | — |
-| [SRC-EEF2E6447C-L001299](../../api/omarai.py#L1299) | 1299 | `"        server.serve_forever()"` | — |
-| [SRC-EEF2E6447C-L001300](../../api/omarai.py#L1300) | 1300 | `"    except KeyboardInterrupt:"` | — |
-| [SRC-EEF2E6447C-L001301](../../api/omarai.py#L1301) | 1301 | `"        pass"` | — |
-| [SRC-EEF2E6447C-L001302](../../api/omarai.py#L1302) | 1302 | `"    finally:"` | — |
-| [SRC-EEF2E6447C-L001303](../../api/omarai.py#L1303) | 1303 | `"        server.server_close()"` | — |
-| [SRC-EEF2E6447C-L001304](../../api/omarai.py#L1304) | 1304 | `""` | — |
-| [SRC-EEF2E6447C-L001305](../../api/omarai.py#L1305) | 1305 | `""` | — |
-| [SRC-EEF2E6447C-L001306](../../api/omarai.py#L1306) | 1306 | `"if __name__ == \"__main__\":"` | — |
-| [SRC-EEF2E6447C-L001307](../../api/omarai.py#L1307) | 1307 | `"    serve()"` | — |
+| [SRC-EEF2E6447C-L001063](../../api/omarai.py#L1063) | 1063 | `"                return self._run_bounded_agent_operation("` | — |
+| [SRC-EEF2E6447C-L001064](../../api/omarai.py#L1064) | 1064 | `"                    lambda: agent.answer("` | — |
+| [SRC-EEF2E6447C-L001065](../../api/omarai.py#L1065) | 1065 | `"                        question, history, data.get(\"mode\"),"` | — |
+| [SRC-EEF2E6447C-L001066](../../api/omarai.py#L1066) | 1066 | `"                        budget_profile=request_profile,"` | — |
+| [SRC-EEF2E6447C-L001067](../../api/omarai.py#L1067) | 1067 | `"                    )"` | — |
+| [SRC-EEF2E6447C-L001068](../../api/omarai.py#L1068) | 1068 | `"                )"` | — |
+| [SRC-EEF2E6447C-L001069](../../api/omarai.py#L1069) | 1069 | `""` | — |
+| [SRC-EEF2E6447C-L001070](../../api/omarai.py#L1070) | 1070 | `"            if path == \"/api/ask\":"` | — |
+| [SRC-EEF2E6447C-L001071](../../api/omarai.py#L1071) | 1071 | `"                question = data.get(\"question\", \"\")"` | — |
+| [SRC-EEF2E6447C-L001072](../../api/omarai.py#L1072) | 1072 | `"                if not isinstance(question, str) or not question.strip():"` | — |
+| [SRC-EEF2E6447C-L001073](../../api/omarai.py#L1073) | 1073 | `"                    return self.respond(400, {\"error\": \"question must be a non-empty string\"})"` | — |
+| [SRC-EEF2E6447C-L001074](../../api/omarai.py#L1074) | 1074 | `"                if len(question) > 1000:"` | — |
+| [SRC-EEF2E6447C-L001075](../../api/omarai.py#L1075) | 1075 | `"                    return self.respond(400, {\"error\": \"question must be at most 1000 characters\"})"` | — |
+| [SRC-EEF2E6447C-L001076](../../api/omarai.py#L1076) | 1076 | `"                return self.respond(200, answer_question(question, self.store, tenant_id=self._authenticated_principal[\"tenant_id\"]))"` | — |
+| [SRC-EEF2E6447C-L001077](../../api/omarai.py#L1077) | 1077 | `"            if path == \"/api/analyze\":"` | — |
+| [SRC-EEF2E6447C-L001078](../../api/omarai.py#L1078) | 1078 | `"                return self.respond("` | — |
+| [SRC-EEF2E6447C-L001079](../../api/omarai.py#L1079) | 1079 | `"                    200,"` | — |
+| [SRC-EEF2E6447C-L001080](../../api/omarai.py#L1080) | 1080 | `"                    analyze("` | — |
+| [SRC-EEF2E6447C-L001081](../../api/omarai.py#L1081) | 1081 | `"                        data.get(\"text\", \"\"),"` | — |
+| [SRC-EEF2E6447C-L001082](../../api/omarai.py#L1082) | 1082 | `"                        data.get(\"product_terms\", []),"` | — |
+| [SRC-EEF2E6447C-L001083](../../api/omarai.py#L1083) | 1083 | `"                        data.get(\"location_terms\", []),"` | — |
+| [SRC-EEF2E6447C-L001084](../../api/omarai.py#L1084) | 1084 | `"                    ),"` | — |
+| [SRC-EEF2E6447C-L001085](../../api/omarai.py#L1085) | 1085 | `"                )"` | — |
+| [SRC-EEF2E6447C-L001086](../../api/omarai.py#L1086) | 1086 | `"            if path == \"/api/leads\":"` | — |
+| [SRC-EEF2E6447C-L001087](../../api/omarai.py#L1087) | 1087 | `"                if self._authenticated_principal[\"role\"] == \"viewer\":"` | — |
+| [SRC-EEF2E6447C-L001088](../../api/omarai.py#L1088) | 1088 | `"                    return self.respond(403, {\"error\": \"هذه العضوية للقراءة فقط.\"})"` | — |
+| [SRC-EEF2E6447C-L001089](../../api/omarai.py#L1089) | 1089 | `"                lead, created = self.store.add("` | — |
+| [SRC-EEF2E6447C-L001090](../../api/omarai.py#L1090) | 1090 | `"                    data.get(\"text\", \"\"),"` | — |
+| [SRC-EEF2E6447C-L001091](../../api/omarai.py#L1091) | 1091 | `"                    data.get(\"source_url\", \"\"),"` | — |
+| [SRC-EEF2E6447C-L001092](../../api/omarai.py#L1092) | 1092 | `"                    data.get(\"platform\", \"manual\"),"` | — |
+| [SRC-EEF2E6447C-L001093](../../api/omarai.py#L1093) | 1093 | `"                    data.get(\"observed_at\"),"` | — |
+| [SRC-EEF2E6447C-L001094](../../api/omarai.py#L1094) | 1094 | `"                    data.get(\"note\", \"\"),"` | — |
+| [SRC-EEF2E6447C-L001095](../../api/omarai.py#L1095) | 1095 | `"                    data.get(\"product_terms\", []),"` | — |
+| [SRC-EEF2E6447C-L001096](../../api/omarai.py#L1096) | 1096 | `"                    data.get(\"location_terms\", []),"` | — |
+| [SRC-EEF2E6447C-L001097](../../api/omarai.py#L1097) | 1097 | `"                    tenant_id=self._authenticated_principal[\"tenant_id\"],"` | — |
+| [SRC-EEF2E6447C-L001098](../../api/omarai.py#L1098) | 1098 | `"                )"` | — |
+| [SRC-EEF2E6447C-L001099](../../api/omarai.py#L1099) | 1099 | `"                return self.respond(201 if created else 200, {\"lead\": lead, \"created\": created})"` | — |
+| [SRC-EEF2E6447C-L001100](../../api/omarai.py#L1100) | 1100 | `"            route = path.split(\"/\")"` | — |
+| [SRC-EEF2E6447C-L001101](../../api/omarai.py#L1101) | 1101 | `"            if len(route) == 5 and route[1:3] == [\"api\", \"leads\"] and route[4] == \"status\":"` | — |
+| [SRC-EEF2E6447C-L001102](../../api/omarai.py#L1102) | 1102 | `"                if self._authenticated_principal[\"role\"] == \"viewer\":"` | — |
+| [SRC-EEF2E6447C-L001103](../../api/omarai.py#L1103) | 1103 | `"                    return self.respond(403, {\"error\": \"هذه العضوية للقراءة فقط.\"})"` | — |
+| [SRC-EEF2E6447C-L001104](../../api/omarai.py#L1104) | 1104 | `"                lead = self.store.update_status(route[3], data.get(\"status\", \"new\"), tenant_id=self._authenticated_principal[\"tenant_id\"])"` | — |
+| [SRC-EEF2E6447C-L001105](../../api/omarai.py#L1105) | 1105 | `"                return self.respond(200, {\"lead\": lead}) if lead else self.respond(404, {\"error\": \"lead not found\"})"` | — |
+| [SRC-EEF2E6447C-L001106](../../api/omarai.py#L1106) | 1106 | `"            return self.respond(404, {\"error\": \"not found\"})"` | — |
+| [SRC-EEF2E6447C-L001107](../../api/omarai.py#L1107) | 1107 | `"        except (ValueError, TypeError, json.JSONDecodeError) as exc:"` | — |
+| [SRC-EEF2E6447C-L001108](../../api/omarai.py#L1108) | 1108 | `"            return self.respond(400, {\"error\": _client_safe_error(exc)})"` | — |
+| [SRC-EEF2E6447C-L001109](../../api/omarai.py#L1109) | 1109 | `"        except Exception:  # noqa: BLE001 — keep unexpected details out of API responses"` | — |
+| [SRC-EEF2E6447C-L001110](../../api/omarai.py#L1110) | 1110 | `"            return self.respond(500, {\"error\": \"internal server error\"})"` | — |
+| [SRC-EEF2E6447C-L001111](../../api/omarai.py#L1111) | 1111 | `""` | — |
+| [SRC-EEF2E6447C-L001112](../../api/omarai.py#L1112) | 1112 | `"    def do_OPTIONS(self):"` | — |
+| [SRC-EEF2E6447C-L001113](../../api/omarai.py#L1113) | 1113 | `"        origin = self.headers.get(\"Origin\")"` | — |
+| [SRC-EEF2E6447C-L001114](../../api/omarai.py#L1114) | 1114 | `"        if not origin or not self._origin_allowed(origin):"` | — |
+| [SRC-EEF2E6447C-L001115](../../api/omarai.py#L1115) | 1115 | `"            return self.respond(403, {\"error\": \"cross-origin requests are not allowed\"})"` | — |
+| [SRC-EEF2E6447C-L001116](../../api/omarai.py#L1116) | 1116 | `"        self.send_response(204)"` | — |
+| [SRC-EEF2E6447C-L001117](../../api/omarai.py#L1117) | 1117 | `"        self.send_header(\"Access-Control-Allow-Origin\", origin)"` | — |
+| [SRC-EEF2E6447C-L001118](../../api/omarai.py#L1118) | 1118 | `"        self.send_header(\"Vary\", \"Origin\")"` | — |
+| [SRC-EEF2E6447C-L001119](../../api/omarai.py#L1119) | 1119 | `"        self.send_header(\"Access-Control-Allow-Methods\", \"GET, POST, OPTIONS\")"` | — |
+| [SRC-EEF2E6447C-L001120](../../api/omarai.py#L1120) | 1120 | `"        self.send_header(\"Access-Control-Allow-Headers\", \"Authorization, Content-Type\")"` | — |
+| [SRC-EEF2E6447C-L001121](../../api/omarai.py#L1121) | 1121 | `"        self.send_header(\"Access-Control-Max-Age\", \"600\")"` | — |
+| [SRC-EEF2E6447C-L001122](../../api/omarai.py#L1122) | 1122 | `"        self.send_header(\"Content-Length\", \"0\")"` | — |
+| [SRC-EEF2E6447C-L001123](../../api/omarai.py#L1123) | 1123 | `"        self.end_headers()"` | — |
+| [SRC-EEF2E6447C-L001124](../../api/omarai.py#L1124) | 1124 | `""` | — |
+| [SRC-EEF2E6447C-L001125](../../api/omarai.py#L1125) | 1125 | `"    def log_message(self, *args):"` | — |
+| [SRC-EEF2E6447C-L001126](../../api/omarai.py#L1126) | 1126 | `"        pass"` | — |
+| [SRC-EEF2E6447C-L001127](../../api/omarai.py#L1127) | 1127 | `""` | — |
+| [SRC-EEF2E6447C-L001128](../../api/omarai.py#L1128) | 1128 | `""` | — |
+| [SRC-EEF2E6447C-L001129](../../api/omarai.py#L1129) | 1129 | `"_SAFE_CLIENT_VALIDATION_ERRORS = frozenset({"` | — |
+| [SRC-EEF2E6447C-L001130](../../api/omarai.py#L1130) | 1130 | `"    \"text must not be empty\","` | — |
+| [SRC-EEF2E6447C-L001131](../../api/omarai.py#L1131) | 1131 | `"    \"text is required\","` | — |
+| [SRC-EEF2E6447C-L001132](../../api/omarai.py#L1132) | 1132 | `"    \"text is too long\","` | — |
+| [SRC-EEF2E6447C-L001133](../../api/omarai.py#L1133) | 1133 | `"    \"source_url must be an absolute http(s) URL without embedded credentials\","` | — |
+| [SRC-EEF2E6447C-L001134](../../api/omarai.py#L1134) | 1134 | `"    \"source_url is too long\","` | — |
+| [SRC-EEF2E6447C-L001135](../../api/omarai.py#L1135) | 1135 | `"    \"tenant_id is invalid\","` | — |
+| [SRC-EEF2E6447C-L001136](../../api/omarai.py#L1136) | 1136 | `"    \"tenant name is required\","` | — |
+| [SRC-EEF2E6447C-L001137](../../api/omarai.py#L1137) | 1137 | `"    \"tenant slug is invalid\","` | — |
+| [SRC-EEF2E6447C-L001138](../../api/omarai.py#L1138) | 1138 | `"    \"valid email and display name are required\","` | — |
+| [SRC-EEF2E6447C-L001139](../../api/omarai.py#L1139) | 1139 | `"    \"unsupported membership role\","` | — |
+| [SRC-EEF2E6447C-L001140](../../api/omarai.py#L1140) | 1140 | `"    \"active tenant and user are required\","` | — |
+| [SRC-EEF2E6447C-L001141](../../api/omarai.py#L1141) | 1141 | `"    \"expires_at must be an ISO-8601 timestamp with a timezone\","` | — |
+| [SRC-EEF2E6447C-L001142](../../api/omarai.py#L1142) | 1142 | `"    \"expires_at must include an explicit timezone\","` | — |
+| [SRC-EEF2E6447C-L001143](../../api/omarai.py#L1143) | 1143 | `"    \"expires_at must be in the future\","` | — |
+| [SRC-EEF2E6447C-L001144](../../api/omarai.py#L1144) | 1144 | `"    \"API token must contain at least 32 characters\","` | — |
+| [SRC-EEF2E6447C-L001145](../../api/omarai.py#L1145) | 1145 | `"    \"active tenant membership is required\","` | — |
+| [SRC-EEF2E6447C-L001146](../../api/omarai.py#L1146) | 1146 | `"    \"browser session lifetime must be between 60 seconds and 24 hours\","` | — |
+| [SRC-EEF2E6447C-L001147](../../api/omarai.py#L1147) | 1147 | `"    \"unsupported status\","` | — |
+| [SRC-EEF2E6447C-L001148](../../api/omarai.py#L1148) | 1148 | `"    \"profile must be an object\","` | — |
+| [SRC-EEF2E6447C-L001149](../../api/omarai.py#L1149) | 1149 | `"    \"product profile is required\","` | — |
+| [SRC-EEF2E6447C-L001150](../../api/omarai.py#L1150) | 1150 | `"    \"product name is required and must be at most 240 characters\","` | — |
+| [SRC-EEF2E6447C-L001151](../../api/omarai.py#L1151) | 1151 | `"    \"product name is invalid\","` | — |
+| [SRC-EEF2E6447C-L001152](../../api/omarai.py#L1152) | 1152 | `"    \"product profile is too large\","` | — |
+| [SRC-EEF2E6447C-L001153](../../api/omarai.py#L1153) | 1153 | `"    \"active tenant is required\","` | — |
+| [SRC-EEF2E6447C-L001154](../../api/omarai.py#L1154) | 1154 | `"    \"discovery source URL is not public\","` | — |
+| [SRC-EEF2E6447C-L001155](../../api/omarai.py#L1155) | 1155 | `"    \"discovery result exceeds the storage limit\","` | — |
+| [SRC-EEF2E6447C-L001156](../../api/omarai.py#L1156) | 1156 | `"    \"discovery run must be an object\","` | — |
+| [SRC-EEF2E6447C-L001157](../../api/omarai.py#L1157) | 1157 | `"    \"CSV must contain text,source_url,platform columns\","` | — |
+| [SRC-EEF2E6447C-L001158](../../api/omarai.py#L1158) | 1158 | `"    \"product and market objects are required\","` | — |
+| [SRC-EEF2E6447C-L001159](../../api/omarai.py#L1159) | 1159 | `"    \"locale must be auto, ar, en, or mixed\","` | — |
+| [SRC-EEF2E6447C-L001160](../../api/omarai.py#L1160) | 1160 | `"    \"browser access token has an unsupported format\","` | — |
+| [SRC-EEF2E6447C-L001161](../../api/omarai.py#L1161) | 1161 | `"})"` | — |
+| [SRC-EEF2E6447C-L001162](../../api/omarai.py#L1162) | 1162 | `"_SAFE_PROFILE_TERM_FIELDS = frozenset({"` | — |
+| [SRC-EEF2E6447C-L001163](../../api/omarai.py#L1163) | 1163 | `"    \"aliases\","` | — |
+| [SRC-EEF2E6447C-L001164](../../api/omarai.py#L1164) | 1164 | `"    \"category_path\","` | — |
+| [SRC-EEF2E6447C-L001165](../../api/omarai.py#L1165) | 1165 | `"    \"use_cases\","` | — |
+| [SRC-EEF2E6447C-L001166](../../api/omarai.py#L1166) | 1166 | `"    \"problems_solved\","` | — |
+| [SRC-EEF2E6447C-L001167](../../api/omarai.py#L1167) | 1167 | `"    \"locations\","` | — |
+| [SRC-EEF2E6447C-L001168](../../api/omarai.py#L1168) | 1168 | `"    \"industries\","` | — |
+| [SRC-EEF2E6447C-L001169](../../api/omarai.py#L1169) | 1169 | `"    \"customer_types\","` | — |
+| [SRC-EEF2E6447C-L001170](../../api/omarai.py#L1170) | 1170 | `"    \"decision_roles\","` | — |
+| [SRC-EEF2E6447C-L001171](../../api/omarai.py#L1171) | 1171 | `"    \"exclusions\","` | — |
+| [SRC-EEF2E6447C-L001172](../../api/omarai.py#L1172) | 1172 | `"})"` | — |
+| [SRC-EEF2E6447C-L001173](../../api/omarai.py#L1173) | 1173 | `""` | — |
+| [SRC-EEF2E6447C-L001174](../../api/omarai.py#L1174) | 1174 | `""` | — |
+| [SRC-EEF2E6447C-L001175](../../api/omarai.py#L1175) | 1175 | `"def _client_safe_error(exc: BaseException) -> str:"` | — |
+| [SRC-EEF2E6447C-L001176](../../api/omarai.py#L1176) | 1176 | `"    \"\"\"Return only known validation messages; never echo arbitrary exception text."` | — |
+| [SRC-EEF2E6447C-L001177](../../api/omarai.py#L1177) | 1177 | `""` | — |
+| [SRC-EEF2E6447C-L001178](../../api/omarai.py#L1178) | 1178 | `"    API route handlers can receive exceptions from parsers, storage drivers, and"` | — |
+| [SRC-EEF2E6447C-L001179](../../api/omarai.py#L1179) | 1179 | `"    user-controlled values. A short message is not evidence that it is safe:"` | — |
+| [SRC-EEF2E6447C-L001180](../../api/omarai.py#L1180) | 1180 | `"    secrets, SQL fragments, hostnames, and internal paths can all be short."` | — |
+| [SRC-EEF2E6447C-L001181](../../api/omarai.py#L1181) | 1181 | `"    \"\"\""` | — |
+| [SRC-EEF2E6447C-L001182](../../api/omarai.py#L1182) | 1182 | `"    if isinstance(exc, json.JSONDecodeError):"` | — |
+| [SRC-EEF2E6447C-L001183](../../api/omarai.py#L1183) | 1183 | `"        return \"request body is not valid JSON\""` | — |
+| [SRC-EEF2E6447C-L001184](../../api/omarai.py#L1184) | 1184 | `"    message = str(exc).strip()"` | — |
+| [SRC-EEF2E6447C-L001185](../../api/omarai.py#L1185) | 1185 | `"    if message in _SAFE_CLIENT_VALIDATION_ERRORS:"` | — |
+| [SRC-EEF2E6447C-L001186](../../api/omarai.py#L1186) | 1186 | `"        return message"` | — |
+| [SRC-EEF2E6447C-L001187](../../api/omarai.py#L1187) | 1187 | `"    if isinstance(exc, ValueError) and re.fullmatch("` | — |
+| [SRC-EEF2E6447C-L001188](../../api/omarai.py#L1188) | 1188 | `"        r\"text must be at most [0-9]{1,8} characters\", message"` | — |
+| [SRC-EEF2E6447C-L001189](../../api/omarai.py#L1189) | 1189 | `"    ):"` | — |
+| [SRC-EEF2E6447C-L001190](../../api/omarai.py#L1190) | 1190 | `"        return message"` | — |
+| [SRC-EEF2E6447C-L001191](../../api/omarai.py#L1191) | 1191 | `"    profile_error = re.fullmatch("` | — |
+| [SRC-EEF2E6447C-L001192](../../api/omarai.py#L1192) | 1192 | `"        r\"([a-z_]+) (must be a list of at most 40 strings\|items must be strings of at most 240 characters)\","` | — |
+| [SRC-EEF2E6447C-L001193](../../api/omarai.py#L1193) | 1193 | `"        message,"` | — |
+| [SRC-EEF2E6447C-L001194](../../api/omarai.py#L1194) | 1194 | `"    )"` | — |
+| [SRC-EEF2E6447C-L001195](../../api/omarai.py#L1195) | 1195 | `"    if profile_error and profile_error.group(1) in _SAFE_PROFILE_TERM_FIELDS:"` | — |
+| [SRC-EEF2E6447C-L001196](../../api/omarai.py#L1196) | 1196 | `"        return message"` | — |
+| [SRC-EEF2E6447C-L001197](../../api/omarai.py#L1197) | 1197 | `"    return \"invalid request\""` | — |
+| [SRC-EEF2E6447C-L001198](../../api/omarai.py#L1198) | 1198 | `""` | — |
+| [SRC-EEF2E6447C-L001199](../../api/omarai.py#L1199) | 1199 | `""` | — |
+| [SRC-EEF2E6447C-L001200](../../api/omarai.py#L1200) | 1200 | `"def answer_question(question, store, *, tenant_id=None):"` | — |
+| [SRC-EEF2E6447C-L001201](../../api/omarai.py#L1201) | 1201 | `"    \"\"\"Answer common operational questions from local records using explicit rules.\"\"\""` | — |
+| [SRC-EEF2E6447C-L001202](../../api/omarai.py#L1202) | 1202 | `"    normalized = normalize(question)"` | — |
+| [SRC-EEF2E6447C-L001203](../../api/omarai.py#L1203) | 1203 | `"    leads = store.list(limit=500, tenant_id=tenant_id)"` | — |
+| [SRC-EEF2E6447C-L001204](../../api/omarai.py#L1204) | 1204 | `"    active = [lead for lead in leads if lead[\"status\"] not in {\"rejected\", \"converted\"}]"` | — |
+| [SRC-EEF2E6447C-L001205](../../api/omarai.py#L1205) | 1205 | `"    if any(term in normalized for term in (\"افضل عميل\", \"احسن عميل\", \"افضل اشارة\", \"احسن اشارة\", \"اشارة اراجعها\", \"مين افضل\", \"مين اتابع\", \"اتابع مين\", \"اهم عميل\")):"` | — |
+| [SRC-EEF2E6447C-L001206](../../api/omarai.py#L1206) | 1206 | `"        if not active:"` | — |
+| [SRC-EEF2E6447C-L001207](../../api/omarai.py#L1207) | 1207 | `"            return {\"answer\": \"لا توجد إشارة نشطة محفوظة بعد. حلّل نصًا من مصدر مسموح واحفظه أولًا، ثم اسألني مرة أخرى.\", \"kind\": \"no_data\", \"lead_id\": None}"` | — |
+| [SRC-EEF2E6447C-L001208](../../api/omarai.py#L1208) | 1208 | `"        lead = max(active, key=lambda item: (item[\"assessment\"][\"score\"], item[\"updated_at\"]))"` | — |
+| [SRC-EEF2E6447C-L001209](../../api/omarai.py#L1209) | 1209 | `"        assessment = lead[\"assessment\"]"` | — |
+| [SRC-EEF2E6447C-L001210](../../api/omarai.py#L1210) | 1210 | `"        answer = \"الأولوية المقترحة للمراجعة هي الإشارة \" + lead[\"id\"][:8] + \" بدرجة قواعد \" + str(assessment[\"score\"]) + \"/100. السبب: \" + assessment[\"summary\"] + \" المصدر: \" + lead[\"source_url\"] + \". هذه أولوية مراجعة وليست تأكيدًا أن صاحبه سيشتري.\""` | — |
+| [SRC-EEF2E6447C-L001211](../../api/omarai.py#L1211) | 1211 | `"        return {\"answer\": answer, \"kind\": \"lead_recommendation\", \"lead_id\": lead[\"id\"]}"` | — |
+| [SRC-EEF2E6447C-L001212](../../api/omarai.py#L1212) | 1212 | `"    if any(term in normalized for term in (\"كام عميل\", \"كم عميل\", \"عدد العملاء\", \"عدد الاشارات\", \"الاحصائيات\", \"احصائيات\")):"` | — |
+| [SRC-EEF2E6447C-L001213](../../api/omarai.py#L1213) | 1213 | `"        keys = (\"new\", \"qualified\", \"contacted\", \"converted\", \"needs_review\", \"rejected\")"` | — |
+| [SRC-EEF2E6447C-L001214](../../api/omarai.py#L1214) | 1214 | `"        by_status = {key: sum(lead[\"status\"] == key for lead in leads) for key in keys}"` | — |
+| [SRC-EEF2E6447C-L001215](../../api/omarai.py#L1215) | 1215 | `"        high = sum(lead[\"assessment\"][\"label\"] == \"high_intent\" for lead in leads)"` | — |
+| [SRC-EEF2E6447C-L001216](../../api/omarai.py#L1216) | 1216 | `"        answer = \"في السجل المحلي \" + str(len(leads)) + \" إشارة، منها \" + str(high) + \" بإشارة قوية نسبيًا وفق القواعد. الحالات: جديد \" + str(by_status[\"new\"]) + \"، مؤهل \" + str(by_status[\"qualified\"]) + \"، تم التواصل \" + str(by_status[\"contacted\"]) + \"، تم البيع \" + str(by_status[\"converted\"]) + \"، تحتاج مراجعة \" + str(by_status[\"needs_review\"]) + \"، مرفوض \" + str(by_status[\"rejected\"]) + \".\""` | — |
+| [SRC-EEF2E6447C-L001217](../../api/omarai.py#L1217) | 1217 | `"        return {\"answer\": answer, \"kind\": \"local_statistics\", \"lead_id\": None}"` | — |
+| [SRC-EEF2E6447C-L001218](../../api/omarai.py#L1218) | 1218 | `"    if any(term in normalized for term in (\"ليه الدرجه\", \"سبب الدرجه\", \"طريقة التقييم\", \"بتقيم ازاي\", \"معيار التقييم\")):"` | — |
+| [SRC-EEF2E6447C-L001219](../../api/omarai.py#L1219) | 1219 | `"        latest = max(leads, key=lambda item: item[\"updated_at\"], default=None)"` | — |
+| [SRC-EEF2E6447C-L001220](../../api/omarai.py#L1220) | 1220 | `"        if latest:"` | — |
+| [SRC-EEF2E6447C-L001221](../../api/omarai.py#L1221) | 1221 | `"            signals = \"، \".join(signal[\"phrase\"] for signal in latest[\"assessment\"][\"matched_signals\"]) or \"لم تُطابق عبارات معروفة\""` | — |
+| [SRC-EEF2E6447C-L001222](../../api/omarai.py#L1222) | 1222 | `"            answer = \"الإشارة الأحدث درجتها \" + str(latest[\"assessment\"][\"score\"]) + \"/100 لأن القواعد طابقت: \" + signals + \". الدرجة ليست احتمالًا إحصائيًا ولا تثبت نية الكاتب.\""` | — |
+| [SRC-EEF2E6447C-L001223](../../api/omarai.py#L1223) | 1223 | `"        else:"` | — |
+| [SRC-EEF2E6447C-L001224](../../api/omarai.py#L1224) | 1224 | `"            answer = \"أحسب الدرجة بقواعد واضحة: تعبير الشراء، خطوة تجارية تالية، السعر أو الميزانية، وسياق المنتج والمكان. كل فئة تحتسب مرة واحدة فقط.\""` | — |
+| [SRC-EEF2E6447C-L001225](../../api/omarai.py#L1225) | 1225 | `"        return {\"answer\": answer, \"kind\": \"scoring_explanation\", \"lead_id\": latest[\"id\"] if latest else None}"` | — |
+| [SRC-EEF2E6447C-L001226](../../api/omarai.py#L1226) | 1226 | `"    if any(term in normalized for term in (\"اكتب رساله\", \"اكتب رسالة\", \"رساله تواصل\", \"رسالة تواصل\", \"ابعتله\", \"اتواصل ازاي\")):"` | — |
+| [SRC-EEF2E6447C-L001227](../../api/omarai.py#L1227) | 1227 | `"        if not active:"` | — |
+| [SRC-EEF2E6447C-L001228](../../api/omarai.py#L1228) | 1228 | `"            answer = \"لا توجد إشارة محفوظة أخصص مسودة لها بعد. أدخل نصًا ومصدرًا أولًا.\""` | — |
+| [SRC-EEF2E6447C-L001229](../../api/omarai.py#L1229) | 1229 | `"        else:"` | — |
+| [SRC-EEF2E6447C-L001230](../../api/omarai.py#L1230) | 1230 | `"            lead = max(active, key=lambda item: (item[\"assessment\"][\"score\"], item[\"updated_at\"]))"` | — |
+| [SRC-EEF2E6447C-L001231](../../api/omarai.py#L1231) | 1231 | `"            answer = \"مسودة للمراجعة البشرية فقط: «أهلًا، لاحظت سؤالك المنشور عن العقار/الوحدة. لو ما زلت مهتمًا، هل تحب الاطلاع على التفاصيل المتاحة وخيارات المعاينة؟» مرتبطة بالإشارة \" + lead[\"id\"][:8] + \". لم يتم إرسال أي رسالة.\""` | — |
+| [SRC-EEF2E6447C-L001232](../../api/omarai.py#L1232) | 1232 | `"        return {\"answer\": answer, \"kind\": \"message_draft\", \"lead_id\": active[0][\"id\"] if active else None}"` | — |
+| [SRC-EEF2E6447C-L001233](../../api/omarai.py#L1233) | 1233 | `"    return {\"answer\": \"أنا المساعد المحلي الخاص بسجل العملاء. استخدم وكيل البحث العام من المسار /agent لطرح أسئلة مفتوحة والبحث في الويب.\", \"kind\": \"help\", \"lead_id\": None}"` | — |
+| [SRC-EEF2E6447C-L001234](../../api/omarai.py#L1234) | 1234 | `""` | — |
+| [SRC-EEF2E6447C-L001235](../../api/omarai.py#L1235) | 1235 | `""` | — |
+| [SRC-EEF2E6447C-L001236](../../api/omarai.py#L1236) | 1236 | `"class BoundedThreadingHTTPServer(ThreadingHTTPServer):"` | — |
+| [SRC-EEF2E6447C-L001237](../../api/omarai.py#L1237) | 1237 | `"    \"\"\"Threaded HTTP server with a hard process-local ceiling on handler threads.\"\"\""` | — |
+| [SRC-EEF2E6447C-L001238](../../api/omarai.py#L1238) | 1238 | `""` | — |
+| [SRC-EEF2E6447C-L001239](../../api/omarai.py#L1239) | 1239 | `"    daemon_threads = True"` | — |
+| [SRC-EEF2E6447C-L001240](../../api/omarai.py#L1240) | 1240 | `"    overload_response = ("` | — |
+| [SRC-EEF2E6447C-L001241](../../api/omarai.py#L1241) | 1241 | `"        b\"HTTP/1.1 503 Service Unavailable\\r\\n\""` | — |
+| [SRC-EEF2E6447C-L001242](../../api/omarai.py#L1242) | 1242 | `"        b\"Connection: close\\r\\n\""` | — |
+| [SRC-EEF2E6447C-L001243](../../api/omarai.py#L1243) | 1243 | `"        b\"Retry-After: 5\\r\\n\""` | — |
+| [SRC-EEF2E6447C-L001244](../../api/omarai.py#L1244) | 1244 | `"        b\"Content-Length: 0\\r\\n\\r\\n\""` | — |
+| [SRC-EEF2E6447C-L001245](../../api/omarai.py#L1245) | 1245 | `"    )"` | — |
+| [SRC-EEF2E6447C-L001246](../../api/omarai.py#L1246) | 1246 | `""` | — |
+| [SRC-EEF2E6447C-L001247](../../api/omarai.py#L1247) | 1247 | `"    def __init__("` | — |
+| [SRC-EEF2E6447C-L001248](../../api/omarai.py#L1248) | 1248 | `"        self,"` | — |
+| [SRC-EEF2E6447C-L001249](../../api/omarai.py#L1249) | 1249 | `"        server_address,"` | — |
+| [SRC-EEF2E6447C-L001250](../../api/omarai.py#L1250) | 1250 | `"        request_handler_class,"` | — |
+| [SRC-EEF2E6447C-L001251](../../api/omarai.py#L1251) | 1251 | `"        bind_and_activate: bool = True,"` | — |
+| [SRC-EEF2E6447C-L001252](../../api/omarai.py#L1252) | 1252 | `"        *,"` | — |
+| [SRC-EEF2E6447C-L001253](../../api/omarai.py#L1253) | 1253 | `"        max_concurrent_connections: int \| None = None,"` | — |
+| [SRC-EEF2E6447C-L001254](../../api/omarai.py#L1254) | 1254 | `"    ):"` | — |
+| [SRC-EEF2E6447C-L001255](../../api/omarai.py#L1255) | 1255 | `"        super().__init__(server_address, request_handler_class, bind_and_activate)"` | — |
+| [SRC-EEF2E6447C-L001256](../../api/omarai.py#L1256) | 1256 | `"        configured = ("` | — |
+| [SRC-EEF2E6447C-L001257](../../api/omarai.py#L1257) | 1257 | `"            _configured_http_connection_limit()"` | — |
+| [SRC-EEF2E6447C-L001258](../../api/omarai.py#L1258) | 1258 | `"            if max_concurrent_connections is None"` | — |
+| [SRC-EEF2E6447C-L001259](../../api/omarai.py#L1259) | 1259 | `"            else int(max_concurrent_connections)"` | — |
+| [SRC-EEF2E6447C-L001260](../../api/omarai.py#L1260) | 1260 | `"        )"` | — |
+| [SRC-EEF2E6447C-L001261](../../api/omarai.py#L1261) | 1261 | `"        limit = max(1, min(configured, MAX_HTTP_CONNECTION_LIMIT))"` | — |
+| [SRC-EEF2E6447C-L001262](../../api/omarai.py#L1262) | 1262 | `"        self.max_concurrent_connections = limit"` | — |
+| [SRC-EEF2E6447C-L001263](../../api/omarai.py#L1263) | 1263 | `"        self._connection_slots = threading.BoundedSemaphore(limit)"` | — |
+| [SRC-EEF2E6447C-L001264](../../api/omarai.py#L1264) | 1264 | `""` | — |
+| [SRC-EEF2E6447C-L001265](../../api/omarai.py#L1265) | 1265 | `"    def process_request(self, request, client_address):"` | — |
+| [SRC-EEF2E6447C-L001266](../../api/omarai.py#L1266) | 1266 | `"        \"\"\"Reject excess accepted sockets before creating another handler thread.\"\"\""` | — |
+| [SRC-EEF2E6447C-L001267](../../api/omarai.py#L1267) | 1267 | `"        if not self._connection_slots.acquire(blocking=False):"` | — |
+| [SRC-EEF2E6447C-L001268](../../api/omarai.py#L1268) | 1268 | `"            try:"` | — |
+| [SRC-EEF2E6447C-L001269](../../api/omarai.py#L1269) | 1269 | `"                request.sendall(self.overload_response)"` | — |
+| [SRC-EEF2E6447C-L001270](../../api/omarai.py#L1270) | 1270 | `"            except OSError:"` | — |
+| [SRC-EEF2E6447C-L001271](../../api/omarai.py#L1271) | 1271 | `"                pass"` | — |
+| [SRC-EEF2E6447C-L001272](../../api/omarai.py#L1272) | 1272 | `"            finally:"` | — |
+| [SRC-EEF2E6447C-L001273](../../api/omarai.py#L1273) | 1273 | `"                self.shutdown_request(request)"` | — |
+| [SRC-EEF2E6447C-L001274](../../api/omarai.py#L1274) | 1274 | `"            return"` | — |
+| [SRC-EEF2E6447C-L001275](../../api/omarai.py#L1275) | 1275 | `"        try:"` | — |
+| [SRC-EEF2E6447C-L001276](../../api/omarai.py#L1276) | 1276 | `"            super().process_request(request, client_address)"` | — |
+| [SRC-EEF2E6447C-L001277](../../api/omarai.py#L1277) | 1277 | `"        except BaseException:"` | — |
+| [SRC-EEF2E6447C-L001278](../../api/omarai.py#L1278) | 1278 | `"            # Thread creation can fail before a worker owns the reserved slot."` | — |
+| [SRC-EEF2E6447C-L001279](../../api/omarai.py#L1279) | 1279 | `"            self._connection_slots.release()"` | — |
+| [SRC-EEF2E6447C-L001280](../../api/omarai.py#L1280) | 1280 | `"            raise"` | — |
+| [SRC-EEF2E6447C-L001281](../../api/omarai.py#L1281) | 1281 | `""` | — |
+| [SRC-EEF2E6447C-L001282](../../api/omarai.py#L1282) | 1282 | `"    def process_request_thread(self, request, client_address):"` | — |
+| [SRC-EEF2E6447C-L001283](../../api/omarai.py#L1283) | 1283 | `"        \"\"\"Return a slot after the handler has shut down the accepted socket.\"\"\""` | — |
+| [SRC-EEF2E6447C-L001284](../../api/omarai.py#L1284) | 1284 | `"        try:"` | — |
+| [SRC-EEF2E6447C-L001285](../../api/omarai.py#L1285) | 1285 | `"            super().process_request_thread(request, client_address)"` | — |
+| [SRC-EEF2E6447C-L001286](../../api/omarai.py#L1286) | 1286 | `"        finally:"` | — |
+| [SRC-EEF2E6447C-L001287](../../api/omarai.py#L1287) | 1287 | `"            self._connection_slots.release()"` | — |
+| [SRC-EEF2E6447C-L001288](../../api/omarai.py#L1288) | 1288 | `""` | — |
+| [SRC-EEF2E6447C-L001289](../../api/omarai.py#L1289) | 1289 | `""` | — |
+| [SRC-EEF2E6447C-L001290](../../api/omarai.py#L1290) | 1290 | `"def serve(host=\"127.0.0.1\", port=8765):"` | — |
+| [SRC-EEF2E6447C-L001291](../../api/omarai.py#L1291) | 1291 | `"    public_deployment = os.getenv(\"OMARAI_PUBLIC_DEPLOYMENT\", \"\").strip() == \"1\""` | — |
+| [SRC-EEF2E6447C-L001292](../../api/omarai.py#L1292) | 1292 | `"    access_token = os.getenv(\"OMARAI_ACCESS_TOKEN\", \"\").strip()"` | — |
+| [SRC-EEF2E6447C-L001293](../../api/omarai.py#L1293) | 1293 | `"    if host not in (\"127.0.0.1\", \"localhost\", \"::1\") and ("` | — |
+| [SRC-EEF2E6447C-L001294](../../api/omarai.py#L1294) | 1294 | `"        not public_deployment or len(access_token) < 32"` | — |
+| [SRC-EEF2E6447C-L001295](../../api/omarai.py#L1295) | 1295 | `"    ):"` | — |
+| [SRC-EEF2E6447C-L001296](../../api/omarai.py#L1296) | 1296 | `"        raise ValueError("` | — |
+| [SRC-EEF2E6447C-L001297](../../api/omarai.py#L1297) | 1297 | `"                \"Public binding requires OMARAI_PUBLIC_DEPLOYMENT=1 and \""` | — |
+| [SRC-EEF2E6447C-L001298](../../api/omarai.py#L1298) | 1298 | `"                \"a private OMARAI_ACCESS_TOKEN of at least 32 characters.\""` | — |
+| [SRC-EEF2E6447C-L001299](../../api/omarai.py#L1299) | 1299 | `"            )"` | — |
+| [SRC-EEF2E6447C-L001300](../../api/omarai.py#L1300) | 1300 | `"    server = BoundedThreadingHTTPServer((host, port), Handler)"` | — |
+| [SRC-EEF2E6447C-L001301](../../api/omarai.py#L1301) | 1301 | `"    print(f\"Omarai running at http://{host}:{port} — Ctrl+C to stop\")"` | — |
+| [SRC-EEF2E6447C-L001302](../../api/omarai.py#L1302) | 1302 | `"    print(\"Web research agent: /   \|   Lead workspace: /leads\")"` | — |
+| [SRC-EEF2E6447C-L001303](../../api/omarai.py#L1303) | 1303 | `"    try:"` | — |
+| [SRC-EEF2E6447C-L001304](../../api/omarai.py#L1304) | 1304 | `"        server.serve_forever()"` | — |
+| [SRC-EEF2E6447C-L001305](../../api/omarai.py#L1305) | 1305 | `"    except KeyboardInterrupt:"` | — |
+| [SRC-EEF2E6447C-L001306](../../api/omarai.py#L1306) | 1306 | `"        pass"` | — |
+| [SRC-EEF2E6447C-L001307](../../api/omarai.py#L1307) | 1307 | `"    finally:"` | — |
+| [SRC-EEF2E6447C-L001308](../../api/omarai.py#L1308) | 1308 | `"        server.server_close()"` | — |
+| [SRC-EEF2E6447C-L001309](../../api/omarai.py#L1309) | 1309 | `""` | — |
+| [SRC-EEF2E6447C-L001310](../../api/omarai.py#L1310) | 1310 | `""` | — |
+| [SRC-EEF2E6447C-L001311](../../api/omarai.py#L1311) | 1311 | `"if __name__ == \"__main__\":"` | — |
+| [SRC-EEF2E6447C-L001312](../../api/omarai.py#L1312) | 1312 | `"    serve()"` | — |
 ## وثائق ونصوص
 
 ### FILE-65AAF94960 — [artifacts/OMARAI-HOSTED-ACCEPTANCE-2026-10-27-AR.md](../../artifacts/OMARAI-HOSTED-ACCEPTANCE-2026-10-27-AR.md#L1)
@@ -865,8 +870,3 @@
 | [SRC-C4C6C55E1A-L000129](../archive/OMARAI_OPERATIONAL_EVIDENCE_RECONCILIATION_2026-10-19_AR.md#L129) | 129 | `"\| SSRF — فئات IPv4/IPv6 \| PR #54 يضيف اختبارات سلبية إضافية لنطاقات unspecified/loopback/private/link-local/shared وIPv6 ULA/link-local. \| CI run [39221649040](https://github.com/mosabosama2030-oss/omarai/actions/runs/39221649040) نجح: Ruff، و249 اختبارًا على Python 3.11 و249 على Python 3.12، وبناء الحاوية وفحص API المحمية. يثبت ذلك الاختبارات المحاكية فقط، لا اختبار شبكة حي أو شهادة شاملة. \|"` | — |
 | [SRC-C4C6C55E1A-L000130](../archive/OMARAI_OPERATIONAL_EVIDENCE_RECONCILIATION_2026-10-19_AR.md#L130) | 130 | `"\| Prompt injection \| اختبارات موجودة تتحقق من بقاء محتوى الصفحة في رسائل الأدلة وعدم وضعه في رسالة النظام، للمسودّة والمراجعة. \| هذا يثبت فصلًا بنيويًا في حالات اختبار، لا مقاومة عامة لكل هجمات الحقن أو سلوك نموذج حي. \|"` | — |
 | [SRC-C4C6C55E1A-L000131](../archive/OMARAI_OPERATIONAL_EVIDENCE_RECONCILIATION_2026-10-19_AR.md#L131) | 131 | ``"\| XSS / العرض \| `web/agent.html` و`web/dashboard.html` يستخدمان escaping لنصوص النتائج، والتحقق من روابط HTTP(S)، و`rel=\"noopener noreferrer\"` للروابط الخارجية في المسارات المفحوصة. \| لم يُثبت فحص XSS عبر متصفح فعلي، أو تدقيق شامل لرؤوس CSP/security headers؛ الحالة INFERRED/PARTIAL. \|"`` | — |
-| [SRC-C4C6C55E1A-L000132](../archive/OMARAI_OPERATIONAL_EVIDENCE_RECONCILIATION_2026-10-19_AR.md#L132) | 132 | ``"\| الأسرار وسلسلة التوريد \| workflows الحالية تستخدم مراجع SHA كاملة لـ`actions/checkout` و`actions/setup-python`; و`contents: read` في اختبارات النشر و`contents: write` في workflow توليد الفهرس الذي يحتاج الكتابة لنشر المخرجات المولدة. \| دُمج PR #59 عند `61246000c49deec70b9dc6e3535efe70069ccad1`; يستمر NOT_RUN لفحص تاريخ Git بحثًا عن أسرار وللتقييم المستقل لسلسلة التوريد. التثبيت على SHA لا يثبت خلو مصدر الأكشن من الثغرات. \|"`` | — |
-| [SRC-C4C6C55E1A-L000133](../archive/OMARAI_OPERATIONAL_EVIDENCE_RECONCILIATION_2026-10-19_AR.md#L133) | 133 | `""` | — |
-| [SRC-C4C6C55E1A-L000134](../archive/OMARAI_OPERATIONAL_EVIDENCE_RECONCILIATION_2026-10-19_AR.md#L134) | 134 | `"**الخلاصة:** لا يوجد في هذه الجولة عيب SSRF مؤكد من القراءة وحدها في مسار جلب الصفحات، لكن الأدلة ليست كافية لإصدار قبول أمني شامل. تبقى مراجعة Grok المستقلة، فحص الأسرار التاريخي، واختبارات XSS الحية عناصر غير مكتملة."` | — |
-| [SRC-C4C6C55E1A-L000135](../archive/OMARAI_OPERATIONAL_EVIDENCE_RECONCILIATION_2026-10-19_AR.md#L135) | 135 | `""` | — |
-| [SRC-C4C6C55E1A-L000136](../archive/OMARAI_OPERATIONAL_EVIDENCE_RECONCILIATION_2026-10-19_AR.md#L136) | 136 | `"## 5. بوابات الإغلاق"` | — |
