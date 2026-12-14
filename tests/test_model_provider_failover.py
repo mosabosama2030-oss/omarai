@@ -84,6 +84,21 @@ def test_gemini_only_configuration_uses_gemini_models_without_openrouter_fallbac
     assert status["semantic_verifier_distinct_from_answer_model"] is False
 
 
+def test_gemini_primary_honors_explicit_distinct_verifier_model(monkeypatch):
+    _clear_model_environment(monkeypatch)
+    monkeypatch.setenv("GEMINI_API_KEY", "test-gemini-secret")
+    monkeypatch.setenv("OMARAI_VERIFIER_MODEL", "gemini-test-distinct-verifier")
+
+    agent = WebAgent()
+    status = WebAgent.status()
+
+    assert agent.primary_provider == "gemini"
+    assert agent.answer_model == "gemini-3.1-flash-lite"
+    assert agent.verifier_model == "gemini-test-distinct-verifier"
+    assert agent.verifier_model != agent.answer_model
+    assert status["semantic_verifier_distinct_from_answer_model"] is True
+
+
 def test_model_provider_failover_uses_gemini_after_primary_failure(monkeypatch):
     _clear_model_environment(monkeypatch)
     monkeypatch.setenv("OPENROUTER_API_KEY", "test-openrouter-key")
