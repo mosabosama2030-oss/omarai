@@ -102,6 +102,8 @@ const $=id=>document.getElementById(id);
 function apiHeaders(){return {"Content-Type":"application/json"};}
 const history=[];
 let busy=false;
+let chatGeneration=0;
+let activeAskController=null;
 let activeMode="deep";
 const modeLabels={auto:"تلقائي",deep:"بحث معمّق",latest:"الأحدث الآن",social:"آراء الناس"};
 function escapeHtml(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
@@ -395,17 +397,21 @@ function addMessage(role,text,result,options={}){
 function setBusy(on){busy=on;$("send").disabled=on;$("send").textContent=on?"يبحث…":"ابحث ←";$("question").disabled=on;document.querySelectorAll(".mode-btn").forEach(b=>b.disabled=on);}
 async function ask(value){
  const q=(value??$("question").value).trim();if(!q||busy)return;
+ const requestGeneration=chatGeneration;
  addMessage("user",q);$("question").value="";setBusy(true);
  setStatus("جارٍ تنفيذ البحث عن السؤال الحالي…","warn");
  const pending=document.createElement("div");pending.className="message assistant";
  pending.innerHTML='<div class="who">Omarai · '+escapeHtml(modeName(activeMode))+'</div><div class="bubble"><div class="pending"><span class="spinner"></span><span>يبحث الآن ويجمع المصادر. ستظهر نتيجة هذه الجولة مرتبطة بسؤالك أدناه.</span></div></div>';
  $("messages").appendChild(pending);pending.scrollIntoView({behavior:"smooth",block:"end"});
  const controller=new AbortController();
+ activeAskController=controller;
  let requestTimedOut=false;
  const timeoutId=window.setTimeout(()=>{requestTimedOut=true;controller.abort();},135000);
  try{
   const response=await fetch("/api/agent",{method:"POST",credentials:"same-origin",headers:apiHeaders(),signal:controller.signal,body:JSON.stringify({question:q,history:history.slice(-8),mode:activeMode})});
+  if(requestGeneration!==chatGeneration)return;
   const data=await response.json().catch(()=>({}));
+  if(requestGeneration!==chatGeneration)return;
   pending.remove();
   if(!response.ok){
    if(response.status===401)throw Error("رمز الوصول غير صحيح أو غير محفوظ. راجع رمز التطبيق المستضاف.");
@@ -427,6 +433,7 @@ async function ask(value){
    setStatus("نتيجة جزئية: لا يوجد بحث حي مؤكد مع مصادر كافية","bad");
   }
  }catch(error){
+  if(requestGeneration!==chatGeneration)return;
   pending.remove();
   const timedOut=requestTimedOut||(error&&error.name==="AbortError");
   const safeMessage=timedOut
@@ -440,8 +447,22 @@ async function ask(value){
   setStatus(timedOut?"انتهى وقت الانتظار؛ يمكنك إعادة محاولة السؤال":"لم يكتمل الطلب؛ يمكنك إعادة محاولة السؤال نفسه","bad");
  }finally{
   window.clearTimeout(timeoutId);
-  setBusy(false);$("question").focus();
+  if(requestGeneration===chatGeneration){
+   if(activeAskController===controller)activeAskController=null;
+   setBusy(false);$("question").focus();
+  }
  }
+}
+
+function clearConversation(){
+ chatGeneration+=1;
+ const controller=activeAskController;
+ activeAskController=null;
+ if(controller)controller.abort();
+ history.length=0;
+ setBusy(false);
+ $("messages").innerHTML='<div class="welcome" id="welcome"><div class="welcome-icon">⌕</div><h3>محادثة جديدة</h3><p>اكتب سؤالك واختر نمط البحث المناسب. المصادر والتغطية سيظهران أسفل الإجابة.</p></div>';
+ $("question").focus();
 }
 
 async function runDiagnostics(){
@@ -489,7 +510,7 @@ document.querySelectorAll(".mode-btn").forEach(button=>button.addEventListener("
 }));
 $("send").addEventListener("click",()=>ask());
 $("question").addEventListener("keydown",e=>{if(e.key==="Enter"&&!e.shiftKey){e.preventDefault();ask();}});
-$("clear").addEventListener("click",()=>{history.length=0;$("messages").innerHTML='<div class="welcome" id="welcome"><div class="welcome-icon">⌕</div><h3>محادثة جديدة</h3><p>اكتب سؤالك واختر نمط البحث المناسب. المصادر والتغطية سيظهران أسفل الإجابة.</p></div>';$("question").focus();});
+$("clear").addEventListener("click",clearConversation);
 document.querySelectorAll(".suggestions button").forEach(b=>b.addEventListener("click",()=>ask(b.textContent)));
 async function loginBrowserSession(){
   const token=$("accessToken").value.trim();
