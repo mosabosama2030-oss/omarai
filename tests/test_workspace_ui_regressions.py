@@ -98,3 +98,26 @@ def test_workspace_chat_links_each_inline_citation_to_its_exact_source_index():
     assert "document.createTextNode" in renderer
     assert "chat-citation" in renderer
     assert "appendCitedAnswer" in message
+
+
+def test_legacy_agent_clear_aborts_inflight_search_and_invalidates_its_result():
+    script = inline_script("agent.html")
+    ask = function_source(script, "ask")
+    clear = function_source(script, "clearConversation")
+    assert "const requestGeneration=chatGeneration" in ask
+    assert "activeAskController=controller" in ask
+    assert ask.count("if(requestGeneration!==chatGeneration)return") >= 3
+    assert "if(requestGeneration===chatGeneration)" in ask
+    assert "setBusy(false)" in ask
+    assert "chatGeneration+=1" in clear
+    assert "if(controller)controller.abort()" in clear
+    assert "history.length=0" in clear
+    assert "setBusy(false)" in clear
+    assert '$("clear").addEventListener("click",clearConversation)' in script
+
+
+def test_legacy_agent_stale_request_cannot_clear_a_new_requests_busy_state():
+    ask = function_source(inline_script("agent.html"), "ask")
+    finalizer = ask.split("}finally{", 1)[1]
+    assert finalizer.index("if(requestGeneration===chatGeneration)") < finalizer.index("setBusy(false)")
+    assert "if(activeAskController===controller)activeAskController=null" in finalizer
