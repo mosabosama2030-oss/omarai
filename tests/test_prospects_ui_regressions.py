@@ -53,9 +53,18 @@ def test_session_invalidation_clears_tenant_scoped_ui_state_and_detail():
 
 def test_prospects_load_does_not_apply_or_surface_a_stale_session_failure():
     body = function_source(inline_script(), "load")
-    assert "const requestSessionVersion=state.sessionVersion" in body
-    assert body.index("if(state.sessionVersion!==requestSessionVersion)return false") < body.index("state.leads=Array.isArray")
-    assert body.rindex("if(state.sessionVersion!==requestSessionVersion)return false") < body.index("connection(false")
+    assert "const requestSessionVersion=state.sessionVersion,requestId=++state.loadSequence" in body
+    guard = "if(state.sessionVersion!==requestSessionVersion||state.loadSequence!==requestId)return false"
+    assert body.count(guard) == 2
+    assert body.index(guard) < body.index("state.leads=Array.isArray")
+    assert body.rindex(guard) < body.index("connection(false")
+
+
+def test_prospects_session_reset_invalidates_in_flight_loads():
+    state = inline_script().split("state={", 1)[1].split("};let toastTimer", 1)[0]
+    reset = function_source(inline_script(), "clearProspectsSession")
+    assert "loadSequence:0" in state
+    assert "state.loadSequence+=1" in reset
 
 
 def test_prospects_login_invalidates_pending_requests_before_authenticating():
