@@ -510,7 +510,7 @@ document.querySelectorAll(".mode-btn").forEach(button=>button.addEventListener("
 }));
 $("send").addEventListener("click",()=>ask());
 $("question").addEventListener("keydown",e=>{if(e.key==="Enter"&&!e.shiftKey){e.preventDefault();ask();}});
-$("clear").addEventListener("click",clearConversation);'<div class="welcome" id="welcome"><div class="welcome-icon">⌕</div><h3>محادثة جديدة</h3><p>اكتب سؤالك واختر نمط البحث المناسب. المصادر والتغطية سيظهران أسفل الإجابة.</p></div>';$("question").focus();});
+$("clear").addEventListener("click",clearConversation);
 document.querySelectorAll(".suggestions button").forEach(b=>b.addEventListener("click",()=>ask(b.textContent)));
 async function loginBrowserSession(){
   const token=$("accessToken").value.trim();
