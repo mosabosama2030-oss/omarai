@@ -9,19 +9,19 @@ ROOT = Path(__file__).resolve().parents[1] / "web"
 
 def inline_script() -> str:
     html = (ROOT / "prospects.html").read_text(encoding="utf-8")
-    scripts = re.findall(r"<script[^>]*>([\\s\\S]*?)</script\\s*>", html, re.IGNORECASE)
+    scripts = re.findall(r"<script[^>]*>([\s\S]*?)</script\s*>", html, re.IGNORECASE)
     assert scripts, "prospects.html must contain its application script"
-    return "\\n".join(scripts)
+    return "\n".join(scripts)
 
 
 def function_source(script: str, name: str) -> str:
     match = re.search(
-        rf"(?:async\\s+)?function\\s+{re.escape(name)}\\s*\\([^)]*\\)\\s*\\{{",
+        rf"(?:async\s+)?function\s+{re.escape(name)}\s*\([^)]*\)\s*\{{",
         script,
     )
     assert match, f"function {name} must exist"
     next_function = re.search(
-        r"\\n(?:async\\s+)?function\\s+[A-Za-z_$]", script[match.end():]
+        r"\n(?:async\s+)?function\s+[A-Za-z_$]", script[match.end():]
     )
     end = match.end() + next_function.start() if next_function else len(script)
     return script[match.start():end]
@@ -46,7 +46,7 @@ def test_session_invalidation_clears_tenant_scoped_ui_state_and_detail():
         "$('#detail').replaceChildren()",
         "$('#statusEditor').replaceChildren()",
         "render()",
-        "$('#auth').classList.add('open')",
+        "if(showLogin)$('#auth').classList.add('open')",
     ):
         assert required in body
 
@@ -58,10 +58,10 @@ def test_prospects_load_does_not_apply_or_surface_a_stale_session_failure():
     assert body.rindex("if(state.sessionVersion!==requestSessionVersion)return false") < body.index("connection(false")
 
 
-def test_prospects_login_advances_session_generation_before_loading_new_tenant():
+def test_prospects_login_invalidates_pending_requests_before_authenticating():
     script = inline_script()
     handler = script.split("$('#login').addEventListener", 1)[1].split("$('#logout').addEventListener", 1)[0]
-    assert "requestSessionVersion=state.sessionVersion" in handler
+    assert "requestSessionVersion=clearProspectsSession({showLogin:true,message:''})" in handler
     assert "if(state.sessionVersion!==requestSessionVersion)return" in handler
     assert handler.index("clearProspectsSession()") < handler.index("await bootstrap()")
 
