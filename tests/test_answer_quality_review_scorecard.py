@@ -133,6 +133,14 @@ def test_reviewed_case_requires_valid_provenance_and_explicit_utc_timestamp():
     assert any("observed_response_sha256" in issue for issue in issues)
 
 
+def test_review_scorecard_rejects_personal_email_as_reviewer_identity():
+    mod = load_module()
+    review = _reviewed("AQ-001", writing_quality=4)
+    review["reviewer_id"] = "reviewer@example.com"
+    issues = mod.validate_reviews(_envelope([review]), corpus())
+    assert any("reviewer_id must be a pseudonymous ID" in issue for issue in issues)
+
+
 def test_review_envelope_must_match_benchmark_identity():
     mod = load_module()
     data = _envelope([_reviewed("AQ-001", writing_quality=4)])
