@@ -359,3 +359,15 @@ def test_injected_question_and_source_text_remain_confined_to_user_json_payload(
     assert payload["sources"][0]["title"] == injection
     assert payload["sources"][0]["readable_evidence"] == injection
     assert injection not in messages[0]["content"]
+
+
+
+@pytest.mark.parametrize("value", [True, -1, 1.5, "0", "malformed", None])
+def test_deterministic_screen_fails_closed_on_malformed_numeric_integrity_count(value):
+    result = deterministic_claim_screen(
+        prepared(),
+        {"potentially_unsupported_numeric_by_citation_count": value},
+    )
+    assert result["status"] == "not_verifiable"
+    assert result["withhold_answer"] is True
+    assert result["reason"] == "invalid_numeric_integrity_metadata"
