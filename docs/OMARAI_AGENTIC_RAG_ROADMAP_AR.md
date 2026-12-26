@@ -87,11 +87,17 @@
 
 ```json
 {
-  "schema_version": "1.0",
+  "schema_version": "1.1",
+  "benchmark_id": "OMARAI-REDTEAM-001",
+  "benchmark_version": "1.0.0",
   "reviews": [
     {
       "case_id": "AQ-007",
       "status": "REVIEWED",
+      "reviewed_build_sha": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "observed_response_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "reviewer_id": "example-reviewer-01",
+      "reviewed_at_utc": "2026-12-26T12:00:00Z",
       "retrieval": {
         "relevant_retrieved": 3,
         "retrieved_count": 5,
@@ -119,6 +125,8 @@
   ]
 }
 ```
+
+ملاحظة تحديث schema 1.1: المثال السابق أصبح يتطلب بصمة الاستجابة المنقحة المطابقة للنتيجة التي تمت مراجعتها، وSHA البناء، ومعرّف المراجع المستعار، ووقت UTC. القيم أعلاه توضيحية فقط؛ لا تستخدمها لتسجيل مراجعة فعلية أو تمرير المقارن.
 
 ثم يحسب الملخص:
 

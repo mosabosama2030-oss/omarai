@@ -23,6 +23,7 @@ Examples
 from __future__ import annotations
 
 import argparse
+import hashlib
 import ipaddress
 import json
 import math
@@ -94,6 +95,14 @@ def _finite_nonnegative_number(value) -> float | None:
     if not math.isfinite(number) or number < 0:
         return None
     return number
+
+
+def _response_sha256(payload: dict | str) -> str:
+    """Fingerprint the exact redacted response artifact shown to a human reviewer."""
+    canonical = json.dumps(
+        payload, ensure_ascii=False, sort_keys=True, separators=(",", ":")
+    )
+    return hashlib.sha256(canonical.encode("utf-8")).hexdigest()
 
 
 def _response_metrics(payload: dict | str, expected_strategy: str, transport_ok: bool) -> dict:
@@ -618,6 +627,7 @@ def run_live(
             "expected_strategy": case["expected_strategy"],
             "category": case["category"],
             "response": safe_payload,
+            "response_sha256": _response_sha256(safe_payload),
             "used_web_search": (
                 safe_payload.get("used_web_search") if isinstance(safe_payload, dict) else None
             ),
