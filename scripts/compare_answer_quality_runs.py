@@ -7,6 +7,7 @@ human-review files; missing annotations remain unscored. The comparator is offli
 from __future__ import annotations
 
 import argparse
+import hashlib
 import importlib.util
 import json
 import math
@@ -242,10 +243,57 @@ def _reviewed_case_ids(review_data: dict[str, Any]) -> set[str]:
     }
 
 
+def _response_sha256(response: Any) -> str:
+    canonical = json.dumps(
+        response, ensure_ascii=False, sort_keys=True, separators=(",", ":")
+    )
+    return hashlib.sha256(canonical.encode("utf-8")).hexdigest()
+
+
+def _verify_review_run_binding(
+    review_data: dict[str, Any], run_data: dict[str, Any], label: str
+) -> None:
+    """Bind every human annotation to the exact build and redacted response it reviewed."""
+    run_build_sha = run_data.get("build_sha")
+    results = run_data.get("results")
+    if not isinstance(run_build_sha, str) or not re.fullmatch(r"[0-9a-fA-F]{40}", run_build_sha):
+        raise ValueError(f"{label} run has no valid build SHA for human-review binding")
+    if not isinstance(results, list):
+        raise ValueError(f"{label} run has no results array")
+    by_case = {
+        item.get("case_id"): item for item in results if isinstance(item, dict)
+    }
+    for review in review_data.get("reviews", []):
+        if not isinstance(review, dict) or review.get("status") != "REVIEWED":
+            continue
+        case_id = review.get("case_id")
+        record = by_case.get(case_id)
+        if not isinstance(record, dict):
+            raise ValueError(f"{label}/{case_id}: reviewed case is missing from its benchmark run")
+        if record.get("build_sha") != run_build_sha:
+            raise ValueError(f"{label}/{case_id}: result build SHA does not match its run envelope")
+        if str(review.get("reviewed_build_sha", "")).lower() != run_build_sha.lower():
+            raise ValueError(f"{label}/{case_id}: reviewed build SHA does not match the benchmark run")
+        if "response" not in record:
+            raise ValueError(f"{label}/{case_id}: benchmark run does not contain the observed response")
+        actual_response_sha = _response_sha256(record["response"])
+        recorded_response_sha = record.get("response_sha256")
+        if (
+            not isinstance(recorded_response_sha, str)
+            or not re.fullmatch(r"[0-9a-fA-F]{64}", recorded_response_sha)
+            or recorded_response_sha.lower() != actual_response_sha
+        ):
+            raise ValueError(f"{label}/{case_id}: benchmark response fingerprint is missing or invalid")
+        if str(review.get("observed_response_sha256", "")).lower() != actual_response_sha:
+            raise ValueError(f"{label}/{case_id}: review response fingerprint does not match the observed response")
+
+
 def review_comparison(
     baseline_reviews: dict[str, Any],
     candidate_reviews: dict[str, Any],
     corpus: dict[str, Any],
+    baseline_run: dict[str, Any],
+    candidate_run: dict[str, Any],
 ) -> dict[str, Any]:
     baseline_ids = _reviewed_case_ids(baseline_reviews)
     candidate_ids = _reviewed_case_ids(candidate_reviews)
@@ -277,6 +325,8 @@ def review_comparison(
     scorer = _load_review_scorer()
     baseline = scorer.summarize_reviews(baseline_reviews, corpus)
     candidate = scorer.summarize_reviews(candidate_reviews, corpus)
+    _verify_review_run_binding(baseline_reviews, baseline_run, "baseline")
+    _verify_review_run_binding(candidate_reviews, candidate_run, "candidate")
     aliases = {
         "retrieval_precision": "retrieval_precision",
         "retrieval_recall": "retrieval_recall",
@@ -303,10 +353,16 @@ def review_comparison(
         "reviewed_case_count": len(baseline_ids),
         "baseline_review_coverage": baseline["reviewed_case_coverage"],
         "candidate_review_coverage": candidate["reviewed_case_coverage"],
+        "review_provenance": {
+            "baseline": baseline["review_provenance"],
+            "candidate": candidate["review_provenance"],
+            "build_and_response_bindings_verified": True,
+        },
         "metrics": metrics,
         "automatic_answer_grading": False,
         "limitations": [
             "Scores reflect explicit human annotations, not automatic model grading.",
+            "Each reviewed case is bound to its run build SHA and SHA-256 fingerprint of the redacted response payload.",
             "Retrieval precision/recall require comparable candidate pools and relevance judgments.",
             "Citation support measures reviewer-labelled citations that support the associated claims; URL presence alone is not evidence of support.",
         ],
@@ -478,7 +534,7 @@ def compare_runs(
         if set(baseline_by_id) != corpus_ids:
             comparison["acceptance_blockers"].append("benchmark_run_does_not_cover_entire_corpus")
         comparison["quality_comparison"] = review_comparison(
-            baseline_reviews, candidate_reviews, corpus
+            baseline_reviews, candidate_reviews, corpus, baseline, candidate
         )
         unscored_quality = [
             name for name, metric in comparison["quality_comparison"]["metrics"].items()
