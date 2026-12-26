@@ -251,6 +251,8 @@ def test_comparison_blocks_partially_reconciled_request_costs():
 def test_quality_comparison_rejects_incomplete_human_review_coverage():
     mod = load_module()
     corpus = mod.load_json_object(CORPUS_PATH)
+    baseline = _full_run(build_sha="a" * 40, candidate=False)
+    candidate = _full_run(build_sha="b" * 40, candidate=True)
     partial = _reviews(correct=1, supported_citations=1, run=baseline)
     partial["reviews"] = partial["reviews"][:1]
     full = _reviews(correct=1, supported_citations=1, run=candidate)
