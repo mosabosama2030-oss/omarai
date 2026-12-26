@@ -22,6 +22,7 @@ ALLOWED_STATUSES = {"REVIEWED", "NOT_TESTED", "BLOCKED"}
 REVIEW_SCHEMA_VERSION = "1.1"
 BUILD_SHA_RE = re.compile(r"^[0-9a-fA-F]{40}$")
 RESPONSE_SHA256_RE = re.compile(r"^[0-9a-fA-F]{64}$")
+REVIEWER_ID_RE = re.compile(r"^[A-Za-z0-9][A-Za-z0-9._:-]{0,99}$")
 REVIEW_PROVENANCE_FIELDS = (
     "reviewed_build_sha", "observed_response_sha256", "reviewer_id", "reviewed_at_utc"
 )
@@ -139,8 +140,8 @@ def validate_reviews(
             if not isinstance(item.get("observed_response_sha256"), str) or not RESPONSE_SHA256_RE.fullmatch(item["observed_response_sha256"]):
                 problems.append(case_id + ": observed_response_sha256 must be a full SHA-256 digest")
             reviewer_id = item.get("reviewer_id")
-            if not isinstance(reviewer_id, str) or not reviewer_id.strip() or len(reviewer_id.strip()) > 100:
-                problems.append(case_id + ": reviewer_id must be a non-empty pseudonymous ID of at most 100 characters")
+            if not isinstance(reviewer_id, str) or not REVIEWER_ID_RE.fullmatch(reviewer_id.strip()):
+                problems.append(case_id + ": reviewer_id must be a pseudonymous ID using letters, numbers, dot, underscore, colon, or hyphen")
             reviewed_at = item.get("reviewed_at_utc")
             if not isinstance(reviewed_at, str) or not reviewed_at.strip():
                 problems.append(case_id + ": reviewed_at_utc must be an ISO-8601 UTC timestamp")
