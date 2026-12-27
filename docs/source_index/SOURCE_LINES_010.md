@@ -4,7 +4,7 @@
 
 - الصفحة: **010**
 - سجلات الأسطر: **800**
-- النطاق: SRC-086D574B4E-L000141 إلى SRC-686F71AA50-L000550
+- النطاق: SRC-086D574B4E-L000136 إلى SRC-686F71AA50-L000537
 - الفهرس الرئيسي: [SOURCE LINES INDEX](../SOURCE_LINES_INDEX.md)
 
 ## الوكيل والمنطق
@@ -16,6 +16,11 @@
 
 | كود السطر | السطر | النص الكامل للسطر | كود الوسم |
 |---|---:|---|---|
+| [SRC-086D574B4E-L000136](../../agents/semantic_claim_verifier.py#L136) | 136 | `"                source.get(\"publisher\") or source.get(\"source_name\")"` | — |
+| [SRC-086D574B4E-L000137](../../agents/semantic_claim_verifier.py#L137) | 137 | `"                or source.get(\"domain\") or \"\""` | — |
+| [SRC-086D574B4E-L000138](../../agents/semantic_claim_verifier.py#L138) | 138 | `"            )[:160],"` | — |
+| [SRC-086D574B4E-L000139](../../agents/semantic_claim_verifier.py#L139) | 139 | `"            \"published_at\": str("` | — |
+| [SRC-086D574B4E-L000140](../../agents/semantic_claim_verifier.py#L140) | 140 | `"                source.get(\"published_at\") or source.get(\"published_date\")"` | — |
 | [SRC-086D574B4E-L000141](../../agents/semantic_claim_verifier.py#L141) | 141 | `"                or source.get(\"publication_date\") or \"\""` | — |
 | [SRC-086D574B4E-L000142](../../agents/semantic_claim_verifier.py#L142) | 142 | `"            )[:80],"` | — |
 | [SRC-086D574B4E-L000143](../../agents/semantic_claim_verifier.py#L143) | 143 | `"            \"evidence_basis\": basis,"` | — |
@@ -103,169 +108,177 @@
 | [SRC-086D574B4E-L000225](../../agents/semantic_claim_verifier.py#L225) | 225 | `"    if prepared.get(\"status\") != \"ready\":"` | — |
 | [SRC-086D574B4E-L000226](../../agents/semantic_claim_verifier.py#L226) | 226 | `"        return _not_verifiable(str(prepared.get(\"reason\") or \"request_not_ready\"), prepared.get(\"ledger\"))"` | — |
 | [SRC-086D574B4E-L000227](../../agents/semantic_claim_verifier.py#L227) | 227 | `"    integrity = answer_integrity if isinstance(answer_integrity, dict) else {}"` | — |
-| [SRC-086D574B4E-L000228](../../agents/semantic_claim_verifier.py#L228) | 228 | `"    unsupported_numeric = int("` | — |
-| [SRC-086D574B4E-L000229](../../agents/semantic_claim_verifier.py#L229) | 229 | `"        integrity.get(\"potentially_unsupported_numeric_by_citation_count\") or 0"` | — |
+| [SRC-086D574B4E-L000228](../../agents/semantic_claim_verifier.py#L228) | 228 | `"    unsupported_numeric = integrity.get("` | — |
+| [SRC-086D574B4E-L000229](../../agents/semantic_claim_verifier.py#L229) | 229 | `"        \"potentially_unsupported_numeric_by_citation_count\", 0"` | — |
 | [SRC-086D574B4E-L000230](../../agents/semantic_claim_verifier.py#L230) | 230 | `"    )"` | — |
-| [SRC-086D574B4E-L000231](../../agents/semantic_claim_verifier.py#L231) | 231 | `"    if unsupported_numeric:"` | — |
-| [SRC-086D574B4E-L000232](../../agents/semantic_claim_verifier.py#L232) | 232 | `"        return _not_verifiable(\"deterministic_cited_numeric_support_failed\", prepared.get(\"ledger\"))"` | — |
-| [SRC-086D574B4E-L000233](../../agents/semantic_claim_verifier.py#L233) | 233 | `"    for claim in prepared.get(\"ledger\", {}).get(\"segments\", []):"` | — |
-| [SRC-086D574B4E-L000234](../../agents/semantic_claim_verifier.py#L234) | 234 | `"        if not isinstance(claim, dict):"` | — |
-| [SRC-086D574B4E-L000235](../../agents/semantic_claim_verifier.py#L235) | 235 | `"            return _not_verifiable(\"invalid_claim_segment\", prepared.get(\"ledger\"))"` | — |
-| [SRC-086D574B4E-L000236](../../agents/semantic_claim_verifier.py#L236) | 236 | `"        for reference in claim.get(\"sources\") or []:"` | — |
-| [SRC-086D574B4E-L000237](../../agents/semantic_claim_verifier.py#L237) | 237 | `"            if not isinstance(reference, dict):"` | — |
-| [SRC-086D574B4E-L000238](../../agents/semantic_claim_verifier.py#L238) | 238 | `"                return _not_verifiable(\"invalid_claim_source_reference\", prepared.get(\"ledger\"))"` | — |
-| [SRC-086D574B4E-L000239](../../agents/semantic_claim_verifier.py#L239) | 239 | `"            metadata = reference.get(\"metadata_audit\")"` | — |
-| [SRC-086D574B4E-L000240](../../agents/semantic_claim_verifier.py#L240) | 240 | `"            if not isinstance(metadata, dict):"` | — |
-| [SRC-086D574B4E-L000241](../../agents/semantic_claim_verifier.py#L241) | 241 | `"                return _not_verifiable(\"source_metadata_audit_missing\", prepared.get(\"ledger\"))"` | — |
-| [SRC-086D574B4E-L000242](../../agents/semantic_claim_verifier.py#L242) | 242 | `"            missing = set(metadata.get(\"required_fields_missing\") or [])"` | — |
-| [SRC-086D574B4E-L000243](../../agents/semantic_claim_verifier.py#L243) | 243 | `"            if \"valid_http_source_url\" in missing or \"readable_source_evidence\" in missing:"` | — |
-| [SRC-086D574B4E-L000244](../../agents/semantic_claim_verifier.py#L244) | 244 | `"                return _not_verifiable(\"deterministic_source_provenance_failed\", prepared.get(\"ledger\"))"` | — |
-| [SRC-086D574B4E-L000245](../../agents/semantic_claim_verifier.py#L245) | 245 | `"            if metadata.get(\"population_scope_required\") is True and ("` | — |
-| [SRC-086D574B4E-L000246](../../agents/semantic_claim_verifier.py#L246) | 246 | `"                \"data_reference_period_for_population_claim\" in missing"` | — |
-| [SRC-086D574B4E-L000247](../../agents/semantic_claim_verifier.py#L247) | 247 | `"                or \"geographic_scope_for_population_claim\" in missing"` | — |
-| [SRC-086D574B4E-L000248](../../agents/semantic_claim_verifier.py#L248) | 248 | `"            ):"` | — |
-| [SRC-086D574B4E-L000249](../../agents/semantic_claim_verifier.py#L249) | 249 | `"                return _not_verifiable(\"population_scope_metadata_incomplete\", prepared.get(\"ledger\"))"` | — |
-| [SRC-086D574B4E-L000250](../../agents/semantic_claim_verifier.py#L250) | 250 | `"    return {\"status\": \"passed\", \"reason\": None}"` | — |
-| [SRC-086D574B4E-L000251](../../agents/semantic_claim_verifier.py#L251) | 251 | `""` | — |
-| [SRC-086D574B4E-L000252](../../agents/semantic_claim_verifier.py#L252) | 252 | `""` | — |
-| [SRC-086D574B4E-L000253](../../agents/semantic_claim_verifier.py#L253) | 253 | `"def parse_semantic_verification_response("` | — |
-| [SRC-086D574B4E-L000254](../../agents/semantic_claim_verifier.py#L254) | 254 | `"    raw_response: str,"` | — |
-| [SRC-086D574B4E-L000255](../../agents/semantic_claim_verifier.py#L255) | 255 | `"    prepared: dict[str, Any],"` | — |
-| [SRC-086D574B4E-L000256](../../agents/semantic_claim_verifier.py#L256) | 256 | `") -> dict[str, Any]:"` | — |
-| [SRC-086D574B4E-L000257](../../agents/semantic_claim_verifier.py#L257) | 257 | `"    \"\"\"Parse and validate a strict one-row-per-claim assessment; fail closed.\"\"\""` | — |
-| [SRC-086D574B4E-L000258](../../agents/semantic_claim_verifier.py#L258) | 258 | `"    if prepared.get(\"status\") != \"ready\":"` | — |
-| [SRC-086D574B4E-L000259](../../agents/semantic_claim_verifier.py#L259) | 259 | `"        return _not_verifiable(str(prepared.get(\"reason\") or \"request_not_ready\"))"` | — |
-| [SRC-086D574B4E-L000260](../../agents/semantic_claim_verifier.py#L260) | 260 | `"    deterministic = deterministic_claim_screen(prepared)"` | — |
-| [SRC-086D574B4E-L000261](../../agents/semantic_claim_verifier.py#L261) | 261 | `"    if deterministic.get(\"status\") != \"passed\":"` | — |
-| [SRC-086D574B4E-L000262](../../agents/semantic_claim_verifier.py#L262) | 262 | `"        return deterministic"` | — |
-| [SRC-086D574B4E-L000263](../../agents/semantic_claim_verifier.py#L263) | 263 | `"    ledger = prepared.get(\"ledger\")"` | — |
-| [SRC-086D574B4E-L000264](../../agents/semantic_claim_verifier.py#L264) | 264 | `"    if not isinstance(ledger, dict):"` | — |
-| [SRC-086D574B4E-L000265](../../agents/semantic_claim_verifier.py#L265) | 265 | `"        return _not_verifiable(\"claim_ledger_unavailable\")"` | — |
-| [SRC-086D574B4E-L000266](../../agents/semantic_claim_verifier.py#L266) | 266 | `"    expected_rows = ledger.get(\"segments\")"` | — |
-| [SRC-086D574B4E-L000267](../../agents/semantic_claim_verifier.py#L267) | 267 | `"    source_rows = prepared.get(\"source_rows\")"` | — |
-| [SRC-086D574B4E-L000268](../../agents/semantic_claim_verifier.py#L268) | 268 | `"    readable_indexes = set(prepared.get(\"readable_source_indexes\") or [])"` | — |
-| [SRC-086D574B4E-L000269](../../agents/semantic_claim_verifier.py#L269) | 269 | `"    if not isinstance(expected_rows, list) or not expected_rows:"` | — |
-| [SRC-086D574B4E-L000270](../../agents/semantic_claim_verifier.py#L270) | 270 | `"        return _not_verifiable(\"no_claim_segments\", ledger)"` | — |
-| [SRC-086D574B4E-L000271](../../agents/semantic_claim_verifier.py#L271) | 271 | `"    if not isinstance(source_rows, list):"` | — |
-| [SRC-086D574B4E-L000272](../../agents/semantic_claim_verifier.py#L272) | 272 | `"        return _not_verifiable(\"source_manifest_unavailable\", ledger)"` | — |
-| [SRC-086D574B4E-L000273](../../agents/semantic_claim_verifier.py#L273) | 273 | `"    expected_by_id = {"` | — |
-| [SRC-086D574B4E-L000274](../../agents/semantic_claim_verifier.py#L274) | 274 | `"        str(row.get(\"segment_id\")): row"` | — |
-| [SRC-086D574B4E-L000275](../../agents/semantic_claim_verifier.py#L275) | 275 | `"        for row in expected_rows if isinstance(row, dict)"` | — |
-| [SRC-086D574B4E-L000276](../../agents/semantic_claim_verifier.py#L276) | 276 | `"    }"` | — |
-| [SRC-086D574B4E-L000277](../../agents/semantic_claim_verifier.py#L277) | 277 | `"    if len(expected_by_id) != len(expected_rows):"` | — |
-| [SRC-086D574B4E-L000278](../../agents/semantic_claim_verifier.py#L278) | 278 | `"        return _not_verifiable(\"duplicate_internal_segment_ids\", ledger)"` | — |
-| [SRC-086D574B4E-L000279](../../agents/semantic_claim_verifier.py#L279) | 279 | `"    try:"` | — |
-| [SRC-086D574B4E-L000280](../../agents/semantic_claim_verifier.py#L280) | 280 | `"        parsed = json.loads(str(raw_response or \"\"))"` | — |
-| [SRC-086D574B4E-L000281](../../agents/semantic_claim_verifier.py#L281) | 281 | `"    except (TypeError, ValueError, json.JSONDecodeError):"` | — |
-| [SRC-086D574B4E-L000282](../../agents/semantic_claim_verifier.py#L282) | 282 | `"        return _not_verifiable(\"invalid_json_response\", ledger)"` | — |
-| [SRC-086D574B4E-L000283](../../agents/semantic_claim_verifier.py#L283) | 283 | `"    if not isinstance(parsed, dict) or set(parsed) != {\"claims\"}:"` | — |
-| [SRC-086D574B4E-L000284](../../agents/semantic_claim_verifier.py#L284) | 284 | `"        return _not_verifiable(\"invalid_response_schema\", ledger)"` | — |
-| [SRC-086D574B4E-L000285](../../agents/semantic_claim_verifier.py#L285) | 285 | `"    rows = parsed.get(\"claims\")"` | — |
-| [SRC-086D574B4E-L000286](../../agents/semantic_claim_verifier.py#L286) | 286 | `"    if not isinstance(rows, list) or len(rows) != len(expected_rows):"` | — |
-| [SRC-086D574B4E-L000287](../../agents/semantic_claim_verifier.py#L287) | 287 | `"        return _not_verifiable(\"claim_rows_missing_or_extra\", ledger)"` | — |
-| [SRC-086D574B4E-L000288](../../agents/semantic_claim_verifier.py#L288) | 288 | `""` | — |
-| [SRC-086D574B4E-L000289](../../agents/semantic_claim_verifier.py#L289) | 289 | `"    seen: set[str] = set()"` | — |
-| [SRC-086D574B4E-L000290](../../agents/semantic_claim_verifier.py#L290) | 290 | `"    assessed: list[dict[str, Any]] = []"` | — |
-| [SRC-086D574B4E-L000291](../../agents/semantic_claim_verifier.py#L291) | 291 | `"    unsupported_ids: list[str] = []"` | — |
-| [SRC-086D574B4E-L000292](../../agents/semantic_claim_verifier.py#L292) | 292 | `"    conflicted_ids: list[str] = []"` | — |
-| [SRC-086D574B4E-L000293](../../agents/semantic_claim_verifier.py#L293) | 293 | `"    factual_supported_count = 0"` | — |
-| [SRC-086D574B4E-L000294](../../agents/semantic_claim_verifier.py#L294) | 294 | `"    non_factual_count = 0"` | — |
-| [SRC-086D574B4E-L000295](../../agents/semantic_claim_verifier.py#L295) | 295 | `"    allowed_sources = set(range(1, len(source_rows) + 1))"` | — |
+| [SRC-086D574B4E-L000231](../../agents/semantic_claim_verifier.py#L231) | 231 | `"    if ("` | — |
+| [SRC-086D574B4E-L000232](../../agents/semantic_claim_verifier.py#L232) | 232 | `"        isinstance(unsupported_numeric, bool)"` | — |
+| [SRC-086D574B4E-L000233](../../agents/semantic_claim_verifier.py#L233) | 233 | `"        or not isinstance(unsupported_numeric, int)"` | — |
+| [SRC-086D574B4E-L000234](../../agents/semantic_claim_verifier.py#L234) | 234 | `"        or unsupported_numeric < 0"` | — |
+| [SRC-086D574B4E-L000235](../../agents/semantic_claim_verifier.py#L235) | 235 | `"    ):"` | — |
+| [SRC-086D574B4E-L000236](../../agents/semantic_claim_verifier.py#L236) | 236 | `"        return _not_verifiable("` | — |
+| [SRC-086D574B4E-L000237](../../agents/semantic_claim_verifier.py#L237) | 237 | `"            \"invalid_numeric_integrity_metadata\", prepared.get(\"ledger\")"` | — |
+| [SRC-086D574B4E-L000238](../../agents/semantic_claim_verifier.py#L238) | 238 | `"        )"` | — |
+| [SRC-086D574B4E-L000239](../../agents/semantic_claim_verifier.py#L239) | 239 | `"    if unsupported_numeric:"` | — |
+| [SRC-086D574B4E-L000240](../../agents/semantic_claim_verifier.py#L240) | 240 | `"        return _not_verifiable(\"deterministic_cited_numeric_support_failed\", prepared.get(\"ledger\"))"` | — |
+| [SRC-086D574B4E-L000241](../../agents/semantic_claim_verifier.py#L241) | 241 | `"    for claim in prepared.get(\"ledger\", {}).get(\"segments\", []):"` | — |
+| [SRC-086D574B4E-L000242](../../agents/semantic_claim_verifier.py#L242) | 242 | `"        if not isinstance(claim, dict):"` | — |
+| [SRC-086D574B4E-L000243](../../agents/semantic_claim_verifier.py#L243) | 243 | `"            return _not_verifiable(\"invalid_claim_segment\", prepared.get(\"ledger\"))"` | — |
+| [SRC-086D574B4E-L000244](../../agents/semantic_claim_verifier.py#L244) | 244 | `"        for reference in claim.get(\"sources\") or []:"` | — |
+| [SRC-086D574B4E-L000245](../../agents/semantic_claim_verifier.py#L245) | 245 | `"            if not isinstance(reference, dict):"` | — |
+| [SRC-086D574B4E-L000246](../../agents/semantic_claim_verifier.py#L246) | 246 | `"                return _not_verifiable(\"invalid_claim_source_reference\", prepared.get(\"ledger\"))"` | — |
+| [SRC-086D574B4E-L000247](../../agents/semantic_claim_verifier.py#L247) | 247 | `"            metadata = reference.get(\"metadata_audit\")"` | — |
+| [SRC-086D574B4E-L000248](../../agents/semantic_claim_verifier.py#L248) | 248 | `"            if not isinstance(metadata, dict):"` | — |
+| [SRC-086D574B4E-L000249](../../agents/semantic_claim_verifier.py#L249) | 249 | `"                return _not_verifiable(\"source_metadata_audit_missing\", prepared.get(\"ledger\"))"` | — |
+| [SRC-086D574B4E-L000250](../../agents/semantic_claim_verifier.py#L250) | 250 | `"            missing = set(metadata.get(\"required_fields_missing\") or [])"` | — |
+| [SRC-086D574B4E-L000251](../../agents/semantic_claim_verifier.py#L251) | 251 | `"            if \"valid_http_source_url\" in missing or \"readable_source_evidence\" in missing:"` | — |
+| [SRC-086D574B4E-L000252](../../agents/semantic_claim_verifier.py#L252) | 252 | `"                return _not_verifiable(\"deterministic_source_provenance_failed\", prepared.get(\"ledger\"))"` | — |
+| [SRC-086D574B4E-L000253](../../agents/semantic_claim_verifier.py#L253) | 253 | `"            if metadata.get(\"population_scope_required\") is True and ("` | — |
+| [SRC-086D574B4E-L000254](../../agents/semantic_claim_verifier.py#L254) | 254 | `"                \"data_reference_period_for_population_claim\" in missing"` | — |
+| [SRC-086D574B4E-L000255](../../agents/semantic_claim_verifier.py#L255) | 255 | `"                or \"geographic_scope_for_population_claim\" in missing"` | — |
+| [SRC-086D574B4E-L000256](../../agents/semantic_claim_verifier.py#L256) | 256 | `"            ):"` | — |
+| [SRC-086D574B4E-L000257](../../agents/semantic_claim_verifier.py#L257) | 257 | `"                return _not_verifiable(\"population_scope_metadata_incomplete\", prepared.get(\"ledger\"))"` | — |
+| [SRC-086D574B4E-L000258](../../agents/semantic_claim_verifier.py#L258) | 258 | `"    return {\"status\": \"passed\", \"reason\": None}"` | — |
+| [SRC-086D574B4E-L000259](../../agents/semantic_claim_verifier.py#L259) | 259 | `""` | — |
+| [SRC-086D574B4E-L000260](../../agents/semantic_claim_verifier.py#L260) | 260 | `""` | — |
+| [SRC-086D574B4E-L000261](../../agents/semantic_claim_verifier.py#L261) | 261 | `"def parse_semantic_verification_response("` | — |
+| [SRC-086D574B4E-L000262](../../agents/semantic_claim_verifier.py#L262) | 262 | `"    raw_response: str,"` | — |
+| [SRC-086D574B4E-L000263](../../agents/semantic_claim_verifier.py#L263) | 263 | `"    prepared: dict[str, Any],"` | — |
+| [SRC-086D574B4E-L000264](../../agents/semantic_claim_verifier.py#L264) | 264 | `") -> dict[str, Any]:"` | — |
+| [SRC-086D574B4E-L000265](../../agents/semantic_claim_verifier.py#L265) | 265 | `"    \"\"\"Parse and validate a strict one-row-per-claim assessment; fail closed.\"\"\""` | — |
+| [SRC-086D574B4E-L000266](../../agents/semantic_claim_verifier.py#L266) | 266 | `"    if prepared.get(\"status\") != \"ready\":"` | — |
+| [SRC-086D574B4E-L000267](../../agents/semantic_claim_verifier.py#L267) | 267 | `"        return _not_verifiable(str(prepared.get(\"reason\") or \"request_not_ready\"))"` | — |
+| [SRC-086D574B4E-L000268](../../agents/semantic_claim_verifier.py#L268) | 268 | `"    deterministic = deterministic_claim_screen(prepared)"` | — |
+| [SRC-086D574B4E-L000269](../../agents/semantic_claim_verifier.py#L269) | 269 | `"    if deterministic.get(\"status\") != \"passed\":"` | — |
+| [SRC-086D574B4E-L000270](../../agents/semantic_claim_verifier.py#L270) | 270 | `"        return deterministic"` | — |
+| [SRC-086D574B4E-L000271](../../agents/semantic_claim_verifier.py#L271) | 271 | `"    ledger = prepared.get(\"ledger\")"` | — |
+| [SRC-086D574B4E-L000272](../../agents/semantic_claim_verifier.py#L272) | 272 | `"    if not isinstance(ledger, dict):"` | — |
+| [SRC-086D574B4E-L000273](../../agents/semantic_claim_verifier.py#L273) | 273 | `"        return _not_verifiable(\"claim_ledger_unavailable\")"` | — |
+| [SRC-086D574B4E-L000274](../../agents/semantic_claim_verifier.py#L274) | 274 | `"    expected_rows = ledger.get(\"segments\")"` | — |
+| [SRC-086D574B4E-L000275](../../agents/semantic_claim_verifier.py#L275) | 275 | `"    source_rows = prepared.get(\"source_rows\")"` | — |
+| [SRC-086D574B4E-L000276](../../agents/semantic_claim_verifier.py#L276) | 276 | `"    readable_indexes = set(prepared.get(\"readable_source_indexes\") or [])"` | — |
+| [SRC-086D574B4E-L000277](../../agents/semantic_claim_verifier.py#L277) | 277 | `"    if not isinstance(expected_rows, list) or not expected_rows:"` | — |
+| [SRC-086D574B4E-L000278](../../agents/semantic_claim_verifier.py#L278) | 278 | `"        return _not_verifiable(\"no_claim_segments\", ledger)"` | — |
+| [SRC-086D574B4E-L000279](../../agents/semantic_claim_verifier.py#L279) | 279 | `"    if not isinstance(source_rows, list):"` | — |
+| [SRC-086D574B4E-L000280](../../agents/semantic_claim_verifier.py#L280) | 280 | `"        return _not_verifiable(\"source_manifest_unavailable\", ledger)"` | — |
+| [SRC-086D574B4E-L000281](../../agents/semantic_claim_verifier.py#L281) | 281 | `"    expected_by_id = {"` | — |
+| [SRC-086D574B4E-L000282](../../agents/semantic_claim_verifier.py#L282) | 282 | `"        str(row.get(\"segment_id\")): row"` | — |
+| [SRC-086D574B4E-L000283](../../agents/semantic_claim_verifier.py#L283) | 283 | `"        for row in expected_rows if isinstance(row, dict)"` | — |
+| [SRC-086D574B4E-L000284](../../agents/semantic_claim_verifier.py#L284) | 284 | `"    }"` | — |
+| [SRC-086D574B4E-L000285](../../agents/semantic_claim_verifier.py#L285) | 285 | `"    if len(expected_by_id) != len(expected_rows):"` | — |
+| [SRC-086D574B4E-L000286](../../agents/semantic_claim_verifier.py#L286) | 286 | `"        return _not_verifiable(\"duplicate_internal_segment_ids\", ledger)"` | — |
+| [SRC-086D574B4E-L000287](../../agents/semantic_claim_verifier.py#L287) | 287 | `"    try:"` | — |
+| [SRC-086D574B4E-L000288](../../agents/semantic_claim_verifier.py#L288) | 288 | `"        parsed = json.loads(str(raw_response or \"\"))"` | — |
+| [SRC-086D574B4E-L000289](../../agents/semantic_claim_verifier.py#L289) | 289 | `"    except (TypeError, ValueError, json.JSONDecodeError):"` | — |
+| [SRC-086D574B4E-L000290](../../agents/semantic_claim_verifier.py#L290) | 290 | `"        return _not_verifiable(\"invalid_json_response\", ledger)"` | — |
+| [SRC-086D574B4E-L000291](../../agents/semantic_claim_verifier.py#L291) | 291 | `"    if not isinstance(parsed, dict) or set(parsed) != {\"claims\"}:"` | — |
+| [SRC-086D574B4E-L000292](../../agents/semantic_claim_verifier.py#L292) | 292 | `"        return _not_verifiable(\"invalid_response_schema\", ledger)"` | — |
+| [SRC-086D574B4E-L000293](../../agents/semantic_claim_verifier.py#L293) | 293 | `"    rows = parsed.get(\"claims\")"` | — |
+| [SRC-086D574B4E-L000294](../../agents/semantic_claim_verifier.py#L294) | 294 | `"    if not isinstance(rows, list) or len(rows) != len(expected_rows):"` | — |
+| [SRC-086D574B4E-L000295](../../agents/semantic_claim_verifier.py#L295) | 295 | `"        return _not_verifiable(\"claim_rows_missing_or_extra\", ledger)"` | — |
 | [SRC-086D574B4E-L000296](../../agents/semantic_claim_verifier.py#L296) | 296 | `""` | — |
-| [SRC-086D574B4E-L000297](../../agents/semantic_claim_verifier.py#L297) | 297 | `"    for row in rows:"` | — |
-| [SRC-086D574B4E-L000298](../../agents/semantic_claim_verifier.py#L298) | 298 | `"        if not isinstance(row, dict) or set(row) != {"` | — |
-| [SRC-086D574B4E-L000299](../../agents/semantic_claim_verifier.py#L299) | 299 | `"            \"segment_id\", \"assessment\", \"supporting_source_indexes\","` | — |
-| [SRC-086D574B4E-L000300](../../agents/semantic_claim_verifier.py#L300) | 300 | `"            \"contradicting_source_indexes\","` | — |
-| [SRC-086D574B4E-L000301](../../agents/semantic_claim_verifier.py#L301) | 301 | `"        }:"` | — |
-| [SRC-086D574B4E-L000302](../../agents/semantic_claim_verifier.py#L302) | 302 | `"            return _not_verifiable(\"invalid_claim_row_schema\", ledger)"` | — |
-| [SRC-086D574B4E-L000303](../../agents/semantic_claim_verifier.py#L303) | 303 | `"        segment_id = row.get(\"segment_id\")"` | — |
-| [SRC-086D574B4E-L000304](../../agents/semantic_claim_verifier.py#L304) | 304 | `"        assessment = row.get(\"assessment\")"` | — |
-| [SRC-086D574B4E-L000305](../../agents/semantic_claim_verifier.py#L305) | 305 | `"        if not isinstance(segment_id, str) or segment_id not in expected_by_id or segment_id in seen:"` | — |
-| [SRC-086D574B4E-L000306](../../agents/semantic_claim_verifier.py#L306) | 306 | `"            return _not_verifiable(\"unknown_or_duplicate_segment_id\", ledger)"` | — |
-| [SRC-086D574B4E-L000307](../../agents/semantic_claim_verifier.py#L307) | 307 | `"        if not isinstance(assessment, str) or assessment not in _ACCEPTED_ASSESSMENTS:"` | — |
-| [SRC-086D574B4E-L000308](../../agents/semantic_claim_verifier.py#L308) | 308 | `"            return _not_verifiable(\"unknown_assessment_label\", ledger)"` | — |
-| [SRC-086D574B4E-L000309](../../agents/semantic_claim_verifier.py#L309) | 309 | `"        seen.add(segment_id)"` | — |
-| [SRC-086D574B4E-L000310](../../agents/semantic_claim_verifier.py#L310) | 310 | `"        supporting = row.get(\"supporting_source_indexes\")"` | — |
-| [SRC-086D574B4E-L000311](../../agents/semantic_claim_verifier.py#L311) | 311 | `"        contradicting = row.get(\"contradicting_source_indexes\")"` | — |
-| [SRC-086D574B4E-L000312](../../agents/semantic_claim_verifier.py#L312) | 312 | `"        if not isinstance(supporting, list) or not isinstance(contradicting, list):"` | — |
-| [SRC-086D574B4E-L000313](../../agents/semantic_claim_verifier.py#L313) | 313 | `"            return _not_verifiable(\"source_indexes_must_be_lists\", ledger)"` | — |
-| [SRC-086D574B4E-L000314](../../agents/semantic_claim_verifier.py#L314) | 314 | `"        if len(supporting) > 8 or len(contradicting) > 8:"` | — |
-| [SRC-086D574B4E-L000315](../../agents/semantic_claim_verifier.py#L315) | 315 | `"            return _not_verifiable(\"source_index_list_too_large\", ledger)"` | — |
-| [SRC-086D574B4E-L000316](../../agents/semantic_claim_verifier.py#L316) | 316 | `"        if any(isinstance(value, bool) or not isinstance(value, int) for value in supporting + contradicting):"` | — |
-| [SRC-086D574B4E-L000317](../../agents/semantic_claim_verifier.py#L317) | 317 | `"            return _not_verifiable(\"source_indexes_must_be_integers\", ledger)"` | — |
-| [SRC-086D574B4E-L000318](../../agents/semantic_claim_verifier.py#L318) | 318 | `"        if len(set(supporting)) != len(supporting) or len(set(contradicting)) != len(contradicting):"` | — |
-| [SRC-086D574B4E-L000319](../../agents/semantic_claim_verifier.py#L319) | 319 | `"            return _not_verifiable(\"duplicate_source_indexes\", ledger)"` | — |
-| [SRC-086D574B4E-L000320](../../agents/semantic_claim_verifier.py#L320) | 320 | `"        if not set(supporting + contradicting).issubset(allowed_sources):"` | — |
-| [SRC-086D574B4E-L000321](../../agents/semantic_claim_verifier.py#L321) | 321 | `"            return _not_verifiable(\"source_index_out_of_range\", ledger)"` | — |
-| [SRC-086D574B4E-L000322](../../agents/semantic_claim_verifier.py#L322) | 322 | `"        segment = expected_by_id[segment_id]"` | — |
-| [SRC-086D574B4E-L000323](../../agents/semantic_claim_verifier.py#L323) | 323 | `"        cited_indexes = set(segment.get(\"citation_indexes\") or [])"` | — |
-| [SRC-086D574B4E-L000324](../../agents/semantic_claim_verifier.py#L324) | 324 | `"        if not set(supporting).issubset(cited_indexes):"` | — |
-| [SRC-086D574B4E-L000325](../../agents/semantic_claim_verifier.py#L325) | 325 | `"            return _not_verifiable(\"support_must_use_same_segment_citations\", ledger)"` | — |
-| [SRC-086D574B4E-L000326](../../agents/semantic_claim_verifier.py#L326) | 326 | `"        if not set(supporting + contradicting).issubset(readable_indexes):"` | — |
-| [SRC-086D574B4E-L000327](../../agents/semantic_claim_verifier.py#L327) | 327 | `"            return _not_verifiable(\"source_without_readable_evidence_used\", ledger)"` | — |
-| [SRC-086D574B4E-L000328](../../agents/semantic_claim_verifier.py#L328) | 328 | `""` | — |
-| [SRC-086D574B4E-L000329](../../agents/semantic_claim_verifier.py#L329) | 329 | `"        has_support = bool(supporting)"` | — |
-| [SRC-086D574B4E-L000330](../../agents/semantic_claim_verifier.py#L330) | 330 | `"        has_contradiction = bool(contradicting)"` | — |
-| [SRC-086D574B4E-L000331](../../agents/semantic_claim_verifier.py#L331) | 331 | `"        citations_present = bool(cited_indexes)"` | — |
-| [SRC-086D574B4E-L000332](../../agents/semantic_claim_verifier.py#L332) | 332 | `"        if assessment == \"supported\" and not (has_support and not has_contradiction):"` | — |
-| [SRC-086D574B4E-L000333](../../agents/semantic_claim_verifier.py#L333) | 333 | `"            return _not_verifiable(\"supported_assessment_has_invalid_evidence\", ledger)"` | — |
-| [SRC-086D574B4E-L000334](../../agents/semantic_claim_verifier.py#L334) | 334 | `"        if assessment == \"contradicted\" and not (has_contradiction and not has_support):"` | — |
-| [SRC-086D574B4E-L000335](../../agents/semantic_claim_verifier.py#L335) | 335 | `"            return _not_verifiable(\"contradicted_assessment_has_invalid_evidence\", ledger)"` | — |
-| [SRC-086D574B4E-L000336](../../agents/semantic_claim_verifier.py#L336) | 336 | `"        if assessment == \"conflicted\" and not (has_support and has_contradiction):"` | — |
-| [SRC-086D574B4E-L000337](../../agents/semantic_claim_verifier.py#L337) | 337 | `"            return _not_verifiable(\"conflicted_assessment_has_invalid_evidence\", ledger)"` | — |
-| [SRC-086D574B4E-L000338](../../agents/semantic_claim_verifier.py#L338) | 338 | `"        if assessment == \"insufficient\" and (has_support or has_contradiction):"` | — |
-| [SRC-086D574B4E-L000339](../../agents/semantic_claim_verifier.py#L339) | 339 | `"            return _not_verifiable(\"insufficient_assessment_has_evidence_indexes\", ledger)"` | — |
-| [SRC-086D574B4E-L000340](../../agents/semantic_claim_verifier.py#L340) | 340 | `"        if assessment == \"non_factual\" and (citations_present or has_support or has_contradiction):"` | — |
-| [SRC-086D574B4E-L000341](../../agents/semantic_claim_verifier.py#L341) | 341 | `"            return _not_verifiable(\"non_factual_assessment_has_citations\", ledger)"` | — |
-| [SRC-086D574B4E-L000342](../../agents/semantic_claim_verifier.py#L342) | 342 | `"        if assessment == \"non_factual\" and not _is_safe_non_factual_heading("` | — |
-| [SRC-086D574B4E-L000343](../../agents/semantic_claim_verifier.py#L343) | 343 | `"            segment.get(\"text\")"` | — |
-| [SRC-086D574B4E-L000344](../../agents/semantic_claim_verifier.py#L344) | 344 | `"        ):"` | — |
-| [SRC-086D574B4E-L000345](../../agents/semantic_claim_verifier.py#L345) | 345 | `"            return _not_verifiable("` | — |
-| [SRC-086D574B4E-L000346](../../agents/semantic_claim_verifier.py#L346) | 346 | `"                \"non_factual_label_not_deterministically_safe\", ledger"` | — |
-| [SRC-086D574B4E-L000347](../../agents/semantic_claim_verifier.py#L347) | 347 | `"            )"` | — |
-| [SRC-086D574B4E-L000348](../../agents/semantic_claim_verifier.py#L348) | 348 | `""` | — |
-| [SRC-086D574B4E-L000349](../../agents/semantic_claim_verifier.py#L349) | 349 | `"        if assessment == \"supported\":"` | — |
-| [SRC-086D574B4E-L000350](../../agents/semantic_claim_verifier.py#L350) | 350 | `"            factual_supported_count += 1"` | — |
-| [SRC-086D574B4E-L000351](../../agents/semantic_claim_verifier.py#L351) | 351 | `"        elif assessment == \"non_factual\":"` | — |
-| [SRC-086D574B4E-L000352](../../agents/semantic_claim_verifier.py#L352) | 352 | `"            non_factual_count += 1"` | — |
-| [SRC-086D574B4E-L000353](../../agents/semantic_claim_verifier.py#L353) | 353 | `"        else:"` | — |
-| [SRC-086D574B4E-L000354](../../agents/semantic_claim_verifier.py#L354) | 354 | `"            unsupported_ids.append(segment_id)"` | — |
-| [SRC-086D574B4E-L000355](../../agents/semantic_claim_verifier.py#L355) | 355 | `"            if assessment == \"conflicted\":"` | — |
-| [SRC-086D574B4E-L000356](../../agents/semantic_claim_verifier.py#L356) | 356 | `"                conflicted_ids.append(segment_id)"` | — |
-| [SRC-086D574B4E-L000357](../../agents/semantic_claim_verifier.py#L357) | 357 | `"        assessed.append({"` | — |
-| [SRC-086D574B4E-L000358](../../agents/semantic_claim_verifier.py#L358) | 358 | `"            \"segment_id\": segment_id,"` | — |
-| [SRC-086D574B4E-L000359](../../agents/semantic_claim_verifier.py#L359) | 359 | `"            \"assessment\": assessment,"` | — |
-| [SRC-086D574B4E-L000360](../../agents/semantic_claim_verifier.py#L360) | 360 | `"            \"supporting_source_indexes\": supporting,"` | — |
-| [SRC-086D574B4E-L000361](../../agents/semantic_claim_verifier.py#L361) | 361 | `"            \"contradicting_source_indexes\": contradicting,"` | — |
-| [SRC-086D574B4E-L000362](../../agents/semantic_claim_verifier.py#L362) | 362 | `"        })"` | — |
-| [SRC-086D574B4E-L000363](../../agents/semantic_claim_verifier.py#L363) | 363 | `""` | — |
-| [SRC-086D574B4E-L000364](../../agents/semantic_claim_verifier.py#L364) | 364 | `"    if seen != set(expected_by_id):"` | — |
-| [SRC-086D574B4E-L000365](../../agents/semantic_claim_verifier.py#L365) | 365 | `"        return _not_verifiable(\"claim_rows_incomplete\", ledger)"` | — |
-| [SRC-086D574B4E-L000366](../../agents/semantic_claim_verifier.py#L366) | 366 | `"    passed = not unsupported_ids"` | — |
-| [SRC-086D574B4E-L000367](../../agents/semantic_claim_verifier.py#L367) | 367 | `"    status = ("` | — |
-| [SRC-086D574B4E-L000368](../../agents/semantic_claim_verifier.py#L368) | 368 | `"        \"completed_all_claims_supported\" if passed and factual_supported_count"` | — |
-| [SRC-086D574B4E-L000369](../../agents/semantic_claim_verifier.py#L369) | 369 | `"        else \"completed_no_factual_claims\" if passed"` | — |
-| [SRC-086D574B4E-L000370](../../agents/semantic_claim_verifier.py#L370) | 370 | `"        else \"unsupported_claims_detected\""` | — |
-| [SRC-086D574B4E-L000371](../../agents/semantic_claim_verifier.py#L371) | 371 | `"    )"` | — |
-| [SRC-086D574B4E-L000372](../../agents/semantic_claim_verifier.py#L372) | 372 | `"    return {"` | — |
-| [SRC-086D574B4E-L000373](../../agents/semantic_claim_verifier.py#L373) | 373 | `"        \"status\": status,"` | — |
-| [SRC-086D574B4E-L000374](../../agents/semantic_claim_verifier.py#L374) | 374 | `"        \"withhold_answer\": not passed,"` | — |
-| [SRC-086D574B4E-L000375](../../agents/semantic_claim_verifier.py#L375) | 375 | `"        \"reason\": None if passed else \"one_or_more_claims_lack_unconflicted_cited_support\","` | — |
-| [SRC-086D574B4E-L000376](../../agents/semantic_claim_verifier.py#L376) | 376 | `"        \"semantic_verification\": \"model_assessed_source_support\","` | — |
-| [SRC-086D574B4E-L000377](../../agents/semantic_claim_verifier.py#L377) | 377 | `"        \"fact_correctness\": \"not_verified\","` | — |
-| [SRC-086D574B4E-L000378](../../agents/semantic_claim_verifier.py#L378) | 378 | `"        \"claim_count\": len(assessed),"` | — |
-| [SRC-086D574B4E-L000379](../../agents/semantic_claim_verifier.py#L379) | 379 | `"        \"factual_supported_count\": factual_supported_count,"` | — |
-| [SRC-086D574B4E-L000380](../../agents/semantic_claim_verifier.py#L380) | 380 | `"        \"non_factual_count\": non_factual_count,"` | — |
-| [SRC-086D574B4E-L000381](../../agents/semantic_claim_verifier.py#L381) | 381 | `"        \"unsupported_claim_count\": len(unsupported_ids),"` | — |
-| [SRC-086D574B4E-L000382](../../agents/semantic_claim_verifier.py#L382) | 382 | `"        \"unsupported_segment_ids\": unsupported_ids,"` | — |
-| [SRC-086D574B4E-L000383](../../agents/semantic_claim_verifier.py#L383) | 383 | `"        \"conflicted_segment_ids\": conflicted_ids,"` | — |
-| [SRC-086D574B4E-L000384](../../agents/semantic_claim_verifier.py#L384) | 384 | `"        \"claims\": assessed,"` | — |
-| [SRC-086D574B4E-L000385](../../agents/semantic_claim_verifier.py#L385) | 385 | `"        \"limitations\": ["` | — |
-| [SRC-086D574B4E-L000386](../../agents/semantic_claim_verifier.py#L386) | 386 | `"            \"This is a model assessment of source support, not proof of real-world truth.\","` | — |
-| [SRC-086D574B4E-L000387](../../agents/semantic_claim_verifier.py#L387) | 387 | `"            \"The verifier uses a distinct model identifier but the same configured provider endpoint and credentials.\","` | — |
-| [SRC-086D574B4E-L000388](../../agents/semantic_claim_verifier.py#L388) | 388 | `"            \"Model misclassification remains possible; critical claims may require a primary source or human review.\","` | — |
-| [SRC-086D574B4E-L000389](../../agents/semantic_claim_verifier.py#L389) | 389 | `"        ],"` | — |
-| [SRC-086D574B4E-L000390](../../agents/semantic_claim_verifier.py#L390) | 390 | `"    }"` | — |
+| [SRC-086D574B4E-L000297](../../agents/semantic_claim_verifier.py#L297) | 297 | `"    seen: set[str] = set()"` | — |
+| [SRC-086D574B4E-L000298](../../agents/semantic_claim_verifier.py#L298) | 298 | `"    assessed: list[dict[str, Any]] = []"` | — |
+| [SRC-086D574B4E-L000299](../../agents/semantic_claim_verifier.py#L299) | 299 | `"    unsupported_ids: list[str] = []"` | — |
+| [SRC-086D574B4E-L000300](../../agents/semantic_claim_verifier.py#L300) | 300 | `"    conflicted_ids: list[str] = []"` | — |
+| [SRC-086D574B4E-L000301](../../agents/semantic_claim_verifier.py#L301) | 301 | `"    factual_supported_count = 0"` | — |
+| [SRC-086D574B4E-L000302](../../agents/semantic_claim_verifier.py#L302) | 302 | `"    non_factual_count = 0"` | — |
+| [SRC-086D574B4E-L000303](../../agents/semantic_claim_verifier.py#L303) | 303 | `"    allowed_sources = set(range(1, len(source_rows) + 1))"` | — |
+| [SRC-086D574B4E-L000304](../../agents/semantic_claim_verifier.py#L304) | 304 | `""` | — |
+| [SRC-086D574B4E-L000305](../../agents/semantic_claim_verifier.py#L305) | 305 | `"    for row in rows:"` | — |
+| [SRC-086D574B4E-L000306](../../agents/semantic_claim_verifier.py#L306) | 306 | `"        if not isinstance(row, dict) or set(row) != {"` | — |
+| [SRC-086D574B4E-L000307](../../agents/semantic_claim_verifier.py#L307) | 307 | `"            \"segment_id\", \"assessment\", \"supporting_source_indexes\","` | — |
+| [SRC-086D574B4E-L000308](../../agents/semantic_claim_verifier.py#L308) | 308 | `"            \"contradicting_source_indexes\","` | — |
+| [SRC-086D574B4E-L000309](../../agents/semantic_claim_verifier.py#L309) | 309 | `"        }:"` | — |
+| [SRC-086D574B4E-L000310](../../agents/semantic_claim_verifier.py#L310) | 310 | `"            return _not_verifiable(\"invalid_claim_row_schema\", ledger)"` | — |
+| [SRC-086D574B4E-L000311](../../agents/semantic_claim_verifier.py#L311) | 311 | `"        segment_id = row.get(\"segment_id\")"` | — |
+| [SRC-086D574B4E-L000312](../../agents/semantic_claim_verifier.py#L312) | 312 | `"        assessment = row.get(\"assessment\")"` | — |
+| [SRC-086D574B4E-L000313](../../agents/semantic_claim_verifier.py#L313) | 313 | `"        if not isinstance(segment_id, str) or segment_id not in expected_by_id or segment_id in seen:"` | — |
+| [SRC-086D574B4E-L000314](../../agents/semantic_claim_verifier.py#L314) | 314 | `"            return _not_verifiable(\"unknown_or_duplicate_segment_id\", ledger)"` | — |
+| [SRC-086D574B4E-L000315](../../agents/semantic_claim_verifier.py#L315) | 315 | `"        if not isinstance(assessment, str) or assessment not in _ACCEPTED_ASSESSMENTS:"` | — |
+| [SRC-086D574B4E-L000316](../../agents/semantic_claim_verifier.py#L316) | 316 | `"            return _not_verifiable(\"unknown_assessment_label\", ledger)"` | — |
+| [SRC-086D574B4E-L000317](../../agents/semantic_claim_verifier.py#L317) | 317 | `"        seen.add(segment_id)"` | — |
+| [SRC-086D574B4E-L000318](../../agents/semantic_claim_verifier.py#L318) | 318 | `"        supporting = row.get(\"supporting_source_indexes\")"` | — |
+| [SRC-086D574B4E-L000319](../../agents/semantic_claim_verifier.py#L319) | 319 | `"        contradicting = row.get(\"contradicting_source_indexes\")"` | — |
+| [SRC-086D574B4E-L000320](../../agents/semantic_claim_verifier.py#L320) | 320 | `"        if not isinstance(supporting, list) or not isinstance(contradicting, list):"` | — |
+| [SRC-086D574B4E-L000321](../../agents/semantic_claim_verifier.py#L321) | 321 | `"            return _not_verifiable(\"source_indexes_must_be_lists\", ledger)"` | — |
+| [SRC-086D574B4E-L000322](../../agents/semantic_claim_verifier.py#L322) | 322 | `"        if len(supporting) > 8 or len(contradicting) > 8:"` | — |
+| [SRC-086D574B4E-L000323](../../agents/semantic_claim_verifier.py#L323) | 323 | `"            return _not_verifiable(\"source_index_list_too_large\", ledger)"` | — |
+| [SRC-086D574B4E-L000324](../../agents/semantic_claim_verifier.py#L324) | 324 | `"        if any(isinstance(value, bool) or not isinstance(value, int) for value in supporting + contradicting):"` | — |
+| [SRC-086D574B4E-L000325](../../agents/semantic_claim_verifier.py#L325) | 325 | `"            return _not_verifiable(\"source_indexes_must_be_integers\", ledger)"` | — |
+| [SRC-086D574B4E-L000326](../../agents/semantic_claim_verifier.py#L326) | 326 | `"        if len(set(supporting)) != len(supporting) or len(set(contradicting)) != len(contradicting):"` | — |
+| [SRC-086D574B4E-L000327](../../agents/semantic_claim_verifier.py#L327) | 327 | `"            return _not_verifiable(\"duplicate_source_indexes\", ledger)"` | — |
+| [SRC-086D574B4E-L000328](../../agents/semantic_claim_verifier.py#L328) | 328 | `"        if not set(supporting + contradicting).issubset(allowed_sources):"` | — |
+| [SRC-086D574B4E-L000329](../../agents/semantic_claim_verifier.py#L329) | 329 | `"            return _not_verifiable(\"source_index_out_of_range\", ledger)"` | — |
+| [SRC-086D574B4E-L000330](../../agents/semantic_claim_verifier.py#L330) | 330 | `"        segment = expected_by_id[segment_id]"` | — |
+| [SRC-086D574B4E-L000331](../../agents/semantic_claim_verifier.py#L331) | 331 | `"        cited_indexes = set(segment.get(\"citation_indexes\") or [])"` | — |
+| [SRC-086D574B4E-L000332](../../agents/semantic_claim_verifier.py#L332) | 332 | `"        if not set(supporting).issubset(cited_indexes):"` | — |
+| [SRC-086D574B4E-L000333](../../agents/semantic_claim_verifier.py#L333) | 333 | `"            return _not_verifiable(\"support_must_use_same_segment_citations\", ledger)"` | — |
+| [SRC-086D574B4E-L000334](../../agents/semantic_claim_verifier.py#L334) | 334 | `"        if not set(supporting + contradicting).issubset(readable_indexes):"` | — |
+| [SRC-086D574B4E-L000335](../../agents/semantic_claim_verifier.py#L335) | 335 | `"            return _not_verifiable(\"source_without_readable_evidence_used\", ledger)"` | — |
+| [SRC-086D574B4E-L000336](../../agents/semantic_claim_verifier.py#L336) | 336 | `""` | — |
+| [SRC-086D574B4E-L000337](../../agents/semantic_claim_verifier.py#L337) | 337 | `"        has_support = bool(supporting)"` | — |
+| [SRC-086D574B4E-L000338](../../agents/semantic_claim_verifier.py#L338) | 338 | `"        has_contradiction = bool(contradicting)"` | — |
+| [SRC-086D574B4E-L000339](../../agents/semantic_claim_verifier.py#L339) | 339 | `"        citations_present = bool(cited_indexes)"` | — |
+| [SRC-086D574B4E-L000340](../../agents/semantic_claim_verifier.py#L340) | 340 | `"        if assessment == \"supported\" and not (has_support and not has_contradiction):"` | — |
+| [SRC-086D574B4E-L000341](../../agents/semantic_claim_verifier.py#L341) | 341 | `"            return _not_verifiable(\"supported_assessment_has_invalid_evidence\", ledger)"` | — |
+| [SRC-086D574B4E-L000342](../../agents/semantic_claim_verifier.py#L342) | 342 | `"        if assessment == \"contradicted\" and not (has_contradiction and not has_support):"` | — |
+| [SRC-086D574B4E-L000343](../../agents/semantic_claim_verifier.py#L343) | 343 | `"            return _not_verifiable(\"contradicted_assessment_has_invalid_evidence\", ledger)"` | — |
+| [SRC-086D574B4E-L000344](../../agents/semantic_claim_verifier.py#L344) | 344 | `"        if assessment == \"conflicted\" and not (has_support and has_contradiction):"` | — |
+| [SRC-086D574B4E-L000345](../../agents/semantic_claim_verifier.py#L345) | 345 | `"            return _not_verifiable(\"conflicted_assessment_has_invalid_evidence\", ledger)"` | — |
+| [SRC-086D574B4E-L000346](../../agents/semantic_claim_verifier.py#L346) | 346 | `"        if assessment == \"insufficient\" and (has_support or has_contradiction):"` | — |
+| [SRC-086D574B4E-L000347](../../agents/semantic_claim_verifier.py#L347) | 347 | `"            return _not_verifiable(\"insufficient_assessment_has_evidence_indexes\", ledger)"` | — |
+| [SRC-086D574B4E-L000348](../../agents/semantic_claim_verifier.py#L348) | 348 | `"        if assessment == \"non_factual\" and (citations_present or has_support or has_contradiction):"` | — |
+| [SRC-086D574B4E-L000349](../../agents/semantic_claim_verifier.py#L349) | 349 | `"            return _not_verifiable(\"non_factual_assessment_has_citations\", ledger)"` | — |
+| [SRC-086D574B4E-L000350](../../agents/semantic_claim_verifier.py#L350) | 350 | `"        if assessment == \"non_factual\" and not _is_safe_non_factual_heading("` | — |
+| [SRC-086D574B4E-L000351](../../agents/semantic_claim_verifier.py#L351) | 351 | `"            segment.get(\"text\")"` | — |
+| [SRC-086D574B4E-L000352](../../agents/semantic_claim_verifier.py#L352) | 352 | `"        ):"` | — |
+| [SRC-086D574B4E-L000353](../../agents/semantic_claim_verifier.py#L353) | 353 | `"            return _not_verifiable("` | — |
+| [SRC-086D574B4E-L000354](../../agents/semantic_claim_verifier.py#L354) | 354 | `"                \"non_factual_label_not_deterministically_safe\", ledger"` | — |
+| [SRC-086D574B4E-L000355](../../agents/semantic_claim_verifier.py#L355) | 355 | `"            )"` | — |
+| [SRC-086D574B4E-L000356](../../agents/semantic_claim_verifier.py#L356) | 356 | `""` | — |
+| [SRC-086D574B4E-L000357](../../agents/semantic_claim_verifier.py#L357) | 357 | `"        if assessment == \"supported\":"` | — |
+| [SRC-086D574B4E-L000358](../../agents/semantic_claim_verifier.py#L358) | 358 | `"            factual_supported_count += 1"` | — |
+| [SRC-086D574B4E-L000359](../../agents/semantic_claim_verifier.py#L359) | 359 | `"        elif assessment == \"non_factual\":"` | — |
+| [SRC-086D574B4E-L000360](../../agents/semantic_claim_verifier.py#L360) | 360 | `"            non_factual_count += 1"` | — |
+| [SRC-086D574B4E-L000361](../../agents/semantic_claim_verifier.py#L361) | 361 | `"        else:"` | — |
+| [SRC-086D574B4E-L000362](../../agents/semantic_claim_verifier.py#L362) | 362 | `"            unsupported_ids.append(segment_id)"` | — |
+| [SRC-086D574B4E-L000363](../../agents/semantic_claim_verifier.py#L363) | 363 | `"            if assessment == \"conflicted\":"` | — |
+| [SRC-086D574B4E-L000364](../../agents/semantic_claim_verifier.py#L364) | 364 | `"                conflicted_ids.append(segment_id)"` | — |
+| [SRC-086D574B4E-L000365](../../agents/semantic_claim_verifier.py#L365) | 365 | `"        assessed.append({"` | — |
+| [SRC-086D574B4E-L000366](../../agents/semantic_claim_verifier.py#L366) | 366 | `"            \"segment_id\": segment_id,"` | — |
+| [SRC-086D574B4E-L000367](../../agents/semantic_claim_verifier.py#L367) | 367 | `"            \"assessment\": assessment,"` | — |
+| [SRC-086D574B4E-L000368](../../agents/semantic_claim_verifier.py#L368) | 368 | `"            \"supporting_source_indexes\": supporting,"` | — |
+| [SRC-086D574B4E-L000369](../../agents/semantic_claim_verifier.py#L369) | 369 | `"            \"contradicting_source_indexes\": contradicting,"` | — |
+| [SRC-086D574B4E-L000370](../../agents/semantic_claim_verifier.py#L370) | 370 | `"        })"` | — |
+| [SRC-086D574B4E-L000371](../../agents/semantic_claim_verifier.py#L371) | 371 | `""` | — |
+| [SRC-086D574B4E-L000372](../../agents/semantic_claim_verifier.py#L372) | 372 | `"    if seen != set(expected_by_id):"` | — |
+| [SRC-086D574B4E-L000373](../../agents/semantic_claim_verifier.py#L373) | 373 | `"        return _not_verifiable(\"claim_rows_incomplete\", ledger)"` | — |
+| [SRC-086D574B4E-L000374](../../agents/semantic_claim_verifier.py#L374) | 374 | `"    passed = not unsupported_ids"` | — |
+| [SRC-086D574B4E-L000375](../../agents/semantic_claim_verifier.py#L375) | 375 | `"    status = ("` | — |
+| [SRC-086D574B4E-L000376](../../agents/semantic_claim_verifier.py#L376) | 376 | `"        \"completed_all_claims_supported\" if passed and factual_supported_count"` | — |
+| [SRC-086D574B4E-L000377](../../agents/semantic_claim_verifier.py#L377) | 377 | `"        else \"completed_no_factual_claims\" if passed"` | — |
+| [SRC-086D574B4E-L000378](../../agents/semantic_claim_verifier.py#L378) | 378 | `"        else \"unsupported_claims_detected\""` | — |
+| [SRC-086D574B4E-L000379](../../agents/semantic_claim_verifier.py#L379) | 379 | `"    )"` | — |
+| [SRC-086D574B4E-L000380](../../agents/semantic_claim_verifier.py#L380) | 380 | `"    return {"` | — |
+| [SRC-086D574B4E-L000381](../../agents/semantic_claim_verifier.py#L381) | 381 | `"        \"status\": status,"` | — |
+| [SRC-086D574B4E-L000382](../../agents/semantic_claim_verifier.py#L382) | 382 | `"        \"withhold_answer\": not passed,"` | — |
+| [SRC-086D574B4E-L000383](../../agents/semantic_claim_verifier.py#L383) | 383 | `"        \"reason\": None if passed else \"one_or_more_claims_lack_unconflicted_cited_support\","` | — |
+| [SRC-086D574B4E-L000384](../../agents/semantic_claim_verifier.py#L384) | 384 | `"        \"semantic_verification\": \"model_assessed_source_support\","` | — |
+| [SRC-086D574B4E-L000385](../../agents/semantic_claim_verifier.py#L385) | 385 | `"        \"fact_correctness\": \"not_verified\","` | — |
+| [SRC-086D574B4E-L000386](../../agents/semantic_claim_verifier.py#L386) | 386 | `"        \"claim_count\": len(assessed),"` | — |
+| [SRC-086D574B4E-L000387](../../agents/semantic_claim_verifier.py#L387) | 387 | `"        \"factual_supported_count\": factual_supported_count,"` | — |
+| [SRC-086D574B4E-L000388](../../agents/semantic_claim_verifier.py#L388) | 388 | `"        \"non_factual_count\": non_factual_count,"` | — |
+| [SRC-086D574B4E-L000389](../../agents/semantic_claim_verifier.py#L389) | 389 | `"        \"unsupported_claim_count\": len(unsupported_ids),"` | — |
+| [SRC-086D574B4E-L000390](../../agents/semantic_claim_verifier.py#L390) | 390 | `"        \"unsupported_segment_ids\": unsupported_ids,"` | — |
+| [SRC-086D574B4E-L000391](../../agents/semantic_claim_verifier.py#L391) | 391 | `"        \"conflicted_segment_ids\": conflicted_ids,"` | — |
+| [SRC-086D574B4E-L000392](../../agents/semantic_claim_verifier.py#L392) | 392 | `"        \"claims\": assessed,"` | — |
+| [SRC-086D574B4E-L000393](../../agents/semantic_claim_verifier.py#L393) | 393 | `"        \"limitations\": ["` | — |
+| [SRC-086D574B4E-L000394](../../agents/semantic_claim_verifier.py#L394) | 394 | `"            \"This is a model assessment of source support, not proof of real-world truth.\","` | — |
+| [SRC-086D574B4E-L000395](../../agents/semantic_claim_verifier.py#L395) | 395 | `"            \"The verifier uses a distinct model identifier but the same configured provider endpoint and credentials.\","` | — |
+| [SRC-086D574B4E-L000396](../../agents/semantic_claim_verifier.py#L396) | 396 | `"            \"Model misclassification remains possible; critical claims may require a primary source or human review.\","` | — |
+| [SRC-086D574B4E-L000397](../../agents/semantic_claim_verifier.py#L397) | 397 | `"        ],"` | — |
+| [SRC-086D574B4E-L000398](../../agents/semantic_claim_verifier.py#L398) | 398 | `"    }"` | — |
 ## الوكيل والمنطق
 
 ### FILE-686F71AA50 — [agents/task_understanding.py](../../agents/task_understanding.py#L1)
@@ -812,16 +825,3 @@
 | [SRC-686F71AA50-L000535](../../agents/task_understanding.py#L535) | 535 | `"            except (ImportError, TypeError, ValueError):"` | — |
 | [SRC-686F71AA50-L000536](../../agents/task_understanding.py#L536) | 536 | `"                inherited_aspects = []"` | — |
 | [SRC-686F71AA50-L000537](../../agents/task_understanding.py#L537) | 537 | `"            for aspect in inherited_aspects:"` | — |
-| [SRC-686F71AA50-L000538](../../agents/task_understanding.py#L538) | 538 | `"                key = normalize_text(aspect)"` | — |
-| [SRC-686F71AA50-L000539](../../agents/task_understanding.py#L539) | 539 | `"                if ("` | — |
-| [SRC-686F71AA50-L000540](../../agents/task_understanding.py#L540) | 540 | `"                    aspect.strip()"` | — |
-| [SRC-686F71AA50-L000541](../../agents/task_understanding.py#L541) | 541 | `"                    and key"` | — |
-| [SRC-686F71AA50-L000542](../../agents/task_understanding.py#L542) | 542 | `"                    and key not in {normalize_text(item) for item in aspect_values}"` | — |
-| [SRC-686F71AA50-L000543](../../agents/task_understanding.py#L543) | 543 | `"                    and len(aspect_values) < MAX_TASK_ASPECTS"` | — |
-| [SRC-686F71AA50-L000544](../../agents/task_understanding.py#L544) | 544 | `"                ):"` | — |
-| [SRC-686F71AA50-L000545](../../agents/task_understanding.py#L545) | 545 | `"                    aspect_values.append(aspect.strip())"` | — |
-| [SRC-686F71AA50-L000546](../../agents/task_understanding.py#L546) | 546 | `""` | — |
-| [SRC-686F71AA50-L000547](../../agents/task_understanding.py#L547) | 547 | `"    official_destination = bool(matches[\"official_site_lookup\"])"` | — |
-| [SRC-686F71AA50-L000548](../../agents/task_understanding.py#L548) | 548 | `"    government_official_site = bool("` | — |
-| [SRC-686F71AA50-L000549](../../agents/task_understanding.py#L549) | 549 | `"        official_destination"` | — |
-| [SRC-686F71AA50-L000550](../../agents/task_understanding.py#L550) | 550 | `"        and bool(_contains(normalized, _OFFICIAL_WORDS))"` | — |

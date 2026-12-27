@@ -4,7 +4,7 @@
 
 - الصفحة: **002**
 - سجلات الأسطر: **800**
-- النطاق: SRC-138992B1FC-L000235 إلى SRC-7D6FC391EC-L000230
+- النطاق: SRC-138992B1FC-L000230 إلى SRC-7D6FC391EC-L000225
 - الفهرس الرئيسي: [SOURCE LINES INDEX](../SOURCE_LINES_INDEX.md)
 
 ## الوكيل والمنطق
@@ -16,6 +16,11 @@
 
 | كود السطر | السطر | النص الكامل للسطر | كود الوسم |
 |---|---:|---|---|
+| [SRC-138992B1FC-L000230](../../agents/answer_validation.py#L230) | 230 | `"            snippet_count += 1"` | — |
+| [SRC-138992B1FC-L000231](../../agents/answer_validation.py#L231) | 231 | `"        fetched_page_text = ("` | — |
+| [SRC-138992B1FC-L000232](../../agents/answer_validation.py#L232) | 232 | `"            page_text"` | — |
+| [SRC-138992B1FC-L000233](../../agents/answer_validation.py#L233) | 233 | `"            if bool(source.get(\"page_fetched\")) and page_text.strip()"` | — |
+| [SRC-138992B1FC-L000234](../../agents/answer_validation.py#L234) | 234 | `"            else \"\""` | — |
 | [SRC-138992B1FC-L000235](../../agents/answer_validation.py#L235) | 235 | `"        )"` | — |
 | [SRC-138992B1FC-L000236](../../agents/answer_validation.py#L236) | 236 | `"        # A page_text field is not evidence of a successful read unless the"` | — |
 | [SRC-138992B1FC-L000237](../../agents/answer_validation.py#L237) | 237 | `"        # fetch boundary explicitly confirms page_fetched."` | — |
@@ -829,8 +834,3 @@
 | [SRC-7D6FC391EC-L000223](../../agents/claim_evidence.py#L223) | 223 | `"                \"title\": str(source.get(\"title\") or \"\")[:240],"` | — |
 | [SRC-7D6FC391EC-L000224](../../agents/claim_evidence.py#L224) | 224 | `"                \"url\": str(source.get(\"url\") or \"\")[:2048],"` | — |
 | [SRC-7D6FC391EC-L000225](../../agents/claim_evidence.py#L225) | 225 | `"                \"provider\": str(source.get(\"provider\") or \"\")[:80],"` | — |
-| [SRC-7D6FC391EC-L000226](../../agents/claim_evidence.py#L226) | 226 | `"                \"evidence_basis\": basis,"` | — |
-| [SRC-7D6FC391EC-L000227](../../agents/claim_evidence.py#L227) | 227 | `"                \"metadata_audit\": audit_source_metadata(source, claim_text=f\"{question_context} {segment}\"),"` | — |
-| [SRC-7D6FC391EC-L000228](../../agents/claim_evidence.py#L228) | 228 | `"            })"` | — |
-| [SRC-7D6FC391EC-L000229](../../agents/claim_evidence.py#L229) | 229 | `""` | — |
-| [SRC-7D6FC391EC-L000230](../../agents/claim_evidence.py#L230) | 230 | `"        cited += bool(raw_indexes)"` | — |

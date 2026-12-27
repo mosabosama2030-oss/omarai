@@ -4,7 +4,7 @@
 
 - الصفحة: **011**
 - سجلات الأسطر: **800**
-- النطاق: SRC-686F71AA50-L000551 إلى SRC-686F71AA50-L001350
+- النطاق: SRC-686F71AA50-L000538 إلى SRC-686F71AA50-L001337
 - الفهرس الرئيسي: [SOURCE LINES INDEX](../SOURCE_LINES_INDEX.md)
 
 ## الوكيل والمنطق
@@ -16,6 +16,19 @@
 
 | كود السطر | السطر | النص الكامل للسطر | كود الوسم |
 |---|---:|---|---|
+| [SRC-686F71AA50-L000538](../../agents/task_understanding.py#L538) | 538 | `"                key = normalize_text(aspect)"` | — |
+| [SRC-686F71AA50-L000539](../../agents/task_understanding.py#L539) | 539 | `"                if ("` | — |
+| [SRC-686F71AA50-L000540](../../agents/task_understanding.py#L540) | 540 | `"                    aspect.strip()"` | — |
+| [SRC-686F71AA50-L000541](../../agents/task_understanding.py#L541) | 541 | `"                    and key"` | — |
+| [SRC-686F71AA50-L000542](../../agents/task_understanding.py#L542) | 542 | `"                    and key not in {normalize_text(item) for item in aspect_values}"` | — |
+| [SRC-686F71AA50-L000543](../../agents/task_understanding.py#L543) | 543 | `"                    and len(aspect_values) < MAX_TASK_ASPECTS"` | — |
+| [SRC-686F71AA50-L000544](../../agents/task_understanding.py#L544) | 544 | `"                ):"` | — |
+| [SRC-686F71AA50-L000545](../../agents/task_understanding.py#L545) | 545 | `"                    aspect_values.append(aspect.strip())"` | — |
+| [SRC-686F71AA50-L000546](../../agents/task_understanding.py#L546) | 546 | `""` | — |
+| [SRC-686F71AA50-L000547](../../agents/task_understanding.py#L547) | 547 | `"    official_destination = bool(matches[\"official_site_lookup\"])"` | — |
+| [SRC-686F71AA50-L000548](../../agents/task_understanding.py#L548) | 548 | `"    government_official_site = bool("` | — |
+| [SRC-686F71AA50-L000549](../../agents/task_understanding.py#L549) | 549 | `"        official_destination"` | — |
+| [SRC-686F71AA50-L000550](../../agents/task_understanding.py#L550) | 550 | `"        and bool(_contains(normalized, _OFFICIAL_WORDS))"` | — |
 | [SRC-686F71AA50-L000551](../../agents/task_understanding.py#L551) | 551 | `"    )"` | — |
 | [SRC-686F71AA50-L000552](../../agents/task_understanding.py#L552) | 552 | `"    navigation = official_destination or bool("` | — |
 | [SRC-686F71AA50-L000553](../../agents/task_understanding.py#L553) | 553 | `"        _URL_RE.search(raw)"` | — |
@@ -803,16 +816,3 @@
 | [SRC-686F71AA50-L001335](../../agents/task_understanding.py#L1335) | 1335 | `"                normalize_text(\"الجيزة\"): (\"الجيزة\", \"الجيزه\", \"giza\"),"` | — |
 | [SRC-686F71AA50-L001336](../../agents/task_understanding.py#L1336) | 1336 | `"                normalize_text(\"السعودية\"): (\"السعودية\", \"السعوديه\", \"saudi arabia\", \"ksa\"),"` | — |
 | [SRC-686F71AA50-L001337](../../agents/task_understanding.py#L1337) | 1337 | `"                normalize_text(\"الإمارات\"): (\"الإمارات\", \"الامارات\", \"uae\", \"united arab emirates\"),"` | — |
-| [SRC-686F71AA50-L001338](../../agents/task_understanding.py#L1338) | 1338 | `"            },"` | — |
-| [SRC-686F71AA50-L001339](../../agents/task_understanding.py#L1339) | 1339 | `"            \"country\": {"` | — |
-| [SRC-686F71AA50-L001340](../../agents/task_understanding.py#L1340) | 1340 | `"                normalize_text(\"مصر\"): (\"مصر\", \"egypt\"),"` | — |
-| [SRC-686F71AA50-L001341](../../agents/task_understanding.py#L1341) | 1341 | `"                normalize_text(\"السعودية\"): (\"السعودية\", \"السعوديه\", \"saudi arabia\", \"ksa\"),"` | — |
-| [SRC-686F71AA50-L001342](../../agents/task_understanding.py#L1342) | 1342 | `"                normalize_text(\"الإمارات\"): (\"الإمارات\", \"الامارات\", \"uae\", \"united arab emirates\"),"` | — |
-| [SRC-686F71AA50-L001343](../../agents/task_understanding.py#L1343) | 1343 | `"            },"` | — |
-| [SRC-686F71AA50-L001344](../../agents/task_understanding.py#L1344) | 1344 | `"            \"currency\": {"` | — |
-| [SRC-686F71AA50-L001345](../../agents/task_understanding.py#L1345) | 1345 | `"                normalize_text(\"اليورو\"): (\"اليورو\", \"يورو\", \"eur\", \"euro\", \"euros\"),"` | — |
-| [SRC-686F71AA50-L001346](../../agents/task_understanding.py#L1346) | 1346 | `"                normalize_text(\"الدولار\"): (\"الدولار\", \"دولار\", \"usd\", \"us dollar\", \"dollar\", \"dollars\"),"` | — |
-| [SRC-686F71AA50-L001347](../../agents/task_understanding.py#L1347) | 1347 | `"                normalize_text(\"الجنيه المصري\"): (\"الجنيه المصري\", \"جنيه مصري\", \"egp\", \"egyptian pound\", \"egyptian pounds\"),"` | — |
-| [SRC-686F71AA50-L001348](../../agents/task_understanding.py#L1348) | 1348 | `"                normalize_text(\"الريال السعودي\"): (\"الريال السعودي\", \"ريال سعودي\", \"sar\", \"saudi riyal\"),"` | — |
-| [SRC-686F71AA50-L001349](../../agents/task_understanding.py#L1349) | 1349 | `"                normalize_text(\"الدرهم الإماراتي\"): (\"الدرهم الإماراتي\", \"درهم إماراتي\", \"aed\", \"uae dirham\"),"` | — |
-| [SRC-686F71AA50-L001350](../../agents/task_understanding.py#L1350) | 1350 | `"            },"` | — |

@@ -4,7 +4,7 @@
 
 - الصفحة: **003**
 - سجلات الأسطر: **800**
-- النطاق: SRC-7D6FC391EC-L000231 إلى SRC-5587371288-L000403
+- النطاق: SRC-7D6FC391EC-L000226 إلى SRC-5587371288-L000398
 - الفهرس الرئيسي: [SOURCE LINES INDEX](../SOURCE_LINES_INDEX.md)
 
 ## الوكيل والمنطق
@@ -16,6 +16,11 @@
 
 | كود السطر | السطر | النص الكامل للسطر | كود الوسم |
 |---|---:|---|---|
+| [SRC-7D6FC391EC-L000226](../../agents/claim_evidence.py#L226) | 226 | `"                \"evidence_basis\": basis,"` | — |
+| [SRC-7D6FC391EC-L000227](../../agents/claim_evidence.py#L227) | 227 | `"                \"metadata_audit\": audit_source_metadata(source, claim_text=f\"{question_context} {segment}\"),"` | — |
+| [SRC-7D6FC391EC-L000228](../../agents/claim_evidence.py#L228) | 228 | `"            })"` | — |
+| [SRC-7D6FC391EC-L000229](../../agents/claim_evidence.py#L229) | 229 | `""` | — |
+| [SRC-7D6FC391EC-L000230](../../agents/claim_evidence.py#L230) | 230 | `"        cited += bool(raw_indexes)"` | — |
 | [SRC-7D6FC391EC-L000231](../../agents/claim_evidence.py#L231) | 231 | `"        uncited += not bool(raw_indexes)"` | — |
 | [SRC-7D6FC391EC-L000232](../../agents/claim_evidence.py#L232) | 232 | `"        readable_cited += bool(raw_indexes) and has_readable"` | — |
 | [SRC-7D6FC391EC-L000233](../../agents/claim_evidence.py#L233) | 233 | `"        alignment = alignment_by_sentence.get(number, {})"` | — |
@@ -829,8 +834,3 @@
 | [SRC-5587371288-L000396](../../agents/intent_router.py#L396) | 396 | `"    normalized = _normalize(question)"` | — |
 | [SRC-5587371288-L000397](../../agents/intent_router.py#L397) | 397 | `"    markers = ("` | — |
 | [SRC-5587371288-L000398](../../agents/intent_router.py#L398) | 398 | `"        \"اذكر مصادر\", \"اذكر المصدر\", \"مصادر موثوقة\", \"مصدر موثوق\","` | — |
-| [SRC-5587371288-L000399](../../agents/intent_router.py#L399) | 399 | `"        \"مصادر رسمية\", \"مصادر حديثة\", \"مع مصادر\", \"مع المصادر\","` | — |
-| [SRC-5587371288-L000400](../../agents/intent_router.py#L400) | 400 | `"        \"بالمصادر\", \"روابط المصادر\", \"ارفق المصادر\", \"أرفق المصادر\","` | — |
-| [SRC-5587371288-L000401](../../agents/intent_router.py#L401) | 401 | `"        \"استشهد بمصادر\", \"وثق الاجابة\", \"وثق الإجابة\", \"المراجع\","` | — |
-| [SRC-5587371288-L000402](../../agents/intent_router.py#L402) | 402 | `"        \"with sources\", \"cite sources\", \"trusted sources\", \"reliable sources\","` | — |
-| [SRC-5587371288-L000403](../../agents/intent_router.py#L403) | 403 | `"        \"official sources\", \"include references\", \"with citations\","` | — |

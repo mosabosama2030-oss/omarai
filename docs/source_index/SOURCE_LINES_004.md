@@ -4,7 +4,7 @@
 
 - الصفحة: **004**
 - سجلات الأسطر: **800**
-- النطاق: SRC-5587371288-L000404 إلى SRC-C9CF9B54F8-L000599
+- النطاق: SRC-5587371288-L000399 إلى SRC-C9CF9B54F8-L000594
 - الفهرس الرئيسي: [SOURCE LINES INDEX](../SOURCE_LINES_INDEX.md)
 
 ## الوكيل والمنطق
@@ -16,6 +16,11 @@
 
 | كود السطر | السطر | النص الكامل للسطر | كود الوسم |
 |---|---:|---|---|
+| [SRC-5587371288-L000399](../../agents/intent_router.py#L399) | 399 | `"        \"مصادر رسمية\", \"مصادر حديثة\", \"مع مصادر\", \"مع المصادر\","` | — |
+| [SRC-5587371288-L000400](../../agents/intent_router.py#L400) | 400 | `"        \"بالمصادر\", \"روابط المصادر\", \"ارفق المصادر\", \"أرفق المصادر\","` | — |
+| [SRC-5587371288-L000401](../../agents/intent_router.py#L401) | 401 | `"        \"استشهد بمصادر\", \"وثق الاجابة\", \"وثق الإجابة\", \"المراجع\","` | — |
+| [SRC-5587371288-L000402](../../agents/intent_router.py#L402) | 402 | `"        \"with sources\", \"cite sources\", \"trusted sources\", \"reliable sources\","` | — |
+| [SRC-5587371288-L000403](../../agents/intent_router.py#L403) | 403 | `"        \"official sources\", \"include references\", \"with citations\","` | — |
 | [SRC-5587371288-L000404](../../agents/intent_router.py#L404) | 404 | `"        \"source-backed\", \"cite your sources\","` | — |
 | [SRC-5587371288-L000405](../../agents/intent_router.py#L405) | 405 | `"    )"` | — |
 | [SRC-5587371288-L000406](../../agents/intent_router.py#L406) | 406 | `"    return any(_normalize(marker) in normalized for marker in markers)"` | — |
@@ -820,8 +825,3 @@
 | [SRC-C9CF9B54F8-L000592](../../agents/omarai.py#L592) | 592 | `"    @staticmethod"` | — |
 | [SRC-C9CF9B54F8-L000593](../../agents/omarai.py#L593) | 593 | `"    def _tenant(tenant_id: str \| None) -> str:"` | — |
 | [SRC-C9CF9B54F8-L000594](../../agents/omarai.py#L594) | 594 | `"        value = DEFAULT_TENANT_ID if tenant_id is None else str(tenant_id).strip()"` | — |
-| [SRC-C9CF9B54F8-L000595](../../agents/omarai.py#L595) | 595 | `"        if not value or len(value) > 128:"` | — |
-| [SRC-C9CF9B54F8-L000596](../../agents/omarai.py#L596) | 596 | `"            raise ValueError(\"tenant_id is invalid\")"` | — |
-| [SRC-C9CF9B54F8-L000597](../../agents/omarai.py#L597) | 597 | `"        return value"` | — |
-| [SRC-C9CF9B54F8-L000598](../../agents/omarai.py#L598) | 598 | `""` | — |
-| [SRC-C9CF9B54F8-L000599](../../agents/omarai.py#L599) | 599 | `"    def default_principal(self) -> dict:"` | — |

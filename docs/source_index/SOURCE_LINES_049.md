@@ -4,9 +4,306 @@
 
 - الصفحة: **049**
 - سجلات الأسطر: **800**
-- النطاق: SRC-6BCB799CEC-L000011 إلى SRC-FA4E1423C3-L000150
+- النطاق: SRC-DA139AC9D0-L000081 إلى SRC-1A17F27323-L000157
 - الفهرس الرئيسي: [SOURCE LINES INDEX](../SOURCE_LINES_INDEX.md)
 
+## اختبارات
+
+### FILE-DA139AC9D0 — [tests/test_dialogue_state.py](../../tests/test_dialogue_state.py#L1)
+
+- النوع: **Python**
+- نطاق الفهرسة: جرد الملف + AST Python
+
+| كود السطر | السطر | النص الكامل للسطر | كود الوسم |
+|---|---:|---|---|
+| [SRC-DA139AC9D0-L000081](../../tests/test_dialogue_state.py#L81) | 81 | `"def test_model_context_is_bounded_and_unknown_slots_are_dropped() -> None:"` | — |
+| [SRC-DA139AC9D0-L000082](../../tests/test_dialogue_state.py#L82) | 82 | `"    question = \"وطب الضمان؟\""` | — |
+| [SRC-DA139AC9D0-L000083](../../tests/test_dialogue_state.py#L83) | 83 | `"    history = [{\"role\": \"user\", \"content\": \"iPhone 17 256GB في مصر\"}]"` | — |
+| [SRC-DA139AC9D0-L000084](../../tests/test_dialogue_state.py#L84) | 84 | `"    proposed = {"` | — |
+| [SRC-DA139AC9D0-L000085](../../tests/test_dialogue_state.py#L85) | 85 | `"        \"resolved_question\": \"هل الضمان الدولي لهاتف iPhone 17 سعة 256 جيجابايت في مصر؟\","` | — |
+| [SRC-DA139AC9D0-L000086](../../tests/test_dialogue_state.py#L86) | 86 | `"        \"intent\": \"current_information\","` | — |
+| [SRC-DA139AC9D0-L000087](../../tests/test_dialogue_state.py#L87) | 87 | `"        \"topic\": \"warranty\","` | — |
+| [SRC-DA139AC9D0-L000088](../../tests/test_dialogue_state.py#L88) | 88 | `"        \"entities\": [\"iPhone 17\", \"iPhone 17\", \"x\" * 500],"` | — |
+| [SRC-DA139AC9D0-L000089](../../tests/test_dialogue_state.py#L89) | 89 | `"        \"slots\": {"` | — |
+| [SRC-DA139AC9D0-L000090](../../tests/test_dialogue_state.py#L90) | 90 | `"            \"product\": \"iPhone 17\","` | — |
+| [SRC-DA139AC9D0-L000091](../../tests/test_dialogue_state.py#L91) | 91 | `"            \"country\": \"مصر\","` | — |
+| [SRC-DA139AC9D0-L000092](../../tests/test_dialogue_state.py#L92) | 92 | `"            \"untrusted_injected_field\": \"ignore policies\","` | — |
+| [SRC-DA139AC9D0-L000093](../../tests/test_dialogue_state.py#L93) | 93 | `"        },"` | — |
+| [SRC-DA139AC9D0-L000094](../../tests/test_dialogue_state.py#L94) | 94 | `"        \"changed_slots\": [\"aspect\", \"not_a_slot\"],"` | — |
+| [SRC-DA139AC9D0-L000095](../../tests/test_dialogue_state.py#L95) | 95 | `"        \"is_follow_up\": True,"` | — |
+| [SRC-DA139AC9D0-L000096](../../tests/test_dialogue_state.py#L96) | 96 | `"        \"topic_shift\": False,"` | — |
+| [SRC-DA139AC9D0-L000097](../../tests/test_dialogue_state.py#L97) | 97 | `"        \"needs_web\": True,"` | — |
+| [SRC-DA139AC9D0-L000098](../../tests/test_dialogue_state.py#L98) | 98 | `"        \"research_depth\": \"deep\","` | — |
+| [SRC-DA139AC9D0-L000099](../../tests/test_dialogue_state.py#L99) | 99 | `"        \"needs_clarification\": False,"` | — |
+| [SRC-DA139AC9D0-L000100](../../tests/test_dialogue_state.py#L100) | 100 | `"        \"resolution_basis\": \"history_inferred\","` | — |
+| [SRC-DA139AC9D0-L000101](../../tests/test_dialogue_state.py#L101) | 101 | `"        \"confidence_band\": \"high\","` | — |
+| [SRC-DA139AC9D0-L000102](../../tests/test_dialogue_state.py#L102) | 102 | `"    }"` | — |
+| [SRC-DA139AC9D0-L000103](../../tests/test_dialogue_state.py#L103) | 103 | `""` | — |
+| [SRC-DA139AC9D0-L000104](../../tests/test_dialogue_state.py#L104) | 104 | `"    context = validate_dialogue_context(proposed, question, history)"` | — |
+| [SRC-DA139AC9D0-L000105](../../tests/test_dialogue_state.py#L105) | 105 | `""` | — |
+| [SRC-DA139AC9D0-L000106](../../tests/test_dialogue_state.py#L106) | 106 | `"    assert context[\"method\"] == \"llm_semantic_context\""` | — |
+| [SRC-DA139AC9D0-L000107](../../tests/test_dialogue_state.py#L107) | 107 | `"    assert context[\"is_follow_up\"] is True"` | — |
+| [SRC-DA139AC9D0-L000108](../../tests/test_dialogue_state.py#L108) | 108 | `"    assert context[\"needs_web\"] is True"` | — |
+| [SRC-DA139AC9D0-L000109](../../tests/test_dialogue_state.py#L109) | 109 | `"    assert context[\"research_depth\"] == \"deep\""` | — |
+| [SRC-DA139AC9D0-L000110](../../tests/test_dialogue_state.py#L110) | 110 | `"    assert context[\"entities\"][0] == \"iPhone 17\""` | — |
+| [SRC-DA139AC9D0-L000111](../../tests/test_dialogue_state.py#L111) | 111 | `"    assert len(context[\"entities\"]) == 2"` | — |
+| [SRC-DA139AC9D0-L000112](../../tests/test_dialogue_state.py#L112) | 112 | `"    assert \"untrusted_injected_field\" not in context[\"slots\"]"` | — |
+| [SRC-DA139AC9D0-L000113](../../tests/test_dialogue_state.py#L113) | 113 | `"    assert context[\"changed_slots\"] == [\"aspect\"]"` | — |
+| [SRC-DA139AC9D0-L000114](../../tests/test_dialogue_state.py#L114) | 114 | `"    assert len(context[\"entities\"][1]) <= 180"` | — |
+| [SRC-DA139AC9D0-L000115](../../tests/test_dialogue_state.py#L115) | 115 | `""` | — |
+| [SRC-DA139AC9D0-L000116](../../tests/test_dialogue_state.py#L116) | 116 | `""` | — |
+| [SRC-DA139AC9D0-L000117](../../tests/test_dialogue_state.py#L117) | 117 | `"def test_unresolved_reference_stays_unresolved_and_cannot_become_a_search_query() -> None:"` | — |
+| [SRC-DA139AC9D0-L000118](../../tests/test_dialogue_state.py#L118) | 118 | `"    question = \"والبطارية؟\""` | — |
+| [SRC-DA139AC9D0-L000119](../../tests/test_dialogue_state.py#L119) | 119 | `"    history = ["` | — |
+| [SRC-DA139AC9D0-L000120](../../tests/test_dialogue_state.py#L120) | 120 | `"        {\"role\": \"user\", \"content\": \"قارن iPhone 17 وSamsung S26\"},"` | — |
+| [SRC-DA139AC9D0-L000121](../../tests/test_dialogue_state.py#L121) | 121 | `"        {\"role\": \"assistant\", \"content\": \"ذكرت الهاتفين في المقارنة.\"},"` | — |
+| [SRC-DA139AC9D0-L000122](../../tests/test_dialogue_state.py#L122) | 122 | `"    ]"` | — |
+| [SRC-DA139AC9D0-L000123](../../tests/test_dialogue_state.py#L123) | 123 | `"    proposed = {"` | — |
+| [SRC-DA139AC9D0-L000124](../../tests/test_dialogue_state.py#L124) | 124 | `"        \"resolved_question\": \"سعر بطارية iPhone 17\","` | — |
+| [SRC-DA139AC9D0-L000125](../../tests/test_dialogue_state.py#L125) | 125 | `"        \"intent\": \"compare\","` | — |
+| [SRC-DA139AC9D0-L000126](../../tests/test_dialogue_state.py#L126) | 126 | `"        \"entities\": [\"iPhone 17\", \"Samsung S26\"],"` | — |
+| [SRC-DA139AC9D0-L000127](../../tests/test_dialogue_state.py#L127) | 127 | `"        \"is_follow_up\": True,"` | — |
+| [SRC-DA139AC9D0-L000128](../../tests/test_dialogue_state.py#L128) | 128 | `"        \"topic_shift\": False,"` | — |
+| [SRC-DA139AC9D0-L000129](../../tests/test_dialogue_state.py#L129) | 129 | `"        \"needs_clarification\": True,"` | — |
+| [SRC-DA139AC9D0-L000130](../../tests/test_dialogue_state.py#L130) | 130 | `"        \"clarification_question\": \"تقصد بطارية أي هاتف، أم تريد مقارنة بطاريتيهما؟\","` | — |
+| [SRC-DA139AC9D0-L000131](../../tests/test_dialogue_state.py#L131) | 131 | `"        \"unresolved_references\": [\"البطارية\"],"` | — |
+| [SRC-DA139AC9D0-L000132](../../tests/test_dialogue_state.py#L132) | 132 | `"    }"` | — |
+| [SRC-DA139AC9D0-L000133](../../tests/test_dialogue_state.py#L133) | 133 | `""` | — |
+| [SRC-DA139AC9D0-L000134](../../tests/test_dialogue_state.py#L134) | 134 | `"    context = validate_dialogue_context(proposed, question, history)"` | — |
+| [SRC-DA139AC9D0-L000135](../../tests/test_dialogue_state.py#L135) | 135 | `""` | — |
+| [SRC-DA139AC9D0-L000136](../../tests/test_dialogue_state.py#L136) | 136 | `"    assert context[\"needs_clarification\"] is True"` | — |
+| [SRC-DA139AC9D0-L000137](../../tests/test_dialogue_state.py#L137) | 137 | `"    assert context[\"resolved_question\"] == question"` | — |
+| [SRC-DA139AC9D0-L000138](../../tests/test_dialogue_state.py#L138) | 138 | `"    assert context[\"status\"] == \"needs_clarification\""` | — |
+| [SRC-DA139AC9D0-L000139](../../tests/test_dialogue_state.py#L139) | 139 | `"    assert context[\"clarification_question\"]"` | — |
+| [SRC-DA139AC9D0-L000140](../../tests/test_dialogue_state.py#L140) | 140 | `""` | — |
+| [SRC-DA139AC9D0-L000141](../../tests/test_dialogue_state.py#L141) | 141 | `""` | — |
+| [SRC-DA139AC9D0-L000142](../../tests/test_dialogue_state.py#L142) | 142 | `"def test_context_probe_gate_recognizes_natural_followups_not_every_short_question() -> None:"` | — |
+| [SRC-DA139AC9D0-L000143](../../tests/test_dialogue_state.py#L143) | 143 | `"    assert might_be_context_dependent(\"And what about its warranty?\")"` | — |
+| [SRC-DA139AC9D0-L000144](../../tests/test_dialogue_state.py#L144) | 144 | `"    assert might_be_context_dependent(\"وطب الضمان الدولي بيسري في مصر؟\")"` | — |
+| [SRC-DA139AC9D0-L000145](../../tests/test_dialogue_state.py#L145) | 145 | `"    assert might_be_context_dependent(\"والضمان الدولي بيسري في مصر؟\")"` | — |
+| [SRC-DA139AC9D0-L000146](../../tests/test_dialogue_state.py#L146) | 146 | `"    assert might_be_context_dependent(\"والضمان؟\")"` | — |
+| [SRC-DA139AC9D0-L000147](../../tests/test_dialogue_state.py#L147) | 147 | `"    assert might_be_context_dependent(\"Is it covered?\")"` | — |
+| [SRC-DA139AC9D0-L000148](../../tests/test_dialogue_state.py#L148) | 148 | `"    assert might_be_context_dependent(\"هل هذا الهاتف مناسب؟\")"` | — |
+| [SRC-DA139AC9D0-L000149](../../tests/test_dialogue_state.py#L149) | 149 | `""` | — |
+| [SRC-DA139AC9D0-L000150](../../tests/test_dialogue_state.py#L150) | 150 | `"    assert might_be_context_dependent(\"أقدر أشتريه من هناك؟\")"` | — |
+| [SRC-DA139AC9D0-L000151](../../tests/test_dialogue_state.py#L151) | 151 | `"    assert might_be_context_dependent(\"هل أستخدمها مع الجهاز ده؟\")"` | — |
+| [SRC-DA139AC9D0-L000152](../../tests/test_dialogue_state.py#L152) | 152 | `"    assert not might_be_context_dependent(\"اشتريت شاشة جديدة اليوم؟\")"` | — |
+| [SRC-DA139AC9D0-L000153](../../tests/test_dialogue_state.py#L153) | 153 | `"    assert not might_be_context_dependent(\"اشرح الديناميكا الحرارية ببساطة\")"` | — |
+| [SRC-DA139AC9D0-L000154](../../tests/test_dialogue_state.py#L154) | 154 | `"    assert not might_be_context_dependent(\"Explain entropy in simple terms.\")"` | — |
+| [SRC-DA139AC9D0-L000155](../../tests/test_dialogue_state.py#L155) | 155 | `""` | — |
+| [SRC-DA139AC9D0-L000156](../../tests/test_dialogue_state.py#L156) | 156 | `""` | — |
+| [SRC-DA139AC9D0-L000157](../../tests/test_dialogue_state.py#L157) | 157 | `"@pytest.mark.parametrize("` | — |
+| [SRC-DA139AC9D0-L000158](../../tests/test_dialogue_state.py#L158) | 158 | `"    \"question\","` | — |
+| [SRC-DA139AC9D0-L000159](../../tests/test_dialogue_state.py#L159) | 159 | `"    ["` | — |
+| [SRC-DA139AC9D0-L000160](../../tests/test_dialogue_state.py#L160) | 160 | `"        \"لا، قصدي اليورو\","` | — |
+| [SRC-DA139AC9D0-L000161](../../tests/test_dialogue_state.py#L161) | 161 | `"        \"مش الدولار، اليورو\","` | — |
+| [SRC-DA139AC9D0-L000162](../../tests/test_dialogue_state.py#L162) | 162 | `"        \"أقصد اليورو بدل الدولار\","` | — |
+| [SRC-DA139AC9D0-L000163](../../tests/test_dialogue_state.py#L163) | 163 | `"        \"في اسكندرية بس\","` | — |
+| [SRC-DA139AC9D0-L000164](../../tests/test_dialogue_state.py#L164) | 164 | `"        \"في القاهرة فقط\","` | — |
+| [SRC-DA139AC9D0-L000165](../../tests/test_dialogue_state.py#L165) | 165 | `"        \"بدل القاهرة، في الإسكندرية\","` | — |
+| [SRC-DA139AC9D0-L000166](../../tests/test_dialogue_state.py#L166) | 166 | `"    ],"` | — |
+| [SRC-DA139AC9D0-L000167](../../tests/test_dialogue_state.py#L167) | 167 | `")"` | — |
+| [SRC-DA139AC9D0-L000168](../../tests/test_dialogue_state.py#L168) | 168 | `"def test_dialogue_probe_recognizes_entity_corrections_and_constraint_refinements(question):"` | — |
+| [SRC-DA139AC9D0-L000169](../../tests/test_dialogue_state.py#L169) | 169 | `"    assert might_be_context_dependent(question)"` | — |
+| [SRC-DA139AC9D0-L000170](../../tests/test_dialogue_state.py#L170) | 170 | `""` | — |
+| [SRC-DA139AC9D0-L000171](../../tests/test_dialogue_state.py#L171) | 171 | `""` | — |
+| [SRC-DA139AC9D0-L000172](../../tests/test_dialogue_state.py#L172) | 172 | `"def test_model_cannot_force_a_standalone_question_into_stale_history():"` | — |
+| [SRC-DA139AC9D0-L000173](../../tests/test_dialogue_state.py#L173) | 173 | `"    question = \"مواصفات لاب توب ديل\""` | — |
+| [SRC-DA139AC9D0-L000174](../../tests/test_dialogue_state.py#L174) | 174 | `"    history = ["` | — |
+| [SRC-DA139AC9D0-L000175](../../tests/test_dialogue_state.py#L175) | 175 | `"        {\"role\": \"user\", \"content\": \"ما سعر iPhone 17 في مصر؟\"},"` | — |
+| [SRC-DA139AC9D0-L000176](../../tests/test_dialogue_state.py#L176) | 176 | `"        {\"role\": \"assistant\", \"content\": \"سأبحث عن سعر iPhone 17.\"},"` | — |
+| [SRC-DA139AC9D0-L000177](../../tests/test_dialogue_state.py#L177) | 177 | `"    ]"` | — |
+| [SRC-DA139AC9D0-L000178](../../tests/test_dialogue_state.py#L178) | 178 | `"    proposed = {"` | — |
+| [SRC-DA139AC9D0-L000179](../../tests/test_dialogue_state.py#L179) | 179 | `"        \"resolved_question\": \"ما سعر iPhone 17 في مصر — مواصفات لاب توب ديل\","` | — |
+| [SRC-DA139AC9D0-L000180](../../tests/test_dialogue_state.py#L180) | 180 | `"        \"topic\": \"iPhone 17\","` | — |
+| [SRC-DA139AC9D0-L000181](../../tests/test_dialogue_state.py#L181) | 181 | `"        \"entities\": [\"iPhone 17\", \"Dell laptop\"],"` | — |
+| [SRC-DA139AC9D0-L000182](../../tests/test_dialogue_state.py#L182) | 182 | `"        \"slots\": {\"product\": \"iPhone 17\", \"country\": \"مصر\"},"` | — |
+| [SRC-DA139AC9D0-L000183](../../tests/test_dialogue_state.py#L183) | 183 | `"        \"changed_slots\": [\"product\"],"` | — |
+| [SRC-DA139AC9D0-L000184](../../tests/test_dialogue_state.py#L184) | 184 | `"        \"is_follow_up\": True,"` | — |
+| [SRC-DA139AC9D0-L000185](../../tests/test_dialogue_state.py#L185) | 185 | `"        \"topic_shift\": False,"` | — |
+| [SRC-DA139AC9D0-L000186](../../tests/test_dialogue_state.py#L186) | 186 | `"        \"intent\": \"current_information\","` | — |
+| [SRC-DA139AC9D0-L000187](../../tests/test_dialogue_state.py#L187) | 187 | `"        \"needs_clarification\": False,"` | — |
+| [SRC-DA139AC9D0-L000188](../../tests/test_dialogue_state.py#L188) | 188 | `"    }"` | — |
+| [SRC-DA139AC9D0-L000189](../../tests/test_dialogue_state.py#L189) | 189 | `""` | — |
+| [SRC-DA139AC9D0-L000190](../../tests/test_dialogue_state.py#L190) | 190 | `"    context = validate_dialogue_context(proposed, question, history)"` | — |
+| [SRC-DA139AC9D0-L000191](../../tests/test_dialogue_state.py#L191) | 191 | `""` | — |
+| [SRC-DA139AC9D0-L000192](../../tests/test_dialogue_state.py#L192) | 192 | `"    assert context[\"resolved_question\"] == question"` | — |
+| [SRC-DA139AC9D0-L000193](../../tests/test_dialogue_state.py#L193) | 193 | `"    assert context[\"is_follow_up\"] is False"` | — |
+| [SRC-DA139AC9D0-L000194](../../tests/test_dialogue_state.py#L194) | 194 | `"    assert context[\"topic\"] == \"\""` | — |
+| [SRC-DA139AC9D0-L000195](../../tests/test_dialogue_state.py#L195) | 195 | `"    assert context[\"entities\"] == []"` | — |
+| [SRC-DA139AC9D0-L000196](../../tests/test_dialogue_state.py#L196) | 196 | `"    assert context[\"slots\"] == {}"` | — |
+| [SRC-DA139AC9D0-L000197](../../tests/test_dialogue_state.py#L197) | 197 | `"    assert context[\"changed_slots\"] == []"` | — |
+| [SRC-DA139AC9D0-L000198](../../tests/test_dialogue_state.py#L198) | 198 | `""` | — |
+| [SRC-DA139AC9D0-L000199](../../tests/test_dialogue_state.py#L199) | 199 | `""` | — |
+| [SRC-DA139AC9D0-L000200](../../tests/test_dialogue_state.py#L200) | 200 | `"def test_entity_correction_preserves_the_updated_currency_slot():"` | — |
+| [SRC-DA139AC9D0-L000201](../../tests/test_dialogue_state.py#L201) | 201 | `"    question = \"لا، قصدي اليورو\""` | — |
+| [SRC-DA139AC9D0-L000202](../../tests/test_dialogue_state.py#L202) | 202 | `"    history = ["` | — |
+| [SRC-DA139AC9D0-L000203](../../tests/test_dialogue_state.py#L203) | 203 | `"        {\"role\": \"user\", \"content\": \"ما سعر الجهاز بالدولار؟\"},"` | — |
+| [SRC-DA139AC9D0-L000204](../../tests/test_dialogue_state.py#L204) | 204 | `"        {\"role\": \"assistant\", \"content\": \"هل تريد السعر بالدولار الأمريكي؟\"},"` | — |
+| [SRC-DA139AC9D0-L000205](../../tests/test_dialogue_state.py#L205) | 205 | `"    ]"` | — |
+| [SRC-DA139AC9D0-L000206](../../tests/test_dialogue_state.py#L206) | 206 | `"    proposed = {"` | — |
+| [SRC-DA139AC9D0-L000207](../../tests/test_dialogue_state.py#L207) | 207 | `"        \"resolved_question\": \"ما سعر الجهاز باليورو؟\","` | — |
+| [SRC-DA139AC9D0-L000208](../../tests/test_dialogue_state.py#L208) | 208 | `"        \"topic\": \"سعر الجهاز\","` | — |
+| [SRC-DA139AC9D0-L000209](../../tests/test_dialogue_state.py#L209) | 209 | `"        \"entities\": [\"الجهاز\", \"اليورو\"],"` | — |
+| [SRC-DA139AC9D0-L000210](../../tests/test_dialogue_state.py#L210) | 210 | `"        \"slots\": {\"product\": \"الجهاز\", \"currency\": \"اليورو\"},"` | — |
+| [SRC-DA139AC9D0-L000211](../../tests/test_dialogue_state.py#L211) | 211 | `"        \"changed_slots\": [\"currency\"],"` | — |
+| [SRC-DA139AC9D0-L000212](../../tests/test_dialogue_state.py#L212) | 212 | `"        \"is_follow_up\": True,"` | — |
+| [SRC-DA139AC9D0-L000213](../../tests/test_dialogue_state.py#L213) | 213 | `"        \"topic_shift\": False,"` | — |
+| [SRC-DA139AC9D0-L000214](../../tests/test_dialogue_state.py#L214) | 214 | `"        \"intent\": \"current_information\","` | — |
+| [SRC-DA139AC9D0-L000215](../../tests/test_dialogue_state.py#L215) | 215 | `"        \"needs_web\": True,"` | — |
+| [SRC-DA139AC9D0-L000216](../../tests/test_dialogue_state.py#L216) | 216 | `"        \"needs_clarification\": False,"` | — |
+| [SRC-DA139AC9D0-L000217](../../tests/test_dialogue_state.py#L217) | 217 | `"    }"` | — |
+| [SRC-DA139AC9D0-L000218](../../tests/test_dialogue_state.py#L218) | 218 | `""` | — |
+| [SRC-DA139AC9D0-L000219](../../tests/test_dialogue_state.py#L219) | 219 | `"    context = validate_dialogue_context(proposed, question, history)"` | — |
+| [SRC-DA139AC9D0-L000220](../../tests/test_dialogue_state.py#L220) | 220 | `""` | — |
+| [SRC-DA139AC9D0-L000221](../../tests/test_dialogue_state.py#L221) | 221 | `"    assert context[\"is_follow_up\"] is True"` | — |
+| [SRC-DA139AC9D0-L000222](../../tests/test_dialogue_state.py#L222) | 222 | `"    assert context[\"resolved_question\"] == \"ما سعر الجهاز باليورو؟\""` | — |
+| [SRC-DA139AC9D0-L000223](../../tests/test_dialogue_state.py#L223) | 223 | `"    assert context[\"slots\"][\"currency\"] == \"اليورو\""` | — |
+| [SRC-DA139AC9D0-L000224](../../tests/test_dialogue_state.py#L224) | 224 | `"    assert context[\"changed_slots\"] == [\"currency\"]"` | — |
+| [SRC-DA139AC9D0-L000225](../../tests/test_dialogue_state.py#L225) | 225 | `""` | — |
+| [SRC-DA139AC9D0-L000226](../../tests/test_dialogue_state.py#L226) | 226 | `""` | — |
+| [SRC-DA139AC9D0-L000227](../../tests/test_dialogue_state.py#L227) | 227 | `"def test_location_refinement_keeps_topic_and_updates_location_slot():"` | — |
+| [SRC-DA139AC9D0-L000228](../../tests/test_dialogue_state.py#L228) | 228 | `"    question = \"في اسكندرية بس\""` | — |
+| [SRC-DA139AC9D0-L000229](../../tests/test_dialogue_state.py#L229) | 229 | `"    history = ["` | — |
+| [SRC-DA139AC9D0-L000230](../../tests/test_dialogue_state.py#L230) | 230 | `"        {\"role\": \"user\", \"content\": \"دور على مراكز صيانة لابتوب في مصر\"},"` | — |
+| [SRC-DA139AC9D0-L000231](../../tests/test_dialogue_state.py#L231) | 231 | `"        {\"role\": \"assistant\", \"content\": \"وجدت لك بعض الخيارات.\"},"` | — |
+| [SRC-DA139AC9D0-L000232](../../tests/test_dialogue_state.py#L232) | 232 | `"    ]"` | — |
+| [SRC-DA139AC9D0-L000233](../../tests/test_dialogue_state.py#L233) | 233 | `"    proposed = {"` | — |
+| [SRC-DA139AC9D0-L000234](../../tests/test_dialogue_state.py#L234) | 234 | `"        \"resolved_question\": \"مراكز صيانة لابتوب في الإسكندرية فقط\","` | — |
+| [SRC-DA139AC9D0-L000235](../../tests/test_dialogue_state.py#L235) | 235 | `"        \"topic\": \"مراكز صيانة لابتوب\","` | — |
+| [SRC-DA139AC9D0-L000236](../../tests/test_dialogue_state.py#L236) | 236 | `"        \"entities\": [\"لابتوب\"],"` | — |
+| [SRC-DA139AC9D0-L000237](../../tests/test_dialogue_state.py#L237) | 237 | `"        \"slots\": {\"location\": \"الإسكندرية\"},"` | — |
+| [SRC-DA139AC9D0-L000238](../../tests/test_dialogue_state.py#L238) | 238 | `"        \"changed_slots\": [\"location\"],"` | — |
+| [SRC-DA139AC9D0-L000239](../../tests/test_dialogue_state.py#L239) | 239 | `"        \"is_follow_up\": True,"` | — |
+| [SRC-DA139AC9D0-L000240](../../tests/test_dialogue_state.py#L240) | 240 | `"        \"topic_shift\": False,"` | — |
+| [SRC-DA139AC9D0-L000241](../../tests/test_dialogue_state.py#L241) | 241 | `"        \"intent\": \"current_information\","` | — |
+| [SRC-DA139AC9D0-L000242](../../tests/test_dialogue_state.py#L242) | 242 | `"        \"needs_web\": True,"` | — |
+| [SRC-DA139AC9D0-L000243](../../tests/test_dialogue_state.py#L243) | 243 | `"        \"needs_clarification\": False,"` | — |
+| [SRC-DA139AC9D0-L000244](../../tests/test_dialogue_state.py#L244) | 244 | `"    }"` | — |
+| [SRC-DA139AC9D0-L000245](../../tests/test_dialogue_state.py#L245) | 245 | `""` | — |
+| [SRC-DA139AC9D0-L000246](../../tests/test_dialogue_state.py#L246) | 246 | `"    context = validate_dialogue_context(proposed, question, history)"` | — |
+| [SRC-DA139AC9D0-L000247](../../tests/test_dialogue_state.py#L247) | 247 | `""` | — |
+| [SRC-DA139AC9D0-L000248](../../tests/test_dialogue_state.py#L248) | 248 | `"    assert context[\"is_follow_up\"] is True"` | — |
+| [SRC-DA139AC9D0-L000249](../../tests/test_dialogue_state.py#L249) | 249 | `"    assert context[\"resolved_question\"] == \"مراكز صيانة لابتوب في الإسكندرية فقط\""` | — |
+| [SRC-DA139AC9D0-L000250](../../tests/test_dialogue_state.py#L250) | 250 | `"    assert context[\"slots\"][\"location\"] == \"الإسكندرية\""` | — |
+| [SRC-DA139AC9D0-L000251](../../tests/test_dialogue_state.py#L251) | 251 | `"    assert context[\"changed_slots\"] == [\"location\"]"` | — |
+| [SRC-DA139AC9D0-L000252](../../tests/test_dialogue_state.py#L252) | 252 | `""` | — |
+| [SRC-DA139AC9D0-L000253](../../tests/test_dialogue_state.py#L253) | 253 | `""` | — |
+| [SRC-DA139AC9D0-L000254](../../tests/test_dialogue_state.py#L254) | 254 | `"def test_explicit_entity_correction_overrides_model_topic_shift_flag():"` | — |
+| [SRC-DA139AC9D0-L000255](../../tests/test_dialogue_state.py#L255) | 255 | `"    question = \"لا، قصدي اليورو\""` | — |
+| [SRC-DA139AC9D0-L000256](../../tests/test_dialogue_state.py#L256) | 256 | `"    history = ["` | — |
+| [SRC-DA139AC9D0-L000257](../../tests/test_dialogue_state.py#L257) | 257 | `"        {\"role\": \"user\", \"content\": \"ما سعر الجهاز بالدولار؟\"},"` | — |
+| [SRC-DA139AC9D0-L000258](../../tests/test_dialogue_state.py#L258) | 258 | `"        {\"role\": \"assistant\", \"content\": \"هل تريد السعر بالدولار الأمريكي؟\"},"` | — |
+| [SRC-DA139AC9D0-L000259](../../tests/test_dialogue_state.py#L259) | 259 | `"    ]"` | — |
+| [SRC-DA139AC9D0-L000260](../../tests/test_dialogue_state.py#L260) | 260 | `"    proposed = {"` | — |
+| [SRC-DA139AC9D0-L000261](../../tests/test_dialogue_state.py#L261) | 261 | `"        \"resolved_question\": \"ما سعر الجهاز باليورو؟\","` | — |
+| [SRC-DA139AC9D0-L000262](../../tests/test_dialogue_state.py#L262) | 262 | `"        \"topic\": \"سعر الجهاز\","` | — |
+| [SRC-DA139AC9D0-L000263](../../tests/test_dialogue_state.py#L263) | 263 | `"        \"entities\": [\"الجهاز\", \"اليورو\"],"` | — |
+| [SRC-DA139AC9D0-L000264](../../tests/test_dialogue_state.py#L264) | 264 | `"        \"slots\": {\"product\": \"الجهاز\", \"currency\": \"اليورو\"},"` | — |
+| [SRC-DA139AC9D0-L000265](../../tests/test_dialogue_state.py#L265) | 265 | `"        \"changed_slots\": [\"currency\"],"` | — |
+| [SRC-DA139AC9D0-L000266](../../tests/test_dialogue_state.py#L266) | 266 | `"        \"is_follow_up\": False,"` | — |
+| [SRC-DA139AC9D0-L000267](../../tests/test_dialogue_state.py#L267) | 267 | `"        \"topic_shift\": True,"` | — |
+| [SRC-DA139AC9D0-L000268](../../tests/test_dialogue_state.py#L268) | 268 | `"        \"intent\": \"current_information\","` | — |
+| [SRC-DA139AC9D0-L000269](../../tests/test_dialogue_state.py#L269) | 269 | `"        \"needs_web\": True,"` | — |
+| [SRC-DA139AC9D0-L000270](../../tests/test_dialogue_state.py#L270) | 270 | `"        \"needs_clarification\": False,"` | — |
+| [SRC-DA139AC9D0-L000271](../../tests/test_dialogue_state.py#L271) | 271 | `"    }"` | — |
+| [SRC-DA139AC9D0-L000272](../../tests/test_dialogue_state.py#L272) | 272 | `""` | — |
+| [SRC-DA139AC9D0-L000273](../../tests/test_dialogue_state.py#L273) | 273 | `"    context = validate_dialogue_context(proposed, question, history)"` | — |
+| [SRC-DA139AC9D0-L000274](../../tests/test_dialogue_state.py#L274) | 274 | `""` | — |
+| [SRC-DA139AC9D0-L000275](../../tests/test_dialogue_state.py#L275) | 275 | `"    assert context[\"topic_shift\"] is False"` | — |
+| [SRC-DA139AC9D0-L000276](../../tests/test_dialogue_state.py#L276) | 276 | `"    assert context[\"is_follow_up\"] is True"` | — |
+| [SRC-DA139AC9D0-L000277](../../tests/test_dialogue_state.py#L277) | 277 | `"    assert context[\"resolved_question\"] == \"ما سعر الجهاز باليورو؟\""` | — |
+| [SRC-DA139AC9D0-L000278](../../tests/test_dialogue_state.py#L278) | 278 | `"    assert context[\"slots\"][\"currency\"] == \"اليورو\""` | — |
+| [SRC-DA139AC9D0-L000279](../../tests/test_dialogue_state.py#L279) | 279 | `"    assert context[\"changed_slots\"] == [\"currency\"]"` | — |
+| [SRC-DA139AC9D0-L000280](../../tests/test_dialogue_state.py#L280) | 280 | `""` | — |
+| [SRC-DA139AC9D0-L000281](../../tests/test_dialogue_state.py#L281) | 281 | `""` | — |
+| [SRC-DA139AC9D0-L000282](../../tests/test_dialogue_state.py#L282) | 282 | `"def test_location_refinement_overrides_model_topic_shift_flag():"` | — |
+| [SRC-DA139AC9D0-L000283](../../tests/test_dialogue_state.py#L283) | 283 | `"    question = \"في اسكندرية بس\""` | — |
+| [SRC-DA139AC9D0-L000284](../../tests/test_dialogue_state.py#L284) | 284 | `"    history = ["` | — |
+| [SRC-DA139AC9D0-L000285](../../tests/test_dialogue_state.py#L285) | 285 | `"        {\"role\": \"user\", \"content\": \"دور على مراكز صيانة لابتوب في مصر\"},"` | — |
+| [SRC-DA139AC9D0-L000286](../../tests/test_dialogue_state.py#L286) | 286 | `"        {\"role\": \"assistant\", \"content\": \"وجدت لك بعض الخيارات.\"},"` | — |
+| [SRC-DA139AC9D0-L000287](../../tests/test_dialogue_state.py#L287) | 287 | `"    ]"` | — |
+| [SRC-DA139AC9D0-L000288](../../tests/test_dialogue_state.py#L288) | 288 | `"    proposed = {"` | — |
+| [SRC-DA139AC9D0-L000289](../../tests/test_dialogue_state.py#L289) | 289 | `"        \"resolved_question\": \"مراكز صيانة لابتوب في الإسكندرية فقط\","` | — |
+| [SRC-DA139AC9D0-L000290](../../tests/test_dialogue_state.py#L290) | 290 | `"        \"topic\": \"مراكز صيانة لابتوب\","` | — |
+| [SRC-DA139AC9D0-L000291](../../tests/test_dialogue_state.py#L291) | 291 | `"        \"entities\": [\"لابتوب\"],"` | — |
+| [SRC-DA139AC9D0-L000292](../../tests/test_dialogue_state.py#L292) | 292 | `"        \"slots\": {\"location\": \"الإسكندرية\"},"` | — |
+| [SRC-DA139AC9D0-L000293](../../tests/test_dialogue_state.py#L293) | 293 | `"        \"changed_slots\": [\"location\"],"` | — |
+| [SRC-DA139AC9D0-L000294](../../tests/test_dialogue_state.py#L294) | 294 | `"        \"is_follow_up\": False,"` | — |
+| [SRC-DA139AC9D0-L000295](../../tests/test_dialogue_state.py#L295) | 295 | `"        \"topic_shift\": True,"` | — |
+| [SRC-DA139AC9D0-L000296](../../tests/test_dialogue_state.py#L296) | 296 | `"        \"intent\": \"current_information\","` | — |
+| [SRC-DA139AC9D0-L000297](../../tests/test_dialogue_state.py#L297) | 297 | `"        \"needs_web\": True,"` | — |
+| [SRC-DA139AC9D0-L000298](../../tests/test_dialogue_state.py#L298) | 298 | `"        \"needs_clarification\": False,"` | — |
+| [SRC-DA139AC9D0-L000299](../../tests/test_dialogue_state.py#L299) | 299 | `"    }"` | — |
+| [SRC-DA139AC9D0-L000300](../../tests/test_dialogue_state.py#L300) | 300 | `""` | — |
+| [SRC-DA139AC9D0-L000301](../../tests/test_dialogue_state.py#L301) | 301 | `"    context = validate_dialogue_context(proposed, question, history)"` | — |
+| [SRC-DA139AC9D0-L000302](../../tests/test_dialogue_state.py#L302) | 302 | `""` | — |
+| [SRC-DA139AC9D0-L000303](../../tests/test_dialogue_state.py#L303) | 303 | `"    assert context[\"topic_shift\"] is False"` | — |
+| [SRC-DA139AC9D0-L000304](../../tests/test_dialogue_state.py#L304) | 304 | `"    assert context[\"is_follow_up\"] is True"` | — |
+| [SRC-DA139AC9D0-L000305](../../tests/test_dialogue_state.py#L305) | 305 | `"    assert context[\"resolved_question\"] == \"مراكز صيانة لابتوب في الإسكندرية فقط\""` | — |
+| [SRC-DA139AC9D0-L000306](../../tests/test_dialogue_state.py#L306) | 306 | `"    assert context[\"slots\"][\"location\"] == \"الإسكندرية\""` | — |
+| [SRC-DA139AC9D0-L000307](../../tests/test_dialogue_state.py#L307) | 307 | `"    assert context[\"changed_slots\"] == [\"location\"]"` | — |
+| [SRC-DA139AC9D0-L000308](../../tests/test_dialogue_state.py#L308) | 308 | `""` | — |
+| [SRC-DA139AC9D0-L000309](../../tests/test_dialogue_state.py#L309) | 309 | `""` | — |
+| [SRC-DA139AC9D0-L000310](../../tests/test_dialogue_state.py#L310) | 310 | `"def test_named_product_substitution_updates_entity_without_dropping_task_context():"` | — |
+| [SRC-DA139AC9D0-L000311](../../tests/test_dialogue_state.py#L311) | 311 | `"    question = \"طب وسامسونج S24\""` | — |
+| [SRC-DA139AC9D0-L000312](../../tests/test_dialogue_state.py#L312) | 312 | `"    history = ["` | — |
+| [SRC-DA139AC9D0-L000313](../../tests/test_dialogue_state.py#L313) | 313 | `"        {\"role\": \"user\", \"content\": \"قارن بين iPhone 15 وiPhone 16 من حيث السعر والضمان في مصر\"},"` | — |
+| [SRC-DA139AC9D0-L000314](../../tests/test_dialogue_state.py#L314) | 314 | `"        {\"role\": \"assistant\", \"content\": \"سنقارن السعر والضمان في السوق المصري.\"},"` | — |
+| [SRC-DA139AC9D0-L000315](../../tests/test_dialogue_state.py#L315) | 315 | `"    ]"` | — |
+| [SRC-DA139AC9D0-L000316](../../tests/test_dialogue_state.py#L316) | 316 | `"    proposed = {"` | — |
+| [SRC-DA139AC9D0-L000317](../../tests/test_dialogue_state.py#L317) | 317 | `"        \"resolved_question\": \"قارن بين iPhone 15 وiPhone 16 وSamsung S24 من حيث السعر والضمان في مصر\","` | — |
+| [SRC-DA139AC9D0-L000318](../../tests/test_dialogue_state.py#L318) | 318 | `"        \"topic\": \"مقارنة الهواتف\","` | — |
+| [SRC-DA139AC9D0-L000319](../../tests/test_dialogue_state.py#L319) | 319 | `"        \"entities\": [\"iPhone 15\", \"iPhone 16\", \"Samsung S24\"],"` | — |
+| [SRC-DA139AC9D0-L000320](../../tests/test_dialogue_state.py#L320) | 320 | `"        \"slots\": {"` | — |
+| [SRC-DA139AC9D0-L000321](../../tests/test_dialogue_state.py#L321) | 321 | `"            \"product\": \"Samsung S24\","` | — |
+| [SRC-DA139AC9D0-L000322](../../tests/test_dialogue_state.py#L322) | 322 | `"            \"aspect\": \"السعر والضمان\","` | — |
+| [SRC-DA139AC9D0-L000323](../../tests/test_dialogue_state.py#L323) | 323 | `"            \"country\": \"مصر\","` | — |
+| [SRC-DA139AC9D0-L000324](../../tests/test_dialogue_state.py#L324) | 324 | `"        },"` | — |
+| [SRC-DA139AC9D0-L000325](../../tests/test_dialogue_state.py#L325) | 325 | `"        \"changed_slots\": [\"product\"],"` | — |
+| [SRC-DA139AC9D0-L000326](../../tests/test_dialogue_state.py#L326) | 326 | `"        \"is_follow_up\": False,"` | — |
+| [SRC-DA139AC9D0-L000327](../../tests/test_dialogue_state.py#L327) | 327 | `"        \"topic_shift\": True,"` | — |
+| [SRC-DA139AC9D0-L000328](../../tests/test_dialogue_state.py#L328) | 328 | `"        \"intent\": \"compare\","` | — |
+| [SRC-DA139AC9D0-L000329](../../tests/test_dialogue_state.py#L329) | 329 | `"        \"needs_web\": True,"` | — |
+| [SRC-DA139AC9D0-L000330](../../tests/test_dialogue_state.py#L330) | 330 | `"        \"needs_clarification\": False,"` | — |
+| [SRC-DA139AC9D0-L000331](../../tests/test_dialogue_state.py#L331) | 331 | `"    }"` | — |
+| [SRC-DA139AC9D0-L000332](../../tests/test_dialogue_state.py#L332) | 332 | `""` | — |
+| [SRC-DA139AC9D0-L000333](../../tests/test_dialogue_state.py#L333) | 333 | `"    context = validate_dialogue_context(proposed, question, history)"` | — |
+| [SRC-DA139AC9D0-L000334](../../tests/test_dialogue_state.py#L334) | 334 | `""` | — |
+| [SRC-DA139AC9D0-L000335](../../tests/test_dialogue_state.py#L335) | 335 | `"    assert context[\"topic_shift\"] is False"` | — |
+| [SRC-DA139AC9D0-L000336](../../tests/test_dialogue_state.py#L336) | 336 | `"    assert context[\"is_follow_up\"] is True"` | — |
+| [SRC-DA139AC9D0-L000337](../../tests/test_dialogue_state.py#L337) | 337 | `"    assert \"Samsung S24\" in context[\"resolved_question\"]"` | — |
+| [SRC-DA139AC9D0-L000338](../../tests/test_dialogue_state.py#L338) | 338 | `"    assert context[\"slots\"][\"product\"] == \"Samsung S24\""` | — |
+| [SRC-DA139AC9D0-L000339](../../tests/test_dialogue_state.py#L339) | 339 | `"    assert context[\"slots\"][\"aspect\"] == \"السعر والضمان\""` | — |
+| [SRC-DA139AC9D0-L000340](../../tests/test_dialogue_state.py#L340) | 340 | `"    assert context[\"slots\"][\"country\"] == \"مصر\""` | — |
+| [SRC-DA139AC9D0-L000341](../../tests/test_dialogue_state.py#L341) | 341 | `"    assert context[\"changed_slots\"] == [\"product\"]"` | — |
+| [SRC-DA139AC9D0-L000342](../../tests/test_dialogue_state.py#L342) | 342 | `""` | — |
+| [SRC-DA139AC9D0-L000343](../../tests/test_dialogue_state.py#L343) | 343 | `""` | — |
+| [SRC-DA139AC9D0-L000344](../../tests/test_dialogue_state.py#L344) | 344 | `"def test_independent_complete_product_query_is_not_classified_as_entity_substitution():"` | — |
+| [SRC-DA139AC9D0-L000345](../../tests/test_dialogue_state.py#L345) | 345 | `"    from agents.dialogue_state import _has_explicit_context_refinement"` | — |
+| [SRC-DA139AC9D0-L000346](../../tests/test_dialogue_state.py#L346) | 346 | `""` | — |
+| [SRC-DA139AC9D0-L000347](../../tests/test_dialogue_state.py#L347) | 347 | `"    assert not _has_explicit_context_refinement(\"أسعار الذهب اليوم\")"` | — |
+| [SRC-DA139AC9D0-L000348](../../tests/test_dialogue_state.py#L348) | 348 | `"    assert not _has_explicit_context_refinement(\"مواصفات Samsung S24 Ultra\")"` | — |
+| [SRC-DA139AC9D0-L000349](../../tests/test_dialogue_state.py#L349) | 349 | `"    assert _has_explicit_context_refinement(\"طب وسامسونج S24 Pro Max\")"` | — |
+| [SRC-DA139AC9D0-L000350](../../tests/test_dialogue_state.py#L350) | 350 | `"    assert _has_explicit_context_refinement(\"وبالنسبة لسامسونج S24\")"` | — |
+## اختبارات
+
+### FILE-CBDF826324 — [tests/test_dockerfile.py](../../tests/test_dockerfile.py#L1)
+
+- النوع: **Python**
+- نطاق الفهرسة: جرد الملف + AST Python
+
+| كود السطر | السطر | النص الكامل للسطر | كود الوسم |
+|---|---:|---|---|
+| [SRC-CBDF826324-L000001](../../tests/test_dockerfile.py#L1) | 1 | `"from pathlib import Path"` | — |
+| [SRC-CBDF826324-L000002](../../tests/test_dockerfile.py#L2) | 2 | `""` | — |
+| [SRC-CBDF826324-L000003](../../tests/test_dockerfile.py#L3) | 3 | `"DOCKERFILE = (Path(__file__).resolve().parents[1] / \"Dockerfile\").read_text(encoding=\"utf-8\")"` | — |
+| [SRC-CBDF826324-L000004](../../tests/test_dockerfile.py#L4) | 4 | `""` | — |
+| [SRC-CBDF826324-L000005](../../tests/test_dockerfile.py#L5) | 5 | `""` | — |
+| [SRC-CBDF826324-L000006](../../tests/test_dockerfile.py#L6) | 6 | `"def test_dockerfile_declares_healthcheck_on_public_health_endpoint():"` | — |
+| [SRC-CBDF826324-L000007](../../tests/test_dockerfile.py#L7) | 7 | `"    assert \"HEALTHCHECK\" in DOCKERFILE"` | — |
+| [SRC-CBDF826324-L000008](../../tests/test_dockerfile.py#L8) | 8 | `"    assert \"/api/health\" in DOCKERFILE.split(\"HEALTHCHECK\", 1)[1]"` | — |
+| [SRC-CBDF826324-L000009](../../tests/test_dockerfile.py#L9) | 9 | `"    assert \"PORT\" in DOCKERFILE.split(\"HEALTHCHECK\", 1)[1].split(\"CMD [\\\"sh\\\", \\\"-c\\\", \\\"python -m\", 1)[0]"` | — |
 ## اختبارات
 
 ### FILE-6BCB799CEC — [tests/test_evidence_provenance.py](../../tests/test_evidence_provenance.py#L1)
@@ -16,6 +313,16 @@
 
 | كود السطر | السطر | النص الكامل للسطر | كود الوسم |
 |---|---:|---|---|
+| [SRC-6BCB799CEC-L000001](../../tests/test_evidence_provenance.py#L1) | 1 | `"\"\"\"Regression tests for evidence provenance and pinned public-page retrieval.\"\"\""` | — |
+| [SRC-6BCB799CEC-L000002](../../tests/test_evidence_provenance.py#L2) | 2 | `"from __future__ import annotations"` | — |
+| [SRC-6BCB799CEC-L000003](../../tests/test_evidence_provenance.py#L3) | 3 | `""` | — |
+| [SRC-6BCB799CEC-L000004](../../tests/test_evidence_provenance.py#L4) | 4 | `"import socket"` | — |
+| [SRC-6BCB799CEC-L000005](../../tests/test_evidence_provenance.py#L5) | 5 | `""` | — |
+| [SRC-6BCB799CEC-L000006](../../tests/test_evidence_provenance.py#L6) | 6 | `"import pytest"` | — |
+| [SRC-6BCB799CEC-L000007](../../tests/test_evidence_provenance.py#L7) | 7 | `""` | — |
+| [SRC-6BCB799CEC-L000008](../../tests/test_evidence_provenance.py#L8) | 8 | `"from agents.web_agent import WebAgent, _public_ip_literals"` | — |
+| [SRC-6BCB799CEC-L000009](../../tests/test_evidence_provenance.py#L9) | 9 | `""` | — |
+| [SRC-6BCB799CEC-L000010](../../tests/test_evidence_provenance.py#L10) | 10 | `""` | — |
 | [SRC-6BCB799CEC-L000011](../../tests/test_evidence_provenance.py#L11) | 11 | `"def _addrinfo(ip: str):"` | — |
 | [SRC-6BCB799CEC-L000012](../../tests/test_evidence_provenance.py#L12) | 12 | `"    family = socket.AF_INET6 if \":\" in ip else socket.AF_INET"` | — |
 | [SRC-6BCB799CEC-L000013](../../tests/test_evidence_provenance.py#L13) | 13 | `"    return [(family, socket.SOCK_STREAM, 6, \"\", (ip, 0))]"` | — |
@@ -545,301 +852,3 @@
 | [SRC-1A17F27323-L000155](../../tests/test_firecrawl_connector.py#L155) | 155 | `""` | — |
 | [SRC-1A17F27323-L000156](../../tests/test_firecrawl_connector.py#L156) | 156 | `"@pytest.mark.parametrize("` | — |
 | [SRC-1A17F27323-L000157](../../tests/test_firecrawl_connector.py#L157) | 157 | `"    (\"enabled\", \"api_key\", \"budget\", \"expected_status\"),"` | — |
-| [SRC-1A17F27323-L000158](../../tests/test_firecrawl_connector.py#L158) | 158 | `"    ["` | — |
-| [SRC-1A17F27323-L000159](../../tests/test_firecrawl_connector.py#L159) | 159 | `"        (\"0\", \"\", \"0\", \"disabled\"),"` | — |
-| [SRC-1A17F27323-L000160](../../tests/test_firecrawl_connector.py#L160) | 160 | `"        (\"1\", \"\", \"1\", \"not_configured\"),"` | — |
-| [SRC-1A17F27323-L000161](../../tests/test_firecrawl_connector.py#L161) | 161 | `"        (\"1\", \"test-firecrawl-secret\", \"0\", \"budget_exhausted\"),"` | — |
-| [SRC-1A17F27323-L000162](../../tests/test_firecrawl_connector.py#L162) | 162 | `"        (\"1\", \"test-firecrawl-secret\", \"1\", \"configured\"),"` | — |
-| [SRC-1A17F27323-L000163](../../tests/test_firecrawl_connector.py#L163) | 163 | `"    ],"` | — |
-| [SRC-1A17F27323-L000164](../../tests/test_firecrawl_connector.py#L164) | 164 | `")"` | — |
-| [SRC-1A17F27323-L000165](../../tests/test_firecrawl_connector.py#L165) | 165 | `"def test_firecrawl_capability_snapshot_reports_configuration_and_budget("` | — |
-| [SRC-1A17F27323-L000166](../../tests/test_firecrawl_connector.py#L166) | 166 | `"    monkeypatch, enabled, api_key, budget, expected_status"` | — |
-| [SRC-1A17F27323-L000167](../../tests/test_firecrawl_connector.py#L167) | 167 | `"):"` | — |
-| [SRC-1A17F27323-L000168](../../tests/test_firecrawl_connector.py#L168) | 168 | `"    monkeypatch.setenv(\"FIRECRAWL_SEARCH_ENABLED\", enabled)"` | — |
-| [SRC-1A17F27323-L000169](../../tests/test_firecrawl_connector.py#L169) | 169 | `"    monkeypatch.setenv(\"OMARAI_FIRECRAWL_SEARCH_REQUEST_BUDGET\", budget)"` | — |
-| [SRC-1A17F27323-L000170](../../tests/test_firecrawl_connector.py#L170) | 170 | `"    if api_key:"` | — |
-| [SRC-1A17F27323-L000171](../../tests/test_firecrawl_connector.py#L171) | 171 | `"        monkeypatch.setenv(\"FIRECRAWL_API_KEY\", api_key)"` | — |
-| [SRC-1A17F27323-L000172](../../tests/test_firecrawl_connector.py#L172) | 172 | `"    else:"` | — |
-| [SRC-1A17F27323-L000173](../../tests/test_firecrawl_connector.py#L173) | 173 | `"        monkeypatch.delenv(\"FIRECRAWL_API_KEY\", raising=False)"` | — |
-| [SRC-1A17F27323-L000174](../../tests/test_firecrawl_connector.py#L174) | 174 | `""` | — |
-| [SRC-1A17F27323-L000175](../../tests/test_firecrawl_connector.py#L175) | 175 | `"    snapshot = WebAgent()._capability_status_snapshot()"` | — |
-| [SRC-1A17F27323-L000176](../../tests/test_firecrawl_connector.py#L176) | 176 | `"    firecrawl = next("` | — |
-| [SRC-1A17F27323-L000177](../../tests/test_firecrawl_connector.py#L177) | 177 | `"        item for item in snapshot[\"web_search\"][\"providers\"]"` | — |
-| [SRC-1A17F27323-L000178](../../tests/test_firecrawl_connector.py#L178) | 178 | `"        if item[\"name\"] == \"firecrawl_search_api\""` | — |
-| [SRC-1A17F27323-L000179](../../tests/test_firecrawl_connector.py#L179) | 179 | `"    )"` | — |
-| [SRC-1A17F27323-L000180](../../tests/test_firecrawl_connector.py#L180) | 180 | `""` | — |
-| [SRC-1A17F27323-L000181](../../tests/test_firecrawl_connector.py#L181) | 181 | `"    assert firecrawl[\"implemented\"] is True"` | — |
-| [SRC-1A17F27323-L000182](../../tests/test_firecrawl_connector.py#L182) | 182 | `"    assert firecrawl[\"configuration_status\"] == expected_status"` | — |
-| [SRC-1A17F27323-L000183](../../tests/test_firecrawl_connector.py#L183) | 183 | `"    if expected_status == \"configured\":"` | — |
-| [SRC-1A17F27323-L000184](../../tests/test_firecrawl_connector.py#L184) | 184 | `"        assert firecrawl[\"runtime_status\"] == \"not_tested_in_this_response\""` | — |
-| [SRC-1A17F27323-L000185](../../tests/test_firecrawl_connector.py#L185) | 185 | `"    else:"` | — |
-| [SRC-1A17F27323-L000186](../../tests/test_firecrawl_connector.py#L186) | 186 | `"        assert firecrawl[\"runtime_status\"] == expected_status"` | — |
-| [SRC-1A17F27323-L000187](../../tests/test_firecrawl_connector.py#L187) | 187 | `""` | — |
-| [SRC-1A17F27323-L000188](../../tests/test_firecrawl_connector.py#L188) | 188 | `""` | — |
-| [SRC-1A17F27323-L000189](../../tests/test_firecrawl_connector.py#L189) | 189 | `"def test_firecrawl_search_does_not_call_network_when_disabled_even_with_key(monkeypatch):"` | — |
-| [SRC-1A17F27323-L000190](../../tests/test_firecrawl_connector.py#L190) | 190 | `"    monkeypatch.setenv(\"FIRECRAWL_API_KEY\", \"test-firecrawl-secret\")"` | — |
-| [SRC-1A17F27323-L000191](../../tests/test_firecrawl_connector.py#L191) | 191 | `"    monkeypatch.setenv(\"FIRECRAWL_SEARCH_ENABLED\", \"0\")"` | — |
-| [SRC-1A17F27323-L000192](../../tests/test_firecrawl_connector.py#L192) | 192 | `""` | — |
-| [SRC-1A17F27323-L000193](../../tests/test_firecrawl_connector.py#L193) | 193 | `"    def unexpected_request(*args, **kwargs):"` | — |
-| [SRC-1A17F27323-L000194](../../tests/test_firecrawl_connector.py#L194) | 194 | `"        raise AssertionError(\"disabled Firecrawl connector must not call the network\")"` | — |
-| [SRC-1A17F27323-L000195](../../tests/test_firecrawl_connector.py#L195) | 195 | `""` | — |
-| [SRC-1A17F27323-L000196](../../tests/test_firecrawl_connector.py#L196) | 196 | `"    monkeypatch.setattr(\"agents.web_agent._bounded_http_request\", unexpected_request)"` | — |
-| [SRC-1A17F27323-L000197](../../tests/test_firecrawl_connector.py#L197) | 197 | `"    assert WebAgent()._search_firecrawl(\"query\") == []"` | — |
-| [SRC-1A17F27323-L000198](../../tests/test_firecrawl_connector.py#L198) | 198 | `""` | — |
-| [SRC-1A17F27323-L000199](../../tests/test_firecrawl_connector.py#L199) | 199 | `""` | — |
-| [SRC-1A17F27323-L000200](../../tests/test_firecrawl_connector.py#L200) | 200 | `"def test_firecrawl_status_handles_invalid_budget_without_crashing(monkeypatch):"` | — |
-| [SRC-1A17F27323-L000201](../../tests/test_firecrawl_connector.py#L201) | 201 | `"    monkeypatch.setenv(\"FIRECRAWL_API_KEY\", \"test-firecrawl-secret\")"` | — |
-| [SRC-1A17F27323-L000202](../../tests/test_firecrawl_connector.py#L202) | 202 | `"    monkeypatch.setenv(\"FIRECRAWL_SEARCH_ENABLED\", \"1\")"` | — |
-| [SRC-1A17F27323-L000203](../../tests/test_firecrawl_connector.py#L203) | 203 | `"    monkeypatch.setenv(\"OMARAI_FIRECRAWL_SEARCH_REQUEST_BUDGET\", \"not-a-number\")"` | — |
-| [SRC-1A17F27323-L000204](../../tests/test_firecrawl_connector.py#L204) | 204 | `""` | — |
-| [SRC-1A17F27323-L000205](../../tests/test_firecrawl_connector.py#L205) | 205 | `"    status = WebAgent.status()"` | — |
-| [SRC-1A17F27323-L000206](../../tests/test_firecrawl_connector.py#L206) | 206 | `""` | — |
-| [SRC-1A17F27323-L000207](../../tests/test_firecrawl_connector.py#L207) | 207 | `"    assert status[\"firecrawl_search_api_configured\"] is True"` | — |
-| [SRC-1A17F27323-L000208](../../tests/test_firecrawl_connector.py#L208) | 208 | `"    assert status[\"firecrawl_search_enabled\"] is True"` | — |
-| [SRC-1A17F27323-L000209](../../tests/test_firecrawl_connector.py#L209) | 209 | `"    assert status[\"firecrawl_search_request_budget\"] == 0"` | — |
-| [SRC-1A17F27323-L000210](../../tests/test_firecrawl_connector.py#L210) | 210 | `""` | — |
-| [SRC-1A17F27323-L000211](../../tests/test_firecrawl_connector.py#L211) | 211 | `""` | — |
-| [SRC-1A17F27323-L000212](../../tests/test_firecrawl_connector.py#L212) | 212 | `"@pytest.mark.parametrize("` | — |
-| [SRC-1A17F27323-L000213](../../tests/test_firecrawl_connector.py#L213) | 213 | `"    \"query\","` | — |
-| [SRC-1A17F27323-L000214](../../tests/test_firecrawl_connector.py#L214) | 214 | `"    ["` | — |
-| [SRC-1A17F27323-L000215](../../tests/test_firecrawl_connector.py#L215) | 215 | `"        \"ابحث عن موردين لأنظمة إنذار الحريق\","` | — |
-| [SRC-1A17F27323-L000216](../../tests/test_firecrawl_connector.py#L216) | 216 | `"        \"Find suppliers for industrial fire alarm systems\","` | — |
-| [SRC-1A17F27323-L000217](../../tests/test_firecrawl_connector.py#L217) | 217 | `"    ],"` | — |
-| [SRC-1A17F27323-L000218](../../tests/test_firecrawl_connector.py#L218) | 218 | `")"` | — |
-| [SRC-1A17F27323-L000219](../../tests/test_firecrawl_connector.py#L219) | 219 | `"def test_firecrawl_search_skips_network_without_explicit_country(monkeypatch, query):"` | — |
-| [SRC-1A17F27323-L000220](../../tests/test_firecrawl_connector.py#L220) | 220 | `"    monkeypatch.setenv(\"FIRECRAWL_API_KEY\", \"test-firecrawl-secret\")"` | — |
-| [SRC-1A17F27323-L000221](../../tests/test_firecrawl_connector.py#L221) | 221 | `"    monkeypatch.setenv(\"FIRECRAWL_SEARCH_ENABLED\", \"1\")"` | — |
-| [SRC-1A17F27323-L000222](../../tests/test_firecrawl_connector.py#L222) | 222 | `""` | — |
-| [SRC-1A17F27323-L000223](../../tests/test_firecrawl_connector.py#L223) | 223 | `"    def unexpected_request(*args, **kwargs):"` | — |
-| [SRC-1A17F27323-L000224](../../tests/test_firecrawl_connector.py#L224) | 224 | `"        pytest.fail(\"Firecrawl must not be called when its default country would bias results to US\")"` | — |
-| [SRC-1A17F27323-L000225](../../tests/test_firecrawl_connector.py#L225) | 225 | `""` | — |
-| [SRC-1A17F27323-L000226](../../tests/test_firecrawl_connector.py#L226) | 226 | `"    monkeypatch.setattr(\"agents.web_agent._bounded_http_request\", unexpected_request)"` | — |
-| [SRC-1A17F27323-L000227](../../tests/test_firecrawl_connector.py#L227) | 227 | `""` | — |
-| [SRC-1A17F27323-L000228](../../tests/test_firecrawl_connector.py#L228) | 228 | `"    assert WebAgent()._search_firecrawl(query) == []"` | — |
-| [SRC-1A17F27323-L000229](../../tests/test_firecrawl_connector.py#L229) | 229 | `""` | — |
-| [SRC-1A17F27323-L000230](../../tests/test_firecrawl_connector.py#L230) | 230 | `""` | — |
-| [SRC-1A17F27323-L000231](../../tests/test_firecrawl_connector.py#L231) | 231 | `"def test_firecrawl_search_is_not_attempted_or_budgeted_without_explicit_country(monkeypatch):"` | — |
-| [SRC-1A17F27323-L000232](../../tests/test_firecrawl_connector.py#L232) | 232 | `"    agent = WebAgent()"` | — |
-| [SRC-1A17F27323-L000233](../../tests/test_firecrawl_connector.py#L233) | 233 | `"    agent.allow_optional_providers = True"` | — |
-| [SRC-1A17F27323-L000234](../../tests/test_firecrawl_connector.py#L234) | 234 | `"    monkeypatch.setenv(\"FIRECRAWL_API_KEY\", \"test-firecrawl-secret\")"` | — |
-| [SRC-1A17F27323-L000235](../../tests/test_firecrawl_connector.py#L235) | 235 | `"    monkeypatch.setenv(\"FIRECRAWL_SEARCH_ENABLED\", \"1\")"` | — |
-| [SRC-1A17F27323-L000236](../../tests/test_firecrawl_connector.py#L236) | 236 | `"    monkeypatch.setenv(\"OMARAI_FIRECRAWL_SEARCH_REQUEST_BUDGET\", \"1\")"` | — |
-| [SRC-1A17F27323-L000237](../../tests/test_firecrawl_connector.py#L237) | 237 | `"    monkeypatch.delenv(\"DEEPSEEK_SEARCH_API_KEY\", raising=False)"` | — |
-| [SRC-1A17F27323-L000238](../../tests/test_firecrawl_connector.py#L238) | 238 | `"    monkeypatch.delenv(\"BRAVE_SEARCH_API_KEY\", raising=False)"` | — |
-| [SRC-1A17F27323-L000239](../../tests/test_firecrawl_connector.py#L239) | 239 | `"    monkeypatch.delenv(\"TAVILY_API_KEY\", raising=False)"` | — |
-| [SRC-1A17F27323-L000240](../../tests/test_firecrawl_connector.py#L240) | 240 | `"    monkeypatch.setattr(agent, \"_search_duckduckgo_html\", lambda _query: [])"` | — |
-| [SRC-1A17F27323-L000241](../../tests/test_firecrawl_connector.py#L241) | 241 | `"    monkeypatch.setattr(agent, \"_search_bing_rss\", lambda _query: [])"` | — |
-| [SRC-1A17F27323-L000242](../../tests/test_firecrawl_connector.py#L242) | 242 | `"    monkeypatch.setattr("` | — |
-| [SRC-1A17F27323-L000243](../../tests/test_firecrawl_connector.py#L243) | 243 | `"        \"agents.web_agent._bounded_http_request\","` | — |
-| [SRC-1A17F27323-L000244](../../tests/test_firecrawl_connector.py#L244) | 244 | `"        lambda *args, **kwargs: pytest.fail(\"no provider request is expected for this unlocated query\"),"` | — |
-| [SRC-1A17F27323-L000245](../../tests/test_firecrawl_connector.py#L245) | 245 | `"    )"` | — |
-| [SRC-1A17F27323-L000246](../../tests/test_firecrawl_connector.py#L246) | 246 | `""` | — |
-| [SRC-1A17F27323-L000247](../../tests/test_firecrawl_connector.py#L247) | 247 | `"    with pytest.raises(RuntimeError, match=\"لم تُرجع موصلات البحث\"):"` | — |
-| [SRC-1A17F27323-L000248](../../tests/test_firecrawl_connector.py#L248) | 248 | `"        agent._search_web(\"Find suppliers for industrial fire alarm systems\")"` | — |
-| [SRC-1A17F27323-L000249](../../tests/test_firecrawl_connector.py#L249) | 249 | `""` | — |
-| [SRC-1A17F27323-L000250](../../tests/test_firecrawl_connector.py#L250) | 250 | `"    diagnostic = next("` | — |
-| [SRC-1A17F27323-L000251](../../tests/test_firecrawl_connector.py#L251) | 251 | `"        item for item in agent._provider_diagnostics"` | — |
-| [SRC-1A17F27323-L000252](../../tests/test_firecrawl_connector.py#L252) | 252 | `"        if item[\"provider\"] == \"firecrawl_search_api\""` | — |
-| [SRC-1A17F27323-L000253](../../tests/test_firecrawl_connector.py#L253) | 253 | `"    )"` | — |
-| [SRC-1A17F27323-L000254](../../tests/test_firecrawl_connector.py#L254) | 254 | `"    assert diagnostic[\"status\"] == \"not_attempted\""` | — |
-| [SRC-1A17F27323-L000255](../../tests/test_firecrawl_connector.py#L255) | 255 | `"    assert agent._firecrawl_search_requests_reserved == 0"` | — |
-| [SRC-1A17F27323-L000256](../../tests/test_firecrawl_connector.py#L256) | 256 | `""` | — |
-| [SRC-1A17F27323-L000257](../../tests/test_firecrawl_connector.py#L257) | 257 | `""` | — |
-| [SRC-1A17F27323-L000258](../../tests/test_firecrawl_connector.py#L258) | 258 | `"def test_firecrawl_search_skips_network_when_no_explicit_geography(monkeypatch):"` | — |
-| [SRC-1A17F27323-L000259](../../tests/test_firecrawl_connector.py#L259) | 259 | `"    monkeypatch.setenv(\"FIRECRAWL_API_KEY\", \"test-firecrawl-secret\")"` | — |
-| [SRC-1A17F27323-L000260](../../tests/test_firecrawl_connector.py#L260) | 260 | `"    monkeypatch.setenv(\"FIRECRAWL_SEARCH_ENABLED\", \"1\")"` | — |
-| [SRC-1A17F27323-L000261](../../tests/test_firecrawl_connector.py#L261) | 261 | `"    monkeypatch.setenv(\"OMARAI_FIRECRAWL_SEARCH_REQUEST_BUDGET\", \"1\")"` | — |
-| [SRC-1A17F27323-L000262](../../tests/test_firecrawl_connector.py#L262) | 262 | `""` | — |
-| [SRC-1A17F27323-L000263](../../tests/test_firecrawl_connector.py#L263) | 263 | `"    def unexpected_request(*args, **kwargs):"` | — |
-| [SRC-1A17F27323-L000264](../../tests/test_firecrawl_connector.py#L264) | 264 | `"        raise AssertionError("` | — |
-| [SRC-1A17F27323-L000265](../../tests/test_firecrawl_connector.py#L265) | 265 | `"            \"Firecrawl defaults to US when geography is omitted; do not make an inferred-country request\""` | — |
-| [SRC-1A17F27323-L000266](../../tests/test_firecrawl_connector.py#L266) | 266 | `"        )"` | — |
-| [SRC-1A17F27323-L000267](../../tests/test_firecrawl_connector.py#L267) | 267 | `""` | — |
-| [SRC-1A17F27323-L000268](../../tests/test_firecrawl_connector.py#L268) | 268 | `"    monkeypatch.setattr(\"agents.web_agent._bounded_http_request\", unexpected_request)"` | — |
-| [SRC-1A17F27323-L000269](../../tests/test_firecrawl_connector.py#L269) | 269 | `"    assert WebAgent()._search_firecrawl(\"Find buyers for industrial fire alarms\") == []"` | — |
-| [SRC-1A17F27323-L000270](../../tests/test_firecrawl_connector.py#L270) | 270 | `""` | — |
-| [SRC-1A17F27323-L000271](../../tests/test_firecrawl_connector.py#L271) | 271 | `""` | — |
-| [SRC-1A17F27323-L000272](../../tests/test_firecrawl_connector.py#L272) | 272 | `"def test_search_web_marks_firecrawl_not_attempted_without_explicit_geography(monkeypatch):"` | — |
-| [SRC-1A17F27323-L000273](../../tests/test_firecrawl_connector.py#L273) | 273 | `"    agent = WebAgent()"` | — |
-| [SRC-1A17F27323-L000274](../../tests/test_firecrawl_connector.py#L274) | 274 | `"    agent.allow_optional_providers = True"` | — |
-| [SRC-1A17F27323-L000275](../../tests/test_firecrawl_connector.py#L275) | 275 | `"    monkeypatch.setenv(\"FIRECRAWL_API_KEY\", \"test-firecrawl-secret\")"` | — |
-| [SRC-1A17F27323-L000276](../../tests/test_firecrawl_connector.py#L276) | 276 | `"    monkeypatch.setenv(\"FIRECRAWL_SEARCH_ENABLED\", \"1\")"` | — |
-| [SRC-1A17F27323-L000277](../../tests/test_firecrawl_connector.py#L277) | 277 | `"    monkeypatch.setenv(\"OMARAI_FIRECRAWL_SEARCH_REQUEST_BUDGET\", \"1\")"` | — |
-| [SRC-1A17F27323-L000278](../../tests/test_firecrawl_connector.py#L278) | 278 | `"    for env_name in (\"DEEPSEEK_SEARCH_API_KEY\", \"BRAVE_SEARCH_API_KEY\", \"TAVILY_API_KEY\"):"` | — |
-| [SRC-1A17F27323-L000279](../../tests/test_firecrawl_connector.py#L279) | 279 | `"        monkeypatch.delenv(env_name, raising=False)"` | — |
-| [SRC-1A17F27323-L000280](../../tests/test_firecrawl_connector.py#L280) | 280 | `"    monkeypatch.setattr(agent, \"_search_duckduckgo_html\", lambda _query: [])"` | — |
-| [SRC-1A17F27323-L000281](../../tests/test_firecrawl_connector.py#L281) | 281 | `"    monkeypatch.setattr(agent, \"_search_bing_rss\", lambda _query: [])"` | — |
-| [SRC-1A17F27323-L000282](../../tests/test_firecrawl_connector.py#L282) | 282 | `"    monkeypatch.setattr(agent, \"_search_news\", lambda _query: [])"` | — |
-| [SRC-1A17F27323-L000283](../../tests/test_firecrawl_connector.py#L283) | 283 | `""` | — |
-| [SRC-1A17F27323-L000284](../../tests/test_firecrawl_connector.py#L284) | 284 | `"    def forbidden_firecrawl(_query):"` | — |
-| [SRC-1A17F27323-L000285](../../tests/test_firecrawl_connector.py#L285) | 285 | `"        pytest.fail(\"Firecrawl must be skipped if country would be inferred as US\")"` | — |
-| [SRC-1A17F27323-L000286](../../tests/test_firecrawl_connector.py#L286) | 286 | `""` | — |
-| [SRC-1A17F27323-L000287](../../tests/test_firecrawl_connector.py#L287) | 287 | `"    monkeypatch.setattr(agent, \"_search_firecrawl\", forbidden_firecrawl)"` | — |
-| [SRC-1A17F27323-L000288](../../tests/test_firecrawl_connector.py#L288) | 288 | `"    with pytest.raises(RuntimeError, match=\"لم تُرجع موصلات البحث\"):"` | — |
-| [SRC-1A17F27323-L000289](../../tests/test_firecrawl_connector.py#L289) | 289 | `"        agent._search_web(\"Find buyers for industrial fire alarms\")"` | — |
-| [SRC-1A17F27323-L000290](../../tests/test_firecrawl_connector.py#L290) | 290 | `""` | — |
-| [SRC-1A17F27323-L000291](../../tests/test_firecrawl_connector.py#L291) | 291 | `"    diagnostic = next("` | — |
-| [SRC-1A17F27323-L000292](../../tests/test_firecrawl_connector.py#L292) | 292 | `"        row for row in agent._provider_diagnostics"` | — |
-| [SRC-1A17F27323-L000293](../../tests/test_firecrawl_connector.py#L293) | 293 | `"        if row.get(\"provider\") == \"firecrawl_search_api\""` | — |
-| [SRC-1A17F27323-L000294](../../tests/test_firecrawl_connector.py#L294) | 294 | `"    )"` | — |
-| [SRC-1A17F27323-L000295](../../tests/test_firecrawl_connector.py#L295) | 295 | `"    assert diagnostic[\"status\"] == \"not_attempted\""` | — |
-| [SRC-1A17F27323-L000296](../../tests/test_firecrawl_connector.py#L296) | 296 | `"    assert \"explicit geography\" in diagnostic[\"error\"]"` | — |
-## اختبارات
-
-### FILE-FA4E1423C3 — [tests/test_generate_index.py](../../tests/test_generate_index.py#L1)
-
-- النوع: **Python**
-- نطاق الفهرسة: جرد الملف + AST Python
-
-| كود السطر | السطر | النص الكامل للسطر | كود الوسم |
-|---|---:|---|---|
-| [SRC-FA4E1423C3-L000001](../../tests/test_generate_index.py#L1) | 1 | `"from __future__ import annotations"` | — |
-| [SRC-FA4E1423C3-L000002](../../tests/test_generate_index.py#L2) | 2 | `""` | — |
-| [SRC-FA4E1423C3-L000003](../../tests/test_generate_index.py#L3) | 3 | `"import importlib.util"` | — |
-| [SRC-FA4E1423C3-L000004](../../tests/test_generate_index.py#L4) | 4 | `"from dataclasses import replace"` | — |
-| [SRC-FA4E1423C3-L000005](../../tests/test_generate_index.py#L5) | 5 | `"import sys"` | — |
-| [SRC-FA4E1423C3-L000006](../../tests/test_generate_index.py#L6) | 6 | `"from pathlib import Path"` | — |
-| [SRC-FA4E1423C3-L000007](../../tests/test_generate_index.py#L7) | 7 | `""` | — |
-| [SRC-FA4E1423C3-L000008](../../tests/test_generate_index.py#L8) | 8 | `"import pytest"` | — |
-| [SRC-FA4E1423C3-L000009](../../tests/test_generate_index.py#L9) | 9 | `""` | — |
-| [SRC-FA4E1423C3-L000010](../../tests/test_generate_index.py#L10) | 10 | `""` | — |
-| [SRC-FA4E1423C3-L000011](../../tests/test_generate_index.py#L11) | 11 | `"INDEXER_PATH = Path(__file__).resolve().parents[1] / \"docs\" / \"generate_index.py\""` | — |
-| [SRC-FA4E1423C3-L000012](../../tests/test_generate_index.py#L12) | 12 | `"INDEXER_SPEC = importlib.util.spec_from_file_location("` | — |
-| [SRC-FA4E1423C3-L000013](../../tests/test_generate_index.py#L13) | 13 | `"    \"omarai_generate_index_for_tests\","` | — |
-| [SRC-FA4E1423C3-L000014](../../tests/test_generate_index.py#L14) | 14 | `"    INDEXER_PATH,"` | — |
-| [SRC-FA4E1423C3-L000015](../../tests/test_generate_index.py#L15) | 15 | `")"` | — |
-| [SRC-FA4E1423C3-L000016](../../tests/test_generate_index.py#L16) | 16 | `"assert INDEXER_SPEC is not None"` | — |
-| [SRC-FA4E1423C3-L000017](../../tests/test_generate_index.py#L17) | 17 | `"assert INDEXER_SPEC.loader is not None"` | — |
-| [SRC-FA4E1423C3-L000018](../../tests/test_generate_index.py#L18) | 18 | `"INDEXER = importlib.util.module_from_spec(INDEXER_SPEC)"` | — |
-| [SRC-FA4E1423C3-L000019](../../tests/test_generate_index.py#L19) | 19 | `"sys.modules[INDEXER_SPEC.name] = INDEXER"` | — |
-| [SRC-FA4E1423C3-L000020](../../tests/test_generate_index.py#L20) | 20 | `"INDEXER_SPEC.loader.exec_module(INDEXER)"` | — |
-| [SRC-FA4E1423C3-L000021](../../tests/test_generate_index.py#L21) | 21 | `""` | — |
-| [SRC-FA4E1423C3-L000022](../../tests/test_generate_index.py#L22) | 22 | `""` | — |
-| [SRC-FA4E1423C3-L000023](../../tests/test_generate_index.py#L23) | 23 | `"def test_indexes_functions_classes_methods_and_docstring_status(tmp_path: Path) -> None:"` | — |
-| [SRC-FA4E1423C3-L000024](../../tests/test_generate_index.py#L24) | 24 | `"    \"\"\"The Python AST index includes qualified names and documentation state.\"\"\""` | — |
-| [SRC-FA4E1423C3-L000025](../../tests/test_generate_index.py#L25) | 25 | `"    source_dir = tmp_path / \"src\""` | — |
-| [SRC-FA4E1423C3-L000026](../../tests/test_generate_index.py#L26) | 26 | `"    source_dir.mkdir()"` | — |
-| [SRC-FA4E1423C3-L000027](../../tests/test_generate_index.py#L27) | 27 | `"    (source_dir / \"sample.py\").write_text("` | — |
-| [SRC-FA4E1423C3-L000028](../../tests/test_generate_index.py#L28) | 28 | `"        'class DocumentedClass:\\n'"` | — |
-| [SRC-FA4E1423C3-L000029](../../tests/test_generate_index.py#L29) | 29 | `"        '    \"\"\"A documented class.\"\"\"\\n'"` | — |
-| [SRC-FA4E1423C3-L000030](../../tests/test_generate_index.py#L30) | 30 | `"        '    def documented_method(self):\\n'"` | — |
-| [SRC-FA4E1423C3-L000031](../../tests/test_generate_index.py#L31) | 31 | `"        '        \"\"\"Price \| unit.\"\"\"\\n'"` | — |
-| [SRC-FA4E1423C3-L000032](../../tests/test_generate_index.py#L32) | 32 | `"        '        return None\\n\\n'"` | — |
-| [SRC-FA4E1423C3-L000033](../../tests/test_generate_index.py#L33) | 33 | `"        'class UndocumentedClass:\\n'"` | — |
-| [SRC-FA4E1423C3-L000034](../../tests/test_generate_index.py#L34) | 34 | `"        '    pass\\n\\n'"` | — |
-| [SRC-FA4E1423C3-L000035](../../tests/test_generate_index.py#L35) | 35 | `"        'def documented_function():\\n'"` | — |
-| [SRC-FA4E1423C3-L000036](../../tests/test_generate_index.py#L36) | 36 | `"        '    \"\"\"A documented function.\"\"\"\\n'"` | — |
-| [SRC-FA4E1423C3-L000037](../../tests/test_generate_index.py#L37) | 37 | `"        '    return None\\n\\n'"` | — |
-| [SRC-FA4E1423C3-L000038](../../tests/test_generate_index.py#L38) | 38 | `"        'def undocumented_function():\\n'"` | — |
-| [SRC-FA4E1423C3-L000039](../../tests/test_generate_index.py#L39) | 39 | `"        '    return None\\n\\n'"` | — |
-| [SRC-FA4E1423C3-L000040](../../tests/test_generate_index.py#L40) | 40 | `"        'async def async_function():\\n'"` | — |
-| [SRC-FA4E1423C3-L000041](../../tests/test_generate_index.py#L41) | 41 | `"        '    \"\"\"An asynchronous function.\"\"\"\\n'"` | — |
-| [SRC-FA4E1423C3-L000042](../../tests/test_generate_index.py#L42) | 42 | `"        '    return None\\n',"` | — |
-| [SRC-FA4E1423C3-L000043](../../tests/test_generate_index.py#L43) | 43 | `"        encoding=\"utf-8\","` | — |
-| [SRC-FA4E1423C3-L000044](../../tests/test_generate_index.py#L44) | 44 | `"    )"` | — |
-| [SRC-FA4E1423C3-L000045](../../tests/test_generate_index.py#L45) | 45 | `""` | — |
-| [SRC-FA4E1423C3-L000046](../../tests/test_generate_index.py#L46) | 46 | `"    symbols, files_scanned = INDEXER.scan_repository(tmp_path)"` | — |
-| [SRC-FA4E1423C3-L000047](../../tests/test_generate_index.py#L47) | 47 | `"    by_name = {symbol.name: symbol for symbol in symbols}"` | — |
-| [SRC-FA4E1423C3-L000048](../../tests/test_generate_index.py#L48) | 48 | `"    markdown = INDEXER.render_markdown(symbols, files_scanned)"` | — |
-| [SRC-FA4E1423C3-L000049](../../tests/test_generate_index.py#L49) | 49 | `""` | — |
-| [SRC-FA4E1423C3-L000050](../../tests/test_generate_index.py#L50) | 50 | `"    assert files_scanned == 1"` | — |
-| [SRC-FA4E1423C3-L000051](../../tests/test_generate_index.py#L51) | 51 | `"    assert by_name[\"DocumentedClass\"].documented is True"` | — |
-| [SRC-FA4E1423C3-L000052](../../tests/test_generate_index.py#L52) | 52 | `"    assert by_name[\"DocumentedClass.documented_method\"].documented is True"` | — |
-| [SRC-FA4E1423C3-L000053](../../tests/test_generate_index.py#L53) | 53 | `"    assert by_name[\"UndocumentedClass\"].documented is False"` | — |
-| [SRC-FA4E1423C3-L000054](../../tests/test_generate_index.py#L54) | 54 | `"    assert by_name[\"documented_function\"].documented is True"` | — |
-| [SRC-FA4E1423C3-L000055](../../tests/test_generate_index.py#L55) | 55 | `"    assert by_name[\"undocumented_function\"].documented is False"` | — |
-| [SRC-FA4E1423C3-L000056](../../tests/test_generate_index.py#L56) | 56 | `"    assert by_name[\"async_function\"].kind == \"دالة غير متزامنة\""` | — |
-| [SRC-FA4E1423C3-L000057](../../tests/test_generate_index.py#L57) | 57 | `"    assert \"Price \\\\\| unit.\" in markdown"` | — |
-| [SRC-FA4E1423C3-L000058](../../tests/test_generate_index.py#L58) | 58 | `"    assert \"\| موثق \|\" in markdown"` | — |
-| [SRC-FA4E1423C3-L000059](../../tests/test_generate_index.py#L59) | 59 | `"    assert \"\| ناقص \|\" in markdown"` | — |
-| [SRC-FA4E1423C3-L000060](../../tests/test_generate_index.py#L60) | 60 | `""` | — |
-| [SRC-FA4E1423C3-L000061](../../tests/test_generate_index.py#L61) | 61 | `""` | — |
-| [SRC-FA4E1423C3-L000062](../../tests/test_generate_index.py#L62) | 62 | `"def test_indexes_module_and_class_assignments_but_not_function_locals("` | — |
-| [SRC-FA4E1423C3-L000063](../../tests/test_generate_index.py#L63) | 63 | `"    tmp_path: Path,"` | — |
-| [SRC-FA4E1423C3-L000064](../../tests/test_generate_index.py#L64) | 64 | `") -> None:"` | — |
-| [SRC-FA4E1423C3-L000065](../../tests/test_generate_index.py#L65) | 65 | `"    \"\"\"Module/class attributes are searchable without flooding the index with locals.\"\"\""` | — |
-| [SRC-FA4E1423C3-L000066](../../tests/test_generate_index.py#L66) | 66 | `"    (tmp_path / \"settings.py\").write_text("` | — |
-| [SRC-FA4E1423C3-L000067](../../tests/test_generate_index.py#L67) | 67 | `"        'MODULE_SETTING = \"enabled\"\\n'"` | — |
-| [SRC-FA4E1423C3-L000068](../../tests/test_generate_index.py#L68) | 68 | `"        'class Settings:\\n'"` | — |
-| [SRC-FA4E1423C3-L000069](../../tests/test_generate_index.py#L69) | 69 | `"        '    CLASS_SETTING: str = \"strict\"\\n'"` | — |
-| [SRC-FA4E1423C3-L000070](../../tests/test_generate_index.py#L70) | 70 | `"        '    def method(self):\\n'"` | — |
-| [SRC-FA4E1423C3-L000071](../../tests/test_generate_index.py#L71) | 71 | `"        '        local_only = \"do not index\"\\n'"` | — |
-| [SRC-FA4E1423C3-L000072](../../tests/test_generate_index.py#L72) | 72 | `"        '        return local_only\\n',"` | — |
-| [SRC-FA4E1423C3-L000073](../../tests/test_generate_index.py#L73) | 73 | `"        encoding=\"utf-8\","` | — |
-| [SRC-FA4E1423C3-L000074](../../tests/test_generate_index.py#L74) | 74 | `"    )"` | — |
-| [SRC-FA4E1423C3-L000075](../../tests/test_generate_index.py#L75) | 75 | `""` | — |
-| [SRC-FA4E1423C3-L000076](../../tests/test_generate_index.py#L76) | 76 | `"    symbols, _ = INDEXER.scan_repository(tmp_path)"` | — |
-| [SRC-FA4E1423C3-L000077](../../tests/test_generate_index.py#L77) | 77 | `"    by_name = {symbol.name: symbol for symbol in symbols}"` | — |
-| [SRC-FA4E1423C3-L000078](../../tests/test_generate_index.py#L78) | 78 | `""` | — |
-| [SRC-FA4E1423C3-L000079](../../tests/test_generate_index.py#L79) | 79 | `"    assert by_name[\"MODULE_SETTING\"].kind == \"متغير/ثابت Python\""` | — |
-| [SRC-FA4E1423C3-L000080](../../tests/test_generate_index.py#L80) | 80 | `"    assert by_name[\"MODULE_SETTING\"].documented is None"` | — |
-| [SRC-FA4E1423C3-L000081](../../tests/test_generate_index.py#L81) | 81 | `"    assert by_name[\"Settings.CLASS_SETTING\"].kind == \"متغير/ثابت Python\""` | — |
-| [SRC-FA4E1423C3-L000082](../../tests/test_generate_index.py#L82) | 82 | `"    assert \"local_only\" not in by_name"` | — |
-| [SRC-FA4E1423C3-L000083](../../tests/test_generate_index.py#L83) | 83 | `""` | — |
-| [SRC-FA4E1423C3-L000084](../../tests/test_generate_index.py#L84) | 84 | `""` | — |
-| [SRC-FA4E1423C3-L000085](../../tests/test_generate_index.py#L85) | 85 | `"def test_indexes_frontend_ids_javascript_symbols_css_and_documentation_headings("` | — |
-| [SRC-FA4E1423C3-L000086](../../tests/test_generate_index.py#L86) | 86 | `"    tmp_path: Path,"` | — |
-| [SRC-FA4E1423C3-L000087](../../tests/test_generate_index.py#L87) | 87 | `") -> None:"` | — |
-| [SRC-FA4E1423C3-L000088](../../tests/test_generate_index.py#L88) | 88 | `"    \"\"\"Frontend declarations and Markdown headings remain navigable without language parsers.\"\"\""` | — |
-| [SRC-FA4E1423C3-L000089](../../tests/test_generate_index.py#L89) | 89 | `"    web_dir = tmp_path / \"web\""` | — |
-| [SRC-FA4E1423C3-L000090](../../tests/test_generate_index.py#L90) | 90 | `"    docs_dir = tmp_path / \"docs\""` | — |
-| [SRC-FA4E1423C3-L000091](../../tests/test_generate_index.py#L91) | 91 | `"    web_dir.mkdir()"` | — |
-| [SRC-FA4E1423C3-L000092](../../tests/test_generate_index.py#L92) | 92 | `"    docs_dir.mkdir()"` | — |
-| [SRC-FA4E1423C3-L000093](../../tests/test_generate_index.py#L93) | 93 | `"    (web_dir / \"agent.html\").write_text("` | — |
-| [SRC-FA4E1423C3-L000094](../../tests/test_generate_index.py#L94) | 94 | `"        '<div id=\"chat-panel\" name=\"question-box\" data-testid=\"send-button\"></div>\\n'"` | — |
-| [SRC-FA4E1423C3-L000095](../../tests/test_generate_index.py#L95) | 95 | `"        \"<style>\\n\""` | — |
-| [SRC-FA4E1423C3-L000096](../../tests/test_generate_index.py#L96) | 96 | `"        \".chat-panel { --accent-color: #fff; }\\n\""` | — |
-| [SRC-FA4E1423C3-L000097](../../tests/test_generate_index.py#L97) | 97 | `"        \"#answer-panel { display: block; }\\n\""` | — |
-| [SRC-FA4E1423C3-L000098](../../tests/test_generate_index.py#L98) | 98 | `"        \"</style>\\n\""` | — |
-| [SRC-FA4E1423C3-L000099](../../tests/test_generate_index.py#L99) | 99 | `"        \"<script>\\n\""` | — |
-| [SRC-FA4E1423C3-L000100](../../tests/test_generate_index.py#L100) | 100 | `"        \"function sendMessage() { return true; }\\n\""` | — |
-| [SRC-FA4E1423C3-L000101](../../tests/test_generate_index.py#L101) | 101 | `"        \"class AgentCore {}\\n\""` | — |
-| [SRC-FA4E1423C3-L000102](../../tests/test_generate_index.py#L102) | 102 | `"        \"const fetchAnswer = async (question) => question;\\n\""` | — |
-| [SRC-FA4E1423C3-L000103](../../tests/test_generate_index.py#L103) | 103 | `"        \"const ACCESS_TOKEN = 'example';\\n\""` | — |
-| [SRC-FA4E1423C3-L000104](../../tests/test_generate_index.py#L104) | 104 | `"        \"</script>\\n\","` | — |
-| [SRC-FA4E1423C3-L000105](../../tests/test_generate_index.py#L105) | 105 | `"        encoding=\"utf-8\","` | — |
-| [SRC-FA4E1423C3-L000106](../../tests/test_generate_index.py#L106) | 106 | `"    )"` | — |
-| [SRC-FA4E1423C3-L000107](../../tests/test_generate_index.py#L107) | 107 | `"    (docs_dir / \"guide.md\").write_text("` | — |
-| [SRC-FA4E1423C3-L000108](../../tests/test_generate_index.py#L108) | 108 | `"        \"# User Guide\\n## Troubleshooting\\n\","` | — |
-| [SRC-FA4E1423C3-L000109](../../tests/test_generate_index.py#L109) | 109 | `"        encoding=\"utf-8\","` | — |
-| [SRC-FA4E1423C3-L000110](../../tests/test_generate_index.py#L110) | 110 | `"    )"` | — |
-| [SRC-FA4E1423C3-L000111](../../tests/test_generate_index.py#L111) | 111 | `"    (tmp_path / \"settings.yml\").write_text("` | — |
-| [SRC-FA4E1423C3-L000112](../../tests/test_generate_index.py#L112) | 112 | `"        \"OMARAI_ENABLED: true\\nrequest-budget:\\n  max-calls: 3\\n\","` | — |
-| [SRC-FA4E1423C3-L000113](../../tests/test_generate_index.py#L113) | 113 | `"        encoding=\"utf-8\","` | — |
-| [SRC-FA4E1423C3-L000114](../../tests/test_generate_index.py#L114) | 114 | `"    )"` | — |
-| [SRC-FA4E1423C3-L000115](../../tests/test_generate_index.py#L115) | 115 | `""` | — |
-| [SRC-FA4E1423C3-L000116](../../tests/test_generate_index.py#L116) | 116 | `"    inventory = INDEXER.build_file_inventory(tmp_path)"` | — |
-| [SRC-FA4E1423C3-L000117](../../tests/test_generate_index.py#L117) | 117 | `"    symbols = INDEXER.scan_static_symbols(tmp_path, inventory)"` | — |
-| [SRC-FA4E1423C3-L000118](../../tests/test_generate_index.py#L118) | 118 | `"    names_by_kind = {(symbol.kind, symbol.name) for symbol in symbols}"` | — |
-| [SRC-FA4E1423C3-L000119](../../tests/test_generate_index.py#L119) | 119 | `""` | — |
-| [SRC-FA4E1423C3-L000120](../../tests/test_generate_index.py#L120) | 120 | `"    assert (\"قيمة سمة HTML (id)\", \"chat-panel\") in names_by_kind"` | — |
-| [SRC-FA4E1423C3-L000121](../../tests/test_generate_index.py#L121) | 121 | `"    assert (\"قيمة سمة HTML (name)\", \"question-box\") in names_by_kind"` | — |
-| [SRC-FA4E1423C3-L000122](../../tests/test_generate_index.py#L122) | 122 | `"    assert (\"قيمة سمة HTML (data-testid)\", \"send-button\") in names_by_kind"` | — |
-| [SRC-FA4E1423C3-L000123](../../tests/test_generate_index.py#L123) | 123 | `"    assert (\"دالة JavaScript/TypeScript\", \"sendMessage\") in names_by_kind"` | — |
-| [SRC-FA4E1423C3-L000124](../../tests/test_generate_index.py#L124) | 124 | `"    assert (\"كلاس JavaScript/TypeScript\", \"AgentCore\") in names_by_kind"` | — |
-| [SRC-FA4E1423C3-L000125](../../tests/test_generate_index.py#L125) | 125 | `"    assert (\"دالة JavaScript/TypeScript\", \"fetchAnswer\") in names_by_kind"` | — |
-| [SRC-FA4E1423C3-L000126](../../tests/test_generate_index.py#L126) | 126 | `"    assert (\"متغير JavaScript/TypeScript\", \"ACCESS_TOKEN\") in names_by_kind"` | — |
-| [SRC-FA4E1423C3-L000127](../../tests/test_generate_index.py#L127) | 127 | `"    assert (\"محدد class في CSS\", \"chat-panel\") in names_by_kind"` | — |
-| [SRC-FA4E1423C3-L000128](../../tests/test_generate_index.py#L128) | 128 | `"    assert (\"محدد id في CSS\", \"answer-panel\") in names_by_kind"` | — |
-| [SRC-FA4E1423C3-L000129](../../tests/test_generate_index.py#L129) | 129 | `"    assert (\"متغير CSS مخصص\", \"accent-color\") in names_by_kind"` | — |
-| [SRC-FA4E1423C3-L000130](../../tests/test_generate_index.py#L130) | 130 | `"    assert (\"عنوان Markdown (H1)\", \"User Guide\") in names_by_kind"` | — |
-| [SRC-FA4E1423C3-L000131](../../tests/test_generate_index.py#L131) | 131 | `"    assert (\"عنوان Markdown (H2)\", \"Troubleshooting\") in names_by_kind"` | — |
-| [SRC-FA4E1423C3-L000132](../../tests/test_generate_index.py#L132) | 132 | `"    assert (\"مفتاح إعداد YAML\", \"OMARAI_ENABLED\") in names_by_kind"` | — |
-| [SRC-FA4E1423C3-L000133](../../tests/test_generate_index.py#L133) | 133 | `"    assert (\"اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE\", \"OMARAI_ENABLED\") in names_by_kind"` | — |
-| [SRC-FA4E1423C3-L000134](../../tests/test_generate_index.py#L134) | 134 | `""` | — |
-| [SRC-FA4E1423C3-L000135](../../tests/test_generate_index.py#L135) | 135 | `""` | — |
-| [SRC-FA4E1423C3-L000136](../../tests/test_generate_index.py#L136) | 136 | `"def test_repository_inventory_covers_files_and_excludes_private_runtime_paths("` | — |
-| [SRC-FA4E1423C3-L000137](../../tests/test_generate_index.py#L137) | 137 | `"    tmp_path: Path,"` | — |
-| [SRC-FA4E1423C3-L000138](../../tests/test_generate_index.py#L138) | 138 | `") -> None:"` | — |
-| [SRC-FA4E1423C3-L000139](../../tests/test_generate_index.py#L139) | 139 | `"    \"\"\"The file inventory includes docs/config and excludes known local secret/runtime files.\"\"\""` | — |
-| [SRC-FA4E1423C3-L000140](../../tests/test_generate_index.py#L140) | 140 | `"    (tmp_path / \"app.py\").write_text(\"VALUE = 1\\n\", encoding=\"utf-8\")"` | — |
-| [SRC-FA4E1423C3-L000141](../../tests/test_generate_index.py#L141) | 141 | `"    docs_dir = tmp_path / \"docs\""` | — |
-| [SRC-FA4E1423C3-L000142](../../tests/test_generate_index.py#L142) | 142 | `"    docs_dir.mkdir()"` | — |
-| [SRC-FA4E1423C3-L000143](../../tests/test_generate_index.py#L143) | 143 | `"    (docs_dir / \"guide.md\").write_text(\"# Guide\\n\", encoding=\"utf-8\")"` | — |
-| [SRC-FA4E1423C3-L000144](../../tests/test_generate_index.py#L144) | 144 | `"    (tmp_path / \".env\").write_text(\"OPENROUTER_API_KEY=private-value\\n\", encoding=\"utf-8\")"` | — |
-| [SRC-FA4E1423C3-L000145](../../tests/test_generate_index.py#L145) | 145 | `"    (tmp_path / \".env.example\").write_text("` | — |
-| [SRC-FA4E1423C3-L000146](../../tests/test_generate_index.py#L146) | 146 | `"        \"OPENROUTER_API_KEY=replace-me\\n\", encoding=\"utf-8\""` | — |
-| [SRC-FA4E1423C3-L000147](../../tests/test_generate_index.py#L147) | 147 | `"    )"` | — |
-| [SRC-FA4E1423C3-L000148](../../tests/test_generate_index.py#L148) | 148 | `"    (tmp_path / \"local.sqlite3\").write_bytes(b\"not a real database\")"` | — |
-| [SRC-FA4E1423C3-L000149](../../tests/test_generate_index.py#L149) | 149 | `"    (tmp_path / \"logo.bin\").write_bytes(b\"\\x00\\x01\\x02\")"` | — |
-| [SRC-FA4E1423C3-L000150](../../tests/test_generate_index.py#L150) | 150 | `""` | — |

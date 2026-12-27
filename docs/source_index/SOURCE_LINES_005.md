@@ -4,7 +4,7 @@
 
 - الصفحة: **005**
 - سجلات الأسطر: **800**
-- النطاق: SRC-C9CF9B54F8-L000600 إلى SRC-FDEEAFDFCA-L000023
+- النطاق: SRC-C9CF9B54F8-L000595 إلى SRC-FDEEAFDFCA-L000018
 - الفهرس الرئيسي: [SOURCE LINES INDEX](../SOURCE_LINES_INDEX.md)
 
 ## الوكيل والمنطق
@@ -16,6 +16,11 @@
 
 | كود السطر | السطر | النص الكامل للسطر | كود الوسم |
 |---|---:|---|---|
+| [SRC-C9CF9B54F8-L000595](../../agents/omarai.py#L595) | 595 | `"        if not value or len(value) > 128:"` | — |
+| [SRC-C9CF9B54F8-L000596](../../agents/omarai.py#L596) | 596 | `"            raise ValueError(\"tenant_id is invalid\")"` | — |
+| [SRC-C9CF9B54F8-L000597](../../agents/omarai.py#L597) | 597 | `"        return value"` | — |
+| [SRC-C9CF9B54F8-L000598](../../agents/omarai.py#L598) | 598 | `""` | — |
+| [SRC-C9CF9B54F8-L000599](../../agents/omarai.py#L599) | 599 | `"    def default_principal(self) -> dict:"` | — |
 | [SRC-C9CF9B54F8-L000600](../../agents/omarai.py#L600) | 600 | `"        with self.connect() as db:"` | — |
 | [SRC-C9CF9B54F8-L000601](../../agents/omarai.py#L601) | 601 | `"            row = db.execute("` | — |
 | [SRC-C9CF9B54F8-L000602](../../agents/omarai.py#L602) | 602 | `"                \"\"\"SELECT m.tenant_id, m.user_id, m.role"` | — |
@@ -820,8 +825,3 @@
 | [SRC-FDEEAFDFCA-L000016](../../agents/request_budget.py#L16) | 16 | `""` | — |
 | [SRC-FDEEAFDFCA-L000017](../../agents/request_budget.py#L17) | 17 | `"class RequestBudgetExceeded(Exception):"` | — |
 | [SRC-FDEEAFDFCA-L000018](../../agents/request_budget.py#L18) | 18 | `"    \"\"\"Raised when a request cannot start more work within its resource budget.\"\"\""` | — |
-| [SRC-FDEEAFDFCA-L000019](../../agents/request_budget.py#L19) | 19 | `""` | — |
-| [SRC-FDEEAFDFCA-L000020](../../agents/request_budget.py#L20) | 20 | `""` | — |
-| [SRC-FDEEAFDFCA-L000021](../../agents/request_budget.py#L21) | 21 | `"DEFAULT_TIMEOUT_SECONDS = 90"` | — |
-| [SRC-FDEEAFDFCA-L000022](../../agents/request_budget.py#L22) | 22 | `"MAX_TIMEOUT_SECONDS = 120"` | — |
-| [SRC-FDEEAFDFCA-L000023](../../agents/request_budget.py#L23) | 23 | `"RESOURCE_LIMITS = {"` | — |

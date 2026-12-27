@@ -4,7 +4,7 @@
 
 - الصفحة: **012**
 - سجلات الأسطر: **800**
-- النطاق: SRC-686F71AA50-L001351 إلى SRC-0799EEEB02-L000063
+- النطاق: SRC-686F71AA50-L001338 إلى SRC-0799EEEB02-L000050
 - الفهرس الرئيسي: [SOURCE LINES INDEX](../SOURCE_LINES_INDEX.md)
 
 ## الوكيل والمنطق
@@ -16,6 +16,19 @@
 
 | كود السطر | السطر | النص الكامل للسطر | كود الوسم |
 |---|---:|---|---|
+| [SRC-686F71AA50-L001338](../../agents/task_understanding.py#L1338) | 1338 | `"            },"` | — |
+| [SRC-686F71AA50-L001339](../../agents/task_understanding.py#L1339) | 1339 | `"            \"country\": {"` | — |
+| [SRC-686F71AA50-L001340](../../agents/task_understanding.py#L1340) | 1340 | `"                normalize_text(\"مصر\"): (\"مصر\", \"egypt\"),"` | — |
+| [SRC-686F71AA50-L001341](../../agents/task_understanding.py#L1341) | 1341 | `"                normalize_text(\"السعودية\"): (\"السعودية\", \"السعوديه\", \"saudi arabia\", \"ksa\"),"` | — |
+| [SRC-686F71AA50-L001342](../../agents/task_understanding.py#L1342) | 1342 | `"                normalize_text(\"الإمارات\"): (\"الإمارات\", \"الامارات\", \"uae\", \"united arab emirates\"),"` | — |
+| [SRC-686F71AA50-L001343](../../agents/task_understanding.py#L1343) | 1343 | `"            },"` | — |
+| [SRC-686F71AA50-L001344](../../agents/task_understanding.py#L1344) | 1344 | `"            \"currency\": {"` | — |
+| [SRC-686F71AA50-L001345](../../agents/task_understanding.py#L1345) | 1345 | `"                normalize_text(\"اليورو\"): (\"اليورو\", \"يورو\", \"eur\", \"euro\", \"euros\"),"` | — |
+| [SRC-686F71AA50-L001346](../../agents/task_understanding.py#L1346) | 1346 | `"                normalize_text(\"الدولار\"): (\"الدولار\", \"دولار\", \"usd\", \"us dollar\", \"dollar\", \"dollars\"),"` | — |
+| [SRC-686F71AA50-L001347](../../agents/task_understanding.py#L1347) | 1347 | `"                normalize_text(\"الجنيه المصري\"): (\"الجنيه المصري\", \"جنيه مصري\", \"egp\", \"egyptian pound\", \"egyptian pounds\"),"` | — |
+| [SRC-686F71AA50-L001348](../../agents/task_understanding.py#L1348) | 1348 | `"                normalize_text(\"الريال السعودي\"): (\"الريال السعودي\", \"ريال سعودي\", \"sar\", \"saudi riyal\"),"` | — |
+| [SRC-686F71AA50-L001349](../../agents/task_understanding.py#L1349) | 1349 | `"                normalize_text(\"الدرهم الإماراتي\"): (\"الدرهم الإماراتي\", \"درهم إماراتي\", \"aed\", \"uae dirham\"),"` | — |
+| [SRC-686F71AA50-L001350](../../agents/task_understanding.py#L1350) | 1350 | `"            },"` | — |
 | [SRC-686F71AA50-L001351](../../agents/task_understanding.py#L1351) | 1351 | `"            \"aspect\": {"` | — |
 | [SRC-686F71AA50-L001352](../../agents/task_understanding.py#L1352) | 1352 | `"                normalize_text(\"الضمان\"): (\"الضمان\", \"ضمان\", \"warranty\", \"guarantee\"),"` | — |
 | [SRC-686F71AA50-L001353](../../agents/task_understanding.py#L1353) | 1353 | `"                normalize_text(\"التقييمات\"): (\"التقييمات\", \"التقييم\", \"reviews\", \"ratings\", \"review\"),"` | — |
@@ -821,16 +834,3 @@
 | [SRC-0799EEEB02-L000048](../../agents/tool_execution_status.py#L48) | 48 | `"        ),"` | — |
 | [SRC-0799EEEB02-L000049](../../agents/tool_execution_status.py#L49) | 49 | `"    }"` | — |
 | [SRC-0799EEEB02-L000050](../../agents/tool_execution_status.py#L50) | 50 | `""` | — |
-| [SRC-0799EEEB02-L000051](../../agents/tool_execution_status.py#L51) | 51 | `""` | — |
-| [SRC-0799EEEB02-L000052](../../agents/tool_execution_status.py#L52) | 52 | `"def build_tool_execution_matrix("` | — |
-| [SRC-0799EEEB02-L000053](../../agents/tool_execution_status.py#L53) | 53 | `"    task_spec: dict[str, Any] \| None,"` | — |
-| [SRC-0799EEEB02-L000054](../../agents/tool_execution_status.py#L54) | 54 | `"    result: dict[str, Any] \| None,"` | — |
-| [SRC-0799EEEB02-L000055](../../agents/tool_execution_status.py#L55) | 55 | `"    report: dict[str, Any] \| None,"` | — |
-| [SRC-0799EEEB02-L000056](../../agents/tool_execution_status.py#L56) | 56 | `") -> list[dict[str, Any]]:"` | — |
-| [SRC-0799EEEB02-L000057](../../agents/tool_execution_status.py#L57) | 57 | `"    \"\"\"Map planned tool requirements to observed outcomes without inferring success.\"\"\""` | — |
-| [SRC-0799EEEB02-L000058](../../agents/tool_execution_status.py#L58) | 58 | `"    spec = task_spec if isinstance(task_spec, dict) else {}"` | — |
-| [SRC-0799EEEB02-L000059](../../agents/tool_execution_status.py#L59) | 59 | `"    output = result if isinstance(result, dict) else {}"` | — |
-| [SRC-0799EEEB02-L000060](../../agents/tool_execution_status.py#L60) | 60 | `"    search_report = report if isinstance(report, dict) else {}"` | — |
-| [SRC-0799EEEB02-L000061](../../agents/tool_execution_status.py#L61) | 61 | `"    requirements = spec.get(\"tool_requirements\")"` | — |
-| [SRC-0799EEEB02-L000062](../../agents/tool_execution_status.py#L62) | 62 | `"    required = {"` | — |
-| [SRC-0799EEEB02-L000063](../../agents/tool_execution_status.py#L63) | 63 | `"        item for item in requirements"` | — |

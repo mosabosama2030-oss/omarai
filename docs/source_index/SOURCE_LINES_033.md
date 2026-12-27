@@ -4,7 +4,7 @@
 
 - الصفحة: **033**
 - سجلات الأسطر: **800**
-- النطاق: SRC-62CE5126F9-L000662 إلى SRC-65551FB29F-L000472
+- النطاق: SRC-62CE5126F9-L000625 إلى SRC-65551FB29F-L000417
 - الفهرس الرئيسي: [SOURCE LINES INDEX](../SOURCE_LINES_INDEX.md)
 
 ## وثائق وفهرسة
@@ -16,42 +16,91 @@
 
 | كود السطر | السطر | النص الكامل للسطر | كود الوسم |
 |---|---:|---|---|
+| [SRC-62CE5126F9-L000625](../OMARAI_REMEDIATION_REGISTER_AR.md#L625) | 625 | ``"- **RED قبل الإصلاح:** GitHub Actions [42467246095](https://github.com/mosabosama2030-oss/omarai/actions/runs/42467246095) فشل في Python 3.11 و3.12 بسبب الاختبار الجديد تحديدًا؛ في كل بيئة: `1 failed, 906 passed, 2 skipped`. فشل الاختبار كان `len(rows) == 0` بدل سجل واحد عند Atom ذي بادئة namespace."`` | — |
+| [SRC-62CE5126F9-L000626](../OMARAI_REMEDIATION_REGISTER_AR.md#L626) | 626 | ``"- **GREEN بعد الإصلاح:** GitHub Actions [42467407375](https://github.com/mosabosama2030-oss/omarai/actions/runs/42467407375) على SHA `6f99111ba905bd674ff1ecd14b725ba982e173e7` نجح بالكامل:"`` | — |
+| [SRC-62CE5126F9-L000627](../OMARAI_REMEDIATION_REGISTER_AR.md#L627) | 627 | ``"  - Ruff: `All checks passed!`"`` | — |
+| [SRC-62CE5126F9-L000628](../OMARAI_REMEDIATION_REGISTER_AR.md#L628) | 628 | ``"  - Python 3.11: `908 passed, 2 skipped in 45.71s`."`` | — |
+| [SRC-62CE5126F9-L000629](../OMARAI_REMEDIATION_REGISTER_AR.md#L629) | 629 | ``"  - Python 3.12: `908 passed, 2 skipped in 49.57s`."`` | — |
+| [SRC-62CE5126F9-L000630](../OMARAI_REMEDIATION_REGISTER_AR.md#L630) | 630 | ``"  - PostgreSQL integration: `6 passed in 0.59s`."`` | — |
+| [SRC-62CE5126F9-L000631](../OMARAI_REMEDIATION_REGISTER_AR.md#L631) | 631 | `"  - Container build وprotected API smoke: success."` | — |
+| [SRC-62CE5126F9-L000632](../OMARAI_REMEDIATION_REGISTER_AR.md#L632) | 632 | `""` | — |
+| [SRC-62CE5126F9-L000633](../OMARAI_REMEDIATION_REGISTER_AR.md#L633) | 633 | `"### الحدود والمتبقي"` | — |
+| [SRC-62CE5126F9-L000634](../OMARAI_REMEDIATION_REGISTER_AR.md#L634) | 634 | `""` | — |
+| [SRC-62CE5126F9-L000635](../OMARAI_REMEDIATION_REGISTER_AR.md#L635) | 635 | `"- **NOT_RUN:** لا يوجد اتصال حي بـ arXiv أو تحقق من توافر الخدمة أو جودة النتائج الحية؛ الاختبارات تستخدم XML محاكى."` | — |
+| [SRC-62CE5126F9-L000636](../OMARAI_REMEDIATION_REGISTER_AR.md#L636) | 636 | `"- لا يثبت نجاح CI أن كل موجز Atom مستقبلي أو كل تغيير في مخطط arXiv مدعوم."` | — |
+| [SRC-62CE5126F9-L000637](../OMARAI_REMEDIATION_REGISTER_AR.md#L637) | 637 | `"- PR #170 ما زال مفتوحًا وغير مدمج؛ لم يحدث نشر إلى SnapDeploy أو تغيير أسرار/إعدادات الاستضافة."` | — |
+| [SRC-62CE5126F9-L000638](../OMARAI_REMEDIATION_REGISTER_AR.md#L638) | 638 | `""` | — |
+| [SRC-62CE5126F9-L000639](../OMARAI_REMEDIATION_REGISTER_AR.md#L639) | 639 | `"**معيار الإغلاق:** مراجعة بشرية ودمج PR، ثم قبول حي منفصل لموصل arXiv على مضيف متاح وبموافقة على طلب خارجي واحد غير مدفوع."` | — |
+| [SRC-62CE5126F9-L000640](../OMARAI_REMEDIATION_REGISTER_AR.md#L640) | 640 | `""` | — |
+| [SRC-62CE5126F9-L000641](../OMARAI_REMEDIATION_REGISTER_AR.md#L641) | 641 | `""` | — |
+| [SRC-62CE5126F9-L000642](../OMARAI_REMEDIATION_REGISTER_AR.md#L642) | 642 | `"---"` | — |
+| [SRC-62CE5126F9-L000643](../OMARAI_REMEDIATION_REGISTER_AR.md#L643) | 643 | `""` | — |
+| [SRC-62CE5126F9-L000644](../OMARAI_REMEDIATION_REGISTER_AR.md#L644) | 644 | `"## OMR-SEARCH-004 — توجيه سؤال القدرة الذي يتضمن طلب بحث فعلي — 8 نوفمبر 2026"` | — |
+| [SRC-62CE5126F9-L000645](../OMARAI_REMEDIATION_REGISTER_AR.md#L645) | 645 | `""` | — |
+| [SRC-62CE5126F9-L000646](../OMARAI_REMEDIATION_REGISTER_AR.md#L646) | 646 | `"**الأولوية:** P1 — صحة فهم الطلب واسترجاع الأدلة."` | — |
+| [SRC-62CE5126F9-L000647](../OMARAI_REMEDIATION_REGISTER_AR.md#L647) | 647 | ``"**الحالة:** FIXED_AND_TESTED على الفرع `fix/intent-routing-navigation-2026-11-08`؛ لم يُدمج ولم يُنشر."`` | — |
+| [SRC-62CE5126F9-L000648](../OMARAI_REMEDIATION_REGISTER_AR.md#L648) | 648 | ``"**خط الأساس:** `main` عند SHA `850c8c83aeaeb6838dd0f0474e5b8ef9c43e7e6f`."`` | — |
+| [SRC-62CE5126F9-L000649](../OMARAI_REMEDIATION_REGISTER_AR.md#L649) | 649 | `""` | — |
+| [SRC-62CE5126F9-L000650](../OMARAI_REMEDIATION_REGISTER_AR.md#L650) | 650 | `"### العيب المثبت والمعالجة"` | — |
+| [SRC-62CE5126F9-L000651](../OMARAI_REMEDIATION_REGISTER_AR.md#L651) | 651 | `""` | — |
+| [SRC-62CE5126F9-L000652](../OMARAI_REMEDIATION_REGISTER_AR.md#L652) | 652 | `"- كانت صيغة مثل «هل تستطيع البحث عن أحدث…؟» قد تُصنّف سؤالًا عن قدرات Omarai بسبب صيغة «هل تستطيع»، ثم تعود بإجابة قدرة محلية بدل تنفيذ البحث رغم وجود هدف بحث محدد."` | — |
+| [SRC-62CE5126F9-L000653](../OMARAI_REMEDIATION_REGISTER_AR.md#L653) | 653 | ``"- عُدّل تصنيف سؤال القدرة ليستثني الطلب ذا الهدف البحثي الملموس، وأضيف حاجز في موجه النية كي لا تتقدم إجابة القدرة على `requires_web`."`` | — |
+| [SRC-62CE5126F9-L000654](../OMARAI_REMEDIATION_REGISTER_AR.md#L654) | 654 | `"- أضيفت اختبارات انحدار للصيغة العربية، تشمل توجيه السؤال إلى البحث لا إلى إجابة القدرة."` | — |
+| [SRC-62CE5126F9-L000655](../OMARAI_REMEDIATION_REGISTER_AR.md#L655) | 655 | `""` | — |
+| [SRC-62CE5126F9-L000656](../OMARAI_REMEDIATION_REGISTER_AR.md#L656) | 656 | `"### دليل الاختبار والحدود"` | — |
+| [SRC-62CE5126F9-L000657](../OMARAI_REMEDIATION_REGISTER_AR.md#L657) | 657 | `""` | — |
+| [SRC-62CE5126F9-L000658](../OMARAI_REMEDIATION_REGISTER_AR.md#L658) | 658 | ``"- الأمر: `/tmp/omarai-venv/bin/python -m pytest -q` من جذر الفرع؛ **927 passed, 2 skipped**."`` | — |
+| [SRC-62CE5126F9-L000659](../OMARAI_REMEDIATION_REGISTER_AR.md#L659) | 659 | ``"- الأمر: `/tmp/omarai-venv/bin/ruff check agents/intent_router.py agents/web_agent.py tests/test_intent_router.py tests/test_web_agent.py`؛ `All checks passed!`."`` | — |
+| [SRC-62CE5126F9-L000660](../OMARAI_REMEDIATION_REGISTER_AR.md#L660) | 660 | ``"- `git diff --check` ناجح. هذه اختبارات محلية على الفرع أعلاه، وليست CI أو اختبار استضافة."`` | — |
+| [SRC-62CE5126F9-L000661](../OMARAI_REMEDIATION_REGISTER_AR.md#L661) | 661 | `"- **NOT_RUN:** لا اتصال حي بموفر بحث أو نموذج، ولا فحص لإعدادات أسرار الإنتاج، ولا تحقق من نسخة مستضافة أو قياس دقة الإجابة."` | — |
 | [SRC-62CE5126F9-L000662](../OMARAI_REMEDIATION_REGISTER_AR.md#L662) | 662 | `""` | — |
-| [SRC-62CE5126F9-L000663](../OMARAI_REMEDIATION_REGISTER_AR.md#L663) | 663 | `"### دليل الاختبار والحدود"` | — |
+| [SRC-62CE5126F9-L000663](../OMARAI_REMEDIATION_REGISTER_AR.md#L663) | 663 | `"## OMR-SEARCH-005 — الفصل بين الموقع الجغرافي وطلب رابط موقع ويب — 8 نوفمبر 2026"` | — |
 | [SRC-62CE5126F9-L000664](../OMARAI_REMEDIATION_REGISTER_AR.md#L664) | 664 | `""` | — |
-| [SRC-62CE5126F9-L000665](../OMARAI_REMEDIATION_REGISTER_AR.md#L665) | 665 | ``"- الدليل المحلي هو تشغيل المجموعة الكاملة المذكور في OMR-SEARCH-004 على الفرع وSHA الأساس نفسيهما: **927 passed, 2 skipped**؛ Ruff و`git diff --check` ناجحان."`` | — |
-| [SRC-62CE5126F9-L000666](../OMARAI_REMEDIATION_REGISTER_AR.md#L666) | 666 | `"- **NOT_RUN:** اختبار النتائج الحية أو مراجعة بشرية لكل الصياغات العربية. يظل تصنيف اللغة الطبيعية بحاجة إلى corpus عربي موسوم ومراجعة فعلية."` | — |
-| [SRC-62CE5126F9-L000667](../OMARAI_REMEDIATION_REGISTER_AR.md#L667) | 667 | `"- يلزم تشغيل CI ثم مراجعة بشرية ودمج، ثم قبول حي منفصل قبل اعتبار السلوك فعالًا للمستخدمين."` | — |
+| [SRC-62CE5126F9-L000665](../OMARAI_REMEDIATION_REGISTER_AR.md#L665) | 665 | `"**الأولوية:** P1 — صحة نوع المهمة وعدد الأدلة المطلوب."` | — |
+| [SRC-62CE5126F9-L000666](../OMARAI_REMEDIATION_REGISTER_AR.md#L666) | 666 | ``"**الحالة:** FIXED_AND_TESTED على الفرع `fix/intent-routing-navigation-2026-11-08`؛ لم يُدمج ولم يُنشر."`` | — |
+| [SRC-62CE5126F9-L000667](../OMARAI_REMEDIATION_REGISTER_AR.md#L667) | 667 | ``"**خط الأساس:** `main` عند SHA `850c8c83aeaeb6838dd0f0474e5b8ef9c43e7e6f`."`` | — |
 | [SRC-62CE5126F9-L000668](../OMARAI_REMEDIATION_REGISTER_AR.md#L668) | 668 | `""` | — |
-| [SRC-62CE5126F9-L000669](../OMARAI_REMEDIATION_REGISTER_AR.md#L669) | 669 | `"---"` | — |
+| [SRC-62CE5126F9-L000669](../OMARAI_REMEDIATION_REGISTER_AR.md#L669) | 669 | `"### العيب المثبت والمعالجة"` | — |
 | [SRC-62CE5126F9-L000670](../OMARAI_REMEDIATION_REGISTER_AR.md#L670) | 670 | `""` | — |
-| [SRC-62CE5126F9-L000671](../OMARAI_REMEDIATION_REGISTER_AR.md#L671) | 671 | `"## SEARCH-QUALITY-002 — سلامة موصلات البحث وحفظ اتفاق المزودين — 8 نوفمبر 2026"` | — |
-| [SRC-62CE5126F9-L000672](../OMARAI_REMEDIATION_REGISTER_AR.md#L672) | 672 | `""` | — |
-| [SRC-62CE5126F9-L000673](../OMARAI_REMEDIATION_REGISTER_AR.md#L673) | 673 | ``"**الحالة:** FIXED_AND_TESTED على فرع PR #165 بعد إعادة تأسيس التغيير على `main` الحالي؛ غير مدمج."`` | — |
+| [SRC-62CE5126F9-L000671](../OMARAI_REMEDIATION_REGISTER_AR.md#L671) | 671 | `"- كان ذكر «موقع» في سؤال جغرافي مثل «ما موقع مصر جغرافيًا؟» قد يصنّف المسار كتنقل إلى موقع ويب. وهذا قد يفعّل استثناء بحث صفحة واحدة بدل البحث العام المؤيد بأدلة متعددة."` | — |
+| [SRC-62CE5126F9-L000672](../OMARAI_REMEDIATION_REGISTER_AR.md#L672) | 672 | `"- أصبحت دلالة الموقع الجغرافي مميزة عن أفعال/علامات طلب عنوان ويب صريح، مع الإبقاء على اكتشاف «الموقع الرسمي» ورابط الويب."` | — |
+| [SRC-62CE5126F9-L000673](../OMARAI_REMEDIATION_REGISTER_AR.md#L673) | 673 | `"- أضيفت اختبارات انحدار للموقع الجغرافي، ولسؤال قدرة يتضمن بحثًا، ولعلامات الوصول إلى موقع ويب."` | — |
 | [SRC-62CE5126F9-L000674](../OMARAI_REMEDIATION_REGISTER_AR.md#L674) | 674 | `""` | — |
-| [SRC-62CE5126F9-L000675](../OMARAI_REMEDIATION_REGISTER_AR.md#L675) | 675 | `"### العيوب المثبتة"` | — |
-| [SRC-62CE5126F9-L000676](../OMARAI_REMEDIATION_REGISTER_AR.md#L676) | 676 | `"- إزالة التكرار العامة قبل RRF كانت تفقد اكتشافات المزودين الآخرين للصفحة نفسها."` | — |
-| [SRC-62CE5126F9-L000677](../OMARAI_REMEDIATION_REGISTER_AR.md#L677) | 677 | `"- إزالة التكرار داخل المزود كانت تعتمد على URL خام ولا توحد معاملات التتبع والـfragment."` | — |
-| [SRC-62CE5126F9-L000678](../OMARAI_REMEDIATION_REGISTER_AR.md#L678) | 678 | `"- كانت درجة الصلة تُستخدم للترشيح دون حفظها لتدقيق/كسر تعادل RRF."` | — |
-| [SRC-62CE5126F9-L000679](../OMARAI_REMEDIATION_REGISTER_AR.md#L679) | 679 | `"- كان تصنيف الاستثناءات يعتمد على نص HTTP فقط، فلا يصنف HTTPX structured errors."` | — |
+| [SRC-62CE5126F9-L000675](../OMARAI_REMEDIATION_REGISTER_AR.md#L675) | 675 | `"### دليل الاختبار والحدود"` | — |
+| [SRC-62CE5126F9-L000676](../OMARAI_REMEDIATION_REGISTER_AR.md#L676) | 676 | `""` | — |
+| [SRC-62CE5126F9-L000677](../OMARAI_REMEDIATION_REGISTER_AR.md#L677) | 677 | ``"- الدليل المحلي هو تشغيل المجموعة الكاملة المذكور في OMR-SEARCH-004 على الفرع وSHA الأساس نفسيهما: **927 passed, 2 skipped**؛ Ruff و`git diff --check` ناجحان."`` | — |
+| [SRC-62CE5126F9-L000678](../OMARAI_REMEDIATION_REGISTER_AR.md#L678) | 678 | `"- **NOT_RUN:** اختبار النتائج الحية أو مراجعة بشرية لكل الصياغات العربية. يظل تصنيف اللغة الطبيعية بحاجة إلى corpus عربي موسوم ومراجعة فعلية."` | — |
+| [SRC-62CE5126F9-L000679](../OMARAI_REMEDIATION_REGISTER_AR.md#L679) | 679 | `"- يلزم تشغيل CI ثم مراجعة بشرية ودمج، ثم قبول حي منفصل قبل اعتبار السلوك فعالًا للمستخدمين."` | — |
 | [SRC-62CE5126F9-L000680](../OMARAI_REMEDIATION_REGISTER_AR.md#L680) | 680 | `""` | — |
-| [SRC-62CE5126F9-L000681](../OMARAI_REMEDIATION_REGISTER_AR.md#L681) | 681 | `"### الإصلاح"` | — |
-| [SRC-62CE5126F9-L000682](../OMARAI_REMEDIATION_REGISTER_AR.md#L682) | 682 | ``"- حفظ `retrieval_relevance_score` في المجال [0, 1] بعد اجتياز حد الصلة القائم دون تغييره."`` | — |
-| [SRC-62CE5126F9-L000683](../OMARAI_REMEDIATION_REGISTER_AR.md#L683) | 683 | `"- إزالة التكرار داخل المزود باستخدام URL مطبّع، وإبقاء اكتشافات المزودين المختلفين حتى RRF."` | — |
-| [SRC-62CE5126F9-L000684](../OMARAI_REMEDIATION_REGISTER_AR.md#L684) | 684 | `"- استخدام درجة الصلة فقط لكسر تعادل RRF الدقيق؛ ليست درجة ثقة أو حقيقة أو نية شراء."` | — |
-| [SRC-62CE5126F9-L000685](../OMARAI_REMEDIATION_REGISTER_AR.md#L685) | 685 | `"- التحقق من finite scores ورفض bool وNaN وInfinity والقيم خارج النطاق."` | — |
-| [SRC-62CE5126F9-L000686](../OMARAI_REMEDIATION_REGISTER_AR.md#L686) | 686 | `"- تصنيف HTTPX TimeoutException وDecodingError وHTTPStatusError من النوع والحالة الفعلية."` | — |
-| [SRC-62CE5126F9-L000687](../OMARAI_REMEDIATION_REGISTER_AR.md#L687) | 687 | `"- الحفاظ على عقد الحالة المتوافق مع PR #173: HTTP 202 = blocked، و3xx = http_error، و429 = rate_limited، و401/403 = unauthorized."` | — |
-| [SRC-62CE5126F9-L000688](../OMARAI_REMEDIATION_REGISTER_AR.md#L688) | 688 | `"- تقليل تفاصيل التشخيص حتى لا تكشف URL أو body أو بيانات الاعتماد."` | — |
-| [SRC-62CE5126F9-L000689](../OMARAI_REMEDIATION_REGISTER_AR.md#L689) | 689 | `""` | — |
-| [SRC-62CE5126F9-L000690](../OMARAI_REMEDIATION_REGISTER_AR.md#L690) | 690 | `"### الاختبارات والتحقق"` | — |
-| [SRC-62CE5126F9-L000691](../OMARAI_REMEDIATION_REGISTER_AR.md#L691) | 691 | `"- اختبارات اتفاق المزودين والتكرار داخل المزود ودرجات الصلة وتعادل RRF والقيم غير الصالحة."` | — |
-| [SRC-62CE5126F9-L000692](../OMARAI_REMEDIATION_REGISTER_AR.md#L692) | 692 | `"- اختبارات HTTPX status/timeout/decoding diagnostics."` | — |
-| [SRC-62CE5126F9-L000693](../OMARAI_REMEDIATION_REGISTER_AR.md#L693) | 693 | `"- RED سابق على فرع التغيير: 11 فشلًا مستهدفًا كشف العيوب."` | — |
-| [SRC-62CE5126F9-L000694](../OMARAI_REMEDIATION_REGISTER_AR.md#L694) | 694 | `"- GREEN: سيُثبت على SHA الفرع بعد اكتمال CI؛ لا تستخدم هذه الوثيقة وحدها لإثبات نجاح الاختبارات."` | — |
-| [SRC-62CE5126F9-L000695](../OMARAI_REMEDIATION_REGISTER_AR.md#L695) | 695 | `""` | — |
-| [SRC-62CE5126F9-L000696](../OMARAI_REMEDIATION_REGISTER_AR.md#L696) | 696 | `"### الحدود"` | — |
-| [SRC-62CE5126F9-L000697](../OMARAI_REMEDIATION_REGISTER_AR.md#L697) | 697 | `"هذه تغييرات provenance وترتيب الاسترجاع وتشخيص الموصلات؛ لا تثبت صحة الادعاءات أو الاستقلال التحريري أو نية الشراء. **NOT_RUN:** قبول الموصلات الحية على SnapDeploy وbenchmark precision/recall/NDCG على مجموعة استعلامات موسومة بشريًا. لم تُجرَ مكالمات Firecrawl مدفوعة ولا تعديلات على أسرار أو إعدادات الاستضافة."` | — |
+| [SRC-62CE5126F9-L000681](../OMARAI_REMEDIATION_REGISTER_AR.md#L681) | 681 | `"---"` | — |
+| [SRC-62CE5126F9-L000682](../OMARAI_REMEDIATION_REGISTER_AR.md#L682) | 682 | `""` | — |
+| [SRC-62CE5126F9-L000683](../OMARAI_REMEDIATION_REGISTER_AR.md#L683) | 683 | `"## SEARCH-QUALITY-002 — سلامة موصلات البحث وحفظ اتفاق المزودين — 8 نوفمبر 2026"` | — |
+| [SRC-62CE5126F9-L000684](../OMARAI_REMEDIATION_REGISTER_AR.md#L684) | 684 | `""` | — |
+| [SRC-62CE5126F9-L000685](../OMARAI_REMEDIATION_REGISTER_AR.md#L685) | 685 | ``"**الحالة:** FIXED_AND_TESTED على فرع PR #165 بعد إعادة تأسيس التغيير على `main` الحالي؛ غير مدمج."`` | — |
+| [SRC-62CE5126F9-L000686](../OMARAI_REMEDIATION_REGISTER_AR.md#L686) | 686 | `""` | — |
+| [SRC-62CE5126F9-L000687](../OMARAI_REMEDIATION_REGISTER_AR.md#L687) | 687 | `"### العيوب المثبتة"` | — |
+| [SRC-62CE5126F9-L000688](../OMARAI_REMEDIATION_REGISTER_AR.md#L688) | 688 | `"- إزالة التكرار العامة قبل RRF كانت تفقد اكتشافات المزودين الآخرين للصفحة نفسها."` | — |
+| [SRC-62CE5126F9-L000689](../OMARAI_REMEDIATION_REGISTER_AR.md#L689) | 689 | `"- إزالة التكرار داخل المزود كانت تعتمد على URL خام ولا توحد معاملات التتبع والـfragment."` | — |
+| [SRC-62CE5126F9-L000690](../OMARAI_REMEDIATION_REGISTER_AR.md#L690) | 690 | `"- كانت درجة الصلة تُستخدم للترشيح دون حفظها لتدقيق/كسر تعادل RRF."` | — |
+| [SRC-62CE5126F9-L000691](../OMARAI_REMEDIATION_REGISTER_AR.md#L691) | 691 | `"- كان تصنيف الاستثناءات يعتمد على نص HTTP فقط، فلا يصنف HTTPX structured errors."` | — |
+| [SRC-62CE5126F9-L000692](../OMARAI_REMEDIATION_REGISTER_AR.md#L692) | 692 | `""` | — |
+| [SRC-62CE5126F9-L000693](../OMARAI_REMEDIATION_REGISTER_AR.md#L693) | 693 | `"### الإصلاح"` | — |
+| [SRC-62CE5126F9-L000694](../OMARAI_REMEDIATION_REGISTER_AR.md#L694) | 694 | ``"- حفظ `retrieval_relevance_score` في المجال [0, 1] بعد اجتياز حد الصلة القائم دون تغييره."`` | — |
+| [SRC-62CE5126F9-L000695](../OMARAI_REMEDIATION_REGISTER_AR.md#L695) | 695 | `"- إزالة التكرار داخل المزود باستخدام URL مطبّع، وإبقاء اكتشافات المزودين المختلفين حتى RRF."` | — |
+| [SRC-62CE5126F9-L000696](../OMARAI_REMEDIATION_REGISTER_AR.md#L696) | 696 | `"- استخدام درجة الصلة فقط لكسر تعادل RRF الدقيق؛ ليست درجة ثقة أو حقيقة أو نية شراء."` | — |
+| [SRC-62CE5126F9-L000697](../OMARAI_REMEDIATION_REGISTER_AR.md#L697) | 697 | `"- التحقق من finite scores ورفض bool وNaN وInfinity والقيم خارج النطاق."` | — |
+| [SRC-62CE5126F9-L000698](../OMARAI_REMEDIATION_REGISTER_AR.md#L698) | 698 | `"- تصنيف HTTPX TimeoutException وDecodingError وHTTPStatusError من النوع والحالة الفعلية."` | — |
+| [SRC-62CE5126F9-L000699](../OMARAI_REMEDIATION_REGISTER_AR.md#L699) | 699 | `"- الحفاظ على عقد الحالة المتوافق مع PR #173: HTTP 202 = blocked، و3xx = http_error، و429 = rate_limited، و401/403 = unauthorized."` | — |
+| [SRC-62CE5126F9-L000700](../OMARAI_REMEDIATION_REGISTER_AR.md#L700) | 700 | `"- تقليل تفاصيل التشخيص حتى لا تكشف URL أو body أو بيانات الاعتماد."` | — |
+| [SRC-62CE5126F9-L000701](../OMARAI_REMEDIATION_REGISTER_AR.md#L701) | 701 | `""` | — |
+| [SRC-62CE5126F9-L000702](../OMARAI_REMEDIATION_REGISTER_AR.md#L702) | 702 | `"### الاختبارات والتحقق"` | — |
+| [SRC-62CE5126F9-L000703](../OMARAI_REMEDIATION_REGISTER_AR.md#L703) | 703 | `"- اختبارات اتفاق المزودين والتكرار داخل المزود ودرجات الصلة وتعادل RRF والقيم غير الصالحة."` | — |
+| [SRC-62CE5126F9-L000704](../OMARAI_REMEDIATION_REGISTER_AR.md#L704) | 704 | `"- اختبارات HTTPX status/timeout/decoding diagnostics."` | — |
+| [SRC-62CE5126F9-L000705](../OMARAI_REMEDIATION_REGISTER_AR.md#L705) | 705 | `"- RED سابق على فرع التغيير: 11 فشلًا مستهدفًا كشف العيوب."` | — |
+| [SRC-62CE5126F9-L000706](../OMARAI_REMEDIATION_REGISTER_AR.md#L706) | 706 | `"- GREEN: سيُثبت على SHA الفرع بعد اكتمال CI؛ لا تستخدم هذه الوثيقة وحدها لإثبات نجاح الاختبارات."` | — |
+| [SRC-62CE5126F9-L000707](../OMARAI_REMEDIATION_REGISTER_AR.md#L707) | 707 | `""` | — |
+| [SRC-62CE5126F9-L000708](../OMARAI_REMEDIATION_REGISTER_AR.md#L708) | 708 | `"### الحدود"` | — |
+| [SRC-62CE5126F9-L000709](../OMARAI_REMEDIATION_REGISTER_AR.md#L709) | 709 | `"هذه تغييرات provenance وترتيب الاسترجاع وتشخيص الموصلات؛ لا تثبت صحة الادعاءات أو الاستقلال التحريري أو نية الشراء. **NOT_RUN:** قبول الموصلات الحية على SnapDeploy وbenchmark precision/recall/NDCG على مجموعة استعلامات موسومة بشريًا. لم تُجرَ مكالمات Firecrawl مدفوعة ولا تعديلات على أسرار أو إعدادات الاستضافة."` | — |
 ## وثائق وفهرسة
 
 ### FILE-B9C3015420 — [docs/OMARAI_REQUIREMENTS_REGISTER.md](../OMARAI_REQUIREMENTS_REGISTER.md#L1)
@@ -258,7 +307,7 @@
 | [SRC-B9C3015420-L000195](../OMARAI_REQUIREMENTS_REGISTER.md#L195) | 195 | `"\| المتطلب \| الحالة على فرع التقييم \| الدليل/القيد \|"` | — |
 | [SRC-B9C3015420-L000196](../OMARAI_REQUIREMENTS_REGISTER.md#L196) | 196 | `"\|---\|---\|---\|"` | — |
 | [SRC-B9C3015420-L000197](../OMARAI_REQUIREMENTS_REGISTER.md#L197) | 197 | `"\| AIE-001 — مجموعة تقييم عربية ثابتة \| PARTIAL \| corpus من 45 حالة في أربع تسميات لغوية: ar-EG (14)، ar-MSA (9)، en (13)، mixed (9)، موزعة على 20 فئة. تغطية المجموعة لا تثبت نجاح إجابات. اختبار CI على التغييرات الجديدة NOT_RUN عند إنشاء هذا التحديث. \|"` | — |
-| [SRC-B9C3015420-L000198](../OMARAI_REQUIREMENTS_REGISTER.md#L198) | 198 | `"\| AIE-002 — فصل صحة الحقائق ودعم الاستشهاد عن الصياغة \| PARTIAL \| يوجد مُسجّل مراجعات بشرية لحساب retrieval precision/recall وfaithfulness وcorrectness ودعم الاستشهادات، وأداة مقارنة تربط نتائج المراجعتين بالنسخة. القبول الكامل يتطلب مراجعة كل الحالات الـ45 بكل الأبعاد قبل/بعد؛ لم تتوفر مراجعات فعلية، لذا الدرجات التجريبية NOT_RUN. \|"` | — |
+| [SRC-B9C3015420-L000198](../OMARAI_REQUIREMENTS_REGISTER.md#L198) | 198 | `"\| AIE-002 — فصل صحة الحقائق ودعم الاستشهاد عن الصياغة \| PARTIAL \| schema مراجعة 1.1 يفرض لكل حالة REVIEWED build SHA وبصمة SHA-256 للاستجابة التي تمت مشاهدتها ومعرّف مراجع مستعارًا وتوقيت UTC؛ المقارن يعيد حساب البصمة ويربطها بتشغيلها. تظل المراجعات الفعلية لكل الحالات الـ45 غير متوفرة، لذلك قياسات الجودة البشرية NOT_RUN. \|"` | — |
 | [SRC-B9C3015420-L000199](../OMARAI_REQUIREMENTS_REGISTER.md#L199) | 199 | `"\| AIE-004 — تقييم لا يعتمد على التصنيف الآلي وحده \| PARTIAL \| لا تمنح الأداة PASS دلاليًا من HTTP 200، وتتطلب annotation بشرية لقياس الدقة ودعم الاستشهاد. لا يوجد حتى الآن تقرير نتائج حيّ قبل/بعد. \|"` | — |
 | [SRC-B9C3015420-L000200](../OMARAI_REQUIREMENTS_REGISTER.md#L200) | 200 | `"\| FIN-002 — قياس تكلفة/استهلاك الطلب \| PARTIAL \| تسجل القياسات زمن الطلب واستخدام الرموز/التكلفة التي يصرح بها موفر النموذج. يمكن إكمال تكلفة الطلب فقط بملف مصالحة خارجي موثوق يغطي جميع الحالات ويعلن USD وcomplete_request ومصدرًا موثقًا؛ في غياب ذلك تبقى التكلفة الكاملة UNKNOWN/null ولا يعامل المجهول كصفر. \|"` | — |
 | [SRC-B9C3015420-L000201](../OMARAI_REQUIREMENTS_REGISTER.md#L201) | 201 | `""` | — |
@@ -268,91 +317,97 @@
 | [SRC-B9C3015420-L000205](../OMARAI_REQUIREMENTS_REGISTER.md#L205) | 205 | `""` | — |
 | [SRC-B9C3015420-L000206](../OMARAI_REQUIREMENTS_REGISTER.md#L206) | 206 | `"---"` | — |
 | [SRC-B9C3015420-L000207](../OMARAI_REQUIREMENTS_REGISTER.md#L207) | 207 | `""` | — |
-| [SRC-B9C3015420-L000208](../OMARAI_REQUIREMENTS_REGISTER.md#L208) | 208 | `"## تحديث أدلة تقييم الإجابات — 29 أكتوبر 2026"` | — |
+| [SRC-B9C3015420-L000208](../OMARAI_REQUIREMENTS_REGISTER.md#L208) | 208 | `"## تحديث provenance لتقييم جودة الإجابات — 26 ديسمبر 2026"` | — |
 | [SRC-B9C3015420-L000209](../OMARAI_REQUIREMENTS_REGISTER.md#L209) | 209 | `""` | — |
-| [SRC-B9C3015420-L000210](../OMARAI_REQUIREMENTS_REGISTER.md#L210) | 210 | `"- **AIE-001 — مجموعة التقييم:** 45 حالة ثابتة عربية/إنجليزية، موزعة على ar-EG (14)، ar-MSA (9)، en (13)، mixed (9). VERIFIED لوجود corpus واختبارات بنيوية على فرع التقييم؛ هذا لا يثبت دقة الإجابات."` | — |
-| [SRC-B9C3015420-L000211](../OMARAI_REQUIREMENTS_REGISTER.md#L211) | 211 | ``"- **AIE-002 — مقاييس الجودة والمراجعة:** FIXED_AND_TESTED على SHA `449912938fc0067301e0541552199a8e67ecc46b`، مع 607 اختبارًا ناجحًا على Python 3.11 و607 على 3.12. المقاييس factual accuracy وretrieval precision/recall وfaithfulness وcitation support وجودة الكتابة لا تُحتسب إلا من مراجعات بشرية صريحة."`` | — |
-| [SRC-B9C3015420-L000212](../OMARAI_REQUIREMENTS_REGISTER.md#L212) | 212 | `"- **AIE-004 — قياس الأداة:** أضيف توافق بين نتيجة البحث وقائمة المصادر الراجعة، وتحقق اكتمال مصفوفة كل أداة مطلوبة؛ المصفوفة الناقصة أو المتناقضة تمنع القبول الكامل. الاختبارات الآلية ناجحة، لكن تشغيلات الجودة الحية قبل/بعد NOT_RUN."` | — |
-| [SRC-B9C3015420-L000213](../OMARAI_REQUIREMENTS_REGISTER.md#L213) | 213 | `"- **FIN-002 — قياس التكلفة:** VERIFIED في اختبارات سلامة التعامل مع التكلفة المعلنة ومع ملف المصالحة؛ التكلفة الكاملة لكل طلب ما زالت UNKNOWN/NOT_MEASURED حتى تتوفر بيانات موثوقة لكل حالة في التشغيلين."` | — |
-| [SRC-B9C3015420-L000214](../OMARAI_REQUIREMENTS_REGISTER.md#L214) | 214 | ``"- **خط الأساس التجريبي:** SHA `ef69ca5f8dbcdf01d798e254f737aa51776b4bb1` مرجع شفرة سابق لا نتيجة benchmark. لا يوجد فرق جودة تجريبي مُثبت؛ baseline/candidate live runs والمراجعات البشرية NOT_RUN."`` | — |
-| [SRC-B9C3015420-L000215](../OMARAI_REQUIREMENTS_REGISTER.md#L215) | 215 | ``"- **دليل CI:** [#40901777951](https://github.com/mosabosama2030-oss/omarai/actions/runs/40901777951). أحدث SHA بعد تحديث الفهارس عند كتابة هذا الملحق هو `52673e6354d7b4d5dd008c3d02efda06c94335bc`، وتغييره عن SHA المختبر مقتصر على الفهارس المولّدة."`` | — |
-| [SRC-B9C3015420-L000216](../OMARAI_REQUIREMENTS_REGISTER.md#L216) | 216 | `""` | — |
-| [SRC-B9C3015420-L000217](../OMARAI_REQUIREMENTS_REGISTER.md#L217) | 217 | `"### دليل تحقق تقييم الجودة على PR #125 — 29 أكتوبر 2026"` | — |
-| [SRC-B9C3015420-L000218](../OMARAI_REQUIREMENTS_REGISTER.md#L218) | 218 | `""` | — |
-| [SRC-B9C3015420-L000219](../OMARAI_REQUIREMENTS_REGISTER.md#L219) | 219 | ``"- AIE-001/AIE-002/AIE-004: FIXED_AND_TESTED ضمن CI على SHA `611e5e97397b5d82c6c4009aa84f57943320737b`، تشغيل [#40905555660](https://github.com/mosabosama2030-oss/omarai/actions/runs/40905555660): Ruff وفحوص الفهرسة، 608 اختبارًا على Python 3.11 و608 على Python 3.12، وبناء الحاوية وprotected API smoke."`` | — |
-| [SRC-B9C3015420-L000220](../OMARAI_REQUIREMENTS_REGISTER.md#L220) | 220 | `"- هذا دليل اختبارات آلية فقط. baseline/candidate الحي والمراجعات البشرية الكاملة NOT_RUN؛ تحسن الدقة والاستدعاء ودعم الاستشهاد UNKNOWN."` | — |
-| [SRC-B9C3015420-L000221](../OMARAI_REQUIREMENTS_REGISTER.md#L221) | 221 | `"- FIN-002: التكلفة الكاملة للطلب UNKNOWN حتى تتوفر مصالحة موثوقة لكل حالة في التشغيلين. PR #125 Draft/Open وغير مدمج؛ الاعتماد النهائي للمدير البشري."` | — |
+| [SRC-B9C3015420-L000210](../OMARAI_REQUIREMENTS_REGISTER.md#L210) | 210 | ``"- **AIE-002 — PARTIAL:** أضيف schema مراجعة 1.1 يفرض `reviewed_build_sha` و`observed_response_sha256` و`reviewer_id` المستعار و`reviewed_at_utc` لكل حالة REVIEWED."`` | — |
+| [SRC-B9C3015420-L000211](../OMARAI_REQUIREMENTS_REGISTER.md#L211) | 211 | `"- مشغّل التقييم يحسب بصمة الاستجابة المنقحة، وأداة المقارنة تعيد حسابها من محتوى الاستجابة وتمنع إسناد مراجعة إلى build أو response مختلف."` | — |
+| [SRC-B9C3015420-L000212](../OMARAI_REQUIREMENTS_REGISTER.md#L212) | 212 | `"- هذا إصلاح لسلسلة provenance والقياس، وليس نتيجة تقييم جودة فعلية. لا توجد مراجعات بشرية موثقة أو مقارنة تشغيلات حية بعد؛ الدرجات الفعلية تظل NOT_RUN."` | — |
+| [SRC-B9C3015420-L000213](../OMARAI_REQUIREMENTS_REGISTER.md#L213) | 213 | `""` | — |
+| [SRC-B9C3015420-L000214](../OMARAI_REQUIREMENTS_REGISTER.md#L214) | 214 | `"## تحديث أدلة تقييم الإجابات — 29 أكتوبر 2026"` | — |
+| [SRC-B9C3015420-L000215](../OMARAI_REQUIREMENTS_REGISTER.md#L215) | 215 | `""` | — |
+| [SRC-B9C3015420-L000216](../OMARAI_REQUIREMENTS_REGISTER.md#L216) | 216 | `"- **AIE-001 — مجموعة التقييم:** 45 حالة ثابتة عربية/إنجليزية، موزعة على ar-EG (14)، ar-MSA (9)، en (13)، mixed (9). VERIFIED لوجود corpus واختبارات بنيوية على فرع التقييم؛ هذا لا يثبت دقة الإجابات."` | — |
+| [SRC-B9C3015420-L000217](../OMARAI_REQUIREMENTS_REGISTER.md#L217) | 217 | ``"- **AIE-002 — مقاييس الجودة والمراجعة:** FIXED_AND_TESTED على SHA `449912938fc0067301e0541552199a8e67ecc46b`، مع 607 اختبارًا ناجحًا على Python 3.11 و607 على 3.12. المقاييس factual accuracy وretrieval precision/recall وfaithfulness وcitation support وجودة الكتابة لا تُحتسب إلا من مراجعات بشرية صريحة."`` | — |
+| [SRC-B9C3015420-L000218](../OMARAI_REQUIREMENTS_REGISTER.md#L218) | 218 | `"- **AIE-004 — قياس الأداة:** أضيف توافق بين نتيجة البحث وقائمة المصادر الراجعة، وتحقق اكتمال مصفوفة كل أداة مطلوبة؛ المصفوفة الناقصة أو المتناقضة تمنع القبول الكامل. الاختبارات الآلية ناجحة، لكن تشغيلات الجودة الحية قبل/بعد NOT_RUN."` | — |
+| [SRC-B9C3015420-L000219](../OMARAI_REQUIREMENTS_REGISTER.md#L219) | 219 | `"- **FIN-002 — قياس التكلفة:** VERIFIED في اختبارات سلامة التعامل مع التكلفة المعلنة ومع ملف المصالحة؛ التكلفة الكاملة لكل طلب ما زالت UNKNOWN/NOT_MEASURED حتى تتوفر بيانات موثوقة لكل حالة في التشغيلين."` | — |
+| [SRC-B9C3015420-L000220](../OMARAI_REQUIREMENTS_REGISTER.md#L220) | 220 | ``"- **خط الأساس التجريبي:** SHA `ef69ca5f8dbcdf01d798e254f737aa51776b4bb1` مرجع شفرة سابق لا نتيجة benchmark. لا يوجد فرق جودة تجريبي مُثبت؛ baseline/candidate live runs والمراجعات البشرية NOT_RUN."`` | — |
+| [SRC-B9C3015420-L000221](../OMARAI_REQUIREMENTS_REGISTER.md#L221) | 221 | ``"- **دليل CI:** [#40901777951](https://github.com/mosabosama2030-oss/omarai/actions/runs/40901777951). أحدث SHA بعد تحديث الفهارس عند كتابة هذا الملحق هو `52673e6354d7b4d5dd008c3d02efda06c94335bc`، وتغييره عن SHA المختبر مقتصر على الفهارس المولّدة."`` | — |
 | [SRC-B9C3015420-L000222](../OMARAI_REQUIREMENTS_REGISTER.md#L222) | 222 | `""` | — |
-| [SRC-B9C3015420-L000223](../OMARAI_REQUIREMENTS_REGISTER.md#L223) | 223 | `""` | — |
-| [SRC-B9C3015420-L000224](../OMARAI_REQUIREMENTS_REGISTER.md#L224) | 224 | `"---"` | — |
-| [SRC-B9C3015420-L000225](../OMARAI_REQUIREMENTS_REGISTER.md#L225) | 225 | `""` | — |
-| [SRC-B9C3015420-L000226](../OMARAI_REQUIREMENTS_REGISTER.md#L226) | 226 | `"## ملحق تتبع بعد دمج منظومة التقييم — 29 أكتوبر 2026"` | — |
-| [SRC-B9C3015420-L000227](../OMARAI_REQUIREMENTS_REGISTER.md#L227) | 227 | `""` | — |
-| [SRC-B9C3015420-L000228](../OMARAI_REQUIREMENTS_REGISTER.md#L228) | 228 | `"هذا الملحق أحدث من لقطة التدقيق التاريخية في الجدول أعلاه، ولا يمحوها:"` | — |
+| [SRC-B9C3015420-L000223](../OMARAI_REQUIREMENTS_REGISTER.md#L223) | 223 | `"### دليل تحقق تقييم الجودة على PR #125 — 29 أكتوبر 2026"` | — |
+| [SRC-B9C3015420-L000224](../OMARAI_REQUIREMENTS_REGISTER.md#L224) | 224 | `""` | — |
+| [SRC-B9C3015420-L000225](../OMARAI_REQUIREMENTS_REGISTER.md#L225) | 225 | ``"- AIE-001/AIE-002/AIE-004: FIXED_AND_TESTED ضمن CI على SHA `611e5e97397b5d82c6c4009aa84f57943320737b`، تشغيل [#40905555660](https://github.com/mosabosama2030-oss/omarai/actions/runs/40905555660): Ruff وفحوص الفهرسة، 608 اختبارًا على Python 3.11 و608 على Python 3.12، وبناء الحاوية وprotected API smoke."`` | — |
+| [SRC-B9C3015420-L000226](../OMARAI_REQUIREMENTS_REGISTER.md#L226) | 226 | `"- هذا دليل اختبارات آلية فقط. baseline/candidate الحي والمراجعات البشرية الكاملة NOT_RUN؛ تحسن الدقة والاستدعاء ودعم الاستشهاد UNKNOWN."` | — |
+| [SRC-B9C3015420-L000227](../OMARAI_REQUIREMENTS_REGISTER.md#L227) | 227 | `"- FIN-002: التكلفة الكاملة للطلب UNKNOWN حتى تتوفر مصالحة موثوقة لكل حالة في التشغيلين. PR #125 Draft/Open وغير مدمج؛ الاعتماد النهائي للمدير البشري."` | — |
+| [SRC-B9C3015420-L000228](../OMARAI_REQUIREMENTS_REGISTER.md#L228) | 228 | `""` | — |
 | [SRC-B9C3015420-L000229](../OMARAI_REQUIREMENTS_REGISTER.md#L229) | 229 | `""` | — |
-| [SRC-B9C3015420-L000230](../OMARAI_REQUIREMENTS_REGISTER.md#L230) | 230 | `"\| ID \| الحالة الحالية \| الدليل \| الحد الذي لم يثبت \|"` | — |
-| [SRC-B9C3015420-L000231](../OMARAI_REQUIREMENTS_REGISTER.md#L231) | 231 | `"\|---\|---\|---\|---\|"` | — |
-| [SRC-B9C3015420-L000232](../OMARAI_REQUIREMENTS_REGISTER.md#L232) | 232 | ``"\| AIE-001 — مجموعة تقييم عربية/إنجليزية ثابتة \| FIXED_AND_TESTED ضمن CI \| `tests/fixtures/answer_quality_cases.json`: 45 حالة، 4 تصنيفات لغوية، 20 فئة؛ اختبار بنية corpus ضمن CI على SHA `6d5e9071e77645889de4596664c407801f6bc6ad` \| لم يُثبت أن الإجابات الفعلية اجتازت الحالات؛ التشغيل الحي NOT_RUN \|"`` | — |
-| [SRC-B9C3015420-L000233](../OMARAI_REQUIREMENTS_REGISTER.md#L233) | 233 | ``"\| AIE-002 — قياس دقة المحتوى ودعم الاستشهادات منفصلًا عن الأسلوب \| IMPLEMENTED / AUTOMATED TESTS PASS; HUMAN EVALUATION NOT_RUN \| `scripts/compare_answer_quality_runs.py` يشترط ملفات مراجعة بشرية للمقاييس الدلالية ولا يملأ المجهول بصفر \| نتائج accuracy/precision/recall/faithfulness/citation support غير متاحة حتى اكتمال المراجعات \|"`` | — |
-| [SRC-B9C3015420-L000234](../OMARAI_REQUIREMENTS_REGISTER.md#L234) | 234 | `"\| AIE-004 — قياس حالة الأدوات ونتائجها \| FIXED_AND_TESTED ضمن CI \| مصفوفة الأدوات المطلوبة واتساق نتيجة البحث مع المصادر؛ CI #40906010312 \| لا يثبت CI أن الموصلات تعمل على الاستضافة أو أن كل أداة نجحت في طلب حي \|"` | — |
-| [SRC-B9C3015420-L000235](../OMARAI_REQUIREMENTS_REGISTER.md#L235) | 235 | `"\| AIE-005 — مقارنة قبل/بعد مرتبطة بإصدار \| IMPLEMENTED / NOT_RUN \| المقارن يرفض عدم تطابق benchmark/version والحالات والأسئلة والاستراتيجية، ويسجل المقاييس التشغيلية \| لا يوجد baseline/candidate فعليان قابلان للمقارنة؛ لا يوجد ادعاء تحسن \|"` | — |
-| [SRC-B9C3015420-L000236](../OMARAI_REQUIREMENTS_REGISTER.md#L236) | 236 | ``"\| AIE-006 — تحقق دعم كل ادعاء بمصدره \| PARTIAL / CI PASSED \| فحوص حتمية لمراجع الاقتباس والأرقام والبيانات الوصفية، ثم مراجع دلالي بمعرف نموذج مختلف عن مولد الإجابة؛ يرفض المصدر غير المستشهد به ويحجب الإجابة عند التعارض أو عدم كفاية الدليل. PR CI `41279003071`: 765 اختبارًا ناجحًا على Python 3.11 و765 على Python 3.12، وRuff والفهارس والحاوية وAPI smoke test ناجحة \| لا يثبت الفصل بمعرف نموذج استقلال المزود أو الحقيقة الخارجية. ما زال يلزم corpus دلالي موسوم بشريًا وقياس الجودة وقبول حي مصرح به قبل الإغلاق. لا توجد مكالمات نموذج حية أو مدفوعة \|"`` | — |
-| [SRC-B9C3015420-L000237](../OMARAI_REQUIREMENTS_REGISTER.md#L237) | 237 | `"\| FIN-002 — تكلفة الطلب \| MODEL COST PARTIAL; FULL REQUEST COST UNKNOWN \| تسجيل تكلفة النموذج المعلنة عند توفرها وملف مصالحة خارجي للتكلفة الكاملة \| لا تُعامل التكلفة المفقودة كصفر؛ لا قبول كامل دون مصالحة موثوقة عند انطباقها \|"` | — |
-| [SRC-B9C3015420-L000238](../OMARAI_REQUIREMENTS_REGISTER.md#L238) | 238 | `""` | — |
-| [SRC-B9C3015420-L000239](../OMARAI_REQUIREMENTS_REGISTER.md#L239) | 239 | ``"- **رأس الدمج:** `8c332c78c07d20efe89f88043d3df8540110c03a`، PR [#125](https://github.com/mosabosama2030-oss/omarai/pull/125)."`` | — |
-| [SRC-B9C3015420-L000240](../OMARAI_REQUIREMENTS_REGISTER.md#L240) | 240 | ``"- **CI المؤكد:** SHA الاختبارات `6d5e9071e77645889de4596664c407801f6bc6ad`، [التشغيل #40906010312](https://github.com/mosabosama2030-oss/omarai/actions/runs/40906010312). لم أتحقق من تشغيل CI مستقل على commit الدمج نفسه؛ لذلك لا أسجل هذا الجزء كنجاح CI على رأس main."`` | — |
-| [SRC-B9C3015420-L000241](../OMARAI_REQUIREMENTS_REGISTER.md#L241) | 241 | `"- **الحكم النهائي:** تنفيذ إطار التقييم واختباراته مثبتان ضمن نطاق CI؛ جودة إجابات Omarai قبل/بعد، والقبول المستضاف، والتكلفة الكاملة ما زالت NOT_RUN/UNKNOWN. هذه حالات منفصلة ولا يجوز دمجها في حكم واحد."` | — |
-| [SRC-B9C3015420-L000242](../OMARAI_REQUIREMENTS_REGISTER.md#L242) | 242 | `""` | — |
-| [SRC-B9C3015420-L000243](../OMARAI_REQUIREMENTS_REGISTER.md#L243) | 243 | `"## تحديث حاكم — تحقق حي بعد دمج مجموعة التقييم — 29 أكتوبر 2026"` | — |
+| [SRC-B9C3015420-L000230](../OMARAI_REQUIREMENTS_REGISTER.md#L230) | 230 | `"---"` | — |
+| [SRC-B9C3015420-L000231](../OMARAI_REQUIREMENTS_REGISTER.md#L231) | 231 | `""` | — |
+| [SRC-B9C3015420-L000232](../OMARAI_REQUIREMENTS_REGISTER.md#L232) | 232 | `"## ملحق تتبع بعد دمج منظومة التقييم — 29 أكتوبر 2026"` | — |
+| [SRC-B9C3015420-L000233](../OMARAI_REQUIREMENTS_REGISTER.md#L233) | 233 | `""` | — |
+| [SRC-B9C3015420-L000234](../OMARAI_REQUIREMENTS_REGISTER.md#L234) | 234 | `"هذا الملحق أحدث من لقطة التدقيق التاريخية في الجدول أعلاه، ولا يمحوها:"` | — |
+| [SRC-B9C3015420-L000235](../OMARAI_REQUIREMENTS_REGISTER.md#L235) | 235 | `""` | — |
+| [SRC-B9C3015420-L000236](../OMARAI_REQUIREMENTS_REGISTER.md#L236) | 236 | `"\| ID \| الحالة الحالية \| الدليل \| الحد الذي لم يثبت \|"` | — |
+| [SRC-B9C3015420-L000237](../OMARAI_REQUIREMENTS_REGISTER.md#L237) | 237 | `"\|---\|---\|---\|---\|"` | — |
+| [SRC-B9C3015420-L000238](../OMARAI_REQUIREMENTS_REGISTER.md#L238) | 238 | ``"\| AIE-001 — مجموعة تقييم عربية/إنجليزية ثابتة \| FIXED_AND_TESTED ضمن CI \| `tests/fixtures/answer_quality_cases.json`: 45 حالة، 4 تصنيفات لغوية، 20 فئة؛ اختبار بنية corpus ضمن CI على SHA `6d5e9071e77645889de4596664c407801f6bc6ad` \| لم يُثبت أن الإجابات الفعلية اجتازت الحالات؛ التشغيل الحي NOT_RUN \|"`` | — |
+| [SRC-B9C3015420-L000239](../OMARAI_REQUIREMENTS_REGISTER.md#L239) | 239 | ``"\| AIE-002 — قياس دقة المحتوى ودعم الاستشهادات منفصلًا عن الأسلوب \| IMPLEMENTED / AUTOMATED TESTS PASS; HUMAN EVALUATION NOT_RUN \| `scripts/compare_answer_quality_runs.py` يشترط ملفات مراجعة بشرية للمقاييس الدلالية ولا يملأ المجهول بصفر \| نتائج accuracy/precision/recall/faithfulness/citation support غير متاحة حتى اكتمال المراجعات \|"`` | — |
+| [SRC-B9C3015420-L000240](../OMARAI_REQUIREMENTS_REGISTER.md#L240) | 240 | `"\| AIE-004 — قياس حالة الأدوات ونتائجها \| FIXED_AND_TESTED ضمن CI \| مصفوفة الأدوات المطلوبة واتساق نتيجة البحث مع المصادر؛ CI #40906010312 \| لا يثبت CI أن الموصلات تعمل على الاستضافة أو أن كل أداة نجحت في طلب حي \|"` | — |
+| [SRC-B9C3015420-L000241](../OMARAI_REQUIREMENTS_REGISTER.md#L241) | 241 | `"\| AIE-005 — مقارنة قبل/بعد مرتبطة بإصدار \| IMPLEMENTED / NOT_RUN \| المقارن يرفض عدم تطابق benchmark/version والحالات والأسئلة والاستراتيجية، ويسجل المقاييس التشغيلية \| لا يوجد baseline/candidate فعليان قابلان للمقارنة؛ لا يوجد ادعاء تحسن \|"` | — |
+| [SRC-B9C3015420-L000242](../OMARAI_REQUIREMENTS_REGISTER.md#L242) | 242 | ``"\| AIE-006 — تحقق دعم كل ادعاء بمصدره \| PARTIAL / CI PASSED \| فحوص حتمية لمراجع الاقتباس والأرقام والبيانات الوصفية، ثم مراجع دلالي بمعرف نموذج مختلف عن مولد الإجابة؛ يرفض المصدر غير المستشهد به ويحجب الإجابة عند التعارض أو عدم كفاية الدليل. PR CI `41279003071`: 765 اختبارًا ناجحًا على Python 3.11 و765 على Python 3.12، وRuff والفهارس والحاوية وAPI smoke test ناجحة \| لا يثبت الفصل بمعرف نموذج استقلال المزود أو الحقيقة الخارجية. ما زال يلزم corpus دلالي موسوم بشريًا وقياس الجودة وقبول حي مصرح به قبل الإغلاق. لا توجد مكالمات نموذج حية أو مدفوعة \|"`` | — |
+| [SRC-B9C3015420-L000243](../OMARAI_REQUIREMENTS_REGISTER.md#L243) | 243 | `"\| FIN-002 — تكلفة الطلب \| MODEL COST PARTIAL; FULL REQUEST COST UNKNOWN \| تسجيل تكلفة النموذج المعلنة عند توفرها وملف مصالحة خارجي للتكلفة الكاملة \| لا تُعامل التكلفة المفقودة كصفر؛ لا قبول كامل دون مصالحة موثوقة عند انطباقها \|"` | — |
 | [SRC-B9C3015420-L000244](../OMARAI_REQUIREMENTS_REGISTER.md#L244) | 244 | `""` | — |
-| [SRC-B9C3015420-L000245](../OMARAI_REQUIREMENTS_REGISTER.md#L245) | 245 | `"هذا التحديث يستبدل أي حالة أقدم تصف PR #125 بأنه مفتوح أو مسودة، ويحدث آخر دليل قراءة فقط للاستضافة."` | — |
-| [SRC-B9C3015420-L000246](../OMARAI_REQUIREMENTS_REGISTER.md#L246) | 246 | `""` | — |
-| [SRC-B9C3015420-L000247](../OMARAI_REQUIREMENTS_REGISTER.md#L247) | 247 | ``"- **حالة الدمج:** PR #125 مدمج في `main` عبر commit `8c332c78c07d20efe89f88043d3df8540110c03a`. رأس PR المختبَر `3aff15df4fc03bc7325adc6e3481ea6f31de8871` وشجرة commit الدمج متطابقتان: `c10c69c6b0f7d2d33a98dfacef119944d9817518`."`` | — |
-| [SRC-B9C3015420-L000248](../OMARAI_REQUIREMENTS_REGISTER.md#L248) | 248 | `"- **CI:** تشغيل [#40906037659](https://github.com/mosabosama2030-oss/omarai/actions/runs/40906037659) ناجح: Ruff، وفحوص الفهرسة، و608 اختبارًا على Python 3.11 و608 على Python 3.12، وبناء الحاوية واختبار API المحمي. هذا دليل آلي ولا يقيس جودة الإجابات الحية."` | — |
-| [SRC-B9C3015420-L000249](../OMARAI_REQUIREMENTS_REGISTER.md#L249) | 249 | ``"- **فحص الاستضافة للقراءة فقط:** `GET /api/health` عاد بـ`ok=true`، لكن `build.sha=unknown` و`sha_status=unknown` و`sha_source=unknown`. ثبتت استجابة الخدمة فقط، ولم تثبت هوية النسخة المنشورة."`` | — |
-| [SRC-B9C3015420-L000250](../OMARAI_REQUIREMENTS_REGISTER.md#L250) | 250 | ``"- **حماية التشغيل:** لم يُرسل أي سؤال إلى `/api/agent`؛ مشغّل التقييم يرفض إرسال حالات benchmark قبل إثبات SHA كامل. لم تُنفذ مكالمات بحث أو نموذج حية أو مدفوعة، ولم تتغير إعدادات الاستضافة أو الأسرار."`` | — |
-| [SRC-B9C3015420-L000251](../OMARAI_REQUIREMENTS_REGISTER.md#L251) | 251 | ``"- **الإجراء المحجوب:** يتطلب إثبات النسخة المنشورة ضبط `PUBLIC_OMARAI_BUILD_SHA` على SHA الكامل الصحيح ثم إعادة البناء/النشر والتحقق من تطابق `/api/health`. هذا تغيير استضافة منفصل يحتاج موافقة المدير البشري."`` | — |
-| [SRC-B9C3015420-L000252](../OMARAI_REQUIREMENTS_REGISTER.md#L252) | 252 | ``"- **الحالة التجريبية:** baseline/candidate على الحالات نفسها والمراجعات البشرية الكاملة = `NOT_RUN`. مقاييس الدقة والاستدعاء والإخلاص ودعم الاستشهادات = `NOT_RUN/UNKNOWN`. التكلفة الكاملة = `UNKNOWN` حتى وجود مصالحة موثوقة لكل حالة."`` | — |
-| [SRC-B9C3015420-L000253](../OMARAI_REQUIREMENTS_REGISTER.md#L253) | 253 | `""` | — |
-| [SRC-B9C3015420-L000254](../OMARAI_REQUIREMENTS_REGISTER.md#L254) | 254 | `"**القرار:** إطار التقييم واختباراته الآلية موجودان، لكن قبول الاستضافة وتحسن الجودة الفعلي غير مثبتين؛ لا توجد نسبة تحسن يمكن إعلانها."` | — |
-| [SRC-B9C3015420-L000255](../OMARAI_REQUIREMENTS_REGISTER.md#L255) | 255 | `""` | — |
-| [SRC-B9C3015420-L000256](../OMARAI_REQUIREMENTS_REGISTER.md#L256) | 256 | `"## ملحق متابعة واجهة مساحة العمل — 3 نوفمبر 2026"` | — |
-| [SRC-B9C3015420-L000257](../OMARAI_REQUIREMENTS_REGISTER.md#L257) | 257 | `""` | — |
-| [SRC-B9C3015420-L000258](../OMARAI_REQUIREMENTS_REGISTER.md#L258) | 258 | ``"- **الفرع:** `feat/omarai-rtl-workspace`، مبني من `main` عند `f8c5e4da63006ba6c2f57ced4e822f5694d3dc4e`."`` | — |
-| [SRC-B9C3015420-L000259](../OMARAI_REQUIREMENTS_REGISTER.md#L259) | 259 | ``"- **النطاق:** أضيف مسار `/workspace` وواجهة RTL تتصل بجلسة المستخدم وسجل leads الحالي وتحليل الإشارة وحفظها وتحديث الحالة. لم تتم إضافة مخططات بيانات أو APIs للمنتج/الحملات/الشركات/المهام أو إدارة الموصلات. شاشة حالات النظام تقرأ `/api/health` كإعدادات فقط ولا تختبر الوصول الخارجي."`` | — |
-| [SRC-B9C3015420-L000260](../OMARAI_REQUIREMENTS_REGISTER.md#L260) | 260 | ``"- **صلاحيات الكتابة:** أصلح شرط الواجهة ليتطابق مع `LeadStore.ALLOWED_ROLES`؛ أدوار `owner/admin/manager/sales_agent` مسموح لها بواجهة الكتابة، و`viewer` للقراءة فقط. اختبار parity يقارن allowlist الواجهة بقائمة الخادم."`` | — |
-| [SRC-B9C3015420-L000261](../OMARAI_REQUIREMENTS_REGISTER.md#L261) | 261 | ``"- **UX-001:** لم تُرقَّ الحالة؛ وجود `lang=ar` و`dir=rtl` في HTML دليل مصدر، لكنه لا يغني عن اختبار متصفح للنص المختلط وتخطيط الأجهزة."`` | — |
-| [SRC-B9C3015420-L000262](../OMARAI_REQUIREMENTS_REGISTER.md#L262) | 262 | `"- **UX-002:** لم تُرقَّ الحالة؛ توجد عناصر HTML أصلية وتركيز مرئي وبعض التنقل بلوحة المفاتيح، لكن لم ينفذ فحص WCAG أو مراجعة يدوية لقارئ الشاشة."` | — |
-| [SRC-B9C3015420-L000263](../OMARAI_REQUIREMENTS_REGISTER.md#L263) | 263 | `"- **UX-003:** لم تُرقَّ الحالة؛ حالات المصادقة وعدم توفر الوحدات موضحة في الواجهة، لكن رحلة الفشل الجزئي والرسائل لم تُختبر بعد."` | — |
-| [SRC-B9C3015420-L000264](../OMARAI_REQUIREMENTS_REGISTER.md#L264) | 264 | ``"- **UX-004 / SEC-006:** بقيت الحالة التاريخية دون ترقية؛ الصفحة تستخدم `textContent` لبيانات السجل وروابط HTTP(S) التي تخضع للتحقق، لكن اختبار XSS شامل/متصفح لم يُنفذ."`` | — |
-| [SRC-B9C3015420-L000265](../OMARAI_REQUIREMENTS_REGISTER.md#L265) | 265 | ``"- **CI:** التشغيل النهائي [41764611284](https://github.com/mosabosama2030-oss/omarai/actions/runs/41764611284) على الرأس `781cd3f5a67aa156ca615077c097a92df4fa786a` ناجح: container-build/API smoke، Ruff، فحوص الفهارس، Pytest **844/844 على Python 3.11 و844/844 على Python 3.12**. لم تُشغّل الاختبارات محليًا."`` | — |
-| [SRC-B9C3015420-L000266](../OMARAI_REQUIREMENTS_REGISTER.md#L266) | 266 | ``"- **قبول بصري/مستضاف:** `NOT_RUN`؛ لم يُجرَ اختبار متصفح/أجهزة حقيقي أو WCAG يدوي، ولم يُنشر هذا الفرع."`` | — |
-| [SRC-B9C3015420-L000267](../OMARAI_REQUIREMENTS_REGISTER.md#L267) | 267 | `""` | — |
-| [SRC-B9C3015420-L000268](../OMARAI_REQUIREMENTS_REGISTER.md#L268) | 268 | ``"هذا الملحق يسجل تغيير الفرع ولا يغيّر تقييم المتطلبات إلى `VERIFIED`، ولا يصف الحالة على `main` أو الاستضافة."`` | — |
-| [SRC-B9C3015420-L000269](../OMARAI_REQUIREMENTS_REGISTER.md#L269) | 269 | `""` | — |
-| [SRC-B9C3015420-L000270](../OMARAI_REQUIREMENTS_REGISTER.md#L270) | 270 | `"## ملحق مراجعة اتساق واجهة مساحة العمل — 4 نوفمبر 2026"` | — |
-| [SRC-B9C3015420-L000271](../OMARAI_REQUIREMENTS_REGISTER.md#L271) | 271 | `""` | — |
-| [SRC-B9C3015420-L000272](../OMARAI_REQUIREMENTS_REGISTER.md#L272) | 272 | ``"- **VERIFIED:** PR #150 كان متداخلًا مع PR #151 في `api/omarai.py` و`web/workspace.html` واختلفا على مسار `/`. اعتمد التنفيذ الحالي الحفاظ على `/` و`/agent` لوكيل البحث، `/leads` للوحة القديمة، و`/workspace` للواجهة الجديدة. أضيف اختبار تكاملي يمنع تغيير هذه المسارات دون قصد."`` | — |
-| [SRC-B9C3015420-L000273](../OMARAI_REQUIREMENTS_REGISTER.md#L273) | 273 | ``"- **FIXED_AND_TESTED:** فشل تسجيل الخروج لم يعد يمسح حالة الجلسة في المتصفح؛ لا تُصفّر الحالة إلا بعد استجابة نجاح من `/api/session/logout`، وإلا تظهر رسالة خطأ وتبقى الجلسة كما هي."`` | — |
-| [SRC-B9C3015420-L000274](../OMARAI_REQUIREMENTS_REGISTER.md#L274) | 274 | `"- **FIXED_AND_TESTED:** أصبحت قائمة الواجهة 16 وحدة؛ فصل مركز الأدلة عن سجل التدقيق، وتعطيل تفاصيل الفرص إلى أن تتوفر لها واجهة API حقيقية. الوحدات غير المنفذة لا تُعرض كأنها موصولة."` | — |
-| [SRC-B9C3015420-L000275](../OMARAI_REQUIREMENTS_REGISTER.md#L275) | 275 | `"- **FIXED_AND_TESTED:** اختبارات تحقق من روابط HTTP/HTTPS فقط، وعدم إدراج النصوص غير الموثوقة كـHTML، ومنع استخدام تخزين المتصفح لرمز الوصول."` | — |
-| [SRC-B9C3015420-L000276](../OMARAI_REQUIREMENTS_REGISTER.md#L276) | 276 | ``"- **CI:** [التشغيل 41854365946](https://github.com/mosabosama2030-oss/omarai/actions/runs/41854365946) على SHA `2f9a7ed8f7cb454ea31f5e01636e7adb841ec15b`: 848 اختبارًا ناجحًا على Python 3.11 و848 على Python 3.12، وRuff وفحوص الفهارس وبناء الحاوية واختبار API المحمية ناجحة."`` | — |
-| [SRC-B9C3015420-L000277](../OMARAI_REQUIREMENTS_REGISTER.md#L277) | 277 | `"- **NOT_RUN:** اختبار متصفح حقيقي، واختبار Android/iOS/desktop، واختبار WCAG يدوي، والقبول المستضاف. لا يثبت CI وحده هذه النتائج."` | — |
-| [SRC-B9C3015420-L000278](../OMARAI_REQUIREMENTS_REGISTER.md#L278) | 278 | ``"- **مخاطرة قائمة خارج نطاق PR:** توثيق Python الرسمي لا يوصي باستخدام `http.server` للإنتاج؛ يتطلب الانتقال إلى خادم تطبيق إنتاجي أو وضعه خلف طبقة تشغيل مناسبة مهمة معمارية مستقلة، لا تُخلط مع إصلاح واجهة المستخدم."`` | — |
-| [SRC-B9C3015420-L000279](../OMARAI_REQUIREMENTS_REGISTER.md#L279) | 279 | `""` | — |
-| [SRC-B9C3015420-L000280](../OMARAI_REQUIREMENTS_REGISTER.md#L280) | 280 | `""` | — |
-| [SRC-B9C3015420-L000281](../OMARAI_REQUIREMENTS_REGISTER.md#L281) | 281 | `"---"` | — |
-| [SRC-B9C3015420-L000282](../OMARAI_REQUIREMENTS_REGISTER.md#L282) | 282 | `""` | — |
-| [SRC-B9C3015420-L000283](../OMARAI_REQUIREMENTS_REGISTER.md#L283) | 283 | `"## متطلبات إضافية لفهم نية البحث — 8 نوفمبر 2026"` | — |
-| [SRC-B9C3015420-L000284](../OMARAI_REQUIREMENTS_REGISTER.md#L284) | 284 | `""` | — |
-| [SRC-B9C3015420-L000285](../OMARAI_REQUIREMENTS_REGISTER.md#L285) | 285 | ``"هذه الإضافة منفصلة عن لقطة الجدول التاريخية أعلاه؛ حالة التنفيذ أدناه تخص فرع الإصلاح فقط ولا تصف `main` أو نشرًا حيًا."`` | — |
+| [SRC-B9C3015420-L000245](../OMARAI_REQUIREMENTS_REGISTER.md#L245) | 245 | ``"- **رأس الدمج:** `8c332c78c07d20efe89f88043d3df8540110c03a`، PR [#125](https://github.com/mosabosama2030-oss/omarai/pull/125)."`` | — |
+| [SRC-B9C3015420-L000246](../OMARAI_REQUIREMENTS_REGISTER.md#L246) | 246 | ``"- **CI المؤكد:** SHA الاختبارات `6d5e9071e77645889de4596664c407801f6bc6ad`، [التشغيل #40906010312](https://github.com/mosabosama2030-oss/omarai/actions/runs/40906010312). لم أتحقق من تشغيل CI مستقل على commit الدمج نفسه؛ لذلك لا أسجل هذا الجزء كنجاح CI على رأس main."`` | — |
+| [SRC-B9C3015420-L000247](../OMARAI_REQUIREMENTS_REGISTER.md#L247) | 247 | `"- **الحكم النهائي:** تنفيذ إطار التقييم واختباراته مثبتان ضمن نطاق CI؛ جودة إجابات Omarai قبل/بعد، والقبول المستضاف، والتكلفة الكاملة ما زالت NOT_RUN/UNKNOWN. هذه حالات منفصلة ولا يجوز دمجها في حكم واحد."` | — |
+| [SRC-B9C3015420-L000248](../OMARAI_REQUIREMENTS_REGISTER.md#L248) | 248 | `""` | — |
+| [SRC-B9C3015420-L000249](../OMARAI_REQUIREMENTS_REGISTER.md#L249) | 249 | `"## تحديث حاكم — تحقق حي بعد دمج مجموعة التقييم — 29 أكتوبر 2026"` | — |
+| [SRC-B9C3015420-L000250](../OMARAI_REQUIREMENTS_REGISTER.md#L250) | 250 | `""` | — |
+| [SRC-B9C3015420-L000251](../OMARAI_REQUIREMENTS_REGISTER.md#L251) | 251 | `"هذا التحديث يستبدل أي حالة أقدم تصف PR #125 بأنه مفتوح أو مسودة، ويحدث آخر دليل قراءة فقط للاستضافة."` | — |
+| [SRC-B9C3015420-L000252](../OMARAI_REQUIREMENTS_REGISTER.md#L252) | 252 | `""` | — |
+| [SRC-B9C3015420-L000253](../OMARAI_REQUIREMENTS_REGISTER.md#L253) | 253 | ``"- **حالة الدمج:** PR #125 مدمج في `main` عبر commit `8c332c78c07d20efe89f88043d3df8540110c03a`. رأس PR المختبَر `3aff15df4fc03bc7325adc6e3481ea6f31de8871` وشجرة commit الدمج متطابقتان: `c10c69c6b0f7d2d33a98dfacef119944d9817518`."`` | — |
+| [SRC-B9C3015420-L000254](../OMARAI_REQUIREMENTS_REGISTER.md#L254) | 254 | `"- **CI:** تشغيل [#40906037659](https://github.com/mosabosama2030-oss/omarai/actions/runs/40906037659) ناجح: Ruff، وفحوص الفهرسة، و608 اختبارًا على Python 3.11 و608 على Python 3.12، وبناء الحاوية واختبار API المحمي. هذا دليل آلي ولا يقيس جودة الإجابات الحية."` | — |
+| [SRC-B9C3015420-L000255](../OMARAI_REQUIREMENTS_REGISTER.md#L255) | 255 | ``"- **فحص الاستضافة للقراءة فقط:** `GET /api/health` عاد بـ`ok=true`، لكن `build.sha=unknown` و`sha_status=unknown` و`sha_source=unknown`. ثبتت استجابة الخدمة فقط، ولم تثبت هوية النسخة المنشورة."`` | — |
+| [SRC-B9C3015420-L000256](../OMARAI_REQUIREMENTS_REGISTER.md#L256) | 256 | ``"- **حماية التشغيل:** لم يُرسل أي سؤال إلى `/api/agent`؛ مشغّل التقييم يرفض إرسال حالات benchmark قبل إثبات SHA كامل. لم تُنفذ مكالمات بحث أو نموذج حية أو مدفوعة، ولم تتغير إعدادات الاستضافة أو الأسرار."`` | — |
+| [SRC-B9C3015420-L000257](../OMARAI_REQUIREMENTS_REGISTER.md#L257) | 257 | ``"- **الإجراء المحجوب:** يتطلب إثبات النسخة المنشورة ضبط `PUBLIC_OMARAI_BUILD_SHA` على SHA الكامل الصحيح ثم إعادة البناء/النشر والتحقق من تطابق `/api/health`. هذا تغيير استضافة منفصل يحتاج موافقة المدير البشري."`` | — |
+| [SRC-B9C3015420-L000258](../OMARAI_REQUIREMENTS_REGISTER.md#L258) | 258 | ``"- **الحالة التجريبية:** baseline/candidate على الحالات نفسها والمراجعات البشرية الكاملة = `NOT_RUN`. مقاييس الدقة والاستدعاء والإخلاص ودعم الاستشهادات = `NOT_RUN/UNKNOWN`. التكلفة الكاملة = `UNKNOWN` حتى وجود مصالحة موثوقة لكل حالة."`` | — |
+| [SRC-B9C3015420-L000259](../OMARAI_REQUIREMENTS_REGISTER.md#L259) | 259 | `""` | — |
+| [SRC-B9C3015420-L000260](../OMARAI_REQUIREMENTS_REGISTER.md#L260) | 260 | `"**القرار:** إطار التقييم واختباراته الآلية موجودان، لكن قبول الاستضافة وتحسن الجودة الفعلي غير مثبتين؛ لا توجد نسبة تحسن يمكن إعلانها."` | — |
+| [SRC-B9C3015420-L000261](../OMARAI_REQUIREMENTS_REGISTER.md#L261) | 261 | `""` | — |
+| [SRC-B9C3015420-L000262](../OMARAI_REQUIREMENTS_REGISTER.md#L262) | 262 | `"## ملحق متابعة واجهة مساحة العمل — 3 نوفمبر 2026"` | — |
+| [SRC-B9C3015420-L000263](../OMARAI_REQUIREMENTS_REGISTER.md#L263) | 263 | `""` | — |
+| [SRC-B9C3015420-L000264](../OMARAI_REQUIREMENTS_REGISTER.md#L264) | 264 | ``"- **الفرع:** `feat/omarai-rtl-workspace`، مبني من `main` عند `f8c5e4da63006ba6c2f57ced4e822f5694d3dc4e`."`` | — |
+| [SRC-B9C3015420-L000265](../OMARAI_REQUIREMENTS_REGISTER.md#L265) | 265 | ``"- **النطاق:** أضيف مسار `/workspace` وواجهة RTL تتصل بجلسة المستخدم وسجل leads الحالي وتحليل الإشارة وحفظها وتحديث الحالة. لم تتم إضافة مخططات بيانات أو APIs للمنتج/الحملات/الشركات/المهام أو إدارة الموصلات. شاشة حالات النظام تقرأ `/api/health` كإعدادات فقط ولا تختبر الوصول الخارجي."`` | — |
+| [SRC-B9C3015420-L000266](../OMARAI_REQUIREMENTS_REGISTER.md#L266) | 266 | ``"- **صلاحيات الكتابة:** أصلح شرط الواجهة ليتطابق مع `LeadStore.ALLOWED_ROLES`؛ أدوار `owner/admin/manager/sales_agent` مسموح لها بواجهة الكتابة، و`viewer` للقراءة فقط. اختبار parity يقارن allowlist الواجهة بقائمة الخادم."`` | — |
+| [SRC-B9C3015420-L000267](../OMARAI_REQUIREMENTS_REGISTER.md#L267) | 267 | ``"- **UX-001:** لم تُرقَّ الحالة؛ وجود `lang=ar` و`dir=rtl` في HTML دليل مصدر، لكنه لا يغني عن اختبار متصفح للنص المختلط وتخطيط الأجهزة."`` | — |
+| [SRC-B9C3015420-L000268](../OMARAI_REQUIREMENTS_REGISTER.md#L268) | 268 | `"- **UX-002:** لم تُرقَّ الحالة؛ توجد عناصر HTML أصلية وتركيز مرئي وبعض التنقل بلوحة المفاتيح، لكن لم ينفذ فحص WCAG أو مراجعة يدوية لقارئ الشاشة."` | — |
+| [SRC-B9C3015420-L000269](../OMARAI_REQUIREMENTS_REGISTER.md#L269) | 269 | `"- **UX-003:** لم تُرقَّ الحالة؛ حالات المصادقة وعدم توفر الوحدات موضحة في الواجهة، لكن رحلة الفشل الجزئي والرسائل لم تُختبر بعد."` | — |
+| [SRC-B9C3015420-L000270](../OMARAI_REQUIREMENTS_REGISTER.md#L270) | 270 | ``"- **UX-004 / SEC-006:** بقيت الحالة التاريخية دون ترقية؛ الصفحة تستخدم `textContent` لبيانات السجل وروابط HTTP(S) التي تخضع للتحقق، لكن اختبار XSS شامل/متصفح لم يُنفذ."`` | — |
+| [SRC-B9C3015420-L000271](../OMARAI_REQUIREMENTS_REGISTER.md#L271) | 271 | ``"- **CI:** التشغيل النهائي [41764611284](https://github.com/mosabosama2030-oss/omarai/actions/runs/41764611284) على الرأس `781cd3f5a67aa156ca615077c097a92df4fa786a` ناجح: container-build/API smoke، Ruff، فحوص الفهارس، Pytest **844/844 على Python 3.11 و844/844 على Python 3.12**. لم تُشغّل الاختبارات محليًا."`` | — |
+| [SRC-B9C3015420-L000272](../OMARAI_REQUIREMENTS_REGISTER.md#L272) | 272 | ``"- **قبول بصري/مستضاف:** `NOT_RUN`؛ لم يُجرَ اختبار متصفح/أجهزة حقيقي أو WCAG يدوي، ولم يُنشر هذا الفرع."`` | — |
+| [SRC-B9C3015420-L000273](../OMARAI_REQUIREMENTS_REGISTER.md#L273) | 273 | `""` | — |
+| [SRC-B9C3015420-L000274](../OMARAI_REQUIREMENTS_REGISTER.md#L274) | 274 | ``"هذا الملحق يسجل تغيير الفرع ولا يغيّر تقييم المتطلبات إلى `VERIFIED`، ولا يصف الحالة على `main` أو الاستضافة."`` | — |
+| [SRC-B9C3015420-L000275](../OMARAI_REQUIREMENTS_REGISTER.md#L275) | 275 | `""` | — |
+| [SRC-B9C3015420-L000276](../OMARAI_REQUIREMENTS_REGISTER.md#L276) | 276 | `"## ملحق مراجعة اتساق واجهة مساحة العمل — 4 نوفمبر 2026"` | — |
+| [SRC-B9C3015420-L000277](../OMARAI_REQUIREMENTS_REGISTER.md#L277) | 277 | `""` | — |
+| [SRC-B9C3015420-L000278](../OMARAI_REQUIREMENTS_REGISTER.md#L278) | 278 | ``"- **VERIFIED:** PR #150 كان متداخلًا مع PR #151 في `api/omarai.py` و`web/workspace.html` واختلفا على مسار `/`. اعتمد التنفيذ الحالي الحفاظ على `/` و`/agent` لوكيل البحث، `/leads` للوحة القديمة، و`/workspace` للواجهة الجديدة. أضيف اختبار تكاملي يمنع تغيير هذه المسارات دون قصد."`` | — |
+| [SRC-B9C3015420-L000279](../OMARAI_REQUIREMENTS_REGISTER.md#L279) | 279 | ``"- **FIXED_AND_TESTED:** فشل تسجيل الخروج لم يعد يمسح حالة الجلسة في المتصفح؛ لا تُصفّر الحالة إلا بعد استجابة نجاح من `/api/session/logout`، وإلا تظهر رسالة خطأ وتبقى الجلسة كما هي."`` | — |
+| [SRC-B9C3015420-L000280](../OMARAI_REQUIREMENTS_REGISTER.md#L280) | 280 | `"- **FIXED_AND_TESTED:** أصبحت قائمة الواجهة 16 وحدة؛ فصل مركز الأدلة عن سجل التدقيق، وتعطيل تفاصيل الفرص إلى أن تتوفر لها واجهة API حقيقية. الوحدات غير المنفذة لا تُعرض كأنها موصولة."` | — |
+| [SRC-B9C3015420-L000281](../OMARAI_REQUIREMENTS_REGISTER.md#L281) | 281 | `"- **FIXED_AND_TESTED:** اختبارات تحقق من روابط HTTP/HTTPS فقط، وعدم إدراج النصوص غير الموثوقة كـHTML، ومنع استخدام تخزين المتصفح لرمز الوصول."` | — |
+| [SRC-B9C3015420-L000282](../OMARAI_REQUIREMENTS_REGISTER.md#L282) | 282 | ``"- **CI:** [التشغيل 41854365946](https://github.com/mosabosama2030-oss/omarai/actions/runs/41854365946) على SHA `2f9a7ed8f7cb454ea31f5e01636e7adb841ec15b`: 848 اختبارًا ناجحًا على Python 3.11 و848 على Python 3.12، وRuff وفحوص الفهارس وبناء الحاوية واختبار API المحمية ناجحة."`` | — |
+| [SRC-B9C3015420-L000283](../OMARAI_REQUIREMENTS_REGISTER.md#L283) | 283 | `"- **NOT_RUN:** اختبار متصفح حقيقي، واختبار Android/iOS/desktop، واختبار WCAG يدوي، والقبول المستضاف. لا يثبت CI وحده هذه النتائج."` | — |
+| [SRC-B9C3015420-L000284](../OMARAI_REQUIREMENTS_REGISTER.md#L284) | 284 | ``"- **مخاطرة قائمة خارج نطاق PR:** توثيق Python الرسمي لا يوصي باستخدام `http.server` للإنتاج؛ يتطلب الانتقال إلى خادم تطبيق إنتاجي أو وضعه خلف طبقة تشغيل مناسبة مهمة معمارية مستقلة، لا تُخلط مع إصلاح واجهة المستخدم."`` | — |
+| [SRC-B9C3015420-L000285](../OMARAI_REQUIREMENTS_REGISTER.md#L285) | 285 | `""` | — |
 | [SRC-B9C3015420-L000286](../OMARAI_REQUIREMENTS_REGISTER.md#L286) | 286 | `""` | — |
-| [SRC-B9C3015420-L000287](../OMARAI_REQUIREMENTS_REGISTER.md#L287) | 287 | `"\| ID \| المجال \| المتطلب القابل للتحقق \| الأولوية \| دليل التنفيذ على الفرع \| الحالة والحدود \|"` | — |
-| [SRC-B9C3015420-L000288](../OMARAI_REQUIREMENTS_REGISTER.md#L288) | 288 | `"\|---\|---\|---\|---\|---\|---\|"` | — |
-| [SRC-B9C3015420-L000289](../OMARAI_REQUIREMENTS_REGISTER.md#L289) | 289 | ``"\| INTENT-001 \| فهم الطلب \| إذا تضمنت صيغة سؤال القدرة هدف بحث خارجيًا ملموسًا، يوجّه النظام إلى مسار البحث بدل إجابة قدرة محلية فقط. \| P1 \| `agents/web_agent.py`, `agents/intent_router.py`; اختبارات في `tests/test_web_agent.py` و`tests/test_intent_router.py`; الأمر `/tmp/omarai-venv/bin/python -m pytest -q`: `927 passed, 2 skipped` على فرع `fix/intent-routing-navigation-2026-11-08` المبني على `850c8c83aeaeb6838dd0f0474e5b8ef9c43e7e6f`. \| FIXED_AND_TESTED محليًا على الفرع؛ CI والدمج والاستضافة الحية NOT_RUN. \|"`` | — |
-| [SRC-B9C3015420-L000290](../OMARAI_REQUIREMENTS_REGISTER.md#L290) | 290 | ``"\| SEARCH-001 \| توجيه البحث \| يميّز تصنيف «الموقع الجغرافي» عن طلب رابط/صفحة ويب حتى لا يعامل سؤال جغرافي كتنقل إلى صفحة واحدة أو يضعف معيار الأدلة دون قصد. \| P1 \| اختبارات انحدار في `tests/test_web_agent.py`; Ruff `All checks passed!`; `git diff --check` ناجح على الفرع نفسه. \| FIXED_AND_TESTED محليًا على الفرع؛ اختبار موفر حي، corpus لغوي موسع، ومراجعة بشرية NOT_RUN. \|"`` | — |
-| [SRC-B9C3015420-L000291](../OMARAI_REQUIREMENTS_REGISTER.md#L291) | 291 | `""` | — |
-| [SRC-B9C3015420-L000292](../OMARAI_REQUIREMENTS_REGISTER.md#L292) | 292 | `"التفاصيل ومعايير الإغلاق وحدود الدليل: [سجل المعالجة المركزي](OMARAI_REMEDIATION_REGISTER_AR.md)، المدخلان OMR-SEARCH-004 وOMR-SEARCH-005. لا يُرفع أي متطلب إلى VERIFIED على أساس هذا الاختبار المحلي وحده."` | — |
+| [SRC-B9C3015420-L000287](../OMARAI_REQUIREMENTS_REGISTER.md#L287) | 287 | `"---"` | — |
+| [SRC-B9C3015420-L000288](../OMARAI_REQUIREMENTS_REGISTER.md#L288) | 288 | `""` | — |
+| [SRC-B9C3015420-L000289](../OMARAI_REQUIREMENTS_REGISTER.md#L289) | 289 | `"## متطلبات إضافية لفهم نية البحث — 8 نوفمبر 2026"` | — |
+| [SRC-B9C3015420-L000290](../OMARAI_REQUIREMENTS_REGISTER.md#L290) | 290 | `""` | — |
+| [SRC-B9C3015420-L000291](../OMARAI_REQUIREMENTS_REGISTER.md#L291) | 291 | ``"هذه الإضافة منفصلة عن لقطة الجدول التاريخية أعلاه؛ حالة التنفيذ أدناه تخص فرع الإصلاح فقط ولا تصف `main` أو نشرًا حيًا."`` | — |
+| [SRC-B9C3015420-L000292](../OMARAI_REQUIREMENTS_REGISTER.md#L292) | 292 | `""` | — |
+| [SRC-B9C3015420-L000293](../OMARAI_REQUIREMENTS_REGISTER.md#L293) | 293 | `"\| ID \| المجال \| المتطلب القابل للتحقق \| الأولوية \| دليل التنفيذ على الفرع \| الحالة والحدود \|"` | — |
+| [SRC-B9C3015420-L000294](../OMARAI_REQUIREMENTS_REGISTER.md#L294) | 294 | `"\|---\|---\|---\|---\|---\|---\|"` | — |
+| [SRC-B9C3015420-L000295](../OMARAI_REQUIREMENTS_REGISTER.md#L295) | 295 | ``"\| INTENT-001 \| فهم الطلب \| إذا تضمنت صيغة سؤال القدرة هدف بحث خارجيًا ملموسًا، يوجّه النظام إلى مسار البحث بدل إجابة قدرة محلية فقط. \| P1 \| `agents/web_agent.py`, `agents/intent_router.py`; اختبارات في `tests/test_web_agent.py` و`tests/test_intent_router.py`; الأمر `/tmp/omarai-venv/bin/python -m pytest -q`: `927 passed, 2 skipped` على فرع `fix/intent-routing-navigation-2026-11-08` المبني على `850c8c83aeaeb6838dd0f0474e5b8ef9c43e7e6f`. \| FIXED_AND_TESTED محليًا على الفرع؛ CI والدمج والاستضافة الحية NOT_RUN. \|"`` | — |
+| [SRC-B9C3015420-L000296](../OMARAI_REQUIREMENTS_REGISTER.md#L296) | 296 | ``"\| SEARCH-001 \| توجيه البحث \| يميّز تصنيف «الموقع الجغرافي» عن طلب رابط/صفحة ويب حتى لا يعامل سؤال جغرافي كتنقل إلى صفحة واحدة أو يضعف معيار الأدلة دون قصد. \| P1 \| اختبارات انحدار في `tests/test_web_agent.py`; Ruff `All checks passed!`; `git diff --check` ناجح على الفرع نفسه. \| FIXED_AND_TESTED محليًا على الفرع؛ اختبار موفر حي، corpus لغوي موسع، ومراجعة بشرية NOT_RUN. \|"`` | — |
+| [SRC-B9C3015420-L000297](../OMARAI_REQUIREMENTS_REGISTER.md#L297) | 297 | `""` | — |
+| [SRC-B9C3015420-L000298](../OMARAI_REQUIREMENTS_REGISTER.md#L298) | 298 | `"التفاصيل ومعايير الإغلاق وحدود الدليل: [سجل المعالجة المركزي](OMARAI_REMEDIATION_REGISTER_AR.md)، المدخلان OMR-SEARCH-004 وOMR-SEARCH-005. لا يُرفع أي متطلب إلى VERIFIED على أساس هذا الاختبار المحلي وحده."` | — |
 ## وثائق وفهرسة
 
 ### FILE-65551FB29F — [docs/OMARAI_REQUIREMENTS_TRACEABILITY_AND_MATURITY_MODEL_AR.md](../OMARAI_REQUIREMENTS_TRACEABILITY_AND_MATURITY_MODEL_AR.md#L1)
@@ -779,58 +834,3 @@
 | [SRC-65551FB29F-L000415](../OMARAI_REQUIREMENTS_TRACEABILITY_AND_MATURITY_MODEL_AR.md#L415) | 415 | `"المخرجات:"` | — |
 | [SRC-65551FB29F-L000416](../OMARAI_REQUIREMENTS_TRACEABILITY_AND_MATURITY_MODEL_AR.md#L416) | 416 | `"- أمر اختبار واضح وموثق."` | — |
 | [SRC-65551FB29F-L000417](../OMARAI_REQUIREMENTS_TRACEABILITY_AND_MATURITY_MODEL_AR.md#L417) | 417 | `"- اختبارات محلية مستقرة قدر الإمكان."` | — |
-| [SRC-65551FB29F-L000418](../OMARAI_REQUIREMENTS_TRACEABILITY_AND_MATURITY_MODEL_AR.md#L418) | 418 | `"- اختبارات تكامل تفصل عن الاختبارات المعتمدة على الشبكة."` | — |
-| [SRC-65551FB29F-L000419](../OMARAI_REQUIREMENTS_TRACEABILITY_AND_MATURITY_MODEL_AR.md#L419) | 419 | `"- سجلات منقحة ومعرفات تتبع مناسبة."` | — |
-| [SRC-65551FB29F-L000420](../OMARAI_REQUIREMENTS_TRACEABILITY_AND_MATURITY_MODEL_AR.md#L420) | 420 | `"- حالات فشل قابلة لإعادة الإنتاج."` | — |
-| [SRC-65551FB29F-L000421](../OMARAI_REQUIREMENTS_TRACEABILITY_AND_MATURITY_MODEL_AR.md#L421) | 421 | `"- توثيق طريقة التمييز بين «موصل مُعد» و«موفر متاح» و«عملية نجحت»."` | — |
-| [SRC-65551FB29F-L000422](../OMARAI_REQUIREMENTS_TRACEABILITY_AND_MATURITY_MODEL_AR.md#L422) | 422 | `""` | — |
-| [SRC-65551FB29F-L000423](../OMARAI_REQUIREMENTS_TRACEABILITY_AND_MATURITY_MODEL_AR.md#L423) | 423 | `"## 23. المرحلة 3: ضبط التشغيل والتعافي"` | — |
-| [SRC-65551FB29F-L000424](../OMARAI_REQUIREMENTS_TRACEABILITY_AND_MATURITY_MODEL_AR.md#L424) | 424 | `""` | — |
-| [SRC-65551FB29F-L000425](../OMARAI_REQUIREMENTS_TRACEABILITY_AND_MATURITY_MODEL_AR.md#L425) | 425 | `"المخرجات المشروطة بوجود الحاجة:"` | — |
-| [SRC-65551FB29F-L000426](../OMARAI_REQUIREMENTS_TRACEABILITY_AND_MATURITY_MODEL_AR.md#L426) | 426 | `"- SLI/SLO مبدئية واقعية."` | — |
-| [SRC-65551FB29F-L000427](../OMARAI_REQUIREMENTS_TRACEABILITY_AND_MATURITY_MODEL_AR.md#L427) | 427 | `"- مراقبة أخطاء وزمن استجابة وحدود موارد."` | — |
-| [SRC-65551FB29F-L000428](../OMARAI_REQUIREMENTS_TRACEABILITY_AND_MATURITY_MODEL_AR.md#L428) | 428 | `"- إجراءات استعادة وتراجع."` | — |
-| [SRC-65551FB29F-L000429](../OMARAI_REQUIREMENTS_TRACEABILITY_AND_MATURITY_MODEL_AR.md#L429) | 429 | `"- سياسة تحديث الاعتماديات والأسرار."` | — |
-| [SRC-65551FB29F-L000430](../OMARAI_REQUIREMENTS_TRACEABILITY_AND_MATURITY_MODEL_AR.md#L430) | 430 | `"- اختبار النسخ/الاستعادة للبيانات المهمة."` | — |
-| [SRC-65551FB29F-L000431](../OMARAI_REQUIREMENTS_TRACEABILITY_AND_MATURITY_MODEL_AR.md#L431) | 431 | `"- مراجعة الاستعداد للإنتاج قبل توسيع الجمهور."` | — |
-| [SRC-65551FB29F-L000432](../OMARAI_REQUIREMENTS_TRACEABILITY_AND_MATURITY_MODEL_AR.md#L432) | 432 | `""` | — |
-| [SRC-65551FB29F-L000433](../OMARAI_REQUIREMENTS_TRACEABILITY_AND_MATURITY_MODEL_AR.md#L433) | 433 | `"## 24. المرحلة 4: تحسين الأداء والتوسع بالقياس"` | — |
-| [SRC-65551FB29F-L000434](../OMARAI_REQUIREMENTS_TRACEABILITY_AND_MATURITY_MODEL_AR.md#L434) | 434 | `""` | — |
-| [SRC-65551FB29F-L000435](../OMARAI_REQUIREMENTS_TRACEABILITY_AND_MATURITY_MODEL_AR.md#L435) | 435 | `"لا تبدأ قبل وجود workload وقياس:"` | — |
-| [SRC-65551FB29F-L000436](../OMARAI_REQUIREMENTS_TRACEABILITY_AND_MATURITY_MODEL_AR.md#L436) | 436 | `"- قياس نقطة الاختناق."` | — |
-| [SRC-65551FB29F-L000437](../OMARAI_REQUIREMENTS_TRACEABILITY_AND_MATURITY_MODEL_AR.md#L437) | 437 | `"- تحديد حدود الموارد."` | — |
-| [SRC-65551FB29F-L000438](../OMARAI_REQUIREMENTS_TRACEABILITY_AND_MATURITY_MODEL_AR.md#L438) | 438 | `"- إزالة التكرار أو تحسين الاستعلامات والمسارات."` | — |
-| [SRC-65551FB29F-L000439](../OMARAI_REQUIREMENTS_TRACEABILITY_AND_MATURITY_MODEL_AR.md#L439) | 439 | `"- اختبار حمل تدريجي."` | — |
-| [SRC-65551FB29F-L000440](../OMARAI_REQUIREMENTS_TRACEABILITY_AND_MATURITY_MODEL_AR.md#L440) | 440 | `"- إضافة cache أو queue أو workers فقط عند وجود مسوغ."` | — |
-| [SRC-65551FB29F-L000441](../OMARAI_REQUIREMENTS_TRACEABILITY_AND_MATURITY_MODEL_AR.md#L441) | 441 | `"- اختبار التزامن وعزل البيانات."` | — |
-| [SRC-65551FB29F-L000442](../OMARAI_REQUIREMENTS_TRACEABILITY_AND_MATURITY_MODEL_AR.md#L442) | 442 | `"- تقييم الاستضافة وقدرتها الفعلية على تحقيق الهدف."` | — |
-| [SRC-65551FB29F-L000443](../OMARAI_REQUIREMENTS_TRACEABILITY_AND_MATURITY_MODEL_AR.md#L443) | 443 | `""` | — |
-| [SRC-65551FB29F-L000444](../OMARAI_REQUIREMENTS_TRACEABILITY_AND_MATURITY_MODEL_AR.md#L444) | 444 | `"## 25. المرحلة 5: نضج الذكاء الاصطناعي"` | — |
-| [SRC-65551FB29F-L000445](../OMARAI_REQUIREMENTS_TRACEABILITY_AND_MATURITY_MODEL_AR.md#L445) | 445 | `""` | — |
-| [SRC-65551FB29F-L000446](../OMARAI_REQUIREMENTS_TRACEABILITY_AND_MATURITY_MODEL_AR.md#L446) | 446 | `"المخرجات:"` | — |
-| [SRC-65551FB29F-L000447](../OMARAI_REQUIREMENTS_TRACEABILITY_AND_MATURITY_MODEL_AR.md#L447) | 447 | `"- مجموعة تقييم عربية مرجعية."` | — |
-| [SRC-65551FB29F-L000448](../OMARAI_REQUIREMENTS_TRACEABILITY_AND_MATURITY_MODEL_AR.md#L448) | 448 | `"- مقاييس لدعم الادعاءات بالمصادر والرفض الصحيح والتعامل مع التعارض."` | — |
-| [SRC-65551FB29F-L000449](../OMARAI_REQUIREMENTS_TRACEABILITY_AND_MATURITY_MODEL_AR.md#L449) | 449 | `"- اختبارات prompt injection وإساءة الأدوات."` | — |
-| [SRC-65551FB29F-L000450](../OMARAI_REQUIREMENTS_TRACEABILITY_AND_MATURITY_MODEL_AR.md#L450) | 450 | `"- تتبع إصدار النموذج والموجهات وتغيرات الموفر."` | — |
-| [SRC-65551FB29F-L000451](../OMARAI_REQUIREMENTS_TRACEABILITY_AND_MATURITY_MODEL_AR.md#L451) | 451 | `"- مقارنة منظمة قبل تغييرات النموذج أو التخطيط."` | — |
-| [SRC-65551FB29F-L000452](../OMARAI_REQUIREMENTS_TRACEABILITY_AND_MATURITY_MODEL_AR.md#L452) | 452 | `"- ضوابط جودة وتكلفة وفشل بديل."` | — |
-| [SRC-65551FB29F-L000453](../OMARAI_REQUIREMENTS_TRACEABILITY_AND_MATURITY_MODEL_AR.md#L453) | 453 | `""` | — |
-| [SRC-65551FB29F-L000454](../OMARAI_REQUIREMENTS_TRACEABILITY_AND_MATURITY_MODEL_AR.md#L454) | 454 | `"## 26. المرحلة 6: القدرات المؤسسية المشروطة"` | — |
-| [SRC-65551FB29F-L000455](../OMARAI_REQUIREMENTS_TRACEABILITY_AND_MATURITY_MODEL_AR.md#L455) | 455 | `""` | — |
-| [SRC-65551FB29F-L000456](../OMARAI_REQUIREMENTS_TRACEABILITY_AND_MATURITY_MODEL_AR.md#L456) | 456 | `"تُفعّل فقط إذا ظهرت حاجة حقيقية:"` | — |
-| [SRC-65551FB29F-L000457](../OMARAI_REQUIREMENTS_TRACEABILITY_AND_MATURITY_MODEL_AR.md#L457) | 457 | `"- عزل متعدد المستأجرين."` | — |
-| [SRC-65551FB29F-L000458](../OMARAI_REQUIREMENTS_TRACEABILITY_AND_MATURITY_MODEL_AR.md#L458) | 458 | `"- SSO وأدوار مؤسسية."` | — |
-| [SRC-65551FB29F-L000459](../OMARAI_REQUIREMENTS_TRACEABILITY_AND_MATURITY_MODEL_AR.md#L459) | 459 | `"- multi-region أو high availability."` | — |
-| [SRC-65551FB29F-L000460](../OMARAI_REQUIREMENTS_TRACEABILITY_AND_MATURITY_MODEL_AR.md#L460) | 460 | `"- طوابير موزعة أو event streaming."` | — |
-| [SRC-65551FB29F-L000461](../OMARAI_REQUIREMENTS_TRACEABILITY_AND_MATURITY_MODEL_AR.md#L461) | 461 | `"- بنية مراقبة متقدمة أو SBOM/provenance موسع."` | — |
-| [SRC-65551FB29F-L000462](../OMARAI_REQUIREMENTS_TRACEABILITY_AND_MATURITY_MODEL_AR.md#L462) | 462 | `"- سياسات قانونية/تنظيمية حسب السوق والبيانات."` | — |
-| [SRC-65551FB29F-L000463](../OMARAI_REQUIREMENTS_TRACEABILITY_AND_MATURITY_MODEL_AR.md#L463) | 463 | `"- مراجعات خارجية أو شهادات رسمية حين يطلبها عقد أو سوق."` | — |
-| [SRC-65551FB29F-L000464](../OMARAI_REQUIREMENTS_TRACEABILITY_AND_MATURITY_MODEL_AR.md#L464) | 464 | `""` | — |
-| [SRC-65551FB29F-L000465](../OMARAI_REQUIREMENTS_TRACEABILITY_AND_MATURITY_MODEL_AR.md#L465) | 465 | `"لا يؤخر غياب هذه القدرات بناء الأساس الصحيح، ولا يعني عدم تفعيلها مبكرًا أن المشروع غير احترافي."` | — |
-| [SRC-65551FB29F-L000466](../OMARAI_REQUIREMENTS_TRACEABILITY_AND_MATURITY_MODEL_AR.md#L466) | 466 | `""` | — |
-| [SRC-65551FB29F-L000467](../OMARAI_REQUIREMENTS_TRACEABILITY_AND_MATURITY_MODEL_AR.md#L467) | 467 | `"---"` | — |
-| [SRC-65551FB29F-L000468](../OMARAI_REQUIREMENTS_TRACEABILITY_AND_MATURITY_MODEL_AR.md#L468) | 468 | `""` | — |
-| [SRC-65551FB29F-L000469](../OMARAI_REQUIREMENTS_TRACEABILITY_AND_MATURITY_MODEL_AR.md#L469) | 469 | `"# الجزء الثامن — تعريف النجاح ومراقبة اكتمال المتطلبات"` | — |
-| [SRC-65551FB29F-L000470](../OMARAI_REQUIREMENTS_TRACEABILITY_AND_MATURITY_MODEL_AR.md#L470) | 470 | `""` | — |
-| [SRC-65551FB29F-L000471](../OMARAI_REQUIREMENTS_TRACEABILITY_AND_MATURITY_MODEL_AR.md#L471) | 471 | `"## 27. كيف نعرف أن منظومة المتطلبات نفسها ناجحة؟"` | — |
-| [SRC-65551FB29F-L000472](../OMARAI_REQUIREMENTS_TRACEABILITY_AND_MATURITY_MODEL_AR.md#L472) | 472 | `""` | — |

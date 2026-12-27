@@ -4,7 +4,7 @@
 
 - الصفحة: **023**
 - سجلات الأسطر: **800**
-- النطاق: SRC-EEF2E6447C-L000179 إلى SRC-EEF2E6447C-L000978
+- النطاق: SRC-EEF2E6447C-L000166 إلى SRC-EEF2E6447C-L000965
 - الفهرس الرئيسي: [SOURCE LINES INDEX](../SOURCE_LINES_INDEX.md)
 
 ## واجهات API
@@ -16,6 +16,19 @@
 
 | كود السطر | السطر | النص الكامل للسطر | كود الوسم |
 |---|---:|---|---|
+| [SRC-EEF2E6447C-L000166](../../api/omarai.py#L166) | 166 | `"class _DeadlineRequestReader:"` | — |
+| [SRC-EEF2E6447C-L000167](../../api/omarai.py#L167) | 167 | `"    \"\"\"Read HTTP header lines with one absolute deadline across all fragments."` | — |
+| [SRC-EEF2E6447C-L000168](../../api/omarai.py#L168) | 168 | `""` | — |
+| [SRC-EEF2E6447C-L000169](../../api/omarai.py#L169) | 169 | `"    The standard buffered readline can wait indefinitely for a newline if a"` | — |
+| [SRC-EEF2E6447C-L000170](../../api/omarai.py#L170) | 170 | `"    client keeps trickling bytes. This reader checks the same deadline before"` | — |
+| [SRC-EEF2E6447C-L000171](../../api/omarai.py#L171) | 171 | `"    every socket read and buffers only bounded look-ahead so request body bytes"` | — |
+| [SRC-EEF2E6447C-L000172](../../api/omarai.py#L172) | 172 | `"    received with the headers are preserved for read1()."` | — |
+| [SRC-EEF2E6447C-L000173](../../api/omarai.py#L173) | 173 | `"    \"\"\""` | — |
+| [SRC-EEF2E6447C-L000174](../../api/omarai.py#L174) | 174 | `""` | — |
+| [SRC-EEF2E6447C-L000175](../../api/omarai.py#L175) | 175 | `"    def __init__(self, connection, handler):"` | — |
+| [SRC-EEF2E6447C-L000176](../../api/omarai.py#L176) | 176 | `"        self.connection = connection"` | — |
+| [SRC-EEF2E6447C-L000177](../../api/omarai.py#L177) | 177 | `"        self.handler = handler"` | — |
+| [SRC-EEF2E6447C-L000178](../../api/omarai.py#L178) | 178 | `"        self._buffer = bytearray()"` | — |
 | [SRC-EEF2E6447C-L000179](../../api/omarai.py#L179) | 179 | `""` | — |
 | [SRC-EEF2E6447C-L000180](../../api/omarai.py#L180) | 180 | `"    def readline(self, limit=-1):"` | — |
 | [SRC-EEF2E6447C-L000181](../../api/omarai.py#L181) | 181 | `"        if limit == 0:"` | — |
@@ -803,16 +816,3 @@
 | [SRC-EEF2E6447C-L000963](../../api/omarai.py#L963) | 963 | `"                        source_index,"` | — |
 | [SRC-EEF2E6447C-L000964](../../api/omarai.py#L964) | 964 | `"                        tenant_id=principal[\"tenant_id\"],"` | — |
 | [SRC-EEF2E6447C-L000965](../../api/omarai.py#L965) | 965 | `"                    )"` | — |
-| [SRC-EEF2E6447C-L000966](../../api/omarai.py#L966) | 966 | `"                    if saved is None:"` | — |
-| [SRC-EEF2E6447C-L000967](../../api/omarai.py#L967) | 967 | `"                        return self.respond("` | — |
-| [SRC-EEF2E6447C-L000968](../../api/omarai.py#L968) | 968 | `"                            409,"` | — |
-| [SRC-EEF2E6447C-L000969](../../api/omarai.py#L969) | 969 | `"                            {\"error\": \"هذه النتيجة ليست إشارة طلب مؤهلة في سجل الاكتشاف أو لا تنتمي إلى مساحة العمل.\"},"` | — |
-| [SRC-EEF2E6447C-L000970](../../api/omarai.py#L970) | 970 | `"                        )"` | — |
-| [SRC-EEF2E6447C-L000971](../../api/omarai.py#L971) | 971 | `"                    lead, created = saved"` | — |
-| [SRC-EEF2E6447C-L000972](../../api/omarai.py#L972) | 972 | `"                    return self.respond("` | — |
-| [SRC-EEF2E6447C-L000973](../../api/omarai.py#L973) | 973 | `"                        201 if created else 200,"` | — |
-| [SRC-EEF2E6447C-L000974](../../api/omarai.py#L974) | 974 | `"                        {\"lead\": lead, \"created\": created},"` | — |
-| [SRC-EEF2E6447C-L000975](../../api/omarai.py#L975) | 975 | `"                    )"` | — |
-| [SRC-EEF2E6447C-L000976](../../api/omarai.py#L976) | 976 | `""` | — |
-| [SRC-EEF2E6447C-L000977](../../api/omarai.py#L977) | 977 | `"            if path == \"/api/tokens/revoke\":"` | — |
-| [SRC-EEF2E6447C-L000978](../../api/omarai.py#L978) | 978 | `"                supplied = self.headers.get(\"Authorization\", \"\")"` | — |

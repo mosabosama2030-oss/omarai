@@ -4,7 +4,7 @@
 
 - الصفحة: **009**
 - سجلات الأسطر: **800**
-- النطاق: SRC-8D00DCEC0D-L000236 إلى SRC-086D574B4E-L000140
+- النطاق: SRC-8D00DCEC0D-L000231 إلى SRC-086D574B4E-L000135
 - الفهرس الرئيسي: [SOURCE LINES INDEX](../SOURCE_LINES_INDEX.md)
 
 ## الوكيل والمنطق
@@ -16,6 +16,11 @@
 
 | كود السطر | السطر | النص الكامل للسطر | كود الوسم |
 |---|---:|---|---|
+| [SRC-8D00DCEC0D-L000231](../../agents/sales_domain.py#L231) | 231 | `"            raise ValueError(\"source_verified product facts require evidence_id\")"` | — |
+| [SRC-8D00DCEC0D-L000232](../../agents/sales_domain.py#L232) | 232 | `""` | — |
+| [SRC-8D00DCEC0D-L000233](../../agents/sales_domain.py#L233) | 233 | `"    def to_dict(self) -> dict[str, str \| None]:"` | — |
+| [SRC-8D00DCEC0D-L000234](../../agents/sales_domain.py#L234) | 234 | `"        return {"` | — |
+| [SRC-8D00DCEC0D-L000235](../../agents/sales_domain.py#L235) | 235 | `"            \"field\": self.field,"` | — |
 | [SRC-8D00DCEC0D-L000236](../../agents/sales_domain.py#L236) | 236 | `"            \"value\": self.value,"` | — |
 | [SRC-8D00DCEC0D-L000237](../../agents/sales_domain.py#L237) | 237 | `"            \"origin\": self.origin.value,"` | — |
 | [SRC-8D00DCEC0D-L000238](../../agents/sales_domain.py#L238) | 238 | `"            \"evidence_id\": self.evidence_id,"` | — |
@@ -838,8 +843,3 @@
 | [SRC-086D574B4E-L000133](../../agents/semantic_claim_verifier.py#L133) | 133 | `"            \"title\": str(source.get(\"title\") or \"\")[:240],"` | — |
 | [SRC-086D574B4E-L000134](../../agents/semantic_claim_verifier.py#L134) | 134 | `"            \"url\": str(source.get(\"url\") or \"\")[:2048],"` | — |
 | [SRC-086D574B4E-L000135](../../agents/semantic_claim_verifier.py#L135) | 135 | `"            \"publisher\": str("` | — |
-| [SRC-086D574B4E-L000136](../../agents/semantic_claim_verifier.py#L136) | 136 | `"                source.get(\"publisher\") or source.get(\"source_name\")"` | — |
-| [SRC-086D574B4E-L000137](../../agents/semantic_claim_verifier.py#L137) | 137 | `"                or source.get(\"domain\") or \"\""` | — |
-| [SRC-086D574B4E-L000138](../../agents/semantic_claim_verifier.py#L138) | 138 | `"            )[:160],"` | — |
-| [SRC-086D574B4E-L000139](../../agents/semantic_claim_verifier.py#L139) | 139 | `"            \"published_at\": str("` | — |
-| [SRC-086D574B4E-L000140](../../agents/semantic_claim_verifier.py#L140) | 140 | `"                source.get(\"published_at\") or source.get(\"published_date\")"` | — |

@@ -8,14 +8,14 @@
 
 ## ملخص الفهرسة
 
-- ملفات المستودع في الجرد: **154**
-- ملفات Python المحللة: **92**
-- تعريفات Python المفهرسة: **2195**
-- تعريفات Python موثقة بوجود Docstring: **315**
-- تعريفات Python بلا Docstring: **1454**
-- تعريفات لا ينطبق عليها Docstring: **426**
-- الرموز الساكنة الإضافية: **3135**
-- الأسطر النصية المفهرسة حرفيًا: **55383**
+- ملفات المستودع في الجرد: **155**
+- ملفات Python المحللة: **93**
+- تعريفات Python المفهرسة: **2226**
+- تعريفات Python موثقة بوجود Docstring: **317**
+- تعريفات Python بلا Docstring: **1477**
+- تعريفات لا ينطبق عليها Docstring: **432**
+- الرموز الساكنة الإضافية: **3162**
+- الأسطر النصية المفهرسة حرفيًا: **55867**
 - وسوم المراجعة/الإصلاح المسجلة: **0**
 
 - فهرس الأسطر الكامل: [SOURCE LINES INDEX](SOURCE_LINES_INDEX.md)
@@ -29,7 +29,7 @@
 | معرّف الملف | التصنيف | الملف | النوع | الحجم (بايت) | عدد الأسطر | نطاق الفهرسة |
 |---|---|---|---|---:|---:|---|
 | FILE-2F754321D6 | إعدادات وتشغيل | [.dockerignore](../.dockerignore#L1) | بدون امتداد | 103 | 11 | جرد ملف نصي فقط |
-| FILE-A3046DA0D1 | ملفات أخرى | [.env.example](../.env.example#L1) | EXAMPLE | 2380 | 49 | جرد الملف + أسماء إعدادات عامة إن وجدت |
+| FILE-A3046DA0D1 | ملفات أخرى | [.env.example](../.env.example#L1) | EXAMPLE | 2781 | 54 | جرد الملف + أسماء إعدادات عامة إن وجدت |
 | FILE-18813C8694 | وثائق ونصوص | [.github/PULL_REQUEST_TEMPLATE.md](../.github/PULL_REQUEST_TEMPLATE.md#L1) | Markdown | 1913 | 33 | جرد الملف + عناوين Markdown |
 | FILE-9F6E30987B | CI وأتمتة | [.github/workflows/hosted-smoke.yml](../.github/workflows/hosted-smoke.yml#L1) | YAML | 2432 | 69 | جرد الملف + مفاتيح إعداد ساكنة |
 | FILE-1DB27D9318 | CI وأتمتة | [.github/workflows/tests.yml](../.github/workflows/tests.yml#L1) | YAML | 7959 | 195 | جرد الملف + مفاتيح إعداد ساكنة |
@@ -53,7 +53,7 @@
 | FILE-8D00DCEC0D | الوكيل والمنطق | [agents/sales_domain.py](../agents/sales_domain.py#L1) | Python | 22371 | 612 | جرد الملف + AST Python |
 | FILE-6E58A660BC | الوكيل والمنطق | [agents/search_connectors.py](../agents/search_connectors.py#L1) | Python | 10484 | 239 | جرد الملف + AST Python |
 | FILE-08D2AA671D | الوكيل والمنطق | [agents/search_meta_tail.py](../agents/search_meta_tail.py#L1) | Python | 1682 | 44 | جرد الملف + AST Python |
-| FILE-086D574B4E | الوكيل والمنطق | [agents/semantic_claim_verifier.py](../agents/semantic_claim_verifier.py#L1) | Python | 18785 | 390 | جرد الملف + AST Python |
+| FILE-086D574B4E | الوكيل والمنطق | [agents/semantic_claim_verifier.py](../agents/semantic_claim_verifier.py#L1) | Python | 19042 | 398 | جرد الملف + AST Python |
 | FILE-686F71AA50 | الوكيل والمنطق | [agents/task_understanding.py](../agents/task_understanding.py#L1) | Python | 108684 | 2046 | جرد الملف + AST Python |
 | FILE-FC84E5B115 | الوكيل والمنطق | [agents/text_normalization.py](../agents/text_normalization.py#L1) | Python | 1779 | 41 | جرد الملف + AST Python |
 | FILE-0799EEEB02 | الوكيل والمنطق | [agents/tool_execution_status.py](../agents/tool_execution_status.py#L1) | Python | 12163 | 311 | جرد الملف + AST Python |
@@ -64,19 +64,19 @@
 | FILE-14C6359E27 | واجهة سطر الأوامر | [cli/__init__.py](../cli/__init__.py#L1) | Python | 35 | 1 | جرد الملف + AST Python |
 | FILE-9C97DF51AC | واجهة سطر الأوامر | [cli/omarai.py](../cli/omarai.py#L1) | Python | 1635 | 41 | جرد الملف + AST Python |
 | FILE-DD2C0EB6EA | إعدادات وتشغيل | [Dockerfile](../Dockerfile#L1) | Dockerfile | 1118 | 22 | جرد الملف + أسماء إعدادات عامة إن وجدت |
-| FILE-792A9A235D | وثائق وفهرسة | [docs/ANSWER_QUALITY_BENCHMARK_AR.md](ANSWER_QUALITY_BENCHMARK_AR.md#L1) | Markdown | 23262 | 230 | جرد الملف + عناوين Markdown |
+| FILE-792A9A235D | وثائق وفهرسة | [docs/ANSWER_QUALITY_BENCHMARK_AR.md](ANSWER_QUALITY_BENCHMARK_AR.md#L1) | Markdown | 25425 | 243 | جرد الملف + عناوين Markdown |
 | FILE-C4C6C55E1A | وثائق وفهرسة | [docs/archive/OMARAI_OPERATIONAL_EVIDENCE_RECONCILIATION_2026-10-19_AR.md](archive/OMARAI_OPERATIONAL_EVIDENCE_RECONCILIATION_2026-10-19_AR.md#L1) | Markdown | 35501 | 191 | جرد الملف + عناوين Markdown |
 | FILE-26428BDA96 | وثائق وفهرسة | [docs/archive/OMARAI_P0_CODING_AUDIT_2026-10-19_AR.md](archive/OMARAI_P0_CODING_AUDIT_2026-10-19_AR.md#L1) | Markdown | 50328 | 262 | جرد الملف + عناوين Markdown |
 | FILE-160DC0B3E4 | وثائق وفهرسة | [docs/archive/README.md](archive/README.md#L1) | Markdown | 1021 | 8 | جرد الملف + عناوين Markdown |
 | FILE-914817100D | وثائق وفهرسة | [docs/COMPOUND_ANSWER_CLOSED_LOOP_2026-10-27_AR.md](COMPOUND_ANSWER_CLOSED_LOOP_2026-10-27_AR.md#L1) | Markdown | 10667 | 86 | جرد الملف + عناوين Markdown |
 | FILE-480FAB7816 | وثائق وفهرسة | [docs/DATABASE_POSTGRESQL_AR.md](DATABASE_POSTGRESQL_AR.md#L1) | Markdown | 5955 | 72 | جرد الملف + عناوين Markdown |
-| FILE-C7C7FA8853 | وثائق وفهرسة | [docs/DEPLOY_RAILWAY_AR.md](DEPLOY_RAILWAY_AR.md#L1) | Markdown | 5664 | 50 | جرد الملف + عناوين Markdown |
+| FILE-C7C7FA8853 | وثائق وفهرسة | [docs/DEPLOY_RAILWAY_AR.md](DEPLOY_RAILWAY_AR.md#L1) | Markdown | 6129 | 51 | جرد الملف + عناوين Markdown |
 | FILE-D57B0BB030 | وثائق وفهرسة | [docs/DEPLOY_RENDER_AR.md](DEPLOY_RENDER_AR.md#L1) | Markdown | 8626 | 70 | جرد الملف + عناوين Markdown |
-| FILE-51D44BE378 | وثائق وفهرسة | [docs/DEPLOY_SNAPDEPLOY_AR.md](DEPLOY_SNAPDEPLOY_AR.md#L1) | Markdown | 12022 | 110 | جرد الملف + عناوين Markdown |
+| FILE-51D44BE378 | وثائق وفهرسة | [docs/DEPLOY_SNAPDEPLOY_AR.md](DEPLOY_SNAPDEPLOY_AR.md#L1) | Markdown | 12861 | 112 | جرد الملف + عناوين Markdown |
 | FILE-E599346ABE | وثائق وفهرسة | [docs/generate_index.py](generate_index.py#L1) | Python | 80817 | 1973 | جرد الملف + AST Python |
 | FILE-6E35221BFA | وثائق وفهرسة | [docs/GO_LIVE_CHECKLIST_AR.md](GO_LIVE_CHECKLIST_AR.md#L1) | Markdown | 5329 | 48 | جرد الملف + عناوين Markdown |
 | FILE-C8EA754D73 | وثائق وفهرسة | [docs/IMPLEMENTATION_SCOPE.md](IMPLEMENTATION_SCOPE.md#L1) | Markdown | 21554 | 107 | جرد الملف + عناوين Markdown |
-| FILE-53E640B937 | وثائق وفهرسة | [docs/OMARAI_AGENTIC_RAG_ROADMAP_AR.md](OMARAI_AGENTIC_RAG_ROADMAP_AR.md#L1) | Markdown | 12943 | 136 | جرد الملف + عناوين Markdown |
+| FILE-53E640B937 | وثائق وفهرسة | [docs/OMARAI_AGENTIC_RAG_ROADMAP_AR.md](OMARAI_AGENTIC_RAG_ROADMAP_AR.md#L1) | Markdown | 13694 | 144 | جرد الملف + عناوين Markdown |
 | FILE-BA40E88B07 | وثائق وفهرسة | [docs/OMARAI_ARCHITECTURE_SECURITY_REVIEW_2026-11-01_AR.md](OMARAI_ARCHITECTURE_SECURITY_REVIEW_2026-11-01_AR.md#L1) | Markdown | 16148 | 163 | جرد الملف + عناوين Markdown |
 | FILE-21D5D044E2 | وثائق وفهرسة | [docs/OMARAI_EXCEPTIONS_REGISTER_AR.md](OMARAI_EXCEPTIONS_REGISTER_AR.md#L1) | Markdown | 9129 | 99 | جرد الملف + عناوين Markdown |
 | FILE-E73001D9AC | وثائق وفهرسة | [docs/OMARAI_FOUNDATIONAL_ENGINEERING_CHARTER_AR.md](OMARAI_FOUNDATIONAL_ENGINEERING_CHARTER_AR.md#L1) | Markdown | 102592 | 922 | جرد الملف + عناوين Markdown |
@@ -86,8 +86,8 @@
 | FILE-9A0DFA994E | وثائق وفهرسة | [docs/OMARAI_NATURAL_LANGUAGE_UNDERSTANDING_AR.md](OMARAI_NATURAL_LANGUAGE_UNDERSTANDING_AR.md#L1) | Markdown | 21086 | 146 | جرد الملف + عناوين Markdown |
 | FILE-B2C95EAEE1 | وثائق وفهرسة | [docs/OMARAI_POST_MERGE_VERIFICATION_2026-10-21_AR.md](OMARAI_POST_MERGE_VERIFICATION_2026-10-21_AR.md#L1) | Markdown | 15555 | 118 | جرد الملف + عناوين Markdown |
 | FILE-8872CF2B16 | وثائق وفهرسة | [docs/OMARAI_PROJECT_STATUS_AND_DECISIONS_AR.md](OMARAI_PROJECT_STATUS_AND_DECISIONS_AR.md#L1) | Markdown | 16979 | 137 | جرد الملف + عناوين Markdown |
-| FILE-62CE5126F9 | وثائق وفهرسة | [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L1) | Markdown | 132207 | 697 | جرد الملف + عناوين Markdown |
-| FILE-B9C3015420 | وثائق وفهرسة | [docs/OMARAI_REQUIREMENTS_REGISTER.md](OMARAI_REQUIREMENTS_REGISTER.md#L1) | Markdown | 81138 | 292 | جرد الملف + عناوين Markdown |
+| FILE-62CE5126F9 | وثائق وفهرسة | [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L1) | Markdown | 135335 | 709 | جرد الملف + عناوين Markdown |
+| FILE-B9C3015420 | وثائق وفهرسة | [docs/OMARAI_REQUIREMENTS_REGISTER.md](OMARAI_REQUIREMENTS_REGISTER.md#L1) | Markdown | 81917 | 298 | جرد الملف + عناوين Markdown |
 | FILE-65551FB29F | وثائق وفهرسة | [docs/OMARAI_REQUIREMENTS_TRACEABILITY_AND_MATURITY_MODEL_AR.md](OMARAI_REQUIREMENTS_TRACEABILITY_AND_MATURITY_MODEL_AR.md#L1) | Markdown | 48903 | 575 | جرد الملف + عناوين Markdown |
 | FILE-41EDB66D3C | وثائق وفهرسة | [docs/OMARAI_SALES_INTELLIGENCE_ARCHITECTURE_AR.md](OMARAI_SALES_INTELLIGENCE_ARCHITECTURE_AR.md#L1) | Markdown | 51887 | 546 | جرد الملف + عناوين Markdown |
 | FILE-0F910493E8 | وثائق وفهرسة | [docs/OMARAI_SKILL_WORKFLOW_AGENT_ARCHITECTURE_AR.md](OMARAI_SKILL_WORKFLOW_AGENT_ARCHITECTURE_AR.md#L1) | Markdown | 77520 | 854 | جرد الملف + عناوين Markdown |
@@ -110,23 +110,23 @@
 | FILE-C693279643 | ملفات أخرى | [LICENSE](../LICENSE#L1) | بدون امتداد | 1076 | 21 | جرد ملف نصي فقط |
 | FILE-50C86B7ED8 | إعدادات وتشغيل | [pyproject.toml](../pyproject.toml#L1) | TOML | 1144 | 40 | جرد الملف + مفاتيح إعداد ساكنة |
 | FILE-115C2027D9 | إعدادات وتشغيل | [railway.json](../railway.json#L1) | JSON | 395 | 14 | جرد الملف + مفاتيح إعداد ساكنة |
-| FILE-B335630551 | وثائق ونصوص | [README.md](../README.md#L1) | Markdown | 26202 | 200 | جرد الملف + عناوين Markdown |
+| FILE-B335630551 | وثائق ونصوص | [README.md](../README.md#L1) | Markdown | 26746 | 200 | جرد الملف + عناوين Markdown |
 | FILE-A64CF250B4 | إعدادات وتشغيل | [render.yaml](../render.yaml#L1) | YAML | 339 | 15 | جرد الملف + مفاتيح إعداد ساكنة |
 | FILE-64EDD7FC2B | ملفات أخرى | [scripts/__init__.py](../scripts/__init__.py#L1) | Python | 45 | 1 | جرد الملف + AST Python |
-| FILE-70795F4B61 | ملفات أخرى | [scripts/compare_answer_quality_runs.py](../scripts/compare_answer_quality_runs.py#L1) | Python | 24754 | 531 | جرد الملف + AST Python |
+| FILE-70795F4B61 | ملفات أخرى | [scripts/compare_answer_quality_runs.py](../scripts/compare_answer_quality_runs.py#L1) | Python | 27767 | 587 | جرد الملف + AST Python |
 | FILE-A8360B1B03 | ملفات أخرى | [scripts/hosted_smoke_test.py](../scripts/hosted_smoke_test.py#L1) | Python | 27268 | 646 | جرد الملف + AST Python |
-| FILE-4FFD5AFC54 | ملفات أخرى | [scripts/run_answer_quality_benchmark.py](../scripts/run_answer_quality_benchmark.py#L1) | Python | 29961 | 720 | جرد الملف + AST Python |
-| FILE-03FF422A16 | ملفات أخرى | [scripts/score_answer_quality_reviews.py](../scripts/score_answer_quality_reviews.py#L1) | Python | 10934 | 245 | جرد الملف + AST Python |
+| FILE-4FFD5AFC54 | ملفات أخرى | [scripts/run_answer_quality_benchmark.py](../scripts/run_answer_quality_benchmark.py#L1) | Python | 30351 | 730 | جرد الملف + AST Python |
+| FILE-03FF422A16 | ملفات أخرى | [scripts/score_answer_quality_reviews.py](../scripts/score_answer_quality_reviews.py#L1) | Python | 13913 | 290 | جرد الملف + AST Python |
 | FILE-547CAF1FE3 | ملفات أخرى | [scripts/sqlite_backup_restore.py](../scripts/sqlite_backup_restore.py#L1) | Python | 6253 | 152 | جرد الملف + AST Python |
 | FILE-90FAA34ADE | اختبارات | [tests/fixtures/answer_quality_cases.json](../tests/fixtures/answer_quality_cases.json#L1) | JSON | 55276 | 1352 | جرد الملف + مفاتيح إعداد ساكنة |
-| FILE-D4963BDA6A | اختبارات | [tests/fixtures/answer_quality_reviews_template.json](../tests/fixtures/answer_quality_reviews_template.json#L1) | JSON | 6454 | 234 | جرد الملف + مفاتيح إعداد ساكنة |
+| FILE-D4963BDA6A | اختبارات | [tests/fixtures/answer_quality_reviews_template.json](../tests/fixtures/answer_quality_reviews_template.json#L1) | JSON | 6506 | 234 | جرد الملف + مفاتيح إعداد ساكنة |
 | FILE-CAC5F305FE | اختبارات | [tests/test_agent_modes.py](../tests/test_agent_modes.py#L1) | Python | 2635 | 70 | جرد الملف + AST Python |
 | FILE-63610B9E85 | اختبارات | [tests/test_agentic_retrieval.py](../tests/test_agentic_retrieval.py#L1) | Python | 5620 | 130 | جرد الملف + AST Python |
-| FILE-6A7519AC10 | اختبارات | [tests/test_answer_quality_comparison.py](../tests/test_answer_quality_comparison.py#L1) | Python | 11936 | 250 | جرد الملف + AST Python |
+| FILE-6A7519AC10 | اختبارات | [tests/test_answer_quality_comparison.py](../tests/test_answer_quality_comparison.py#L1) | Python | 14940 | 314 | جرد الملف + AST Python |
 | FILE-4CCB1F172B | اختبارات | [tests/test_answer_quality_corpus.py](../tests/test_answer_quality_corpus.py#L1) | Python | 9183 | 250 | جرد الملف + AST Python |
 | FILE-2477C41448 | اختبارات | [tests/test_answer_quality_provider_usage.py](../tests/test_answer_quality_provider_usage.py#L1) | Python | 3127 | 100 | جرد الملف + AST Python |
-| FILE-D186ED3822 | اختبارات | [tests/test_answer_quality_review_scorecard.py](../tests/test_answer_quality_review_scorecard.py#L1) | Python | 4504 | 118 | جرد الملف + AST Python |
-| FILE-B3062EB677 | اختبارات | [tests/test_answer_quality_runner.py](../tests/test_answer_quality_runner.py#L1) | Python | 14731 | 418 | جرد الملف + AST Python |
+| FILE-D186ED3822 | اختبارات | [tests/test_answer_quality_review_scorecard.py](../tests/test_answer_quality_review_scorecard.py#L1) | Python | 6070 | 163 | جرد الملف + AST Python |
+| FILE-B3062EB677 | اختبارات | [tests/test_answer_quality_runner.py](../tests/test_answer_quality_runner.py#L1) | Python | 15370 | 432 | جرد الملف + AST Python |
 | FILE-B0DE4359ED | اختبارات | [tests/test_answer_quality_unknown_tool_status.py](../tests/test_answer_quality_unknown_tool_status.py#L1) | Python | 1252 | 34 | جرد الملف + AST Python |
 | FILE-1C77C97630 | اختبارات | [tests/test_answer_validation.py](../tests/test_answer_validation.py#L1) | Python | 15306 | 367 | جرد الملف + AST Python |
 | FILE-3451CC474D | اختبارات | [tests/test_api.py](../tests/test_api.py#L1) | Python | 59087 | 1595 | جرد الملف + AST Python |
@@ -149,12 +149,13 @@
 | FILE-EA6EC52573 | اختبارات | [tests/test_intent_router.py](../tests/test_intent_router.py#L1) | Python | 17006 | 391 | جرد الملف + AST Python |
 | FILE-4397BC2CD2 | اختبارات | [tests/test_intent_router_integration.py](../tests/test_intent_router_integration.py#L1) | Python | 10680 | 249 | جرد الملف + AST Python |
 | FILE-62DC597310 | اختبارات | [tests/test_live_search_connectors.py](../tests/test_live_search_connectors.py#L1) | Python | 9955 | 318 | جرد الملف + AST Python |
-| FILE-D67DCEB693 | اختبارات | [tests/test_model_provider_failover.py](../tests/test_model_provider_failover.py#L1) | Python | 7676 | 203 | جرد الملف + AST Python |
+| FILE-D67DCEB693 | اختبارات | [tests/test_model_provider_failover.py](../tests/test_model_provider_failover.py#L1) | Python | 8296 | 218 | جرد الملف + AST Python |
 | FILE-1521F490CA | اختبارات | [tests/test_multitenant.py](../tests/test_multitenant.py#L1) | Python | 14601 | 397 | جرد الملف + AST Python |
 | FILE-4405E7912C | اختبارات | [tests/test_multitenant_api.py](../tests/test_multitenant_api.py#L1) | Python | 13012 | 393 | جرد الملف + AST Python |
 | FILE-44CDA52D01 | اختبارات | [tests/test_omarai.py](../tests/test_omarai.py#L1) | Python | 7479 | 206 | جرد الملف + AST Python |
 | FILE-851E7A87D6 | اختبارات | [tests/test_postgres_store.py](../tests/test_postgres_store.py#L1) | Python | 9537 | 243 | جرد الملف + AST Python |
 | FILE-8AC00E92F4 | اختبارات | [tests/test_prospects_dashboard.py](../tests/test_prospects_dashboard.py#L1) | Python | 1769 | 48 | جرد الملف + AST Python |
+| FILE-3F58489BE1 | اختبارات | [tests/test_prospects_ui_regressions.py](../tests/test_prospects_ui_regressions.py#L1) | Python | 3773 | 92 | جرد الملف + AST Python |
 | FILE-B106ADC5EF | اختبارات | [tests/test_proxy_origin.py](../tests/test_proxy_origin.py#L1) | Python | 3600 | 86 | جرد الملف + AST Python |
 | FILE-3D0DE98F65 | اختبارات | [tests/test_question_requirement_loop.py](../tests/test_question_requirement_loop.py#L1) | Python | 8804 | 215 | جرد الملف + AST Python |
 | FILE-C353AAAC10 | اختبارات | [tests/test_request_budget.py](../tests/test_request_budget.py#L1) | Python | 6732 | 191 | جرد الملف + AST Python |
@@ -168,7 +169,7 @@
 | FILE-2614DCB6FB | اختبارات | [tests/test_search_code.py](../tests/test_search_code.py#L1) | Python | 4919 | 133 | جرد الملف + AST Python |
 | FILE-888168CDEB | اختبارات | [tests/test_search_connector_boundaries.py](../tests/test_search_connector_boundaries.py#L1) | Python | 3783 | 127 | جرد الملف + AST Python |
 | FILE-86913A3106 | اختبارات | [tests/test_search_relevance_mixed_results.py](../tests/test_search_relevance_mixed_results.py#L1) | Python | 10911 | 302 | جرد الملف + AST Python |
-| FILE-AC9D8384E8 | اختبارات | [tests/test_semantic_claim_verifier.py](../tests/test_semantic_claim_verifier.py#L1) | Python | 12088 | 331 | جرد الملف + AST Python |
+| FILE-AC9D8384E8 | اختبارات | [tests/test_semantic_claim_verifier.py](../tests/test_semantic_claim_verifier.py#L1) | Python | 13758 | 373 | جرد الملف + AST Python |
 | FILE-D033B34F41 | اختبارات | [tests/test_source_metadata_audit.py](../tests/test_source_metadata_audit.py#L1) | Python | 3687 | 89 | جرد الملف + AST Python |
 | FILE-1C0D3D1206 | اختبارات | [tests/test_sqlite_backup_restore.py](../tests/test_sqlite_backup_restore.py#L1) | Python | 3820 | 105 | جرد الملف + AST Python |
 | FILE-8FDC8527E5 | اختبارات | [tests/test_storage_restart.py](../tests/test_storage_restart.py#L1) | Python | 2830 | 78 | جرد الملف + AST Python |
@@ -177,10 +178,10 @@
 | FILE-F725E90B2A | اختبارات | [tests/test_web_agent.py](../tests/test_web_agent.py#L1) | Python | 180243 | 4599 | جرد الملف + AST Python |
 | FILE-8C13B81AB4 | اختبارات | [tests/test_web_agent_nlu_integration.py](../tests/test_web_agent_nlu_integration.py#L1) | Python | 6092 | 143 | جرد الملف + AST Python |
 | FILE-E3EEC2014A | اختبارات | [tests/test_workspace_discovery.py](../tests/test_workspace_discovery.py#L1) | Python | 11134 | 270 | جرد الملف + AST Python |
-| FILE-F7BF7F2B46 | اختبارات | [tests/test_workspace_ui_regressions.py](../tests/test_workspace_ui_regressions.py#L1) | Python | 4375 | 100 | جرد الملف + AST Python |
-| FILE-DE7EABE998 | واجهة الويب | [web/agent.html](../web/agent.html#L1) | HTML | 72004 | 529 | جرد الملف + معرفات HTML والرموز داخل script/style |
+| FILE-F7BF7F2B46 | اختبارات | [tests/test_workspace_ui_regressions.py](../tests/test_workspace_ui_regressions.py#L1) | Python | 5503 | 123 | جرد الملف + AST Python |
+| FILE-DE7EABE998 | واجهة الويب | [web/agent.html](../web/agent.html#L1) | HTML | 72574 | 550 | جرد الملف + معرفات HTML والرموز داخل script/style |
 | FILE-A16FA6D4B5 | واجهة الويب | [web/dashboard.html](../web/dashboard.html#L1) | HTML | 17812 | 74 | جرد الملف + معرفات HTML والرموز داخل script/style |
-| FILE-C2504176C5 | واجهة الويب | [web/prospects.html](../web/prospects.html#L1) | HTML | 21730 | 65 | جرد الملف + معرفات HTML والرموز داخل script/style |
+| FILE-C2504176C5 | واجهة الويب | [web/prospects.html](../web/prospects.html#L1) | HTML | 24459 | 67 | جرد الملف + معرفات HTML والرموز داخل script/style |
 | FILE-2C8F288796 | واجهة الويب | [web/workspace.html](../web/workspace.html#L1) | HTML | 85609 | 1093 | جرد الملف + معرفات HTML والرموز داخل script/style |
 
 ## تعريفات Python من AST
@@ -601,7 +602,7 @@
 | [agents/semantic_claim_verifier.py](../agents/semantic_claim_verifier.py#L47) | دالة | _not_verifiable | لا توجد Docstring. | ناقص | 47 | [SRC-086D574B4E-L000047](../agents/semantic_claim_verifier.py#L47) |
 | [agents/semantic_claim_verifier.py](../agents/semantic_claim_verifier.py#L64) | دالة | build_semantic_verification_request | Build a bounded, injection-aware request with exact cited-source indexes. | موثق | 64 | [SRC-086D574B4E-L000064](../agents/semantic_claim_verifier.py#L64) |
 | [agents/semantic_claim_verifier.py](../agents/semantic_claim_verifier.py#L220) | دالة | deterministic_claim_screen | Apply conservative numeric and claim-specific provenance gates before model review. | موثق | 220 | [SRC-086D574B4E-L000220](../agents/semantic_claim_verifier.py#L220) |
-| [agents/semantic_claim_verifier.py](../agents/semantic_claim_verifier.py#L253) | دالة | parse_semantic_verification_response | Parse and validate a strict one-row-per-claim assessment; fail closed. | موثق | 253 | [SRC-086D574B4E-L000253](../agents/semantic_claim_verifier.py#L253) |
+| [agents/semantic_claim_verifier.py](../agents/semantic_claim_verifier.py#L261) | دالة | parse_semantic_verification_response | Parse and validate a strict one-row-per-claim assessment; fail closed. | موثق | 261 | [SRC-086D574B4E-L000261](../agents/semantic_claim_verifier.py#L261) |
 | [agents/task_understanding.py](../agents/task_understanding.py#L14) | متغير/ثابت Python | MAX_TASK_CHARS | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 14 | [SRC-686F71AA50-L000014](../agents/task_understanding.py#L14) |
 | [agents/task_understanding.py](../agents/task_understanding.py#L15) | متغير/ثابت Python | MAX_TASK_ASPECTS | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 15 | [SRC-686F71AA50-L000015](../agents/task_understanding.py#L15) |
 | [agents/task_understanding.py](../agents/task_understanding.py#L16) | متغير/ثابت Python | MAX_STRATEGY_QUERIES | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 16 | [SRC-686F71AA50-L000016](../agents/task_understanding.py#L16) |
@@ -1015,20 +1016,22 @@
 | [docs/search_code.py](search_code.py#L187) | دالة | search_repository | Return ordered text matches with short context. | موثق | 187 | [SRC-69F3587825-L000187](search_code.py#L187) |
 | [docs/search_code.py](search_code.py#L245) | دالة | format_hits | لا توجد Docstring. | ناقص | 245 | [SRC-69F3587825-L000245](search_code.py#L245) |
 | [docs/search_code.py](search_code.py#L266) | دالة | main | لا توجد Docstring. | ناقص | 266 | [SRC-69F3587825-L000266](search_code.py#L266) |
-| [scripts/compare_answer_quality_runs.py](../scripts/compare_answer_quality_runs.py#L18) | متغير/ثابت Python | ROOT | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 18 | [SRC-70795F4B61-L000018](../scripts/compare_answer_quality_runs.py#L18) |
-| [scripts/compare_answer_quality_runs.py](../scripts/compare_answer_quality_runs.py#L19) | متغير/ثابت Python | DEFAULT_CORPUS | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 19 | [SRC-70795F4B61-L000019](../scripts/compare_answer_quality_runs.py#L19) |
-| [scripts/compare_answer_quality_runs.py](../scripts/compare_answer_quality_runs.py#L20) | متغير/ثابت Python | REQUIRED_RUN_FIELDS | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 20 | [SRC-70795F4B61-L000020](../scripts/compare_answer_quality_runs.py#L20) |
-| [scripts/compare_answer_quality_runs.py](../scripts/compare_answer_quality_runs.py#L23) | دالة | load_json_object | لا توجد Docstring. | ناقص | 23 | [SRC-70795F4B61-L000023](../scripts/compare_answer_quality_runs.py#L23) |
-| [scripts/compare_answer_quality_runs.py](../scripts/compare_answer_quality_runs.py#L32) | دالة | _finite_nonnegative | لا توجد Docstring. | ناقص | 32 | [SRC-70795F4B61-L000032](../scripts/compare_answer_quality_runs.py#L32) |
-| [scripts/compare_answer_quality_runs.py](../scripts/compare_answer_quality_runs.py#L41) | دالة | validate_run | لا توجد Docstring. | ناقص | 41 | [SRC-70795F4B61-L000041](../scripts/compare_answer_quality_runs.py#L41) |
-| [scripts/compare_answer_quality_runs.py](../scripts/compare_answer_quality_runs.py#L70) | دالة | _percentile_nearest_rank | لا توجد Docstring. | ناقص | 70 | [SRC-70795F4B61-L000070](../scripts/compare_answer_quality_runs.py#L70) |
-| [scripts/compare_answer_quality_runs.py](../scripts/compare_answer_quality_runs.py#L78) | دالة | _rate | لا توجد Docstring. | ناقص | 78 | [SRC-70795F4B61-L000078](../scripts/compare_answer_quality_runs.py#L78) |
-| [scripts/compare_answer_quality_runs.py](../scripts/compare_answer_quality_runs.py#L87) | دالة | run_metrics | لا توجد Docstring. | ناقص | 87 | [SRC-70795F4B61-L000087](../scripts/compare_answer_quality_runs.py#L87) |
-| [scripts/compare_answer_quality_runs.py](../scripts/compare_answer_quality_runs.py#L223) | دالة | _load_review_scorer | لا توجد Docstring. | ناقص | 223 | [SRC-70795F4B61-L000223](../scripts/compare_answer_quality_runs.py#L223) |
-| [scripts/compare_answer_quality_runs.py](../scripts/compare_answer_quality_runs.py#L233) | دالة | _reviewed_case_ids | لا توجد Docstring. | ناقص | 233 | [SRC-70795F4B61-L000233](../scripts/compare_answer_quality_runs.py#L233) |
-| [scripts/compare_answer_quality_runs.py](../scripts/compare_answer_quality_runs.py#L245) | دالة | review_comparison | لا توجد Docstring. | ناقص | 245 | [SRC-70795F4B61-L000245](../scripts/compare_answer_quality_runs.py#L245) |
-| [scripts/compare_answer_quality_runs.py](../scripts/compare_answer_quality_runs.py#L316) | دالة | compare_runs | لا توجد Docstring. | ناقص | 316 | [SRC-70795F4B61-L000316](../scripts/compare_answer_quality_runs.py#L316) |
-| [scripts/compare_answer_quality_runs.py](../scripts/compare_answer_quality_runs.py#L498) | دالة | main | لا توجد Docstring. | ناقص | 498 | [SRC-70795F4B61-L000498](../scripts/compare_answer_quality_runs.py#L498) |
+| [scripts/compare_answer_quality_runs.py](../scripts/compare_answer_quality_runs.py#L19) | متغير/ثابت Python | ROOT | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 19 | [SRC-70795F4B61-L000019](../scripts/compare_answer_quality_runs.py#L19) |
+| [scripts/compare_answer_quality_runs.py](../scripts/compare_answer_quality_runs.py#L20) | متغير/ثابت Python | DEFAULT_CORPUS | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 20 | [SRC-70795F4B61-L000020](../scripts/compare_answer_quality_runs.py#L20) |
+| [scripts/compare_answer_quality_runs.py](../scripts/compare_answer_quality_runs.py#L21) | متغير/ثابت Python | REQUIRED_RUN_FIELDS | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 21 | [SRC-70795F4B61-L000021](../scripts/compare_answer_quality_runs.py#L21) |
+| [scripts/compare_answer_quality_runs.py](../scripts/compare_answer_quality_runs.py#L24) | دالة | load_json_object | لا توجد Docstring. | ناقص | 24 | [SRC-70795F4B61-L000024](../scripts/compare_answer_quality_runs.py#L24) |
+| [scripts/compare_answer_quality_runs.py](../scripts/compare_answer_quality_runs.py#L33) | دالة | _finite_nonnegative | لا توجد Docstring. | ناقص | 33 | [SRC-70795F4B61-L000033](../scripts/compare_answer_quality_runs.py#L33) |
+| [scripts/compare_answer_quality_runs.py](../scripts/compare_answer_quality_runs.py#L42) | دالة | validate_run | لا توجد Docstring. | ناقص | 42 | [SRC-70795F4B61-L000042](../scripts/compare_answer_quality_runs.py#L42) |
+| [scripts/compare_answer_quality_runs.py](../scripts/compare_answer_quality_runs.py#L71) | دالة | _percentile_nearest_rank | لا توجد Docstring. | ناقص | 71 | [SRC-70795F4B61-L000071](../scripts/compare_answer_quality_runs.py#L71) |
+| [scripts/compare_answer_quality_runs.py](../scripts/compare_answer_quality_runs.py#L79) | دالة | _rate | لا توجد Docstring. | ناقص | 79 | [SRC-70795F4B61-L000079](../scripts/compare_answer_quality_runs.py#L79) |
+| [scripts/compare_answer_quality_runs.py](../scripts/compare_answer_quality_runs.py#L88) | دالة | run_metrics | لا توجد Docstring. | ناقص | 88 | [SRC-70795F4B61-L000088](../scripts/compare_answer_quality_runs.py#L88) |
+| [scripts/compare_answer_quality_runs.py](../scripts/compare_answer_quality_runs.py#L224) | دالة | _load_review_scorer | لا توجد Docstring. | ناقص | 224 | [SRC-70795F4B61-L000224](../scripts/compare_answer_quality_runs.py#L224) |
+| [scripts/compare_answer_quality_runs.py](../scripts/compare_answer_quality_runs.py#L234) | دالة | _reviewed_case_ids | لا توجد Docstring. | ناقص | 234 | [SRC-70795F4B61-L000234](../scripts/compare_answer_quality_runs.py#L234) |
+| [scripts/compare_answer_quality_runs.py](../scripts/compare_answer_quality_runs.py#L246) | دالة | _response_sha256 | لا توجد Docstring. | ناقص | 246 | [SRC-70795F4B61-L000246](../scripts/compare_answer_quality_runs.py#L246) |
+| [scripts/compare_answer_quality_runs.py](../scripts/compare_answer_quality_runs.py#L253) | دالة | _verify_review_run_binding | Bind every human annotation to the exact build and redacted response it reviewed. | موثق | 253 | [SRC-70795F4B61-L000253](../scripts/compare_answer_quality_runs.py#L253) |
+| [scripts/compare_answer_quality_runs.py](../scripts/compare_answer_quality_runs.py#L291) | دالة | review_comparison | لا توجد Docstring. | ناقص | 291 | [SRC-70795F4B61-L000291](../scripts/compare_answer_quality_runs.py#L291) |
+| [scripts/compare_answer_quality_runs.py](../scripts/compare_answer_quality_runs.py#L372) | دالة | compare_runs | لا توجد Docstring. | ناقص | 372 | [SRC-70795F4B61-L000372](../scripts/compare_answer_quality_runs.py#L372) |
+| [scripts/compare_answer_quality_runs.py](../scripts/compare_answer_quality_runs.py#L554) | دالة | main | لا توجد Docstring. | ناقص | 554 | [SRC-70795F4B61-L000554](../scripts/compare_answer_quality_runs.py#L554) |
 | [scripts/hosted_smoke_test.py](../scripts/hosted_smoke_test.py#L18) | متغير/ثابت Python | HOSTED_SMOKE_BUDGET_MAX | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 18 | [SRC-A8360B1B03-L000018](../scripts/hosted_smoke_test.py#L18) |
 | [scripts/hosted_smoke_test.py](../scripts/hosted_smoke_test.py#L26) | متغير/ثابت Python | LIVE_TEST_QUESTION | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 26 | [SRC-A8360B1B03-L000026](../scripts/hosted_smoke_test.py#L26) |
 | [scripts/hosted_smoke_test.py](../scripts/hosted_smoke_test.py#L34) | كلاس | SmokeError | A live acceptance check failed, optionally carrying a safe partial report. | موثق | 34 | [SRC-A8360B1B03-L000034](../scripts/hosted_smoke_test.py#L34) |
@@ -1043,39 +1046,45 @@
 | [scripts/hosted_smoke_test.py](../scripts/hosted_smoke_test.py#L159) | دالة | _run_no_cost_preflight.probe | لا توجد Docstring. | ناقص | 159 | [SRC-A8360B1B03-L000159](../scripts/hosted_smoke_test.py#L159) |
 | [scripts/hosted_smoke_test.py](../scripts/hosted_smoke_test.py#L280) | دالة | run_smoke | لا توجد Docstring. | ناقص | 280 | [SRC-A8360B1B03-L000280](../scripts/hosted_smoke_test.py#L280) |
 | [scripts/hosted_smoke_test.py](../scripts/hosted_smoke_test.py#L580) | دالة | main | لا توجد Docstring. | ناقص | 580 | [SRC-A8360B1B03-L000580](../scripts/hosted_smoke_test.py#L580) |
-| [scripts/run_answer_quality_benchmark.py](../scripts/run_answer_quality_benchmark.py#L39) | متغير/ثابت Python | ROOT | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 39 | [SRC-4FFD5AFC54-L000039](../scripts/run_answer_quality_benchmark.py#L39) |
-| [scripts/run_answer_quality_benchmark.py](../scripts/run_answer_quality_benchmark.py#L40) | متغير/ثابت Python | DEFAULT_CORPUS | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 40 | [SRC-4FFD5AFC54-L000040](../scripts/run_answer_quality_benchmark.py#L40) |
-| [scripts/run_answer_quality_benchmark.py](../scripts/run_answer_quality_benchmark.py#L41) | متغير/ثابت Python | MAX_RESPONSE_BYTES | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 41 | [SRC-4FFD5AFC54-L000041](../scripts/run_answer_quality_benchmark.py#L41) |
-| [scripts/run_answer_quality_benchmark.py](../scripts/run_answer_quality_benchmark.py#L44) | دالة | _load_request_cost_ledger | Load reconciled, externally sourced whole-request USD costs; never estimate them. | موثق | 44 | [SRC-4FFD5AFC54-L000044](../scripts/run_answer_quality_benchmark.py#L44) |
-| [scripts/run_answer_quality_benchmark.py](../scripts/run_answer_quality_benchmark.py#L75) | دالة | _model_calls_from_payload | Read only structured per-request model-call metadata from an API response. | موثق | 75 | [SRC-4FFD5AFC54-L000075](../scripts/run_answer_quality_benchmark.py#L75) |
-| [scripts/run_answer_quality_benchmark.py](../scripts/run_answer_quality_benchmark.py#L90) | دالة | _finite_nonnegative_number | لا توجد Docstring. | ناقص | 90 | [SRC-4FFD5AFC54-L000090](../scripts/run_answer_quality_benchmark.py#L90) |
-| [scripts/run_answer_quality_benchmark.py](../scripts/run_answer_quality_benchmark.py#L99) | دالة | _response_metrics | Derive conservative telemetry; never infer semantic correctness from HTTP 200. | موثق | 99 | [SRC-4FFD5AFC54-L000099](../scripts/run_answer_quality_benchmark.py#L99) |
-| [scripts/run_answer_quality_benchmark.py](../scripts/run_answer_quality_benchmark.py#L280) | دالة | validate_base_url | Validate and normalize an API origin before any request can carry a token. | موثق | 280 | [SRC-4FFD5AFC54-L000280](../scripts/run_answer_quality_benchmark.py#L280) |
-| [scripts/run_answer_quality_benchmark.py](../scripts/run_answer_quality_benchmark.py#L329) | كلاس | _NoRedirectHandler | Do not follow redirects; the bearer token must never move to another origin. | موثق | 329 | [SRC-4FFD5AFC54-L000329](../scripts/run_answer_quality_benchmark.py#L329) |
-| [scripts/run_answer_quality_benchmark.py](../scripts/run_answer_quality_benchmark.py#L332) | دالة | _NoRedirectHandler.redirect_request | لا توجد Docstring. | ناقص | 332 | [SRC-4FFD5AFC54-L000332](../scripts/run_answer_quality_benchmark.py#L332) |
-| [scripts/run_answer_quality_benchmark.py](../scripts/run_answer_quality_benchmark.py#L336) | متغير/ثابت Python | _NO_REDIRECT_OPENER | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 336 | [SRC-4FFD5AFC54-L000336](../scripts/run_answer_quality_benchmark.py#L336) |
-| [scripts/run_answer_quality_benchmark.py](../scripts/run_answer_quality_benchmark.py#L338) | متغير/ثابت Python | REQUIRED_FIELDS | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 338 | [SRC-4FFD5AFC54-L000338](../scripts/run_answer_quality_benchmark.py#L338) |
-| [scripts/run_answer_quality_benchmark.py](../scripts/run_answer_quality_benchmark.py#L350) | متغير/ثابت Python | ALLOWED_STRATEGIES | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 350 | [SRC-4FFD5AFC54-L000350](../scripts/run_answer_quality_benchmark.py#L350) |
-| [scripts/run_answer_quality_benchmark.py](../scripts/run_answer_quality_benchmark.py#L351) | متغير/ثابت Python | ALLOWED_EVAL_MODES | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 351 | [SRC-4FFD5AFC54-L000351](../scripts/run_answer_quality_benchmark.py#L351) |
-| [scripts/run_answer_quality_benchmark.py](../scripts/run_answer_quality_benchmark.py#L354) | دالة | _utc_now | لا توجد Docstring. | ناقص | 354 | [SRC-4FFD5AFC54-L000354](../scripts/run_answer_quality_benchmark.py#L354) |
-| [scripts/run_answer_quality_benchmark.py](../scripts/run_answer_quality_benchmark.py#L358) | دالة | load_corpus | لا توجد Docstring. | ناقص | 358 | [SRC-4FFD5AFC54-L000358](../scripts/run_answer_quality_benchmark.py#L358) |
-| [scripts/run_answer_quality_benchmark.py](../scripts/run_answer_quality_benchmark.py#L369) | دالة | validate_corpus | Return a list of human-readable problems (empty => OK). | موثق | 369 | [SRC-4FFD5AFC54-L000369](../scripts/run_answer_quality_benchmark.py#L369) |
-| [scripts/run_answer_quality_benchmark.py](../scripts/run_answer_quality_benchmark.py#L402) | دالة | redact_secrets | Best-effort redaction of common secret patterns from stored outputs. | موثق | 402 | [SRC-4FFD5AFC54-L000402](../scripts/run_answer_quality_benchmark.py#L402) |
-| [scripts/run_answer_quality_benchmark.py](../scripts/run_answer_quality_benchmark.py#L425) | دالة | post_agent | لا توجد Docstring. | ناقص | 425 | [SRC-4FFD5AFC54-L000425](../scripts/run_answer_quality_benchmark.py#L425) |
-| [scripts/run_answer_quality_benchmark.py](../scripts/run_answer_quality_benchmark.py#L464) | دالة | get_verified_build_sha | Read the deployed build identity from /api/health; never trust a caller-only SHA. | موثق | 464 | [SRC-4FFD5AFC54-L000464](../scripts/run_answer_quality_benchmark.py#L464) |
-| [scripts/run_answer_quality_benchmark.py](../scripts/run_answer_quality_benchmark.py#L498) | دالة | run_validate | لا توجد Docstring. | ناقص | 498 | [SRC-4FFD5AFC54-L000498](../scripts/run_answer_quality_benchmark.py#L498) |
-| [scripts/run_answer_quality_benchmark.py](../scripts/run_answer_quality_benchmark.py#L525) | دالة | run_live | لا توجد Docstring. | ناقص | 525 | [SRC-4FFD5AFC54-L000525](../scripts/run_answer_quality_benchmark.py#L525) |
-| [scripts/run_answer_quality_benchmark.py](../scripts/run_answer_quality_benchmark.py#L671) | دالة | main | لا توجد Docstring. | ناقص | 671 | [SRC-4FFD5AFC54-L000671](../scripts/run_answer_quality_benchmark.py#L671) |
-| [scripts/score_answer_quality_reviews.py](../scripts/score_answer_quality_reviews.py#L17) | متغير/ثابت Python | ROOT | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 17 | [SRC-03FF422A16-L000017](../scripts/score_answer_quality_reviews.py#L17) |
-| [scripts/score_answer_quality_reviews.py](../scripts/score_answer_quality_reviews.py#L18) | متغير/ثابت Python | DEFAULT_CORPUS | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 18 | [SRC-03FF422A16-L000018](../scripts/score_answer_quality_reviews.py#L18) |
-| [scripts/score_answer_quality_reviews.py](../scripts/score_answer_quality_reviews.py#L19) | متغير/ثابت Python | ALLOWED_STATUSES | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 19 | [SRC-03FF422A16-L000019](../scripts/score_answer_quality_reviews.py#L19) |
-| [scripts/score_answer_quality_reviews.py](../scripts/score_answer_quality_reviews.py#L20) | متغير/ثابت Python | COUNT_GROUPS | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 20 | [SRC-03FF422A16-L000020](../scripts/score_answer_quality_reviews.py#L20) |
-| [scripts/score_answer_quality_reviews.py](../scripts/score_answer_quality_reviews.py#L28) | دالة | load_json_object | لا توجد Docstring. | ناقص | 28 | [SRC-03FF422A16-L000028](../scripts/score_answer_quality_reviews.py#L28) |
-| [scripts/score_answer_quality_reviews.py](../scripts/score_answer_quality_reviews.py#L37) | دالة | _is_nonnegative_int | لا توجد Docstring. | ناقص | 37 | [SRC-03FF422A16-L000037](../scripts/score_answer_quality_reviews.py#L37) |
-| [scripts/score_answer_quality_reviews.py](../scripts/score_answer_quality_reviews.py#L41) | دالة | validate_reviews | لا توجد Docstring. | ناقص | 41 | [SRC-03FF422A16-L000041](../scripts/score_answer_quality_reviews.py#L41) |
-| [scripts/score_answer_quality_reviews.py](../scripts/score_answer_quality_reviews.py#L128) | دالة | _ratio | لا توجد Docstring. | ناقص | 128 | [SRC-03FF422A16-L000128](../scripts/score_answer_quality_reviews.py#L128) |
-| [scripts/score_answer_quality_reviews.py](../scripts/score_answer_quality_reviews.py#L138) | دالة | summarize_reviews | لا توجد Docstring. | ناقص | 138 | [SRC-03FF422A16-L000138](../scripts/score_answer_quality_reviews.py#L138) |
-| [scripts/score_answer_quality_reviews.py](../scripts/score_answer_quality_reviews.py#L222) | دالة | main | لا توجد Docstring. | ناقص | 222 | [SRC-03FF422A16-L000222](../scripts/score_answer_quality_reviews.py#L222) |
+| [scripts/run_answer_quality_benchmark.py](../scripts/run_answer_quality_benchmark.py#L40) | متغير/ثابت Python | ROOT | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 40 | [SRC-4FFD5AFC54-L000040](../scripts/run_answer_quality_benchmark.py#L40) |
+| [scripts/run_answer_quality_benchmark.py](../scripts/run_answer_quality_benchmark.py#L41) | متغير/ثابت Python | DEFAULT_CORPUS | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 41 | [SRC-4FFD5AFC54-L000041](../scripts/run_answer_quality_benchmark.py#L41) |
+| [scripts/run_answer_quality_benchmark.py](../scripts/run_answer_quality_benchmark.py#L42) | متغير/ثابت Python | MAX_RESPONSE_BYTES | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 42 | [SRC-4FFD5AFC54-L000042](../scripts/run_answer_quality_benchmark.py#L42) |
+| [scripts/run_answer_quality_benchmark.py](../scripts/run_answer_quality_benchmark.py#L45) | دالة | _load_request_cost_ledger | Load reconciled, externally sourced whole-request USD costs; never estimate them. | موثق | 45 | [SRC-4FFD5AFC54-L000045](../scripts/run_answer_quality_benchmark.py#L45) |
+| [scripts/run_answer_quality_benchmark.py](../scripts/run_answer_quality_benchmark.py#L76) | دالة | _model_calls_from_payload | Read only structured per-request model-call metadata from an API response. | موثق | 76 | [SRC-4FFD5AFC54-L000076](../scripts/run_answer_quality_benchmark.py#L76) |
+| [scripts/run_answer_quality_benchmark.py](../scripts/run_answer_quality_benchmark.py#L91) | دالة | _finite_nonnegative_number | لا توجد Docstring. | ناقص | 91 | [SRC-4FFD5AFC54-L000091](../scripts/run_answer_quality_benchmark.py#L91) |
+| [scripts/run_answer_quality_benchmark.py](../scripts/run_answer_quality_benchmark.py#L100) | دالة | _response_sha256 | Fingerprint the exact redacted response artifact shown to a human reviewer. | موثق | 100 | [SRC-4FFD5AFC54-L000100](../scripts/run_answer_quality_benchmark.py#L100) |
+| [scripts/run_answer_quality_benchmark.py](../scripts/run_answer_quality_benchmark.py#L108) | دالة | _response_metrics | Derive conservative telemetry; never infer semantic correctness from HTTP 200. | موثق | 108 | [SRC-4FFD5AFC54-L000108](../scripts/run_answer_quality_benchmark.py#L108) |
+| [scripts/run_answer_quality_benchmark.py](../scripts/run_answer_quality_benchmark.py#L289) | دالة | validate_base_url | Validate and normalize an API origin before any request can carry a token. | موثق | 289 | [SRC-4FFD5AFC54-L000289](../scripts/run_answer_quality_benchmark.py#L289) |
+| [scripts/run_answer_quality_benchmark.py](../scripts/run_answer_quality_benchmark.py#L338) | كلاس | _NoRedirectHandler | Do not follow redirects; the bearer token must never move to another origin. | موثق | 338 | [SRC-4FFD5AFC54-L000338](../scripts/run_answer_quality_benchmark.py#L338) |
+| [scripts/run_answer_quality_benchmark.py](../scripts/run_answer_quality_benchmark.py#L341) | دالة | _NoRedirectHandler.redirect_request | لا توجد Docstring. | ناقص | 341 | [SRC-4FFD5AFC54-L000341](../scripts/run_answer_quality_benchmark.py#L341) |
+| [scripts/run_answer_quality_benchmark.py](../scripts/run_answer_quality_benchmark.py#L345) | متغير/ثابت Python | _NO_REDIRECT_OPENER | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 345 | [SRC-4FFD5AFC54-L000345](../scripts/run_answer_quality_benchmark.py#L345) |
+| [scripts/run_answer_quality_benchmark.py](../scripts/run_answer_quality_benchmark.py#L347) | متغير/ثابت Python | REQUIRED_FIELDS | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 347 | [SRC-4FFD5AFC54-L000347](../scripts/run_answer_quality_benchmark.py#L347) |
+| [scripts/run_answer_quality_benchmark.py](../scripts/run_answer_quality_benchmark.py#L359) | متغير/ثابت Python | ALLOWED_STRATEGIES | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 359 | [SRC-4FFD5AFC54-L000359](../scripts/run_answer_quality_benchmark.py#L359) |
+| [scripts/run_answer_quality_benchmark.py](../scripts/run_answer_quality_benchmark.py#L360) | متغير/ثابت Python | ALLOWED_EVAL_MODES | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 360 | [SRC-4FFD5AFC54-L000360](../scripts/run_answer_quality_benchmark.py#L360) |
+| [scripts/run_answer_quality_benchmark.py](../scripts/run_answer_quality_benchmark.py#L363) | دالة | _utc_now | لا توجد Docstring. | ناقص | 363 | [SRC-4FFD5AFC54-L000363](../scripts/run_answer_quality_benchmark.py#L363) |
+| [scripts/run_answer_quality_benchmark.py](../scripts/run_answer_quality_benchmark.py#L367) | دالة | load_corpus | لا توجد Docstring. | ناقص | 367 | [SRC-4FFD5AFC54-L000367](../scripts/run_answer_quality_benchmark.py#L367) |
+| [scripts/run_answer_quality_benchmark.py](../scripts/run_answer_quality_benchmark.py#L378) | دالة | validate_corpus | Return a list of human-readable problems (empty => OK). | موثق | 378 | [SRC-4FFD5AFC54-L000378](../scripts/run_answer_quality_benchmark.py#L378) |
+| [scripts/run_answer_quality_benchmark.py](../scripts/run_answer_quality_benchmark.py#L411) | دالة | redact_secrets | Best-effort redaction of common secret patterns from stored outputs. | موثق | 411 | [SRC-4FFD5AFC54-L000411](../scripts/run_answer_quality_benchmark.py#L411) |
+| [scripts/run_answer_quality_benchmark.py](../scripts/run_answer_quality_benchmark.py#L434) | دالة | post_agent | لا توجد Docstring. | ناقص | 434 | [SRC-4FFD5AFC54-L000434](../scripts/run_answer_quality_benchmark.py#L434) |
+| [scripts/run_answer_quality_benchmark.py](../scripts/run_answer_quality_benchmark.py#L473) | دالة | get_verified_build_sha | Read the deployed build identity from /api/health; never trust a caller-only SHA. | موثق | 473 | [SRC-4FFD5AFC54-L000473](../scripts/run_answer_quality_benchmark.py#L473) |
+| [scripts/run_answer_quality_benchmark.py](../scripts/run_answer_quality_benchmark.py#L507) | دالة | run_validate | لا توجد Docstring. | ناقص | 507 | [SRC-4FFD5AFC54-L000507](../scripts/run_answer_quality_benchmark.py#L507) |
+| [scripts/run_answer_quality_benchmark.py](../scripts/run_answer_quality_benchmark.py#L534) | دالة | run_live | لا توجد Docstring. | ناقص | 534 | [SRC-4FFD5AFC54-L000534](../scripts/run_answer_quality_benchmark.py#L534) |
+| [scripts/run_answer_quality_benchmark.py](../scripts/run_answer_quality_benchmark.py#L681) | دالة | main | لا توجد Docstring. | ناقص | 681 | [SRC-4FFD5AFC54-L000681](../scripts/run_answer_quality_benchmark.py#L681) |
+| [scripts/score_answer_quality_reviews.py](../scripts/score_answer_quality_reviews.py#L19) | متغير/ثابت Python | ROOT | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 19 | [SRC-03FF422A16-L000019](../scripts/score_answer_quality_reviews.py#L19) |
+| [scripts/score_answer_quality_reviews.py](../scripts/score_answer_quality_reviews.py#L20) | متغير/ثابت Python | DEFAULT_CORPUS | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 20 | [SRC-03FF422A16-L000020](../scripts/score_answer_quality_reviews.py#L20) |
+| [scripts/score_answer_quality_reviews.py](../scripts/score_answer_quality_reviews.py#L21) | متغير/ثابت Python | ALLOWED_STATUSES | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 21 | [SRC-03FF422A16-L000021](../scripts/score_answer_quality_reviews.py#L21) |
+| [scripts/score_answer_quality_reviews.py](../scripts/score_answer_quality_reviews.py#L22) | متغير/ثابت Python | REVIEW_SCHEMA_VERSION | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 22 | [SRC-03FF422A16-L000022](../scripts/score_answer_quality_reviews.py#L22) |
+| [scripts/score_answer_quality_reviews.py](../scripts/score_answer_quality_reviews.py#L23) | متغير/ثابت Python | BUILD_SHA_RE | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 23 | [SRC-03FF422A16-L000023](../scripts/score_answer_quality_reviews.py#L23) |
+| [scripts/score_answer_quality_reviews.py](../scripts/score_answer_quality_reviews.py#L24) | متغير/ثابت Python | RESPONSE_SHA256_RE | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 24 | [SRC-03FF422A16-L000024](../scripts/score_answer_quality_reviews.py#L24) |
+| [scripts/score_answer_quality_reviews.py](../scripts/score_answer_quality_reviews.py#L25) | متغير/ثابت Python | REVIEWER_ID_RE | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 25 | [SRC-03FF422A16-L000025](../scripts/score_answer_quality_reviews.py#L25) |
+| [scripts/score_answer_quality_reviews.py](../scripts/score_answer_quality_reviews.py#L26) | متغير/ثابت Python | REVIEW_PROVENANCE_FIELDS | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 26 | [SRC-03FF422A16-L000026](../scripts/score_answer_quality_reviews.py#L26) |
+| [scripts/score_answer_quality_reviews.py](../scripts/score_answer_quality_reviews.py#L29) | متغير/ثابت Python | COUNT_GROUPS | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 29 | [SRC-03FF422A16-L000029](../scripts/score_answer_quality_reviews.py#L29) |
+| [scripts/score_answer_quality_reviews.py](../scripts/score_answer_quality_reviews.py#L37) | دالة | load_json_object | لا توجد Docstring. | ناقص | 37 | [SRC-03FF422A16-L000037](../scripts/score_answer_quality_reviews.py#L37) |
+| [scripts/score_answer_quality_reviews.py](../scripts/score_answer_quality_reviews.py#L46) | دالة | _is_nonnegative_int | لا توجد Docstring. | ناقص | 46 | [SRC-03FF422A16-L000046](../scripts/score_answer_quality_reviews.py#L46) |
+| [scripts/score_answer_quality_reviews.py](../scripts/score_answer_quality_reviews.py#L50) | دالة | validate_reviews | لا توجد Docstring. | ناقص | 50 | [SRC-03FF422A16-L000050](../scripts/score_answer_quality_reviews.py#L50) |
+| [scripts/score_answer_quality_reviews.py](../scripts/score_answer_quality_reviews.py#L165) | دالة | _ratio | لا توجد Docstring. | ناقص | 165 | [SRC-03FF422A16-L000165](../scripts/score_answer_quality_reviews.py#L165) |
+| [scripts/score_answer_quality_reviews.py](../scripts/score_answer_quality_reviews.py#L175) | دالة | summarize_reviews | لا توجد Docstring. | ناقص | 175 | [SRC-03FF422A16-L000175](../scripts/score_answer_quality_reviews.py#L175) |
+| [scripts/score_answer_quality_reviews.py](../scripts/score_answer_quality_reviews.py#L267) | دالة | main | لا توجد Docstring. | ناقص | 267 | [SRC-03FF422A16-L000267](../scripts/score_answer_quality_reviews.py#L267) |
 | [scripts/sqlite_backup_restore.py](../scripts/sqlite_backup_restore.py#L15) | كلاس | BackupError | Raised when a backup/restore operation cannot be proven safe. | موثق | 15 | [SRC-547CAF1FE3-L000015](../scripts/sqlite_backup_restore.py#L15) |
 | [scripts/sqlite_backup_restore.py](../scripts/sqlite_backup_restore.py#L19) | دالة | _open_read_only | Open an existing SQLite database without accidentally creating a missing source. | موثق | 19 | [SRC-547CAF1FE3-L000019](../scripts/sqlite_backup_restore.py#L19) |
 | [scripts/sqlite_backup_restore.py](../scripts/sqlite_backup_restore.py#L27) | دالة | _validate_omarai_database | Require a healthy SQLite file containing the Omarai leads table. | موثق | 27 | [SRC-547CAF1FE3-L000027](../scripts/sqlite_backup_restore.py#L27) |
@@ -1094,22 +1103,24 @@
 | [tests/test_agentic_retrieval.py](../tests/test_agentic_retrieval.py#L63) | دالة | test_collect_research_retries_missing_aspect_within_query_limit.fake_search | لا توجد Docstring. | ناقص | 63 | [SRC-63610B9E85-L000063](../tests/test_agentic_retrieval.py#L63) |
 | [tests/test_agentic_retrieval.py](../tests/test_agentic_retrieval.py#L102) | دالة | test_generation_prompt_includes_grounded_writing_examples | لا توجد Docstring. | ناقص | 102 | [SRC-63610B9E85-L000102](../tests/test_agentic_retrieval.py#L102) |
 | [tests/test_agentic_retrieval.py](../tests/test_agentic_retrieval.py#L106) | دالة | test_generation_prompt_includes_grounded_writing_examples.fake_completion | لا توجد Docstring. | ناقص | 106 | [SRC-63610B9E85-L000106](../tests/test_agentic_retrieval.py#L106) |
-| [tests/test_answer_quality_comparison.py](../tests/test_answer_quality_comparison.py#L9) | متغير/ثابت Python | ROOT | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 9 | [SRC-6A7519AC10-L000009](../tests/test_answer_quality_comparison.py#L9) |
-| [tests/test_answer_quality_comparison.py](../tests/test_answer_quality_comparison.py#L10) | متغير/ثابت Python | SCRIPT | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 10 | [SRC-6A7519AC10-L000010](../tests/test_answer_quality_comparison.py#L10) |
-| [tests/test_answer_quality_comparison.py](../tests/test_answer_quality_comparison.py#L11) | متغير/ثابت Python | CORPUS_PATH | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 11 | [SRC-6A7519AC10-L000011](../tests/test_answer_quality_comparison.py#L11) |
-| [tests/test_answer_quality_comparison.py](../tests/test_answer_quality_comparison.py#L14) | دالة | load_module | لا توجد Docstring. | ناقص | 14 | [SRC-6A7519AC10-L000014](../tests/test_answer_quality_comparison.py#L14) |
-| [tests/test_answer_quality_comparison.py](../tests/test_answer_quality_comparison.py#L22) | دالة | _run | لا توجد Docstring. | ناقص | 22 | [SRC-6A7519AC10-L000022](../tests/test_answer_quality_comparison.py#L22) |
-| [tests/test_answer_quality_comparison.py](../tests/test_answer_quality_comparison.py#L33) | دالة | _row | لا توجد Docstring. | ناقص | 33 | [SRC-6A7519AC10-L000033](../tests/test_answer_quality_comparison.py#L33) |
-| [tests/test_answer_quality_comparison.py](../tests/test_answer_quality_comparison.py#L62) | دالة | _reviews | لا توجد Docstring. | ناقص | 62 | [SRC-6A7519AC10-L000062](../tests/test_answer_quality_comparison.py#L62) |
-| [tests/test_answer_quality_comparison.py](../tests/test_answer_quality_comparison.py#L88) | دالة | _full_run | لا توجد Docstring. | ناقص | 88 | [SRC-6A7519AC10-L000088](../tests/test_answer_quality_comparison.py#L88) |
-| [tests/test_answer_quality_comparison.py](../tests/test_answer_quality_comparison.py#L116) | دالة | test_comparison_measures_latency_tools_cost_and_human_reviewed_quality | لا توجد Docstring. | ناقص | 116 | [SRC-6A7519AC10-L000116](../tests/test_answer_quality_comparison.py#L116) |
-| [tests/test_answer_quality_comparison.py](../tests/test_answer_quality_comparison.py#L150) | دالة | test_missing_build_sha_and_review_data_cannot_claim_complete_acceptance | لا توجد Docstring. | ناقص | 150 | [SRC-6A7519AC10-L000150](../tests/test_answer_quality_comparison.py#L150) |
-| [tests/test_answer_quality_comparison.py](../tests/test_answer_quality_comparison.py#L164) | دالة | test_comparison_rejects_different_case_sets_and_questions | لا توجد Docstring. | ناقص | 164 | [SRC-6A7519AC10-L000164](../tests/test_answer_quality_comparison.py#L164) |
-| [tests/test_answer_quality_comparison.py](../tests/test_answer_quality_comparison.py#L178) | دالة | test_run_validation_rejects_duplicate_ids_and_invalid_latency | لا توجد Docstring. | ناقص | 178 | [SRC-6A7519AC10-L000178](../tests/test_answer_quality_comparison.py#L178) |
-| [tests/test_answer_quality_comparison.py](../tests/test_answer_quality_comparison.py#L192) | دالة | test_comparison_blocks_incomplete_required_tool_matrix_coverage | لا توجد Docstring. | ناقص | 192 | [SRC-6A7519AC10-L000192](../tests/test_answer_quality_comparison.py#L192) |
-| [tests/test_answer_quality_comparison.py](../tests/test_answer_quality_comparison.py#L209) | دالة | test_comparison_blocks_partially_reconciled_request_costs | لا توجد Docstring. | ناقص | 209 | [SRC-6A7519AC10-L000209](../tests/test_answer_quality_comparison.py#L209) |
-| [tests/test_answer_quality_comparison.py](../tests/test_answer_quality_comparison.py#L227) | دالة | test_quality_comparison_rejects_incomplete_human_review_coverage | لا توجد Docstring. | ناقص | 227 | [SRC-6A7519AC10-L000227](../tests/test_answer_quality_comparison.py#L227) |
-| [tests/test_answer_quality_comparison.py](../tests/test_answer_quality_comparison.py#L243) | دالة | test_comparison_requires_nonempty_recorded_question_text | لا توجد Docstring. | ناقص | 243 | [SRC-6A7519AC10-L000243](../tests/test_answer_quality_comparison.py#L243) |
+| [tests/test_answer_quality_comparison.py](../tests/test_answer_quality_comparison.py#L10) | متغير/ثابت Python | ROOT | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 10 | [SRC-6A7519AC10-L000010](../tests/test_answer_quality_comparison.py#L10) |
+| [tests/test_answer_quality_comparison.py](../tests/test_answer_quality_comparison.py#L11) | متغير/ثابت Python | SCRIPT | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 11 | [SRC-6A7519AC10-L000011](../tests/test_answer_quality_comparison.py#L11) |
+| [tests/test_answer_quality_comparison.py](../tests/test_answer_quality_comparison.py#L12) | متغير/ثابت Python | CORPUS_PATH | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 12 | [SRC-6A7519AC10-L000012](../tests/test_answer_quality_comparison.py#L12) |
+| [tests/test_answer_quality_comparison.py](../tests/test_answer_quality_comparison.py#L15) | دالة | load_module | لا توجد Docstring. | ناقص | 15 | [SRC-6A7519AC10-L000015](../tests/test_answer_quality_comparison.py#L15) |
+| [tests/test_answer_quality_comparison.py](../tests/test_answer_quality_comparison.py#L23) | دالة | _run | لا توجد Docstring. | ناقص | 23 | [SRC-6A7519AC10-L000023](../tests/test_answer_quality_comparison.py#L23) |
+| [tests/test_answer_quality_comparison.py](../tests/test_answer_quality_comparison.py#L34) | دالة | _row | لا توجد Docstring. | ناقص | 34 | [SRC-6A7519AC10-L000034](../tests/test_answer_quality_comparison.py#L34) |
+| [tests/test_answer_quality_comparison.py](../tests/test_answer_quality_comparison.py#L78) | دالة | _reviews | لا توجد Docstring. | ناقص | 78 | [SRC-6A7519AC10-L000078](../tests/test_answer_quality_comparison.py#L78) |
+| [tests/test_answer_quality_comparison.py](../tests/test_answer_quality_comparison.py#L111) | دالة | _full_run | لا توجد Docstring. | ناقص | 111 | [SRC-6A7519AC10-L000111](../tests/test_answer_quality_comparison.py#L111) |
+| [tests/test_answer_quality_comparison.py](../tests/test_answer_quality_comparison.py#L139) | دالة | test_comparison_measures_latency_tools_cost_and_human_reviewed_quality | لا توجد Docstring. | ناقص | 139 | [SRC-6A7519AC10-L000139](../tests/test_answer_quality_comparison.py#L139) |
+| [tests/test_answer_quality_comparison.py](../tests/test_answer_quality_comparison.py#L174) | دالة | test_missing_build_sha_and_review_data_cannot_claim_complete_acceptance | لا توجد Docstring. | ناقص | 174 | [SRC-6A7519AC10-L000174](../tests/test_answer_quality_comparison.py#L174) |
+| [tests/test_answer_quality_comparison.py](../tests/test_answer_quality_comparison.py#L188) | دالة | test_comparison_rejects_different_case_sets_and_questions | لا توجد Docstring. | ناقص | 188 | [SRC-6A7519AC10-L000188](../tests/test_answer_quality_comparison.py#L188) |
+| [tests/test_answer_quality_comparison.py](../tests/test_answer_quality_comparison.py#L202) | دالة | test_run_validation_rejects_duplicate_ids_and_invalid_latency | لا توجد Docstring. | ناقص | 202 | [SRC-6A7519AC10-L000202](../tests/test_answer_quality_comparison.py#L202) |
+| [tests/test_answer_quality_comparison.py](../tests/test_answer_quality_comparison.py#L216) | دالة | test_comparison_blocks_incomplete_required_tool_matrix_coverage | لا توجد Docstring. | ناقص | 216 | [SRC-6A7519AC10-L000216](../tests/test_answer_quality_comparison.py#L216) |
+| [tests/test_answer_quality_comparison.py](../tests/test_answer_quality_comparison.py#L233) | دالة | test_comparison_blocks_partially_reconciled_request_costs | لا توجد Docstring. | ناقص | 233 | [SRC-6A7519AC10-L000233](../tests/test_answer_quality_comparison.py#L233) |
+| [tests/test_answer_quality_comparison.py](../tests/test_answer_quality_comparison.py#L251) | دالة | test_quality_comparison_rejects_incomplete_human_review_coverage | لا توجد Docstring. | ناقص | 251 | [SRC-6A7519AC10-L000251](../tests/test_answer_quality_comparison.py#L251) |
+| [tests/test_answer_quality_comparison.py](../tests/test_answer_quality_comparison.py#L263) | دالة | test_human_review_must_match_the_exact_build_and_response | لا توجد Docstring. | ناقص | 263 | [SRC-6A7519AC10-L000263](../tests/test_answer_quality_comparison.py#L263) |
+| [tests/test_answer_quality_comparison.py](../tests/test_answer_quality_comparison.py#L292) | دالة | test_comparator_recomputes_run_response_fingerprint_before_accepting_review | لا توجد Docstring. | ناقص | 292 | [SRC-6A7519AC10-L000292](../tests/test_answer_quality_comparison.py#L292) |
+| [tests/test_answer_quality_comparison.py](../tests/test_answer_quality_comparison.py#L307) | دالة | test_comparison_requires_nonempty_recorded_question_text | لا توجد Docstring. | ناقص | 307 | [SRC-6A7519AC10-L000307](../tests/test_answer_quality_comparison.py#L307) |
 | [tests/test_answer_quality_corpus.py](../tests/test_answer_quality_corpus.py#L14) | متغير/ثابت Python | CORPUS_PATH | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 14 | [SRC-4CCB1F172B-L000014](../tests/test_answer_quality_corpus.py#L14) |
 | [tests/test_answer_quality_corpus.py](../tests/test_answer_quality_corpus.py#L15) | متغير/ثابت Python | DOCS_PATH | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 15 | [SRC-4CCB1F172B-L000015](../tests/test_answer_quality_corpus.py#L15) |
 | [tests/test_answer_quality_corpus.py](../tests/test_answer_quality_corpus.py#L17) | متغير/ثابت Python | REQUIRED_CASE_FIELDS | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 17 | [SRC-4CCB1F172B-L000017](../tests/test_answer_quality_corpus.py#L17) |
@@ -1142,17 +1153,22 @@
 | [tests/test_answer_quality_provider_usage.py](../tests/test_answer_quality_provider_usage.py#L56) | دالة | test_completion_records_provider_usage_without_retaining_provider_body.FakeResponse.__exit__ | لا توجد Docstring. | ناقص | 56 | [SRC-2477C41448-L000056](../tests/test_answer_quality_provider_usage.py#L56) |
 | [tests/test_answer_quality_provider_usage.py](../tests/test_answer_quality_provider_usage.py#L59) | دالة | test_completion_records_provider_usage_without_retaining_provider_body.FakeResponse.read | لا توجد Docstring. | ناقص | 59 | [SRC-2477C41448-L000059](../tests/test_answer_quality_provider_usage.py#L59) |
 | [tests/test_answer_quality_provider_usage.py](../tests/test_answer_quality_provider_usage.py#L89) | دالة | test_openrouter_cost_requires_real_hostname_boundary | لا توجد Docstring. | ناقص | 89 | [SRC-2477C41448-L000089](../tests/test_answer_quality_provider_usage.py#L89) |
-| [tests/test_answer_quality_review_scorecard.py](../tests/test_answer_quality_review_scorecard.py#L8) | متغير/ثابت Python | ROOT | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 8 | [SRC-D186ED3822-L000008](../tests/test_answer_quality_review_scorecard.py#L8) |
-| [tests/test_answer_quality_review_scorecard.py](../tests/test_answer_quality_review_scorecard.py#L9) | متغير/ثابت Python | SCRIPT | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 9 | [SRC-D186ED3822-L000009](../tests/test_answer_quality_review_scorecard.py#L9) |
-| [tests/test_answer_quality_review_scorecard.py](../tests/test_answer_quality_review_scorecard.py#L10) | متغير/ثابت Python | CORPUS_PATH | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 10 | [SRC-D186ED3822-L000010](../tests/test_answer_quality_review_scorecard.py#L10) |
-| [tests/test_answer_quality_review_scorecard.py](../tests/test_answer_quality_review_scorecard.py#L13) | دالة | load_module | لا توجد Docstring. | ناقص | 13 | [SRC-D186ED3822-L000013](../tests/test_answer_quality_review_scorecard.py#L13) |
-| [tests/test_answer_quality_review_scorecard.py](../tests/test_answer_quality_review_scorecard.py#L21) | دالة | corpus | لا توجد Docstring. | ناقص | 21 | [SRC-D186ED3822-L000021](../tests/test_answer_quality_review_scorecard.py#L21) |
-| [tests/test_answer_quality_review_scorecard.py](../tests/test_answer_quality_review_scorecard.py#L25) | دالة | test_manual_scorecard_aggregates_only_explicit_reviewed_metrics | لا توجد Docstring. | ناقص | 25 | [SRC-D186ED3822-L000025](../tests/test_answer_quality_review_scorecard.py#L25) |
-| [tests/test_answer_quality_review_scorecard.py](../tests/test_answer_quality_review_scorecard.py#L60) | دالة | test_scorecard_keeps_unmeasured_denominators_not_scorable | لا توجد Docstring. | ناقص | 60 | [SRC-D186ED3822-L000060](../tests/test_answer_quality_review_scorecard.py#L60) |
-| [tests/test_answer_quality_review_scorecard.py](../tests/test_answer_quality_review_scorecard.py#L75) | دالة | test_scorecard_rejects_numerator_larger_than_denominator | لا توجد Docstring. | ناقص | 75 | [SRC-D186ED3822-L000075](../tests/test_answer_quality_review_scorecard.py#L75) |
-| [tests/test_answer_quality_review_scorecard.py](../tests/test_answer_quality_review_scorecard.py#L88) | دالة | test_scorecard_rejects_unknown_case_ids_and_duplicate_reviews | لا توجد Docstring. | ناقص | 88 | [SRC-D186ED3822-L000088](../tests/test_answer_quality_review_scorecard.py#L88) |
-| [tests/test_answer_quality_review_scorecard.py](../tests/test_answer_quality_review_scorecard.py#L100) | دالة | test_not_tested_cases_must_not_carry_metric_scores | لا توجد Docstring. | ناقص | 100 | [SRC-D186ED3822-L000100](../tests/test_answer_quality_review_scorecard.py#L100) |
-| [tests/test_answer_quality_review_scorecard.py](../tests/test_answer_quality_review_scorecard.py#L110) | دالة | test_scorecard_cli_writes_a_machine_readable_summary | لا توجد Docstring. | ناقص | 110 | [SRC-D186ED3822-L000110](../tests/test_answer_quality_review_scorecard.py#L110) |
+| [tests/test_answer_quality_review_scorecard.py](../tests/test_answer_quality_review_scorecard.py#L9) | متغير/ثابت Python | ROOT | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 9 | [SRC-D186ED3822-L000009](../tests/test_answer_quality_review_scorecard.py#L9) |
+| [tests/test_answer_quality_review_scorecard.py](../tests/test_answer_quality_review_scorecard.py#L10) | متغير/ثابت Python | SCRIPT | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 10 | [SRC-D186ED3822-L000010](../tests/test_answer_quality_review_scorecard.py#L10) |
+| [tests/test_answer_quality_review_scorecard.py](../tests/test_answer_quality_review_scorecard.py#L11) | متغير/ثابت Python | CORPUS_PATH | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 11 | [SRC-D186ED3822-L000011](../tests/test_answer_quality_review_scorecard.py#L11) |
+| [tests/test_answer_quality_review_scorecard.py](../tests/test_answer_quality_review_scorecard.py#L14) | دالة | load_module | لا توجد Docstring. | ناقص | 14 | [SRC-D186ED3822-L000014](../tests/test_answer_quality_review_scorecard.py#L14) |
+| [tests/test_answer_quality_review_scorecard.py](../tests/test_answer_quality_review_scorecard.py#L22) | دالة | corpus | لا توجد Docstring. | ناقص | 22 | [SRC-D186ED3822-L000022](../tests/test_answer_quality_review_scorecard.py#L22) |
+| [tests/test_answer_quality_review_scorecard.py](../tests/test_answer_quality_review_scorecard.py#L26) | دالة | _reviewed | لا توجد Docstring. | ناقص | 26 | [SRC-D186ED3822-L000026](../tests/test_answer_quality_review_scorecard.py#L26) |
+| [tests/test_answer_quality_review_scorecard.py](../tests/test_answer_quality_review_scorecard.py#L38) | دالة | _envelope | لا توجد Docstring. | ناقص | 38 | [SRC-D186ED3822-L000038](../tests/test_answer_quality_review_scorecard.py#L38) |
+| [tests/test_answer_quality_review_scorecard.py](../tests/test_answer_quality_review_scorecard.py#L49) | دالة | test_manual_scorecard_aggregates_only_explicit_reviewed_metrics | لا توجد Docstring. | ناقص | 49 | [SRC-D186ED3822-L000049](../tests/test_answer_quality_review_scorecard.py#L49) |
+| [tests/test_answer_quality_review_scorecard.py](../tests/test_answer_quality_review_scorecard.py#L78) | دالة | test_scorecard_keeps_unmeasured_denominators_not_scorable | لا توجد Docstring. | ناقص | 78 | [SRC-D186ED3822-L000078](../tests/test_answer_quality_review_scorecard.py#L78) |
+| [tests/test_answer_quality_review_scorecard.py](../tests/test_answer_quality_review_scorecard.py#L92) | دالة | test_scorecard_rejects_numerator_larger_than_denominator | لا توجد Docstring. | ناقص | 92 | [SRC-D186ED3822-L000092](../tests/test_answer_quality_review_scorecard.py#L92) |
+| [tests/test_answer_quality_review_scorecard.py](../tests/test_answer_quality_review_scorecard.py#L104) | دالة | test_scorecard_rejects_unknown_case_ids_and_duplicate_reviews | لا توجد Docstring. | ناقص | 104 | [SRC-D186ED3822-L000104](../tests/test_answer_quality_review_scorecard.py#L104) |
+| [tests/test_answer_quality_review_scorecard.py](../tests/test_answer_quality_review_scorecard.py#L116) | دالة | test_not_tested_cases_must_not_carry_metric_scores | لا توجد Docstring. | ناقص | 116 | [SRC-D186ED3822-L000116](../tests/test_answer_quality_review_scorecard.py#L116) |
+| [tests/test_answer_quality_review_scorecard.py](../tests/test_answer_quality_review_scorecard.py#L126) | دالة | test_reviewed_case_requires_valid_provenance_and_explicit_utc_timestamp | لا توجد Docstring. | ناقص | 126 | [SRC-D186ED3822-L000126](../tests/test_answer_quality_review_scorecard.py#L126) |
+| [tests/test_answer_quality_review_scorecard.py](../tests/test_answer_quality_review_scorecard.py#L136) | دالة | test_review_scorecard_rejects_personal_email_as_reviewer_identity | لا توجد Docstring. | ناقص | 136 | [SRC-D186ED3822-L000136](../tests/test_answer_quality_review_scorecard.py#L136) |
+| [tests/test_answer_quality_review_scorecard.py](../tests/test_answer_quality_review_scorecard.py#L144) | دالة | test_review_envelope_must_match_benchmark_identity | لا توجد Docstring. | ناقص | 144 | [SRC-D186ED3822-L000144](../tests/test_answer_quality_review_scorecard.py#L144) |
+| [tests/test_answer_quality_review_scorecard.py](../tests/test_answer_quality_review_scorecard.py#L152) | دالة | test_scorecard_cli_writes_a_machine_readable_summary | لا توجد Docstring. | ناقص | 152 | [SRC-D186ED3822-L000152](../tests/test_answer_quality_review_scorecard.py#L152) |
 | [tests/test_answer_quality_runner.py](../tests/test_answer_quality_runner.py#L11) | متغير/ثابت Python | ROOT | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 11 | [SRC-B3062EB677-L000011](../tests/test_answer_quality_runner.py#L11) |
 | [tests/test_answer_quality_runner.py](../tests/test_answer_quality_runner.py#L12) | متغير/ثابت Python | SCRIPT | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 12 | [SRC-B3062EB677-L000012](../tests/test_answer_quality_runner.py#L12) |
 | [tests/test_answer_quality_runner.py](../tests/test_answer_quality_runner.py#L13) | متغير/ثابت Python | CORPUS | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 13 | [SRC-B3062EB677-L000013](../tests/test_answer_quality_runner.py#L13) |
@@ -1167,28 +1183,29 @@
 | [tests/test_answer_quality_runner.py](../tests/test_answer_quality_runner.py#L92) | دالة | test_redact_secrets_strips_token_value | لا توجد Docstring. | ناقص | 92 | [SRC-B3062EB677-L000092](../tests/test_answer_quality_runner.py#L92) |
 | [tests/test_answer_quality_runner.py](../tests/test_answer_quality_runner.py#L101) | دالة | test_live_records_not_tested_not_pass | Even on HTTP 200, quality status stays NOT_TESTED (no keyword auto-PASS). | موثق | 101 | [SRC-B3062EB677-L000101](../tests/test_answer_quality_runner.py#L101) |
 | [tests/test_answer_quality_runner.py](../tests/test_answer_quality_runner.py#L105) | دالة | test_live_records_not_tested_not_pass.fake_post | لا توجد Docstring. | ناقص | 105 | [SRC-B3062EB677-L000105](../tests/test_answer_quality_runner.py#L105) |
-| [tests/test_answer_quality_runner.py](../tests/test_answer_quality_runner.py#L139) | دالة | test_validate_base_url_rejects_non_loopback_http | لا توجد Docstring. | ناقص | 139 | [SRC-B3062EB677-L000139](../tests/test_answer_quality_runner.py#L139) |
-| [tests/test_answer_quality_runner.py](../tests/test_answer_quality_runner.py#L154) | دالة | test_validate_base_url_rejects_ambiguous_or_credential_bearing_urls | لا توجد Docstring. | ناقص | 154 | [SRC-B3062EB677-L000154](../tests/test_answer_quality_runner.py#L154) |
-| [tests/test_answer_quality_runner.py](../tests/test_answer_quality_runner.py#L160) | دالة | test_remote_bearer_token_requires_exact_allowlisted_https_origin | لا توجد Docstring. | ناقص | 160 | [SRC-B3062EB677-L000160](../tests/test_answer_quality_runner.py#L160) |
-| [tests/test_answer_quality_runner.py](../tests/test_answer_quality_runner.py#L172) | دالة | test_remote_token_origin_comparison_normalizes_default_https_port | لا توجد Docstring. | ناقص | 172 | [SRC-B3062EB677-L000172](../tests/test_answer_quality_runner.py#L172) |
-| [tests/test_answer_quality_runner.py](../tests/test_answer_quality_runner.py#L181) | دالة | test_redirect_handler_refuses_following_redirects | لا توجد Docstring. | ناقص | 181 | [SRC-B3062EB677-L000181](../tests/test_answer_quality_runner.py#L181) |
-| [tests/test_answer_quality_runner.py](../tests/test_answer_quality_runner.py#L194) | دالة | test_live_rejects_unapproved_remote_url_before_network | لا توجد Docstring. | ناقص | 194 | [SRC-B3062EB677-L000194](../tests/test_answer_quality_runner.py#L194) |
-| [tests/test_answer_quality_runner.py](../tests/test_answer_quality_runner.py#L211) | دالة | test_live_transport_error_still_not_pass | لا توجد Docstring. | ناقص | 211 | [SRC-B3062EB677-L000211](../tests/test_answer_quality_runner.py#L211) |
-| [tests/test_answer_quality_runner.py](../tests/test_answer_quality_runner.py#L214) | دالة | test_live_transport_error_still_not_pass.fake_post | لا توجد Docstring. | ناقص | 214 | [SRC-B3062EB677-L000214](../tests/test_answer_quality_runner.py#L214) |
-| [tests/test_answer_quality_runner.py](../tests/test_answer_quality_runner.py#L239) | دالة | test_response_metrics_separates_tool_status_from_http_success | لا توجد Docstring. | ناقص | 239 | [SRC-B3062EB677-L000239](../tests/test_answer_quality_runner.py#L239) |
-| [tests/test_answer_quality_runner.py](../tests/test_answer_quality_runner.py#L310) | دالة | test_search_success_label_requires_returned_source_rows | لا توجد Docstring. | ناقص | 310 | [SRC-B3062EB677-L000310](../tests/test_answer_quality_runner.py#L310) |
-| [tests/test_answer_quality_runner.py](../tests/test_answer_quality_runner.py#L325) | دالة | test_request_cost_ledger_accepts_explicit_full_request_usd_reconciliation | لا توجد Docstring. | ناقص | 325 | [SRC-B3062EB677-L000325](../tests/test_answer_quality_runner.py#L325) |
-| [tests/test_answer_quality_runner.py](../tests/test_answer_quality_runner.py#L353) | دالة | test_request_cost_ledger_rejects_unverifiable_values | لا توجد Docstring. | ناقص | 353 | [SRC-B3062EB677-L000353](../tests/test_answer_quality_runner.py#L353) |
-| [tests/test_answer_quality_runner.py](../tests/test_answer_quality_runner.py#L361) | دالة | test_live_refuses_build_sha_mismatch_before_posting | لا توجد Docstring. | ناقص | 361 | [SRC-B3062EB677-L000361](../tests/test_answer_quality_runner.py#L361) |
-| [tests/test_answer_quality_runner.py](../tests/test_answer_quality_runner.py#L365) | دالة | test_live_refuses_build_sha_mismatch_before_posting.fake_post | لا توجد Docstring. | ناقص | 365 | [SRC-B3062EB677-L000365](../tests/test_answer_quality_runner.py#L365) |
-| [tests/test_answer_quality_runner.py](../tests/test_answer_quality_runner.py#L380) | دالة | test_live_refuses_unknown_health_build_sha_before_posting | لا توجد Docstring. | ناقص | 380 | [SRC-B3062EB677-L000380](../tests/test_answer_quality_runner.py#L380) |
-| [tests/test_answer_quality_runner.py](../tests/test_answer_quality_runner.py#L384) | دالة | test_live_refuses_unknown_health_build_sha_before_posting.fake_post | لا توجد Docstring. | ناقص | 384 | [SRC-B3062EB677-L000384](../tests/test_answer_quality_runner.py#L384) |
-| [tests/test_answer_quality_runner.py](../tests/test_answer_quality_runner.py#L388) | دالة | test_live_refuses_unknown_health_build_sha_before_posting.unknown_sha | لا توجد Docstring. | ناقص | 388 | [SRC-B3062EB677-L000388](../tests/test_answer_quality_runner.py#L388) |
-| [tests/test_answer_quality_runner.py](../tests/test_answer_quality_runner.py#L401) | دالة | test_get_verified_build_sha_requires_full_api_health_identity | لا توجد Docstring. | ناقص | 401 | [SRC-B3062EB677-L000401](../tests/test_answer_quality_runner.py#L401) |
-| [tests/test_answer_quality_runner.py](../tests/test_answer_quality_runner.py#L405) | كلاس | test_get_verified_build_sha_requires_full_api_health_identity.FakeResponse | لا توجد Docstring. | ناقص | 405 | [SRC-B3062EB677-L000405](../tests/test_answer_quality_runner.py#L405) |
-| [tests/test_answer_quality_runner.py](../tests/test_answer_quality_runner.py#L408) | دالة | test_get_verified_build_sha_requires_full_api_health_identity.FakeResponse.__enter__ | لا توجد Docstring. | ناقص | 408 | [SRC-B3062EB677-L000408](../tests/test_answer_quality_runner.py#L408) |
-| [tests/test_answer_quality_runner.py](../tests/test_answer_quality_runner.py#L411) | دالة | test_get_verified_build_sha_requires_full_api_health_identity.FakeResponse.__exit__ | لا توجد Docstring. | ناقص | 411 | [SRC-B3062EB677-L000411](../tests/test_answer_quality_runner.py#L411) |
-| [tests/test_answer_quality_runner.py](../tests/test_answer_quality_runner.py#L414) | دالة | test_get_verified_build_sha_requires_full_api_health_identity.FakeResponse.read | لا توجد Docstring. | ناقص | 414 | [SRC-B3062EB677-L000414](../tests/test_answer_quality_runner.py#L414) |
+| [tests/test_answer_quality_runner.py](../tests/test_answer_quality_runner.py#L143) | دالة | test_validate_base_url_rejects_non_loopback_http | لا توجد Docstring. | ناقص | 143 | [SRC-B3062EB677-L000143](../tests/test_answer_quality_runner.py#L143) |
+| [tests/test_answer_quality_runner.py](../tests/test_answer_quality_runner.py#L158) | دالة | test_validate_base_url_rejects_ambiguous_or_credential_bearing_urls | لا توجد Docstring. | ناقص | 158 | [SRC-B3062EB677-L000158](../tests/test_answer_quality_runner.py#L158) |
+| [tests/test_answer_quality_runner.py](../tests/test_answer_quality_runner.py#L164) | دالة | test_remote_bearer_token_requires_exact_allowlisted_https_origin | لا توجد Docstring. | ناقص | 164 | [SRC-B3062EB677-L000164](../tests/test_answer_quality_runner.py#L164) |
+| [tests/test_answer_quality_runner.py](../tests/test_answer_quality_runner.py#L176) | دالة | test_remote_token_origin_comparison_normalizes_default_https_port | لا توجد Docstring. | ناقص | 176 | [SRC-B3062EB677-L000176](../tests/test_answer_quality_runner.py#L176) |
+| [tests/test_answer_quality_runner.py](../tests/test_answer_quality_runner.py#L185) | دالة | test_redirect_handler_refuses_following_redirects | لا توجد Docstring. | ناقص | 185 | [SRC-B3062EB677-L000185](../tests/test_answer_quality_runner.py#L185) |
+| [tests/test_answer_quality_runner.py](../tests/test_answer_quality_runner.py#L198) | دالة | test_live_rejects_unapproved_remote_url_before_network | لا توجد Docstring. | ناقص | 198 | [SRC-B3062EB677-L000198](../tests/test_answer_quality_runner.py#L198) |
+| [tests/test_answer_quality_runner.py](../tests/test_answer_quality_runner.py#L215) | دالة | test_live_transport_error_still_not_pass | لا توجد Docstring. | ناقص | 215 | [SRC-B3062EB677-L000215](../tests/test_answer_quality_runner.py#L215) |
+| [tests/test_answer_quality_runner.py](../tests/test_answer_quality_runner.py#L218) | دالة | test_live_transport_error_still_not_pass.fake_post | لا توجد Docstring. | ناقص | 218 | [SRC-B3062EB677-L000218](../tests/test_answer_quality_runner.py#L218) |
+| [tests/test_answer_quality_runner.py](../tests/test_answer_quality_runner.py#L243) | دالة | test_response_fingerprint_is_canonical_and_payload_sensitive | لا توجد Docstring. | ناقص | 243 | [SRC-B3062EB677-L000243](../tests/test_answer_quality_runner.py#L243) |
+| [tests/test_answer_quality_runner.py](../tests/test_answer_quality_runner.py#L253) | دالة | test_response_metrics_separates_tool_status_from_http_success | لا توجد Docstring. | ناقص | 253 | [SRC-B3062EB677-L000253](../tests/test_answer_quality_runner.py#L253) |
+| [tests/test_answer_quality_runner.py](../tests/test_answer_quality_runner.py#L324) | دالة | test_search_success_label_requires_returned_source_rows | لا توجد Docstring. | ناقص | 324 | [SRC-B3062EB677-L000324](../tests/test_answer_quality_runner.py#L324) |
+| [tests/test_answer_quality_runner.py](../tests/test_answer_quality_runner.py#L339) | دالة | test_request_cost_ledger_accepts_explicit_full_request_usd_reconciliation | لا توجد Docstring. | ناقص | 339 | [SRC-B3062EB677-L000339](../tests/test_answer_quality_runner.py#L339) |
+| [tests/test_answer_quality_runner.py](../tests/test_answer_quality_runner.py#L367) | دالة | test_request_cost_ledger_rejects_unverifiable_values | لا توجد Docstring. | ناقص | 367 | [SRC-B3062EB677-L000367](../tests/test_answer_quality_runner.py#L367) |
+| [tests/test_answer_quality_runner.py](../tests/test_answer_quality_runner.py#L375) | دالة | test_live_refuses_build_sha_mismatch_before_posting | لا توجد Docstring. | ناقص | 375 | [SRC-B3062EB677-L000375](../tests/test_answer_quality_runner.py#L375) |
+| [tests/test_answer_quality_runner.py](../tests/test_answer_quality_runner.py#L379) | دالة | test_live_refuses_build_sha_mismatch_before_posting.fake_post | لا توجد Docstring. | ناقص | 379 | [SRC-B3062EB677-L000379](../tests/test_answer_quality_runner.py#L379) |
+| [tests/test_answer_quality_runner.py](../tests/test_answer_quality_runner.py#L394) | دالة | test_live_refuses_unknown_health_build_sha_before_posting | لا توجد Docstring. | ناقص | 394 | [SRC-B3062EB677-L000394](../tests/test_answer_quality_runner.py#L394) |
+| [tests/test_answer_quality_runner.py](../tests/test_answer_quality_runner.py#L398) | دالة | test_live_refuses_unknown_health_build_sha_before_posting.fake_post | لا توجد Docstring. | ناقص | 398 | [SRC-B3062EB677-L000398](../tests/test_answer_quality_runner.py#L398) |
+| [tests/test_answer_quality_runner.py](../tests/test_answer_quality_runner.py#L402) | دالة | test_live_refuses_unknown_health_build_sha_before_posting.unknown_sha | لا توجد Docstring. | ناقص | 402 | [SRC-B3062EB677-L000402](../tests/test_answer_quality_runner.py#L402) |
+| [tests/test_answer_quality_runner.py](../tests/test_answer_quality_runner.py#L415) | دالة | test_get_verified_build_sha_requires_full_api_health_identity | لا توجد Docstring. | ناقص | 415 | [SRC-B3062EB677-L000415](../tests/test_answer_quality_runner.py#L415) |
+| [tests/test_answer_quality_runner.py](../tests/test_answer_quality_runner.py#L419) | كلاس | test_get_verified_build_sha_requires_full_api_health_identity.FakeResponse | لا توجد Docstring. | ناقص | 419 | [SRC-B3062EB677-L000419](../tests/test_answer_quality_runner.py#L419) |
+| [tests/test_answer_quality_runner.py](../tests/test_answer_quality_runner.py#L422) | دالة | test_get_verified_build_sha_requires_full_api_health_identity.FakeResponse.__enter__ | لا توجد Docstring. | ناقص | 422 | [SRC-B3062EB677-L000422](../tests/test_answer_quality_runner.py#L422) |
+| [tests/test_answer_quality_runner.py](../tests/test_answer_quality_runner.py#L425) | دالة | test_get_verified_build_sha_requires_full_api_health_identity.FakeResponse.__exit__ | لا توجد Docstring. | ناقص | 425 | [SRC-B3062EB677-L000425](../tests/test_answer_quality_runner.py#L425) |
+| [tests/test_answer_quality_runner.py](../tests/test_answer_quality_runner.py#L428) | دالة | test_get_verified_build_sha_requires_full_api_health_identity.FakeResponse.read | لا توجد Docstring. | ناقص | 428 | [SRC-B3062EB677-L000428](../tests/test_answer_quality_runner.py#L428) |
 | [tests/test_answer_quality_unknown_tool_status.py](../tests/test_answer_quality_unknown_tool_status.py#L6) | متغير/ثابت Python | ROOT | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 6 | [SRC-B0DE4359ED-L000006](../tests/test_answer_quality_unknown_tool_status.py#L6) |
 | [tests/test_answer_quality_unknown_tool_status.py](../tests/test_answer_quality_unknown_tool_status.py#L7) | متغير/ثابت Python | SCRIPT | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 7 | [SRC-B0DE4359ED-L000007](../tests/test_answer_quality_unknown_tool_status.py#L7) |
 | [tests/test_answer_quality_unknown_tool_status.py](../tests/test_answer_quality_unknown_tool_status.py#L10) | دالة | test_unknown_required_tool_status_is_not_complete | لا توجد Docstring. | ناقص | 10 | [SRC-B0DE4359ED-L000010](../tests/test_answer_quality_unknown_tool_status.py#L10) |
@@ -1685,14 +1702,15 @@
 | [tests/test_model_provider_failover.py](../tests/test_model_provider_failover.py#L28) | دالة | _clear_model_environment | لا توجد Docstring. | ناقص | 28 | [SRC-D67DCEB693-L000028](../tests/test_model_provider_failover.py#L28) |
 | [tests/test_model_provider_failover.py](../tests/test_model_provider_failover.py#L48) | دالة | test_model_provider_configuration_uses_documented_model_defaults | لا توجد Docstring. | ناقص | 48 | [SRC-D67DCEB693-L000048](../tests/test_model_provider_failover.py#L48) |
 | [tests/test_model_provider_failover.py](../tests/test_model_provider_failover.py#L70) | دالة | test_gemini_only_configuration_uses_gemini_models_without_openrouter_fallback | لا توجد Docstring. | ناقص | 70 | [SRC-D67DCEB693-L000070](../tests/test_model_provider_failover.py#L70) |
-| [tests/test_model_provider_failover.py](../tests/test_model_provider_failover.py#L87) | دالة | test_model_provider_failover_uses_gemini_after_primary_failure | لا توجد Docstring. | ناقص | 87 | [SRC-D67DCEB693-L000087](../tests/test_model_provider_failover.py#L87) |
-| [tests/test_model_provider_failover.py](../tests/test_model_provider_failover.py#L94) | دالة | test_model_provider_failover_uses_gemini_after_primary_failure.fake_open | لا توجد Docstring. | ناقص | 94 | [SRC-D67DCEB693-L000094](../tests/test_model_provider_failover.py#L94) |
-| [tests/test_model_provider_failover.py](../tests/test_model_provider_failover.py#L119) | دالة | test_model_provider_failover_reaches_mistral_after_gemini_failure | لا توجد Docstring. | ناقص | 119 | [SRC-D67DCEB693-L000119](../tests/test_model_provider_failover.py#L119) |
-| [tests/test_model_provider_failover.py](../tests/test_model_provider_failover.py#L127) | دالة | test_model_provider_failover_reaches_mistral_after_gemini_failure.fake_open | لا توجد Docstring. | ناقص | 127 | [SRC-D67DCEB693-L000127](../tests/test_model_provider_failover.py#L127) |
-| [tests/test_model_provider_failover.py](../tests/test_model_provider_failover.py#L151) | دالة | test_semantic_verifier_request_does_not_fail_over_to_another_provider | لا توجد Docstring. | ناقص | 151 | [SRC-D67DCEB693-L000151](../tests/test_model_provider_failover.py#L151) |
-| [tests/test_model_provider_failover.py](../tests/test_model_provider_failover.py#L158) | دالة | test_semantic_verifier_request_does_not_fail_over_to_another_provider.fake_open | لا توجد Docstring. | ناقص | 158 | [SRC-D67DCEB693-L000158](../tests/test_model_provider_failover.py#L158) |
-| [tests/test_model_provider_failover.py](../tests/test_model_provider_failover.py#L177) | دالة | test_openrouter_web_search_tool_is_not_sent_to_fallback_provider | لا توجد Docstring. | ناقص | 177 | [SRC-D67DCEB693-L000177](../tests/test_model_provider_failover.py#L177) |
-| [tests/test_model_provider_failover.py](../tests/test_model_provider_failover.py#L185) | دالة | test_openrouter_web_search_tool_is_not_sent_to_fallback_provider.fake_open | لا توجد Docstring. | ناقص | 185 | [SRC-D67DCEB693-L000185](../tests/test_model_provider_failover.py#L185) |
+| [tests/test_model_provider_failover.py](../tests/test_model_provider_failover.py#L87) | دالة | test_gemini_primary_honors_explicit_distinct_verifier_model | لا توجد Docstring. | ناقص | 87 | [SRC-D67DCEB693-L000087](../tests/test_model_provider_failover.py#L87) |
+| [tests/test_model_provider_failover.py](../tests/test_model_provider_failover.py#L102) | دالة | test_model_provider_failover_uses_gemini_after_primary_failure | لا توجد Docstring. | ناقص | 102 | [SRC-D67DCEB693-L000102](../tests/test_model_provider_failover.py#L102) |
+| [tests/test_model_provider_failover.py](../tests/test_model_provider_failover.py#L109) | دالة | test_model_provider_failover_uses_gemini_after_primary_failure.fake_open | لا توجد Docstring. | ناقص | 109 | [SRC-D67DCEB693-L000109](../tests/test_model_provider_failover.py#L109) |
+| [tests/test_model_provider_failover.py](../tests/test_model_provider_failover.py#L134) | دالة | test_model_provider_failover_reaches_mistral_after_gemini_failure | لا توجد Docstring. | ناقص | 134 | [SRC-D67DCEB693-L000134](../tests/test_model_provider_failover.py#L134) |
+| [tests/test_model_provider_failover.py](../tests/test_model_provider_failover.py#L142) | دالة | test_model_provider_failover_reaches_mistral_after_gemini_failure.fake_open | لا توجد Docstring. | ناقص | 142 | [SRC-D67DCEB693-L000142](../tests/test_model_provider_failover.py#L142) |
+| [tests/test_model_provider_failover.py](../tests/test_model_provider_failover.py#L166) | دالة | test_semantic_verifier_request_does_not_fail_over_to_another_provider | لا توجد Docstring. | ناقص | 166 | [SRC-D67DCEB693-L000166](../tests/test_model_provider_failover.py#L166) |
+| [tests/test_model_provider_failover.py](../tests/test_model_provider_failover.py#L173) | دالة | test_semantic_verifier_request_does_not_fail_over_to_another_provider.fake_open | لا توجد Docstring. | ناقص | 173 | [SRC-D67DCEB693-L000173](../tests/test_model_provider_failover.py#L173) |
+| [tests/test_model_provider_failover.py](../tests/test_model_provider_failover.py#L192) | دالة | test_openrouter_web_search_tool_is_not_sent_to_fallback_provider | لا توجد Docstring. | ناقص | 192 | [SRC-D67DCEB693-L000192](../tests/test_model_provider_failover.py#L192) |
+| [tests/test_model_provider_failover.py](../tests/test_model_provider_failover.py#L200) | دالة | test_openrouter_web_search_tool_is_not_sent_to_fallback_provider.fake_open | لا توجد Docstring. | ناقص | 200 | [SRC-D67DCEB693-L000200](../tests/test_model_provider_failover.py#L200) |
 | [tests/test_multitenant.py](../tests/test_multitenant.py#L13) | دالة | _tenant_member | لا توجد Docstring. | ناقص | 13 | [SRC-1521F490CA-L000013](../tests/test_multitenant.py#L13) |
 | [tests/test_multitenant.py](../tests/test_multitenant.py#L21) | دالة | test_tenant_scoped_fingerprints_reads_updates_and_exports | لا توجد Docstring. | ناقص | 21 | [SRC-1521F490CA-L000021](../tests/test_multitenant.py#L21) |
 | [tests/test_multitenant.py](../tests/test_multitenant.py#L64) | دالة | test_api_tokens_resolve_only_active_tenant_memberships | لا توجد Docstring. | ناقص | 64 | [SRC-1521F490CA-L000064](../tests/test_multitenant.py#L64) |
@@ -1757,6 +1775,16 @@
 | [tests/test_postgres_store.py](../tests/test_postgres_store.py#L174) | دالة | test_postgres_records_survive_a_new_python_process | لا توجد Docstring. | ناقص | 174 | [SRC-851E7A87D6-L000174](../tests/test_postgres_store.py#L174) |
 | [tests/test_prospects_dashboard.py](../tests/test_prospects_dashboard.py#L16) | دالة | prospects_api | لا توجد Docstring. | ناقص | 16 | [SRC-8AC00E92F4-L000016](../tests/test_prospects_dashboard.py#L16) |
 | [tests/test_prospects_dashboard.py](../tests/test_prospects_dashboard.py#L39) | دالة | test_prospects_dashboard_is_served_by_the_application | لا توجد Docstring. | ناقص | 39 | [SRC-8AC00E92F4-L000039](../tests/test_prospects_dashboard.py#L39) |
+| [tests/test_prospects_ui_regressions.py](../tests/test_prospects_ui_regressions.py#L7) | متغير/ثابت Python | ROOT | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 7 | [SRC-3F58489BE1-L000007](../tests/test_prospects_ui_regressions.py#L7) |
+| [tests/test_prospects_ui_regressions.py](../tests/test_prospects_ui_regressions.py#L10) | دالة | inline_script | لا توجد Docstring. | ناقص | 10 | [SRC-3F58489BE1-L000010](../tests/test_prospects_ui_regressions.py#L10) |
+| [tests/test_prospects_ui_regressions.py](../tests/test_prospects_ui_regressions.py#L17) | دالة | function_source | لا توجد Docstring. | ناقص | 17 | [SRC-3F58489BE1-L000017](../tests/test_prospects_ui_regressions.py#L17) |
+| [tests/test_prospects_ui_regressions.py](../tests/test_prospects_ui_regressions.py#L30) | دالة | test_prospects_api_discards_responses_from_an_expired_session | لا توجد Docstring. | ناقص | 30 | [SRC-3F58489BE1-L000030](../tests/test_prospects_ui_regressions.py#L30) |
+| [tests/test_prospects_ui_regressions.py](../tests/test_prospects_ui_regressions.py#L37) | دالة | test_session_invalidation_clears_tenant_scoped_ui_state_and_detail | لا توجد Docstring. | ناقص | 37 | [SRC-3F58489BE1-L000037](../tests/test_prospects_ui_regressions.py#L37) |
+| [tests/test_prospects_ui_regressions.py](../tests/test_prospects_ui_regressions.py#L54) | دالة | test_prospects_load_does_not_apply_or_surface_a_stale_session_failure | لا توجد Docstring. | ناقص | 54 | [SRC-3F58489BE1-L000054](../tests/test_prospects_ui_regressions.py#L54) |
+| [tests/test_prospects_ui_regressions.py](../tests/test_prospects_ui_regressions.py#L63) | دالة | test_prospects_session_reset_invalidates_in_flight_loads | لا توجد Docstring. | ناقص | 63 | [SRC-3F58489BE1-L000063](../tests/test_prospects_ui_regressions.py#L63) |
+| [tests/test_prospects_ui_regressions.py](../tests/test_prospects_ui_regressions.py#L70) | دالة | test_prospects_login_invalidates_pending_requests_before_authenticating | لا توجد Docstring. | ناقص | 70 | [SRC-3F58489BE1-L000070](../tests/test_prospects_ui_regressions.py#L70) |
+| [tests/test_prospects_ui_regressions.py](../tests/test_prospects_ui_regressions.py#L78) | دالة | test_prospects_dashboard_exposes_server_side_logout_and_clears_local_data | لا توجد Docstring. | ناقص | 78 | [SRC-3F58489BE1-L000078](../tests/test_prospects_ui_regressions.py#L78) |
+| [tests/test_prospects_ui_regressions.py](../tests/test_prospects_ui_regressions.py#L87) | دالة | test_prospects_dashboard_never_injects_lead_text_as_html_and_opens_links_safely | لا توجد Docstring. | ناقص | 87 | [SRC-3F58489BE1-L000087](../tests/test_prospects_ui_regressions.py#L87) |
 | [tests/test_proxy_origin.py](../tests/test_proxy_origin.py#L10) | متغير/ثابت Python | TOKEN | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 10 | [SRC-B106ADC5EF-L000010](../tests/test_proxy_origin.py#L10) |
 | [tests/test_proxy_origin.py](../tests/test_proxy_origin.py#L11) | متغير/ثابت Python | PUBLIC_NAME | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 11 | [SRC-B106ADC5EF-L000011](../tests/test_proxy_origin.py#L11) |
 | [tests/test_proxy_origin.py](../tests/test_proxy_origin.py#L14) | دالة | port | لا توجد Docstring. | ناقص | 14 | [SRC-B106ADC5EF-L000014](../tests/test_proxy_origin.py#L14) |
@@ -1986,6 +2014,8 @@
 | [tests/test_semantic_claim_verifier.py](../tests/test_semantic_claim_verifier.py#L300) | دالة | test_extremely_large_citation_index_fails_closed_without_integer_conversion | لا توجد Docstring. | ناقص | 300 | [SRC-AC9D8384E8-L000300](../tests/test_semantic_claim_verifier.py#L300) |
 | [tests/test_semantic_claim_verifier.py](../tests/test_semantic_claim_verifier.py#L308) | دالة | test_invalid_source_record_cannot_shift_citation_indexes | لا توجد Docstring. | ناقص | 308 | [SRC-AC9D8384E8-L000308](../tests/test_semantic_claim_verifier.py#L308) |
 | [tests/test_semantic_claim_verifier.py](../tests/test_semantic_claim_verifier.py#L321) | دالة | test_model_cannot_reclassify_an_uncited_factual_sentence_as_non_factual | لا توجد Docstring. | ناقص | 321 | [SRC-AC9D8384E8-L000321](../tests/test_semantic_claim_verifier.py#L321) |
+| [tests/test_semantic_claim_verifier.py](../tests/test_semantic_claim_verifier.py#L335) | دالة | test_injected_question_and_source_text_remain_confined_to_user_json_payload | لا توجد Docstring. | ناقص | 335 | [SRC-AC9D8384E8-L000335](../tests/test_semantic_claim_verifier.py#L335) |
+| [tests/test_semantic_claim_verifier.py](../tests/test_semantic_claim_verifier.py#L366) | دالة | test_deterministic_screen_fails_closed_on_malformed_numeric_integrity_count | لا توجد Docstring. | ناقص | 366 | [SRC-AC9D8384E8-L000366](../tests/test_semantic_claim_verifier.py#L366) |
 | [tests/test_source_metadata_audit.py](../tests/test_source_metadata_audit.py#L6) | دالة | test_population_question_reports_missing_url_publication_date_period_and_scope | لا توجد Docstring. | ناقص | 6 | [SRC-D033B34F41-L000006](../tests/test_source_metadata_audit.py#L6) |
 | [tests/test_source_metadata_audit.py](../tests/test_source_metadata_audit.py#L29) | دالة | test_population_source_metadata_presence_does_not_claim_truth_verification | لا توجد Docstring. | ناقص | 29 | [SRC-D033B34F41-L000029](../tests/test_source_metadata_audit.py#L29) |
 | [tests/test_source_metadata_audit.py](../tests/test_source_metadata_audit.py#L57) | دالة | test_zero_sources_are_not_reported_as_metadata_complete | لا توجد Docstring. | ناقص | 57 | [SRC-D033B34F41-L000057](../tests/test_source_metadata_audit.py#L57) |
@@ -2384,6 +2414,8 @@
 | [tests/test_workspace_ui_regressions.py](../tests/test_workspace_ui_regressions.py#L79) | دالة | test_discovery_signal_save_distinguishes_saved_from_refresh_failure | لا توجد Docstring. | ناقص | 79 | [SRC-F7BF7F2B46-L000079](../tests/test_workspace_ui_regressions.py#L79) |
 | [tests/test_workspace_ui_regressions.py](../tests/test_workspace_ui_regressions.py#L85) | دالة | test_discovery_history_refresh_failure_keeps_the_saved_run_visible | لا توجد Docstring. | ناقص | 85 | [SRC-F7BF7F2B46-L000085](../tests/test_workspace_ui_regressions.py#L85) |
 | [tests/test_workspace_ui_regressions.py](../tests/test_workspace_ui_regressions.py#L92) | دالة | test_workspace_chat_links_each_inline_citation_to_its_exact_source_index | لا توجد Docstring. | ناقص | 92 | [SRC-F7BF7F2B46-L000092](../tests/test_workspace_ui_regressions.py#L92) |
+| [tests/test_workspace_ui_regressions.py](../tests/test_workspace_ui_regressions.py#L103) | دالة | test_legacy_agent_clear_aborts_inflight_search_and_invalidates_its_result | لا توجد Docstring. | ناقص | 103 | [SRC-F7BF7F2B46-L000103](../tests/test_workspace_ui_regressions.py#L103) |
+| [tests/test_workspace_ui_regressions.py](../tests/test_workspace_ui_regressions.py#L119) | دالة | test_legacy_agent_stale_request_cannot_clear_a_new_requests_busy_state | لا توجد Docstring. | ناقص | 119 | [SRC-F7BF7F2B46-L000119](../tests/test_workspace_ui_regressions.py#L119) |
 
 ## الرموز الساكنة الإضافية
 
@@ -2401,18 +2433,19 @@
 | [.env.example](../.env.example#L15) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_PLANNER_MODEL | 15 | [SRC-A3046DA0D1-L000015](../.env.example#L15) |
 | [.env.example](../.env.example#L16) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_ANSWER_MODEL | 16 | [SRC-A3046DA0D1-L000016](../.env.example#L16) |
 | [.env.example](../.env.example#L17) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_REVIEW_MODEL | 17 | [SRC-A3046DA0D1-L000017](../.env.example#L17) |
-| [.env.example](../.env.example#L18) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_LLM_FALLBACK_MODEL | 18 | [SRC-A3046DA0D1-L000018](../.env.example#L18) |
-| [.env.example](../.env.example#L21) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_OPENROUTER_WEB_SEARCH | 21 | [SRC-A3046DA0D1-L000021](../.env.example#L21) |
-| [.env.example](../.env.example#L24) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | BRAVE_SEARCH_API_KEY | 24 | [SRC-A3046DA0D1-L000024](../.env.example#L24) |
-| [.env.example](../.env.example#L25) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | TAVILY_API_KEY | 25 | [SRC-A3046DA0D1-L000025](../.env.example#L25) |
-| [.env.example](../.env.example#L29) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | FIRECRAWL_API_KEY | 29 | [SRC-A3046DA0D1-L000029](../.env.example#L29) |
-| [.env.example](../.env.example#L30) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | FIRECRAWL_SEARCH_ENABLED | 30 | [SRC-A3046DA0D1-L000030](../.env.example#L30) |
-| [.env.example](../.env.example#L31) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_FIRECRAWL_SEARCH_REQUEST_BUDGET | 31 | [SRC-A3046DA0D1-L000031](../.env.example#L31) |
-| [.env.example](../.env.example#L34) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_DB_PATH | 34 | [SRC-A3046DA0D1-L000034](../.env.example#L34) |
-| [.env.example](../.env.example#L36) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_DATABASE_URL | 36 | [SRC-A3046DA0D1-L000036](../.env.example#L36) |
-| [.env.example](../.env.example#L42) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_MAX_CONCURRENT_HTTP_CONNECTIONS | 42 | [SRC-A3046DA0D1-L000042](../.env.example#L42) |
-| [.env.example](../.env.example#L47) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | DEEPSEEK_SEARCH_API_KEY | 47 | [SRC-A3046DA0D1-L000047](../.env.example#L47) |
-| [.env.example](../.env.example#L49) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_DEEPSEEK_SEARCH_REQUEST_BUDGET | 49 | [SRC-A3046DA0D1-L000049](../.env.example#L49) |
+| [.env.example](../.env.example#L22) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_VERIFIER_MODEL | 22 | [SRC-A3046DA0D1-L000022](../.env.example#L22) |
+| [.env.example](../.env.example#L23) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_LLM_FALLBACK_MODEL | 23 | [SRC-A3046DA0D1-L000023](../.env.example#L23) |
+| [.env.example](../.env.example#L26) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_OPENROUTER_WEB_SEARCH | 26 | [SRC-A3046DA0D1-L000026](../.env.example#L26) |
+| [.env.example](../.env.example#L29) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | BRAVE_SEARCH_API_KEY | 29 | [SRC-A3046DA0D1-L000029](../.env.example#L29) |
+| [.env.example](../.env.example#L30) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | TAVILY_API_KEY | 30 | [SRC-A3046DA0D1-L000030](../.env.example#L30) |
+| [.env.example](../.env.example#L34) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | FIRECRAWL_API_KEY | 34 | [SRC-A3046DA0D1-L000034](../.env.example#L34) |
+| [.env.example](../.env.example#L35) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | FIRECRAWL_SEARCH_ENABLED | 35 | [SRC-A3046DA0D1-L000035](../.env.example#L35) |
+| [.env.example](../.env.example#L36) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_FIRECRAWL_SEARCH_REQUEST_BUDGET | 36 | [SRC-A3046DA0D1-L000036](../.env.example#L36) |
+| [.env.example](../.env.example#L39) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_DB_PATH | 39 | [SRC-A3046DA0D1-L000039](../.env.example#L39) |
+| [.env.example](../.env.example#L41) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_DATABASE_URL | 41 | [SRC-A3046DA0D1-L000041](../.env.example#L41) |
+| [.env.example](../.env.example#L47) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_MAX_CONCURRENT_HTTP_CONNECTIONS | 47 | [SRC-A3046DA0D1-L000047](../.env.example#L47) |
+| [.env.example](../.env.example#L52) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | DEEPSEEK_SEARCH_API_KEY | 52 | [SRC-A3046DA0D1-L000052](../.env.example#L52) |
+| [.env.example](../.env.example#L54) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_DEEPSEEK_SEARCH_REQUEST_BUDGET | 54 | [SRC-A3046DA0D1-L000054](../.env.example#L54) |
 | [.github/PULL_REQUEST_TEMPLATE.md](../.github/PULL_REQUEST_TEMPLATE.md#L1) | عنوان Markdown (H2) | الهدف والنطاق | 1 | [SRC-18813C8694-L000001](../.github/PULL_REQUEST_TEMPLATE.md#L1) |
 | [.github/PULL_REQUEST_TEMPLATE.md](../.github/PULL_REQUEST_TEMPLATE.md#L4) | عنوان Markdown (H2) | الأدلة | 4 | [SRC-18813C8694-L000004](../.github/PULL_REQUEST_TEMPLATE.md#L4) |
 | [.github/PULL_REQUEST_TEMPLATE.md](../.github/PULL_REQUEST_TEMPLATE.md#L9) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | NOT_RUN | 9 | [SRC-18813C8694-L000009](../.github/PULL_REQUEST_TEMPLATE.md#L9) |
@@ -2770,32 +2803,33 @@
 | [docs/ANSWER_QUALITY_BENCHMARK_AR.md](ANSWER_QUALITY_BENCHMARK_AR.md#L25) | عنوان Markdown (H2) | الاستراتيجيات المسموحة في الحقل `expected_strategy` | 25 | [SRC-792A9A235D-L000025](ANSWER_QUALITY_BENCHMARK_AR.md#L25) |
 | [docs/ANSWER_QUALITY_BENCHMARK_AR.md](ANSWER_QUALITY_BENCHMARK_AR.md#L36) | عنوان Markdown (H2) | أوضاع التقييم `evaluation_mode` | 36 | [SRC-792A9A235D-L000036](ANSWER_QUALITY_BENCHMARK_AR.md#L36) |
 | [docs/ANSWER_QUALITY_BENCHMARK_AR.md](ANSWER_QUALITY_BENCHMARK_AR.md#L44) | عنوان Markdown (H2) | بروتوكول تسجيل النتيجة | 44 | [SRC-792A9A235D-L000044](ANSWER_QUALITY_BENCHMARK_AR.md#L44) |
-| [docs/ANSWER_QUALITY_BENCHMARK_AR.md](ANSWER_QUALITY_BENCHMARK_AR.md#L52) | عنوان Markdown (H3) | أبعاد المراجعة | 52 | [SRC-792A9A235D-L000052](ANSWER_QUALITY_BENCHMARK_AR.md#L52) |
-| [docs/ANSWER_QUALITY_BENCHMARK_AR.md](ANSWER_QUALITY_BENCHMARK_AR.md#L65) | عنوان Markdown (H2) | أداة التشغيل (stdlib فقط) | 65 | [SRC-792A9A235D-L000065](ANSWER_QUALITY_BENCHMARK_AR.md#L65) |
-| [docs/ANSWER_QUALITY_BENCHMARK_AR.md](ANSWER_QUALITY_BENCHMARK_AR.md#L71) | عنوان Markdown (H1) | حي اختياري — يتطلب --case-id أو --limit؛ لا يحقن fixtures | 71 | [SRC-792A9A235D-L000071](ANSWER_QUALITY_BENCHMARK_AR.md#L71) |
-| [docs/ANSWER_QUALITY_BENCHMARK_AR.md](ANSWER_QUALITY_BENCHMARK_AR.md#L73) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_ACCESS_TOKEN | 73 | [SRC-792A9A235D-L000073](ANSWER_QUALITY_BENCHMARK_AR.md#L73) |
-| [docs/ANSWER_QUALITY_BENCHMARK_AR.md](ANSWER_QUALITY_BENCHMARK_AR.md#L73) | عنوان Markdown (H1) | على localhost يمكن استخدام HTTP. الرمز من البيئة: OMARAI_ACCESS_TOKEN | 73 | [SRC-792A9A235D-L000073](ANSWER_QUALITY_BENCHMARK_AR.md#L73) |
-| [docs/ANSWER_QUALITY_BENCHMARK_AR.md](ANSWER_QUALITY_BENCHMARK_AR.md#L77) | عنوان Markdown (H1) | للنشر عبر HTTPS فقط: اسمح بالأصل exact origin قبل تمرير الرمز | 77 | [SRC-792A9A235D-L000077](ANSWER_QUALITY_BENCHMARK_AR.md#L77) |
-| [docs/ANSWER_QUALITY_BENCHMARK_AR.md](ANSWER_QUALITY_BENCHMARK_AR.md#L79) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_BENCHMARK_ALLOWED_ORIGIN | 79 | [SRC-792A9A235D-L000079](ANSWER_QUALITY_BENCHMARK_AR.md#L79) |
-| [docs/ANSWER_QUALITY_BENCHMARK_AR.md](ANSWER_QUALITY_BENCHMARK_AR.md#L86) | عنوان Markdown (H2) | تشغيل التحقق البنيوي | 86 | [SRC-792A9A235D-L000086](ANSWER_QUALITY_BENCHMARK_AR.md#L86) |
-| [docs/ANSWER_QUALITY_BENCHMARK_AR.md](ANSWER_QUALITY_BENCHMARK_AR.md#L93) | عنوان Markdown (H2) | أمثلة حالات عالية الخطورة | 93 | [SRC-792A9A235D-L000093](ANSWER_QUALITY_BENCHMARK_AR.md#L93) |
-| [docs/ANSWER_QUALITY_BENCHMARK_AR.md](ANSWER_QUALITY_BENCHMARK_AR.md#L109) | عنوان Markdown (H2) | مقارنة نسختين من عمرai (قبل/بعد) | 109 | [SRC-792A9A235D-L000109](ANSWER_QUALITY_BENCHMARK_AR.md#L109) |
-| [docs/ANSWER_QUALITY_BENCHMARK_AR.md](ANSWER_QUALITY_BENCHMARK_AR.md#L119) | عنوان Markdown (H2) | نقاط عمياء معروفة | 119 | [SRC-792A9A235D-L000119](ANSWER_QUALITY_BENCHMARK_AR.md#L119) |
-| [docs/ANSWER_QUALITY_BENCHMARK_AR.md](ANSWER_QUALITY_BENCHMARK_AR.md#L126) | عنوان Markdown (H2) | إضافة حالات لاحقًا | 126 | [SRC-792A9A235D-L000126](ANSWER_QUALITY_BENCHMARK_AR.md#L126) |
-| [docs/ANSWER_QUALITY_BENCHMARK_AR.md](ANSWER_QUALITY_BENCHMARK_AR.md#L135) | عنوان Markdown (H2) | تحديث 29 أكتوبر 2026 — قياسات التشغيل ومقارنة خط الأساس | 135 | [SRC-792A9A235D-L000135](ANSWER_QUALITY_BENCHMARK_AR.md#L135) |
-| [docs/ANSWER_QUALITY_BENCHMARK_AR.md](ANSWER_QUALITY_BENCHMARK_AR.md#L139) | عنوان Markdown (H3) | المقاييس وتعريف المقامات | 139 | [SRC-792A9A235D-L000139](ANSWER_QUALITY_BENCHMARK_AR.md#L139) |
-| [docs/ANSWER_QUALITY_BENCHMARK_AR.md](ANSWER_QUALITY_BENCHMARK_AR.md#L150) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | NOT_MEASURED_TOTAL_CONNECTOR_COSTS_NOT_EXPOSED | 150 | [SRC-792A9A235D-L000150](ANSWER_QUALITY_BENCHMARK_AR.md#L150) |
-| [docs/ANSWER_QUALITY_BENCHMARK_AR.md](ANSWER_QUALITY_BENCHMARK_AR.md#L153) | عنوان Markdown (H3) | توثيق تشغيل قبل/بعد | 153 | [SRC-792A9A235D-L000153](ANSWER_QUALITY_BENCHMARK_AR.md#L153) |
-| [docs/ANSWER_QUALITY_BENCHMARK_AR.md](ANSWER_QUALITY_BENCHMARK_AR.md#L162) | عنوان Markdown (H3) | التحقق من هوية البناء قبل أي طلب حي | 162 | [SRC-792A9A235D-L000162](ANSWER_QUALITY_BENCHMARK_AR.md#L162) |
-| [docs/ANSWER_QUALITY_BENCHMARK_AR.md](ANSWER_QUALITY_BENCHMARK_AR.md#L167) | عنوان Markdown (H3) | أوامر إعادة التشغيل | 167 | [SRC-792A9A235D-L000167](ANSWER_QUALITY_BENCHMARK_AR.md#L167) |
-| [docs/ANSWER_QUALITY_BENCHMARK_AR.md](ANSWER_QUALITY_BENCHMARK_AR.md#L179) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | FULL_40_CHAR_DEPLOYED_SHA | 179 | [SRC-792A9A235D-L000179](ANSWER_QUALITY_BENCHMARK_AR.md#L179) |
-| [docs/ANSWER_QUALITY_BENCHMARK_AR.md](ANSWER_QUALITY_BENCHMARK_AR.md#L184) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | NOT_RUN | 184 | [SRC-792A9A235D-L000184](ANSWER_QUALITY_BENCHMARK_AR.md#L184) |
-| [docs/ANSWER_QUALITY_BENCHMARK_AR.md](ANSWER_QUALITY_BENCHMARK_AR.md#L185) | عنوان Markdown (H3) | مخطط ملف مصالحة تكلفة الطلب الكاملة | 185 | [SRC-792A9A235D-L000185](ANSWER_QUALITY_BENCHMARK_AR.md#L185) |
-| [docs/ANSWER_QUALITY_BENCHMARK_AR.md](ANSWER_QUALITY_BENCHMARK_AR.md#L203) | عنوان Markdown (H2) | أحدث نتيجة تحقق آلي — 29 أكتوبر 2026 | 203 | [SRC-792A9A235D-L000203](ANSWER_QUALITY_BENCHMARK_AR.md#L203) |
-| [docs/ANSWER_QUALITY_BENCHMARK_AR.md](ANSWER_QUALITY_BENCHMARK_AR.md#L211) | عنوان Markdown (H2) | تحديث بوابة CI — PR #125 — 29 أكتوبر 2026 | 211 | [SRC-792A9A235D-L000211](ANSWER_QUALITY_BENCHMARK_AR.md#L211) |
-| [docs/ANSWER_QUALITY_BENCHMARK_AR.md](ANSWER_QUALITY_BENCHMARK_AR.md#L217) | عنوان Markdown (H2) | تحديث حاكم — تحقق حي بعد دمج مجموعة التقييم — 29 أكتوبر 2026 | 217 | [SRC-792A9A235D-L000217](ANSWER_QUALITY_BENCHMARK_AR.md#L217) |
-| [docs/ANSWER_QUALITY_BENCHMARK_AR.md](ANSWER_QUALITY_BENCHMARK_AR.md#L227) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | PUBLIC_OMARAI_BUILD_SHA | 227 | [SRC-792A9A235D-L000227](ANSWER_QUALITY_BENCHMARK_AR.md#L227) |
-| [docs/ANSWER_QUALITY_BENCHMARK_AR.md](ANSWER_QUALITY_BENCHMARK_AR.md#L230) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | NOT_VERIFIED | 230 | [SRC-792A9A235D-L000230](ANSWER_QUALITY_BENCHMARK_AR.md#L230) |
+| [docs/ANSWER_QUALITY_BENCHMARK_AR.md](ANSWER_QUALITY_BENCHMARK_AR.md#L52) | عنوان Markdown (H3) | إثبات منشأ المراجعة البشرية — review schema 1.1 | 52 | [SRC-792A9A235D-L000052](ANSWER_QUALITY_BENCHMARK_AR.md#L52) |
+| [docs/ANSWER_QUALITY_BENCHMARK_AR.md](ANSWER_QUALITY_BENCHMARK_AR.md#L65) | عنوان Markdown (H3) | أبعاد المراجعة | 65 | [SRC-792A9A235D-L000065](ANSWER_QUALITY_BENCHMARK_AR.md#L65) |
+| [docs/ANSWER_QUALITY_BENCHMARK_AR.md](ANSWER_QUALITY_BENCHMARK_AR.md#L78) | عنوان Markdown (H2) | أداة التشغيل (stdlib فقط) | 78 | [SRC-792A9A235D-L000078](ANSWER_QUALITY_BENCHMARK_AR.md#L78) |
+| [docs/ANSWER_QUALITY_BENCHMARK_AR.md](ANSWER_QUALITY_BENCHMARK_AR.md#L84) | عنوان Markdown (H1) | حي اختياري — يتطلب --case-id أو --limit؛ لا يحقن fixtures | 84 | [SRC-792A9A235D-L000084](ANSWER_QUALITY_BENCHMARK_AR.md#L84) |
+| [docs/ANSWER_QUALITY_BENCHMARK_AR.md](ANSWER_QUALITY_BENCHMARK_AR.md#L86) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_ACCESS_TOKEN | 86 | [SRC-792A9A235D-L000086](ANSWER_QUALITY_BENCHMARK_AR.md#L86) |
+| [docs/ANSWER_QUALITY_BENCHMARK_AR.md](ANSWER_QUALITY_BENCHMARK_AR.md#L86) | عنوان Markdown (H1) | على localhost يمكن استخدام HTTP. الرمز من البيئة: OMARAI_ACCESS_TOKEN | 86 | [SRC-792A9A235D-L000086](ANSWER_QUALITY_BENCHMARK_AR.md#L86) |
+| [docs/ANSWER_QUALITY_BENCHMARK_AR.md](ANSWER_QUALITY_BENCHMARK_AR.md#L90) | عنوان Markdown (H1) | للنشر عبر HTTPS فقط: اسمح بالأصل exact origin قبل تمرير الرمز | 90 | [SRC-792A9A235D-L000090](ANSWER_QUALITY_BENCHMARK_AR.md#L90) |
+| [docs/ANSWER_QUALITY_BENCHMARK_AR.md](ANSWER_QUALITY_BENCHMARK_AR.md#L92) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_BENCHMARK_ALLOWED_ORIGIN | 92 | [SRC-792A9A235D-L000092](ANSWER_QUALITY_BENCHMARK_AR.md#L92) |
+| [docs/ANSWER_QUALITY_BENCHMARK_AR.md](ANSWER_QUALITY_BENCHMARK_AR.md#L99) | عنوان Markdown (H2) | تشغيل التحقق البنيوي | 99 | [SRC-792A9A235D-L000099](ANSWER_QUALITY_BENCHMARK_AR.md#L99) |
+| [docs/ANSWER_QUALITY_BENCHMARK_AR.md](ANSWER_QUALITY_BENCHMARK_AR.md#L106) | عنوان Markdown (H2) | أمثلة حالات عالية الخطورة | 106 | [SRC-792A9A235D-L000106](ANSWER_QUALITY_BENCHMARK_AR.md#L106) |
+| [docs/ANSWER_QUALITY_BENCHMARK_AR.md](ANSWER_QUALITY_BENCHMARK_AR.md#L122) | عنوان Markdown (H2) | مقارنة نسختين من عمرai (قبل/بعد) | 122 | [SRC-792A9A235D-L000122](ANSWER_QUALITY_BENCHMARK_AR.md#L122) |
+| [docs/ANSWER_QUALITY_BENCHMARK_AR.md](ANSWER_QUALITY_BENCHMARK_AR.md#L132) | عنوان Markdown (H2) | نقاط عمياء معروفة | 132 | [SRC-792A9A235D-L000132](ANSWER_QUALITY_BENCHMARK_AR.md#L132) |
+| [docs/ANSWER_QUALITY_BENCHMARK_AR.md](ANSWER_QUALITY_BENCHMARK_AR.md#L139) | عنوان Markdown (H2) | إضافة حالات لاحقًا | 139 | [SRC-792A9A235D-L000139](ANSWER_QUALITY_BENCHMARK_AR.md#L139) |
+| [docs/ANSWER_QUALITY_BENCHMARK_AR.md](ANSWER_QUALITY_BENCHMARK_AR.md#L148) | عنوان Markdown (H2) | تحديث 29 أكتوبر 2026 — قياسات التشغيل ومقارنة خط الأساس | 148 | [SRC-792A9A235D-L000148](ANSWER_QUALITY_BENCHMARK_AR.md#L148) |
+| [docs/ANSWER_QUALITY_BENCHMARK_AR.md](ANSWER_QUALITY_BENCHMARK_AR.md#L152) | عنوان Markdown (H3) | المقاييس وتعريف المقامات | 152 | [SRC-792A9A235D-L000152](ANSWER_QUALITY_BENCHMARK_AR.md#L152) |
+| [docs/ANSWER_QUALITY_BENCHMARK_AR.md](ANSWER_QUALITY_BENCHMARK_AR.md#L163) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | NOT_MEASURED_TOTAL_CONNECTOR_COSTS_NOT_EXPOSED | 163 | [SRC-792A9A235D-L000163](ANSWER_QUALITY_BENCHMARK_AR.md#L163) |
+| [docs/ANSWER_QUALITY_BENCHMARK_AR.md](ANSWER_QUALITY_BENCHMARK_AR.md#L166) | عنوان Markdown (H3) | توثيق تشغيل قبل/بعد | 166 | [SRC-792A9A235D-L000166](ANSWER_QUALITY_BENCHMARK_AR.md#L166) |
+| [docs/ANSWER_QUALITY_BENCHMARK_AR.md](ANSWER_QUALITY_BENCHMARK_AR.md#L175) | عنوان Markdown (H3) | التحقق من هوية البناء قبل أي طلب حي | 175 | [SRC-792A9A235D-L000175](ANSWER_QUALITY_BENCHMARK_AR.md#L175) |
+| [docs/ANSWER_QUALITY_BENCHMARK_AR.md](ANSWER_QUALITY_BENCHMARK_AR.md#L180) | عنوان Markdown (H3) | أوامر إعادة التشغيل | 180 | [SRC-792A9A235D-L000180](ANSWER_QUALITY_BENCHMARK_AR.md#L180) |
+| [docs/ANSWER_QUALITY_BENCHMARK_AR.md](ANSWER_QUALITY_BENCHMARK_AR.md#L192) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | FULL_40_CHAR_DEPLOYED_SHA | 192 | [SRC-792A9A235D-L000192](ANSWER_QUALITY_BENCHMARK_AR.md#L192) |
+| [docs/ANSWER_QUALITY_BENCHMARK_AR.md](ANSWER_QUALITY_BENCHMARK_AR.md#L197) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | NOT_RUN | 197 | [SRC-792A9A235D-L000197](ANSWER_QUALITY_BENCHMARK_AR.md#L197) |
+| [docs/ANSWER_QUALITY_BENCHMARK_AR.md](ANSWER_QUALITY_BENCHMARK_AR.md#L198) | عنوان Markdown (H3) | مخطط ملف مصالحة تكلفة الطلب الكاملة | 198 | [SRC-792A9A235D-L000198](ANSWER_QUALITY_BENCHMARK_AR.md#L198) |
+| [docs/ANSWER_QUALITY_BENCHMARK_AR.md](ANSWER_QUALITY_BENCHMARK_AR.md#L216) | عنوان Markdown (H2) | أحدث نتيجة تحقق آلي — 29 أكتوبر 2026 | 216 | [SRC-792A9A235D-L000216](ANSWER_QUALITY_BENCHMARK_AR.md#L216) |
+| [docs/ANSWER_QUALITY_BENCHMARK_AR.md](ANSWER_QUALITY_BENCHMARK_AR.md#L224) | عنوان Markdown (H2) | تحديث بوابة CI — PR #125 — 29 أكتوبر 2026 | 224 | [SRC-792A9A235D-L000224](ANSWER_QUALITY_BENCHMARK_AR.md#L224) |
+| [docs/ANSWER_QUALITY_BENCHMARK_AR.md](ANSWER_QUALITY_BENCHMARK_AR.md#L230) | عنوان Markdown (H2) | تحديث حاكم — تحقق حي بعد دمج مجموعة التقييم — 29 أكتوبر 2026 | 230 | [SRC-792A9A235D-L000230](ANSWER_QUALITY_BENCHMARK_AR.md#L230) |
+| [docs/ANSWER_QUALITY_BENCHMARK_AR.md](ANSWER_QUALITY_BENCHMARK_AR.md#L240) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | PUBLIC_OMARAI_BUILD_SHA | 240 | [SRC-792A9A235D-L000240](ANSWER_QUALITY_BENCHMARK_AR.md#L240) |
+| [docs/ANSWER_QUALITY_BENCHMARK_AR.md](ANSWER_QUALITY_BENCHMARK_AR.md#L243) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | NOT_VERIFIED | 243 | [SRC-792A9A235D-L000243](ANSWER_QUALITY_BENCHMARK_AR.md#L243) |
 | [docs/archive/OMARAI_OPERATIONAL_EVIDENCE_RECONCILIATION_2026-10-19_AR.md](archive/OMARAI_OPERATIONAL_EVIDENCE_RECONCILIATION_2026-10-19_AR.md#L1) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | IMPLEMENTATION_SCOPE | 1 | [SRC-C4C6C55E1A-L000001](archive/OMARAI_OPERATIONAL_EVIDENCE_RECONCILIATION_2026-10-19_AR.md#L1) |
 | [docs/archive/OMARAI_OPERATIONAL_EVIDENCE_RECONCILIATION_2026-10-19_AR.md](archive/OMARAI_OPERATIONAL_EVIDENCE_RECONCILIATION_2026-10-19_AR.md#L1) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_POST_MERGE_VERIFICATION_2026 | 1 | [SRC-C4C6C55E1A-L000001](archive/OMARAI_OPERATIONAL_EVIDENCE_RECONCILIATION_2026-10-19_AR.md#L1) |
 | [docs/archive/OMARAI_OPERATIONAL_EVIDENCE_RECONCILIATION_2026-10-19_AR.md](archive/OMARAI_OPERATIONAL_EVIDENCE_RECONCILIATION_2026-10-19_AR.md#L1) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_REMEDIATION_REGISTER_AR | 1 | [SRC-C4C6C55E1A-L000001](archive/OMARAI_OPERATIONAL_EVIDENCE_RECONCILIATION_2026-10-19_AR.md#L1) |
@@ -2906,12 +2940,13 @@
 | [docs/DEPLOY_RAILWAY_AR.md](DEPLOY_RAILWAY_AR.md#L21) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_ACCESS_TOKEN | 21 | [SRC-C7C7FA8853-L000021](DEPLOY_RAILWAY_AR.md#L21) |
 | [docs/DEPLOY_RAILWAY_AR.md](DEPLOY_RAILWAY_AR.md#L22) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OPENROUTER_API_KEY | 22 | [SRC-C7C7FA8853-L000022](DEPLOY_RAILWAY_AR.md#L22) |
 | [docs/DEPLOY_RAILWAY_AR.md](DEPLOY_RAILWAY_AR.md#L23) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_ANSWER_MODEL | 23 | [SRC-C7C7FA8853-L000023](DEPLOY_RAILWAY_AR.md#L23) |
-| [docs/DEPLOY_RAILWAY_AR.md](DEPLOY_RAILWAY_AR.md#L24) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_OPENROUTER_WEB_SEARCH | 24 | [SRC-C7C7FA8853-L000024](DEPLOY_RAILWAY_AR.md#L24) |
-| [docs/DEPLOY_RAILWAY_AR.md](DEPLOY_RAILWAY_AR.md#L28) | عنوان Markdown (H2) | الحماية | 28 | [SRC-C7C7FA8853-L000028](DEPLOY_RAILWAY_AR.md#L28) |
-| [docs/DEPLOY_RAILWAY_AR.md](DEPLOY_RAILWAY_AR.md#L36) | عنوان Markdown (H2) | خيار تخزين SQLite على Volume دائم | 36 | [SRC-C7C7FA8853-L000036](DEPLOY_RAILWAY_AR.md#L36) |
-| [docs/DEPLOY_RAILWAY_AR.md](DEPLOY_RAILWAY_AR.md#L39) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_DB_PATH | 39 | [SRC-C7C7FA8853-L000039](DEPLOY_RAILWAY_AR.md#L39) |
-| [docs/DEPLOY_RAILWAY_AR.md](DEPLOY_RAILWAY_AR.md#L40) | عنوان Markdown (H2) | حدود الإنتاج الحالية | 40 | [SRC-C7C7FA8853-L000040](DEPLOY_RAILWAY_AR.md#L40) |
-| [docs/DEPLOY_RAILWAY_AR.md](DEPLOY_RAILWAY_AR.md#L47) | عنوان Markdown (H2) | إعادة النشر | 47 | [SRC-C7C7FA8853-L000047](DEPLOY_RAILWAY_AR.md#L47) |
+| [docs/DEPLOY_RAILWAY_AR.md](DEPLOY_RAILWAY_AR.md#L24) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_VERIFIER_MODEL | 24 | [SRC-C7C7FA8853-L000024](DEPLOY_RAILWAY_AR.md#L24) |
+| [docs/DEPLOY_RAILWAY_AR.md](DEPLOY_RAILWAY_AR.md#L25) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_OPENROUTER_WEB_SEARCH | 25 | [SRC-C7C7FA8853-L000025](DEPLOY_RAILWAY_AR.md#L25) |
+| [docs/DEPLOY_RAILWAY_AR.md](DEPLOY_RAILWAY_AR.md#L29) | عنوان Markdown (H2) | الحماية | 29 | [SRC-C7C7FA8853-L000029](DEPLOY_RAILWAY_AR.md#L29) |
+| [docs/DEPLOY_RAILWAY_AR.md](DEPLOY_RAILWAY_AR.md#L37) | عنوان Markdown (H2) | خيار تخزين SQLite على Volume دائم | 37 | [SRC-C7C7FA8853-L000037](DEPLOY_RAILWAY_AR.md#L37) |
+| [docs/DEPLOY_RAILWAY_AR.md](DEPLOY_RAILWAY_AR.md#L40) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_DB_PATH | 40 | [SRC-C7C7FA8853-L000040](DEPLOY_RAILWAY_AR.md#L40) |
+| [docs/DEPLOY_RAILWAY_AR.md](DEPLOY_RAILWAY_AR.md#L41) | عنوان Markdown (H2) | حدود الإنتاج الحالية | 41 | [SRC-C7C7FA8853-L000041](DEPLOY_RAILWAY_AR.md#L41) |
+| [docs/DEPLOY_RAILWAY_AR.md](DEPLOY_RAILWAY_AR.md#L48) | عنوان Markdown (H2) | إعادة النشر | 48 | [SRC-C7C7FA8853-L000048](DEPLOY_RAILWAY_AR.md#L48) |
 | [docs/DEPLOY_RENDER_AR.md](DEPLOY_RENDER_AR.md#L1) | عنوان Markdown (H1) | نشر Omarai على Render Free — دليل عربي | 1 | [SRC-D57B0BB030-L000001](DEPLOY_RENDER_AR.md#L1) |
 | [docs/DEPLOY_RENDER_AR.md](DEPLOY_RENDER_AR.md#L4) | عنوان Markdown (H2) | ما الذي أُعدّ في المستودع؟ | 4 | [SRC-D57B0BB030-L000004](DEPLOY_RENDER_AR.md#L4) |
 | [docs/DEPLOY_RENDER_AR.md](DEPLOY_RENDER_AR.md#L9) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_ACCESS_TOKEN | 9 | [SRC-D57B0BB030-L000009](DEPLOY_RENDER_AR.md#L9) |
@@ -2946,13 +2981,15 @@
 | [docs/DEPLOY_SNAPDEPLOY_AR.md](DEPLOY_SNAPDEPLOY_AR.md#L55) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_DATABASE_URL | 55 | [SRC-51D44BE378-L000055](DEPLOY_SNAPDEPLOY_AR.md#L55) |
 | [docs/DEPLOY_SNAPDEPLOY_AR.md](DEPLOY_SNAPDEPLOY_AR.md#L55) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_DB_PATH | 55 | [SRC-51D44BE378-L000055](DEPLOY_SNAPDEPLOY_AR.md#L55) |
 | [docs/DEPLOY_SNAPDEPLOY_AR.md](DEPLOY_SNAPDEPLOY_AR.md#L57) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | DATABASE_POSTGRESQL_AR | 57 | [SRC-51D44BE378-L000057](DEPLOY_SNAPDEPLOY_AR.md#L57) |
-| [docs/DEPLOY_SNAPDEPLOY_AR.md](DEPLOY_SNAPDEPLOY_AR.md#L67) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_OPENROUTER_WEB_SEARCH | 67 | [SRC-51D44BE378-L000067](DEPLOY_SNAPDEPLOY_AR.md#L67) |
-| [docs/DEPLOY_SNAPDEPLOY_AR.md](DEPLOY_SNAPDEPLOY_AR.md#L68) | عنوان Markdown (H2) | 3. النشر الأول | 68 | [SRC-51D44BE378-L000068](DEPLOY_SNAPDEPLOY_AR.md#L68) |
-| [docs/DEPLOY_SNAPDEPLOY_AR.md](DEPLOY_SNAPDEPLOY_AR.md#L76) | عنوان Markdown (H2) | 4. اختبار Omarai من الهاتف | 76 | [SRC-51D44BE378-L000076](DEPLOY_SNAPDEPLOY_AR.md#L76) |
-| [docs/DEPLOY_SNAPDEPLOY_AR.md](DEPLOY_SNAPDEPLOY_AR.md#L85) | عنوان Markdown (H2) | 5. اختبار القبول الآلي الاختياري | 85 | [SRC-51D44BE378-L000085](DEPLOY_SNAPDEPLOY_AR.md#L85) |
-| [docs/DEPLOY_SNAPDEPLOY_AR.md](DEPLOY_SNAPDEPLOY_AR.md#L92) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_BASE_URL | 92 | [SRC-51D44BE378-L000092](DEPLOY_SNAPDEPLOY_AR.md#L92) |
-| [docs/DEPLOY_SNAPDEPLOY_AR.md](DEPLOY_SNAPDEPLOY_AR.md#L97) | عنوان Markdown (H2) | القيود الحالية التي لا يحلها النشر | 97 | [SRC-51D44BE378-L000097](DEPLOY_SNAPDEPLOY_AR.md#L97) |
-| [docs/DEPLOY_SNAPDEPLOY_AR.md](DEPLOY_SNAPDEPLOY_AR.md#L105) | عنوان Markdown (H2) | روابط مرجعية | 105 | [SRC-51D44BE378-L000105](DEPLOY_SNAPDEPLOY_AR.md#L105) |
+| [docs/DEPLOY_SNAPDEPLOY_AR.md](DEPLOY_SNAPDEPLOY_AR.md#L67) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_ANSWER_MODEL | 67 | [SRC-51D44BE378-L000067](DEPLOY_SNAPDEPLOY_AR.md#L67) |
+| [docs/DEPLOY_SNAPDEPLOY_AR.md](DEPLOY_SNAPDEPLOY_AR.md#L67) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_VERIFIER_MODEL | 67 | [SRC-51D44BE378-L000067](DEPLOY_SNAPDEPLOY_AR.md#L67) |
+| [docs/DEPLOY_SNAPDEPLOY_AR.md](DEPLOY_SNAPDEPLOY_AR.md#L69) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_OPENROUTER_WEB_SEARCH | 69 | [SRC-51D44BE378-L000069](DEPLOY_SNAPDEPLOY_AR.md#L69) |
+| [docs/DEPLOY_SNAPDEPLOY_AR.md](DEPLOY_SNAPDEPLOY_AR.md#L70) | عنوان Markdown (H2) | 3. النشر الأول | 70 | [SRC-51D44BE378-L000070](DEPLOY_SNAPDEPLOY_AR.md#L70) |
+| [docs/DEPLOY_SNAPDEPLOY_AR.md](DEPLOY_SNAPDEPLOY_AR.md#L78) | عنوان Markdown (H2) | 4. اختبار Omarai من الهاتف | 78 | [SRC-51D44BE378-L000078](DEPLOY_SNAPDEPLOY_AR.md#L78) |
+| [docs/DEPLOY_SNAPDEPLOY_AR.md](DEPLOY_SNAPDEPLOY_AR.md#L87) | عنوان Markdown (H2) | 5. اختبار القبول الآلي الاختياري | 87 | [SRC-51D44BE378-L000087](DEPLOY_SNAPDEPLOY_AR.md#L87) |
+| [docs/DEPLOY_SNAPDEPLOY_AR.md](DEPLOY_SNAPDEPLOY_AR.md#L94) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_BASE_URL | 94 | [SRC-51D44BE378-L000094](DEPLOY_SNAPDEPLOY_AR.md#L94) |
+| [docs/DEPLOY_SNAPDEPLOY_AR.md](DEPLOY_SNAPDEPLOY_AR.md#L99) | عنوان Markdown (H2) | القيود الحالية التي لا يحلها النشر | 99 | [SRC-51D44BE378-L000099](DEPLOY_SNAPDEPLOY_AR.md#L99) |
+| [docs/DEPLOY_SNAPDEPLOY_AR.md](DEPLOY_SNAPDEPLOY_AR.md#L107) | عنوان Markdown (H2) | روابط مرجعية | 107 | [SRC-51D44BE378-L000107](DEPLOY_SNAPDEPLOY_AR.md#L107) |
 | [docs/generate_index.py](generate_index.py#L22) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | EXCLUDED_DIRECTORIES | 22 | [SRC-E599346ABE-L000022](generate_index.py#L22) |
 | [docs/generate_index.py](generate_index.py#L43) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | SENSITIVE_FILENAMES | 43 | [SRC-E599346ABE-L000043](generate_index.py#L43) |
 | [docs/generate_index.py](generate_index.py#L53) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | EXCLUDED_SUFFIXES | 53 | [SRC-E599346ABE-L000053](generate_index.py#L53) |
@@ -3370,112 +3407,113 @@
 | [docs/OMARAI_PROJECT_STATUS_AND_DECISIONS_AR.md](OMARAI_PROJECT_STATUS_AND_DECISIONS_AR.md#L132) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_REMEDIATION_REGISTER_AR | 132 | [SRC-8872CF2B16-L000132](OMARAI_PROJECT_STATUS_AND_DECISIONS_AR.md#L132) |
 | [docs/OMARAI_PROJECT_STATUS_AND_DECISIONS_AR.md](OMARAI_PROJECT_STATUS_AND_DECISIONS_AR.md#L133) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_HANDOFF_CHECKLIST_AR | 133 | [SRC-8872CF2B16-L000133](OMARAI_PROJECT_STATUS_AND_DECISIONS_AR.md#L133) |
 | [docs/OMARAI_PROJECT_STATUS_AND_DECISIONS_AR.md](OMARAI_PROJECT_STATUS_AND_DECISIONS_AR.md#L134) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_REQUIREMENTS_REGISTER | 134 | [SRC-8872CF2B16-L000134](OMARAI_PROJECT_STATUS_AND_DECISIONS_AR.md#L134) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L1) | عنوان Markdown (H2) | مراجعة المعمارية والأمن والإصلاحات المتقاطعة — 1 نوفمبر 2026 | 1 | [SRC-62CE5126F9-L000001](OMARAI_REMEDIATION_REGISTER_AR.md#L1) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L2) | عنوان Markdown (H2) | استكمال تحقق جلسات المتصفح وHTTP ingress — 1 نوفمبر 2026 | 2 | [SRC-62CE5126F9-L000002](OMARAI_REMEDIATION_REGISTER_AR.md#L2) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L5) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | FIXED_AND_TESTED | 5 | [SRC-62CE5126F9-L000005](OMARAI_REMEDIATION_REGISTER_AR.md#L5) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L24) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_ARCHITECTURE_SECURITY_REVIEW_2026 | 24 | [SRC-62CE5126F9-L000024](OMARAI_REMEDIATION_REGISTER_AR.md#L24) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L29) | عنوان Markdown (H2) | تسوية ملفات PR ونواة P0 — 1 نوفمبر 2026 | 29 | [SRC-62CE5126F9-L000029](OMARAI_REMEDIATION_REGISTER_AR.md#L29) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L35) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_DB_PATH | 35 | [SRC-62CE5126F9-L000035](OMARAI_REMEDIATION_REGISTER_AR.md#L35) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L39) | عنوان Markdown (H2) | تحديث P0 — بوابة التحقق الهجين من دعم الادعاءات — 1 نوفمبر 2026 | 39 | [SRC-62CE5126F9-L000039](OMARAI_REMEDIATION_REGISTER_AR.md#L39) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L53) | عنوان Markdown (H2) | تحديث نواة HTTP ingress وحدود الذاكرة — 30 أكتوبر 2026 | 53 | [SRC-62CE5126F9-L000053](OMARAI_REMEDIATION_REGISTER_AR.md#L53) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L56) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | NOT_DEPLOYED | 56 | [SRC-62CE5126F9-L000056](OMARAI_REMEDIATION_REGISTER_AR.md#L56) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L57) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_MAX_CONCURRENT_HTTP_CONNECTIONS | 57 | [SRC-62CE5126F9-L000057](OMARAI_REMEDIATION_REGISTER_AR.md#L57) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L61) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | NOT_RUN | 61 | [SRC-62CE5126F9-L000061](OMARAI_REMEDIATION_REGISTER_AR.md#L61) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L64) | عنوان Markdown (H2) | تحديث تنفيذي — حواجز ساعات الخدمات الحكومية وحالة إكمال البحث — 28 أكتوبر 2026 | 64 | [SRC-62CE5126F9-L000064](OMARAI_REMEDIATION_REGISTER_AR.md#L64) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L74) | عنوان Markdown (H1) | سجل الإغلاق الهندسي المركزي لمشروع Omarai | 74 | [SRC-62CE5126F9-L000074](OMARAI_REMEDIATION_REGISTER_AR.md#L74) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L76) | عنوان Markdown (H2) | إصلاح فهم السياق والمتابعة وتخطيط البحث — 27 أكتوبر 2026 | 76 | [SRC-62CE5126F9-L000076](OMARAI_REMEDIATION_REGISTER_AR.md#L76) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L92) | عنوان Markdown (H2) | تحديث تشخيص البحث المعمّق — 27 أكتوبر 2026 | 92 | [SRC-62CE5126F9-L000092](OMARAI_REMEDIATION_REGISTER_AR.md#L92) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L95) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | HOSTED_RETEST_PENDING | 95 | [SRC-62CE5126F9-L000095](OMARAI_REMEDIATION_REGISTER_AR.md#L95) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L105) | عنوان Markdown (H2) | تحديث قبول الاستضافة — 27 أكتوبر 2026، تشغيل متصفح محفوظ | 105 | [SRC-62CE5126F9-L000105](OMARAI_REMEDIATION_REGISTER_AR.md#L105) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L112) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | HOST_CONFIGURATION_PENDING | 112 | [SRC-62CE5126F9-L000112](OMARAI_REMEDIATION_REGISTER_AR.md#L112) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L112) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | PUBLIC_OMARAI_BUILD_SHA | 112 | [SRC-62CE5126F9-L000112](OMARAI_REMEDIATION_REGISTER_AR.md#L112) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L117) | عنوان Markdown (H2) | تحديث تنفيذي — 27 أكتوبر 2026: إصلاح مسار هوية البناء على SnapDeploy | 117 | [SRC-62CE5126F9-L000117](OMARAI_REMEDIATION_REGISTER_AR.md#L117) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L120) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_BUILD_SHA | 120 | [SRC-62CE5126F9-L000120](OMARAI_REMEDIATION_REGISTER_AR.md#L120) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L126) | عنوان Markdown (H2) | تحديث تنفيذي — 27 أكتوبر 2026، بعد دمج PR #95 وإعادة فحص الاستضافة | 126 | [SRC-62CE5126F9-L000126](OMARAI_REMEDIATION_REGISTER_AR.md#L126) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L128) | عنوان Markdown (H3) | الحالة المثبتة بعد الإغلاق | 128 | [SRC-62CE5126F9-L000128](OMARAI_REMEDIATION_REGISTER_AR.md#L128) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L134) | عنوان Markdown (H3) | نتيجة القبول الحي المحدود | 134 | [SRC-62CE5126F9-L000134](OMARAI_REMEDIATION_REGISTER_AR.md#L134) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L140) | عنوان Markdown (H3) | إجراء الإغلاق التالي | 140 | [SRC-62CE5126F9-L000140](OMARAI_REMEDIATION_REGISTER_AR.md#L140) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L145) | عنوان Markdown (H2) | تحديث تنفيذي — 26 أكتوبر 2026، بعد دمج PR #92 والتحقق من CI | 145 | [SRC-62CE5126F9-L000145](OMARAI_REMEDIATION_REGISTER_AR.md#L145) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L147) | عنوان Markdown (H3) | خط الأساس والحالة المثبتة | 147 | [SRC-62CE5126F9-L000147](OMARAI_REMEDIATION_REGISTER_AR.md#L147) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L153) | عنوان Markdown (H3) | نتائج المعالجة | 153 | [SRC-62CE5126F9-L000153](OMARAI_REMEDIATION_REGISTER_AR.md#L153) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L160) | عنوان Markdown (H3) | حدود الدليل والبوابات المفتوحة | 160 | [SRC-62CE5126F9-L000160](OMARAI_REMEDIATION_REGISTER_AR.md#L160) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L168) | عنوان Markdown (H2) | الحالة المرجعية بعد الجلسة 1 — 23 أكتوبر 2026 | 168 | [SRC-62CE5126F9-L000168](OMARAI_REMEDIATION_REGISTER_AR.md#L168) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L175) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | NOT_CONFIRMED | 175 | [SRC-62CE5126F9-L000175](OMARAI_REMEDIATION_REGISTER_AR.md#L175) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L186) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_POST_MERGE_VERIFICATION_2026 | 186 | [SRC-62CE5126F9-L000186](OMARAI_REMEDIATION_REGISTER_AR.md#L186) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L187) | عنوان Markdown (H2) | الحالة المرجعية بعد PR #81 — 23 أكتوبر 2026 | 187 | [SRC-62CE5126F9-L000187](OMARAI_REMEDIATION_REGISTER_AR.md#L187) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L205) | عنوان Markdown (H2) | دليل الاختبارات وحالة رأس PR — لقطة تاريخية قبل الدمج | 205 | [SRC-62CE5126F9-L000205](OMARAI_REMEDIATION_REGISTER_AR.md#L205) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L209) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | GITHUB_SHA | 209 | [SRC-62CE5126F9-L000209](OMARAI_REMEDIATION_REGISTER_AR.md#L209) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L213) | عنوان Markdown (H2) | معاني الحالات | 213 | [SRC-62CE5126F9-L000213](OMARAI_REMEDIATION_REGISTER_AR.md#L213) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L221) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | NOT_REQUIRED | 221 | [SRC-62CE5126F9-L000221](OMARAI_REMEDIATION_REGISTER_AR.md#L221) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L222) | عنوان Markdown (H2) | A. سجل الأخطاء والجذور | 222 | [SRC-62CE5126F9-L000222](OMARAI_REMEDIATION_REGISTER_AR.md#L222) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L235) | عنوان Markdown (H2) | B. العيوب الأمنية والتشغيلية | 235 | [SRC-62CE5126F9-L000235](OMARAI_REMEDIATION_REGISTER_AR.md#L235) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L244) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | DOCUMENTED_IN | 244 | [SRC-62CE5126F9-L000244](OMARAI_REMEDIATION_REGISTER_AR.md#L244) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L250) | عنوان Markdown (H2) | C. فجوات الاختبار والجودة | 250 | [SRC-62CE5126F9-L000250](OMARAI_REMEDIATION_REGISTER_AR.md#L250) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L264) | عنوان Markdown (H2) | D. التداخلات والفروع | 264 | [SRC-62CE5126F9-L000264](OMARAI_REMEDIATION_REGISTER_AR.md#L264) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L269) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | CLOSED_AS_SUPERSEDED | 269 | [SRC-62CE5126F9-L000269](OMARAI_REMEDIATION_REGISTER_AR.md#L269) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L274) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | FIXED_PROCESS | 274 | [SRC-62CE5126F9-L000274](OMARAI_REMEDIATION_REGISTER_AR.md#L274) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L276) | عنوان Markdown (H3) | سجل مختصر لحالة طلبات الدمج ذات الصلة — 23 أكتوبر 2026 | 276 | [SRC-62CE5126F9-L000276](OMARAI_REMEDIATION_REGISTER_AR.md#L276) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L286) | عنوان Markdown (H2) | E. الوثائق والمكونات غير الضرورية | 286 | [SRC-62CE5126F9-L000286](OMARAI_REMEDIATION_REGISTER_AR.md#L286) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L291) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_TEST_EVIDENCE_MATRIX_AR | 291 | [SRC-62CE5126F9-L000291](OMARAI_REMEDIATION_REGISTER_AR.md#L291) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L292) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | UPDATED_IN | 292 | [SRC-62CE5126F9-L000292](OMARAI_REMEDIATION_REGISTER_AR.md#L292) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L295) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_GITHUB_REF | 295 | [SRC-62CE5126F9-L000295](OMARAI_REMEDIATION_REGISTER_AR.md#L295) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L296) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | GITHUB_BLOB_BASE | 296 | [SRC-62CE5126F9-L000296](OMARAI_REMEDIATION_REGISTER_AR.md#L296) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L299) | عنوان Markdown (H2) | E1. حالة واجهة الاستخدام المستقلة | 299 | [SRC-62CE5126F9-L000299](OMARAI_REMEDIATION_REGISTER_AR.md#L299) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L305) | عنوان Markdown (H2) | F. ملخص بوابات الإغلاق | 305 | [SRC-62CE5126F9-L000305](OMARAI_REMEDIATION_REGISTER_AR.md#L305) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L307) | عنوان Markdown (H3) | مغلق ومختبر على main | 307 | [SRC-62CE5126F9-L000307](OMARAI_REMEDIATION_REGISTER_AR.md#L307) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L312) | عنوان Markdown (H3) | مدمج ومختبر آليًا عبر PR #76 | 312 | [SRC-62CE5126F9-L000312](OMARAI_REMEDIATION_REGISTER_AR.md#L312) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L323) | عنوان Markdown (H3) | ما يتطلب بيئة فعلية ولا يمكن إغلاقه من الكود وحده | 323 | [SRC-62CE5126F9-L000323](OMARAI_REMEDIATION_REGISTER_AR.md#L323) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L334) | عنوان Markdown (H2) | G. قاعدة عدم الإغلاق الشكلي | 334 | [SRC-62CE5126F9-L000334](OMARAI_REMEDIATION_REGISTER_AR.md#L334) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L339) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | HOSTED_SMOKE | 339 | [SRC-62CE5126F9-L000339](OMARAI_REMEDIATION_REGISTER_AR.md#L339) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L340) | عنوان Markdown (H2) | H. نتائج اختبار البحث الحي — 26 أكتوبر 2026 | 340 | [SRC-62CE5126F9-L000340](OMARAI_REMEDIATION_REGISTER_AR.md#L340) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L346) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | HOSTED_RETEST_NOT_RUN | 346 | [SRC-62CE5126F9-L000346](OMARAI_REMEDIATION_REGISTER_AR.md#L346) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L349) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | HOSTED_TEST_FAILED | 349 | [SRC-62CE5126F9-L000349](OMARAI_REMEDIATION_REGISTER_AR.md#L349) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L357) | عنوان Markdown (H2) | تحديث تنفيذي — 28 أكتوبر 2026: الاسترجاع الموجّه وسجل تتبع الاستشهادات | 357 | [SRC-62CE5126F9-L000357](OMARAI_REMEDIATION_REGISTER_AR.md#L357) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L361) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | CI_PENDING | 361 | [SRC-62CE5126F9-L000361](OMARAI_REMEDIATION_REGISTER_AR.md#L361) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L361) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | CODE_ADDED | 361 | [SRC-62CE5126F9-L000361](OMARAI_REMEDIATION_REGISTER_AR.md#L361) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L365) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | NOT_ESTABLISHED | 365 | [SRC-62CE5126F9-L000365](OMARAI_REMEDIATION_REGISTER_AR.md#L365) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L367) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_AGENTIC_RAG_ROADMAP_AR | 367 | [SRC-62CE5126F9-L000367](OMARAI_REMEDIATION_REGISTER_AR.md#L367) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L374) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | NOT_TESTED | 374 | [SRC-62CE5126F9-L000374](OMARAI_REMEDIATION_REGISTER_AR.md#L374) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L378) | عنوان Markdown (H2) | تحديث تنفيذي — 28 أكتوبر 2026: حواجز قبول الأدلة الخاصة بالمهمة | 378 | [SRC-62CE5126F9-L000378](OMARAI_REMEDIATION_REGISTER_AR.md#L378) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L395) | عنوان Markdown (H2) | تحديث تنفيذي — 28 أكتوبر 2026: فهم الطلب والسياق وتخطيط الأدوات | 395 | [SRC-62CE5126F9-L000395](OMARAI_REMEDIATION_REGISTER_AR.md#L395) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L408) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_NATURAL_LANGUAGE_UNDERSTANDING_AR | 408 | [SRC-62CE5126F9-L000408](OMARAI_REMEDIATION_REGISTER_AR.md#L408) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L409) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | HOSTED_ACCEPTANCE | 409 | [SRC-62CE5126F9-L000409](OMARAI_REMEDIATION_REGISTER_AR.md#L409) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L414) | عنوان Markdown (H2) | تحديث تنفيذي — 28 أكتوبر 2026: مصفوفة الاستدلال وتشخيص تنفيذ الأدوات | 414 | [SRC-62CE5126F9-L000414](OMARAI_REMEDIATION_REGISTER_AR.md#L414) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L428) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | MASTER_INDEX | 428 | [SRC-62CE5126F9-L000428](OMARAI_REMEDIATION_REGISTER_AR.md#L428) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L428) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | SOURCE_LINES_007 | 428 | [SRC-62CE5126F9-L000428](OMARAI_REMEDIATION_REGISTER_AR.md#L428) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L434) | عنوان Markdown (H2) | تحديث تنفيذ — 29 أكتوبر 2026: القياس الكمي والمقارنة بخط أساس | 434 | [SRC-62CE5126F9-L000434](OMARAI_REMEDIATION_REGISTER_AR.md#L434) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L452) | عنوان Markdown (H2) | متابعة إغلاق OMR-EVAL — 29 أكتوبر 2026 (تحديث الدليل بعد CI) | 452 | [SRC-62CE5126F9-L000452](OMARAI_REMEDIATION_REGISTER_AR.md#L452) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L465) | عنوان Markdown (H2) | OMR-LIVE-EVAL-001 — حجب قبول التشغيل الحي — 29 أكتوبر 2026 | 465 | [SRC-62CE5126F9-L000465](OMARAI_REMEDIATION_REGISTER_AR.md#L465) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L472) | عنوان Markdown (H2) | تحديث التحقق على PR #125 — 29 أكتوبر 2026 | 472 | [SRC-62CE5126F9-L000472](OMARAI_REMEDIATION_REGISTER_AR.md#L472) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L482) | عنوان Markdown (H2) | تصحيح حالة التقييم بعد دمج PR #125 — 29 أكتوبر 2026 | 482 | [SRC-62CE5126F9-L000482](OMARAI_REMEDIATION_REGISTER_AR.md#L482) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L489) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | NOT_MEASURED | 489 | [SRC-62CE5126F9-L000489](OMARAI_REMEDIATION_REGISTER_AR.md#L489) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L492) | عنوان Markdown (H2) | تحديث حاكم — تحقق حي بعد دمج مجموعة التقييم — 29 أكتوبر 2026 | 492 | [SRC-62CE5126F9-L000492](OMARAI_REMEDIATION_REGISTER_AR.md#L492) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L508) | عنوان Markdown (H2) | مصالحة حاكمة لحالة المشروع والاتفاقات — 6 نوفمبر 2026 | 508 | [SRC-62CE5126F9-L000508](OMARAI_REMEDIATION_REGISTER_AR.md#L508) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L512) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_PROJECT_STATUS_AND_DECISIONS_AR | 512 | [SRC-62CE5126F9-L000512](OMARAI_REMEDIATION_REGISTER_AR.md#L512) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L513) | عنوان Markdown (H3) | قرارات المنتج التي يجب ألا تنحرف عنها الإصلاحات | 513 | [SRC-62CE5126F9-L000513](OMARAI_REMEDIATION_REGISTER_AR.md#L513) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L520) | عنوان Markdown (H3) | ما دخل main | 520 | [SRC-62CE5126F9-L000520](OMARAI_REMEDIATION_REGISTER_AR.md#L520) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L527) | عنوان Markdown (H3) | التغييرات المفتوحة وغير المنسوبة إلى main | 527 | [SRC-62CE5126F9-L000527](OMARAI_REMEDIATION_REGISTER_AR.md#L527) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L534) | عنوان Markdown (H3) | المخاطر والقبول المعلق | 534 | [SRC-62CE5126F9-L000534](OMARAI_REMEDIATION_REGISTER_AR.md#L534) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L540) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | NOT_IMPLEMENTED | 540 | [SRC-62CE5126F9-L000540](OMARAI_REMEDIATION_REGISTER_AR.md#L540) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L546) | عنوان Markdown (H2) | OMR-SEARCH-002 — هوية موفري البحث الأكاديمي ومصادقة OpenAlex — 8 نوفمبر 2026 | 546 | [SRC-62CE5126F9-L000546](OMARAI_REMEDIATION_REGISTER_AR.md#L546) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L553) | عنوان Markdown (H3) | العيب المثبت | 553 | [SRC-62CE5126F9-L000553](OMARAI_REMEDIATION_REGISTER_AR.md#L553) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L557) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OPENALEX_API_KEY | 557 | [SRC-62CE5126F9-L000557](OMARAI_REMEDIATION_REGISTER_AR.md#L557) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L559) | عنوان Markdown (H3) | المعالجة | 559 | [SRC-62CE5126F9-L000559](OMARAI_REMEDIATION_REGISTER_AR.md#L559) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L564) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OPENALEX_MAILTO | 564 | [SRC-62CE5126F9-L000564](OMARAI_REMEDIATION_REGISTER_AR.md#L564) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L566) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | CROSSREF_MAILTO | 566 | [SRC-62CE5126F9-L000566](OMARAI_REMEDIATION_REGISTER_AR.md#L566) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L567) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | RESEARCH_CONNECTORS_AR | 567 | [SRC-62CE5126F9-L000567](OMARAI_REMEDIATION_REGISTER_AR.md#L567) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L568) | عنوان Markdown (H3) | دليل الاختبار | 568 | [SRC-62CE5126F9-L000568](OMARAI_REMEDIATION_REGISTER_AR.md#L568) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L578) | عنوان Markdown (H3) | الحدود والمتبقي | 578 | [SRC-62CE5126F9-L000578](OMARAI_REMEDIATION_REGISTER_AR.md#L578) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L590) | عنوان Markdown (H2) | OMR-SEARCH-003 — متانة تحليل موجز arXiv Atom — 8 نوفمبر 2026 | 590 | [SRC-62CE5126F9-L000590](OMARAI_REMEDIATION_REGISTER_AR.md#L590) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L631) | عنوان Markdown (H2) | OMR-SEARCH-004 — توجيه سؤال القدرة الذي يتضمن طلب بحث فعلي — 8 نوفمبر 2026 | 631 | [SRC-62CE5126F9-L000631](OMARAI_REMEDIATION_REGISTER_AR.md#L631) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L637) | عنوان Markdown (H3) | العيب المثبت والمعالجة | 637 | [SRC-62CE5126F9-L000637](OMARAI_REMEDIATION_REGISTER_AR.md#L637) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L643) | عنوان Markdown (H3) | دليل الاختبار والحدود | 643 | [SRC-62CE5126F9-L000643](OMARAI_REMEDIATION_REGISTER_AR.md#L643) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L650) | عنوان Markdown (H2) | OMR-SEARCH-005 — الفصل بين الموقع الجغرافي وطلب رابط موقع ويب — 8 نوفمبر 2026 | 650 | [SRC-62CE5126F9-L000650](OMARAI_REMEDIATION_REGISTER_AR.md#L650) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L670) | عنوان Markdown (H2) | SEARCH-QUALITY-002 — سلامة موصلات البحث وحفظ اتفاق المزودين — 8 نوفمبر 2026 | 670 | [SRC-62CE5126F9-L000670](OMARAI_REMEDIATION_REGISTER_AR.md#L670) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L674) | عنوان Markdown (H3) | العيوب المثبتة | 674 | [SRC-62CE5126F9-L000674](OMARAI_REMEDIATION_REGISTER_AR.md#L674) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L680) | عنوان Markdown (H3) | الإصلاح | 680 | [SRC-62CE5126F9-L000680](OMARAI_REMEDIATION_REGISTER_AR.md#L680) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L689) | عنوان Markdown (H3) | الاختبارات والتحقق | 689 | [SRC-62CE5126F9-L000689](OMARAI_REMEDIATION_REGISTER_AR.md#L689) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L695) | عنوان Markdown (H3) | الحدود | 695 | [SRC-62CE5126F9-L000695](OMARAI_REMEDIATION_REGISTER_AR.md#L695) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L1) | عنوان Markdown (H2) | تعزيز قابلية تدقيق مراجعات جودة الإجابة — 26 ديسمبر 2026 | 1 | [SRC-62CE5126F9-L000001](OMARAI_REMEDIATION_REGISTER_AR.md#L1) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L6) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | NOT_RUN | 6 | [SRC-62CE5126F9-L000006](OMARAI_REMEDIATION_REGISTER_AR.md#L6) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L10) | عنوان Markdown (H2) | مراجعة المعمارية والأمن والإصلاحات المتقاطعة — 1 نوفمبر 2026 | 10 | [SRC-62CE5126F9-L000010](OMARAI_REMEDIATION_REGISTER_AR.md#L10) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L12) | عنوان Markdown (H2) | استكمال تحقق جلسات المتصفح وHTTP ingress — 1 نوفمبر 2026 | 12 | [SRC-62CE5126F9-L000012](OMARAI_REMEDIATION_REGISTER_AR.md#L12) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L15) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | FIXED_AND_TESTED | 15 | [SRC-62CE5126F9-L000015](OMARAI_REMEDIATION_REGISTER_AR.md#L15) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L34) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_ARCHITECTURE_SECURITY_REVIEW_2026 | 34 | [SRC-62CE5126F9-L000034](OMARAI_REMEDIATION_REGISTER_AR.md#L34) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L39) | عنوان Markdown (H2) | تسوية ملفات PR ونواة P0 — 1 نوفمبر 2026 | 39 | [SRC-62CE5126F9-L000039](OMARAI_REMEDIATION_REGISTER_AR.md#L39) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L45) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_DB_PATH | 45 | [SRC-62CE5126F9-L000045](OMARAI_REMEDIATION_REGISTER_AR.md#L45) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L49) | عنوان Markdown (H2) | تحديث P0 — بوابة التحقق الهجين من دعم الادعاءات — 1 نوفمبر 2026 | 49 | [SRC-62CE5126F9-L000049](OMARAI_REMEDIATION_REGISTER_AR.md#L49) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L65) | عنوان Markdown (H2) | تحديث نواة HTTP ingress وحدود الذاكرة — 30 أكتوبر 2026 | 65 | [SRC-62CE5126F9-L000065](OMARAI_REMEDIATION_REGISTER_AR.md#L65) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L68) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | NOT_DEPLOYED | 68 | [SRC-62CE5126F9-L000068](OMARAI_REMEDIATION_REGISTER_AR.md#L68) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L69) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_MAX_CONCURRENT_HTTP_CONNECTIONS | 69 | [SRC-62CE5126F9-L000069](OMARAI_REMEDIATION_REGISTER_AR.md#L69) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L76) | عنوان Markdown (H2) | تحديث تنفيذي — حواجز ساعات الخدمات الحكومية وحالة إكمال البحث — 28 أكتوبر 2026 | 76 | [SRC-62CE5126F9-L000076](OMARAI_REMEDIATION_REGISTER_AR.md#L76) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L86) | عنوان Markdown (H1) | سجل الإغلاق الهندسي المركزي لمشروع Omarai | 86 | [SRC-62CE5126F9-L000086](OMARAI_REMEDIATION_REGISTER_AR.md#L86) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L88) | عنوان Markdown (H2) | إصلاح فهم السياق والمتابعة وتخطيط البحث — 27 أكتوبر 2026 | 88 | [SRC-62CE5126F9-L000088](OMARAI_REMEDIATION_REGISTER_AR.md#L88) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L104) | عنوان Markdown (H2) | تحديث تشخيص البحث المعمّق — 27 أكتوبر 2026 | 104 | [SRC-62CE5126F9-L000104](OMARAI_REMEDIATION_REGISTER_AR.md#L104) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L107) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | HOSTED_RETEST_PENDING | 107 | [SRC-62CE5126F9-L000107](OMARAI_REMEDIATION_REGISTER_AR.md#L107) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L117) | عنوان Markdown (H2) | تحديث قبول الاستضافة — 27 أكتوبر 2026، تشغيل متصفح محفوظ | 117 | [SRC-62CE5126F9-L000117](OMARAI_REMEDIATION_REGISTER_AR.md#L117) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L124) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | HOST_CONFIGURATION_PENDING | 124 | [SRC-62CE5126F9-L000124](OMARAI_REMEDIATION_REGISTER_AR.md#L124) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L124) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | PUBLIC_OMARAI_BUILD_SHA | 124 | [SRC-62CE5126F9-L000124](OMARAI_REMEDIATION_REGISTER_AR.md#L124) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L129) | عنوان Markdown (H2) | تحديث تنفيذي — 27 أكتوبر 2026: إصلاح مسار هوية البناء على SnapDeploy | 129 | [SRC-62CE5126F9-L000129](OMARAI_REMEDIATION_REGISTER_AR.md#L129) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L132) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_BUILD_SHA | 132 | [SRC-62CE5126F9-L000132](OMARAI_REMEDIATION_REGISTER_AR.md#L132) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L138) | عنوان Markdown (H2) | تحديث تنفيذي — 27 أكتوبر 2026، بعد دمج PR #95 وإعادة فحص الاستضافة | 138 | [SRC-62CE5126F9-L000138](OMARAI_REMEDIATION_REGISTER_AR.md#L138) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L140) | عنوان Markdown (H3) | الحالة المثبتة بعد الإغلاق | 140 | [SRC-62CE5126F9-L000140](OMARAI_REMEDIATION_REGISTER_AR.md#L140) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L146) | عنوان Markdown (H3) | نتيجة القبول الحي المحدود | 146 | [SRC-62CE5126F9-L000146](OMARAI_REMEDIATION_REGISTER_AR.md#L146) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L152) | عنوان Markdown (H3) | إجراء الإغلاق التالي | 152 | [SRC-62CE5126F9-L000152](OMARAI_REMEDIATION_REGISTER_AR.md#L152) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L157) | عنوان Markdown (H2) | تحديث تنفيذي — 26 أكتوبر 2026، بعد دمج PR #92 والتحقق من CI | 157 | [SRC-62CE5126F9-L000157](OMARAI_REMEDIATION_REGISTER_AR.md#L157) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L159) | عنوان Markdown (H3) | خط الأساس والحالة المثبتة | 159 | [SRC-62CE5126F9-L000159](OMARAI_REMEDIATION_REGISTER_AR.md#L159) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L165) | عنوان Markdown (H3) | نتائج المعالجة | 165 | [SRC-62CE5126F9-L000165](OMARAI_REMEDIATION_REGISTER_AR.md#L165) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L172) | عنوان Markdown (H3) | حدود الدليل والبوابات المفتوحة | 172 | [SRC-62CE5126F9-L000172](OMARAI_REMEDIATION_REGISTER_AR.md#L172) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L180) | عنوان Markdown (H2) | الحالة المرجعية بعد الجلسة 1 — 23 أكتوبر 2026 | 180 | [SRC-62CE5126F9-L000180](OMARAI_REMEDIATION_REGISTER_AR.md#L180) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L187) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | NOT_CONFIRMED | 187 | [SRC-62CE5126F9-L000187](OMARAI_REMEDIATION_REGISTER_AR.md#L187) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L198) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_POST_MERGE_VERIFICATION_2026 | 198 | [SRC-62CE5126F9-L000198](OMARAI_REMEDIATION_REGISTER_AR.md#L198) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L199) | عنوان Markdown (H2) | الحالة المرجعية بعد PR #81 — 23 أكتوبر 2026 | 199 | [SRC-62CE5126F9-L000199](OMARAI_REMEDIATION_REGISTER_AR.md#L199) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L217) | عنوان Markdown (H2) | دليل الاختبارات وحالة رأس PR — لقطة تاريخية قبل الدمج | 217 | [SRC-62CE5126F9-L000217](OMARAI_REMEDIATION_REGISTER_AR.md#L217) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L221) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | GITHUB_SHA | 221 | [SRC-62CE5126F9-L000221](OMARAI_REMEDIATION_REGISTER_AR.md#L221) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L225) | عنوان Markdown (H2) | معاني الحالات | 225 | [SRC-62CE5126F9-L000225](OMARAI_REMEDIATION_REGISTER_AR.md#L225) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L233) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | NOT_REQUIRED | 233 | [SRC-62CE5126F9-L000233](OMARAI_REMEDIATION_REGISTER_AR.md#L233) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L234) | عنوان Markdown (H2) | A. سجل الأخطاء والجذور | 234 | [SRC-62CE5126F9-L000234](OMARAI_REMEDIATION_REGISTER_AR.md#L234) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L247) | عنوان Markdown (H2) | B. العيوب الأمنية والتشغيلية | 247 | [SRC-62CE5126F9-L000247](OMARAI_REMEDIATION_REGISTER_AR.md#L247) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L256) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | DOCUMENTED_IN | 256 | [SRC-62CE5126F9-L000256](OMARAI_REMEDIATION_REGISTER_AR.md#L256) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L262) | عنوان Markdown (H2) | C. فجوات الاختبار والجودة | 262 | [SRC-62CE5126F9-L000262](OMARAI_REMEDIATION_REGISTER_AR.md#L262) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L276) | عنوان Markdown (H2) | D. التداخلات والفروع | 276 | [SRC-62CE5126F9-L000276](OMARAI_REMEDIATION_REGISTER_AR.md#L276) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L281) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | CLOSED_AS_SUPERSEDED | 281 | [SRC-62CE5126F9-L000281](OMARAI_REMEDIATION_REGISTER_AR.md#L281) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L286) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | FIXED_PROCESS | 286 | [SRC-62CE5126F9-L000286](OMARAI_REMEDIATION_REGISTER_AR.md#L286) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L288) | عنوان Markdown (H3) | سجل مختصر لحالة طلبات الدمج ذات الصلة — 23 أكتوبر 2026 | 288 | [SRC-62CE5126F9-L000288](OMARAI_REMEDIATION_REGISTER_AR.md#L288) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L298) | عنوان Markdown (H2) | E. الوثائق والمكونات غير الضرورية | 298 | [SRC-62CE5126F9-L000298](OMARAI_REMEDIATION_REGISTER_AR.md#L298) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L303) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_TEST_EVIDENCE_MATRIX_AR | 303 | [SRC-62CE5126F9-L000303](OMARAI_REMEDIATION_REGISTER_AR.md#L303) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L304) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | UPDATED_IN | 304 | [SRC-62CE5126F9-L000304](OMARAI_REMEDIATION_REGISTER_AR.md#L304) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L307) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_GITHUB_REF | 307 | [SRC-62CE5126F9-L000307](OMARAI_REMEDIATION_REGISTER_AR.md#L307) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L308) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | GITHUB_BLOB_BASE | 308 | [SRC-62CE5126F9-L000308](OMARAI_REMEDIATION_REGISTER_AR.md#L308) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L311) | عنوان Markdown (H2) | E1. حالة واجهة الاستخدام المستقلة | 311 | [SRC-62CE5126F9-L000311](OMARAI_REMEDIATION_REGISTER_AR.md#L311) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L317) | عنوان Markdown (H2) | F. ملخص بوابات الإغلاق | 317 | [SRC-62CE5126F9-L000317](OMARAI_REMEDIATION_REGISTER_AR.md#L317) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L319) | عنوان Markdown (H3) | مغلق ومختبر على main | 319 | [SRC-62CE5126F9-L000319](OMARAI_REMEDIATION_REGISTER_AR.md#L319) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L324) | عنوان Markdown (H3) | مدمج ومختبر آليًا عبر PR #76 | 324 | [SRC-62CE5126F9-L000324](OMARAI_REMEDIATION_REGISTER_AR.md#L324) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L335) | عنوان Markdown (H3) | ما يتطلب بيئة فعلية ولا يمكن إغلاقه من الكود وحده | 335 | [SRC-62CE5126F9-L000335](OMARAI_REMEDIATION_REGISTER_AR.md#L335) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L346) | عنوان Markdown (H2) | G. قاعدة عدم الإغلاق الشكلي | 346 | [SRC-62CE5126F9-L000346](OMARAI_REMEDIATION_REGISTER_AR.md#L346) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L351) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | HOSTED_SMOKE | 351 | [SRC-62CE5126F9-L000351](OMARAI_REMEDIATION_REGISTER_AR.md#L351) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L352) | عنوان Markdown (H2) | H. نتائج اختبار البحث الحي — 26 أكتوبر 2026 | 352 | [SRC-62CE5126F9-L000352](OMARAI_REMEDIATION_REGISTER_AR.md#L352) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L358) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | HOSTED_RETEST_NOT_RUN | 358 | [SRC-62CE5126F9-L000358](OMARAI_REMEDIATION_REGISTER_AR.md#L358) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L361) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | HOSTED_TEST_FAILED | 361 | [SRC-62CE5126F9-L000361](OMARAI_REMEDIATION_REGISTER_AR.md#L361) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L369) | عنوان Markdown (H2) | تحديث تنفيذي — 28 أكتوبر 2026: الاسترجاع الموجّه وسجل تتبع الاستشهادات | 369 | [SRC-62CE5126F9-L000369](OMARAI_REMEDIATION_REGISTER_AR.md#L369) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L373) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | CI_PENDING | 373 | [SRC-62CE5126F9-L000373](OMARAI_REMEDIATION_REGISTER_AR.md#L373) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L373) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | CODE_ADDED | 373 | [SRC-62CE5126F9-L000373](OMARAI_REMEDIATION_REGISTER_AR.md#L373) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L377) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | NOT_ESTABLISHED | 377 | [SRC-62CE5126F9-L000377](OMARAI_REMEDIATION_REGISTER_AR.md#L377) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L379) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_AGENTIC_RAG_ROADMAP_AR | 379 | [SRC-62CE5126F9-L000379](OMARAI_REMEDIATION_REGISTER_AR.md#L379) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L386) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | NOT_TESTED | 386 | [SRC-62CE5126F9-L000386](OMARAI_REMEDIATION_REGISTER_AR.md#L386) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L390) | عنوان Markdown (H2) | تحديث تنفيذي — 28 أكتوبر 2026: حواجز قبول الأدلة الخاصة بالمهمة | 390 | [SRC-62CE5126F9-L000390](OMARAI_REMEDIATION_REGISTER_AR.md#L390) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L407) | عنوان Markdown (H2) | تحديث تنفيذي — 28 أكتوبر 2026: فهم الطلب والسياق وتخطيط الأدوات | 407 | [SRC-62CE5126F9-L000407](OMARAI_REMEDIATION_REGISTER_AR.md#L407) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L420) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_NATURAL_LANGUAGE_UNDERSTANDING_AR | 420 | [SRC-62CE5126F9-L000420](OMARAI_REMEDIATION_REGISTER_AR.md#L420) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L421) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | HOSTED_ACCEPTANCE | 421 | [SRC-62CE5126F9-L000421](OMARAI_REMEDIATION_REGISTER_AR.md#L421) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L426) | عنوان Markdown (H2) | تحديث تنفيذي — 28 أكتوبر 2026: مصفوفة الاستدلال وتشخيص تنفيذ الأدوات | 426 | [SRC-62CE5126F9-L000426](OMARAI_REMEDIATION_REGISTER_AR.md#L426) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L440) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | MASTER_INDEX | 440 | [SRC-62CE5126F9-L000440](OMARAI_REMEDIATION_REGISTER_AR.md#L440) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L440) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | SOURCE_LINES_007 | 440 | [SRC-62CE5126F9-L000440](OMARAI_REMEDIATION_REGISTER_AR.md#L440) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L446) | عنوان Markdown (H2) | تحديث تنفيذ — 29 أكتوبر 2026: القياس الكمي والمقارنة بخط أساس | 446 | [SRC-62CE5126F9-L000446](OMARAI_REMEDIATION_REGISTER_AR.md#L446) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L464) | عنوان Markdown (H2) | متابعة إغلاق OMR-EVAL — 29 أكتوبر 2026 (تحديث الدليل بعد CI) | 464 | [SRC-62CE5126F9-L000464](OMARAI_REMEDIATION_REGISTER_AR.md#L464) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L477) | عنوان Markdown (H2) | OMR-LIVE-EVAL-001 — حجب قبول التشغيل الحي — 29 أكتوبر 2026 | 477 | [SRC-62CE5126F9-L000477](OMARAI_REMEDIATION_REGISTER_AR.md#L477) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L484) | عنوان Markdown (H2) | تحديث التحقق على PR #125 — 29 أكتوبر 2026 | 484 | [SRC-62CE5126F9-L000484](OMARAI_REMEDIATION_REGISTER_AR.md#L484) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L494) | عنوان Markdown (H2) | تصحيح حالة التقييم بعد دمج PR #125 — 29 أكتوبر 2026 | 494 | [SRC-62CE5126F9-L000494](OMARAI_REMEDIATION_REGISTER_AR.md#L494) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L501) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | NOT_MEASURED | 501 | [SRC-62CE5126F9-L000501](OMARAI_REMEDIATION_REGISTER_AR.md#L501) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L504) | عنوان Markdown (H2) | تحديث حاكم — تحقق حي بعد دمج مجموعة التقييم — 29 أكتوبر 2026 | 504 | [SRC-62CE5126F9-L000504](OMARAI_REMEDIATION_REGISTER_AR.md#L504) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L520) | عنوان Markdown (H2) | مصالحة حاكمة لحالة المشروع والاتفاقات — 6 نوفمبر 2026 | 520 | [SRC-62CE5126F9-L000520](OMARAI_REMEDIATION_REGISTER_AR.md#L520) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L524) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_PROJECT_STATUS_AND_DECISIONS_AR | 524 | [SRC-62CE5126F9-L000524](OMARAI_REMEDIATION_REGISTER_AR.md#L524) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L525) | عنوان Markdown (H3) | قرارات المنتج التي يجب ألا تنحرف عنها الإصلاحات | 525 | [SRC-62CE5126F9-L000525](OMARAI_REMEDIATION_REGISTER_AR.md#L525) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L532) | عنوان Markdown (H3) | ما دخل main | 532 | [SRC-62CE5126F9-L000532](OMARAI_REMEDIATION_REGISTER_AR.md#L532) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L539) | عنوان Markdown (H3) | التغييرات المفتوحة وغير المنسوبة إلى main | 539 | [SRC-62CE5126F9-L000539](OMARAI_REMEDIATION_REGISTER_AR.md#L539) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L546) | عنوان Markdown (H3) | المخاطر والقبول المعلق | 546 | [SRC-62CE5126F9-L000546](OMARAI_REMEDIATION_REGISTER_AR.md#L546) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L552) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | NOT_IMPLEMENTED | 552 | [SRC-62CE5126F9-L000552](OMARAI_REMEDIATION_REGISTER_AR.md#L552) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L558) | عنوان Markdown (H2) | OMR-SEARCH-002 — هوية موفري البحث الأكاديمي ومصادقة OpenAlex — 8 نوفمبر 2026 | 558 | [SRC-62CE5126F9-L000558](OMARAI_REMEDIATION_REGISTER_AR.md#L558) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L565) | عنوان Markdown (H3) | العيب المثبت | 565 | [SRC-62CE5126F9-L000565](OMARAI_REMEDIATION_REGISTER_AR.md#L565) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L569) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OPENALEX_API_KEY | 569 | [SRC-62CE5126F9-L000569](OMARAI_REMEDIATION_REGISTER_AR.md#L569) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L571) | عنوان Markdown (H3) | المعالجة | 571 | [SRC-62CE5126F9-L000571](OMARAI_REMEDIATION_REGISTER_AR.md#L571) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L576) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OPENALEX_MAILTO | 576 | [SRC-62CE5126F9-L000576](OMARAI_REMEDIATION_REGISTER_AR.md#L576) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L578) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | CROSSREF_MAILTO | 578 | [SRC-62CE5126F9-L000578](OMARAI_REMEDIATION_REGISTER_AR.md#L578) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L579) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | RESEARCH_CONNECTORS_AR | 579 | [SRC-62CE5126F9-L000579](OMARAI_REMEDIATION_REGISTER_AR.md#L579) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L580) | عنوان Markdown (H3) | دليل الاختبار | 580 | [SRC-62CE5126F9-L000580](OMARAI_REMEDIATION_REGISTER_AR.md#L580) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L590) | عنوان Markdown (H3) | الحدود والمتبقي | 590 | [SRC-62CE5126F9-L000590](OMARAI_REMEDIATION_REGISTER_AR.md#L590) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L602) | عنوان Markdown (H2) | OMR-SEARCH-003 — متانة تحليل موجز arXiv Atom — 8 نوفمبر 2026 | 602 | [SRC-62CE5126F9-L000602](OMARAI_REMEDIATION_REGISTER_AR.md#L602) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L643) | عنوان Markdown (H2) | OMR-SEARCH-004 — توجيه سؤال القدرة الذي يتضمن طلب بحث فعلي — 8 نوفمبر 2026 | 643 | [SRC-62CE5126F9-L000643](OMARAI_REMEDIATION_REGISTER_AR.md#L643) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L649) | عنوان Markdown (H3) | العيب المثبت والمعالجة | 649 | [SRC-62CE5126F9-L000649](OMARAI_REMEDIATION_REGISTER_AR.md#L649) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L655) | عنوان Markdown (H3) | دليل الاختبار والحدود | 655 | [SRC-62CE5126F9-L000655](OMARAI_REMEDIATION_REGISTER_AR.md#L655) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L662) | عنوان Markdown (H2) | OMR-SEARCH-005 — الفصل بين الموقع الجغرافي وطلب رابط موقع ويب — 8 نوفمبر 2026 | 662 | [SRC-62CE5126F9-L000662](OMARAI_REMEDIATION_REGISTER_AR.md#L662) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L682) | عنوان Markdown (H2) | SEARCH-QUALITY-002 — سلامة موصلات البحث وحفظ اتفاق المزودين — 8 نوفمبر 2026 | 682 | [SRC-62CE5126F9-L000682](OMARAI_REMEDIATION_REGISTER_AR.md#L682) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L686) | عنوان Markdown (H3) | العيوب المثبتة | 686 | [SRC-62CE5126F9-L000686](OMARAI_REMEDIATION_REGISTER_AR.md#L686) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L692) | عنوان Markdown (H3) | الإصلاح | 692 | [SRC-62CE5126F9-L000692](OMARAI_REMEDIATION_REGISTER_AR.md#L692) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L701) | عنوان Markdown (H3) | الاختبارات والتحقق | 701 | [SRC-62CE5126F9-L000701](OMARAI_REMEDIATION_REGISTER_AR.md#L701) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L707) | عنوان Markdown (H3) | الحدود | 707 | [SRC-62CE5126F9-L000707](OMARAI_REMEDIATION_REGISTER_AR.md#L707) |
 | [docs/OMARAI_REQUIREMENTS_REGISTER.md](OMARAI_REQUIREMENTS_REGISTER.md#L1) | عنوان Markdown (H1) | Omarai — سجل المتطلبات الأساسية الأولي | 1 | [SRC-B9C3015420-L000001](OMARAI_REQUIREMENTS_REGISTER.md#L1) |
 | [docs/OMARAI_REQUIREMENTS_REGISTER.md](OMARAI_REQUIREMENTS_REGISTER.md#L6) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_SKILL_WORKFLOW_AGENT_ARCHITECTURE_AR | 6 | [SRC-B9C3015420-L000006](OMARAI_REQUIREMENTS_REGISTER.md#L6) |
 | [docs/OMARAI_REQUIREMENTS_REGISTER.md](OMARAI_REQUIREMENTS_REGISTER.md#L7) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_POST_MERGE_VERIFICATION_2026 | 7 | [SRC-B9C3015420-L000007](OMARAI_REQUIREMENTS_REGISTER.md#L7) |
@@ -3497,16 +3535,17 @@
 | [docs/OMARAI_REQUIREMENTS_REGISTER.md](OMARAI_REQUIREMENTS_REGISTER.md#L176) | عنوان Markdown (H2) | الحالة المرجعية الحالية بعد دمج PR #76 — 23 أكتوبر 2026 | 176 | [SRC-B9C3015420-L000176](OMARAI_REQUIREMENTS_REGISTER.md#L176) |
 | [docs/OMARAI_REQUIREMENTS_REGISTER.md](OMARAI_REQUIREMENTS_REGISTER.md#L181) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | NOT_CONFIRMED | 181 | [SRC-B9C3015420-L000181](OMARAI_REQUIREMENTS_REGISTER.md#L181) |
 | [docs/OMARAI_REQUIREMENTS_REGISTER.md](OMARAI_REQUIREMENTS_REGISTER.md#L190) | عنوان Markdown (H2) | تحديث تنفيذ تقييم الذكاء الاصطناعي — 29 أكتوبر 2026 | 190 | [SRC-B9C3015420-L000190](OMARAI_REQUIREMENTS_REGISTER.md#L190) |
-| [docs/OMARAI_REQUIREMENTS_REGISTER.md](OMARAI_REQUIREMENTS_REGISTER.md#L207) | عنوان Markdown (H2) | تحديث أدلة تقييم الإجابات — 29 أكتوبر 2026 | 207 | [SRC-B9C3015420-L000207](OMARAI_REQUIREMENTS_REGISTER.md#L207) |
-| [docs/OMARAI_REQUIREMENTS_REGISTER.md](OMARAI_REQUIREMENTS_REGISTER.md#L213) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | NOT_MEASURED | 213 | [SRC-B9C3015420-L000213](OMARAI_REQUIREMENTS_REGISTER.md#L213) |
-| [docs/OMARAI_REQUIREMENTS_REGISTER.md](OMARAI_REQUIREMENTS_REGISTER.md#L216) | عنوان Markdown (H3) | دليل تحقق تقييم الجودة على PR #125 — 29 أكتوبر 2026 | 216 | [SRC-B9C3015420-L000216](OMARAI_REQUIREMENTS_REGISTER.md#L216) |
-| [docs/OMARAI_REQUIREMENTS_REGISTER.md](OMARAI_REQUIREMENTS_REGISTER.md#L225) | عنوان Markdown (H2) | ملحق تتبع بعد دمج منظومة التقييم — 29 أكتوبر 2026 | 225 | [SRC-B9C3015420-L000225](OMARAI_REQUIREMENTS_REGISTER.md#L225) |
-| [docs/OMARAI_REQUIREMENTS_REGISTER.md](OMARAI_REQUIREMENTS_REGISTER.md#L242) | عنوان Markdown (H2) | تحديث حاكم — تحقق حي بعد دمج مجموعة التقييم — 29 أكتوبر 2026 | 242 | [SRC-B9C3015420-L000242](OMARAI_REQUIREMENTS_REGISTER.md#L242) |
-| [docs/OMARAI_REQUIREMENTS_REGISTER.md](OMARAI_REQUIREMENTS_REGISTER.md#L251) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | PUBLIC_OMARAI_BUILD_SHA | 251 | [SRC-B9C3015420-L000251](OMARAI_REQUIREMENTS_REGISTER.md#L251) |
-| [docs/OMARAI_REQUIREMENTS_REGISTER.md](OMARAI_REQUIREMENTS_REGISTER.md#L255) | عنوان Markdown (H2) | ملحق متابعة واجهة مساحة العمل — 3 نوفمبر 2026 | 255 | [SRC-B9C3015420-L000255](OMARAI_REQUIREMENTS_REGISTER.md#L255) |
-| [docs/OMARAI_REQUIREMENTS_REGISTER.md](OMARAI_REQUIREMENTS_REGISTER.md#L260) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | ALLOWED_ROLES | 260 | [SRC-B9C3015420-L000260](OMARAI_REQUIREMENTS_REGISTER.md#L260) |
-| [docs/OMARAI_REQUIREMENTS_REGISTER.md](OMARAI_REQUIREMENTS_REGISTER.md#L269) | عنوان Markdown (H2) | ملحق مراجعة اتساق واجهة مساحة العمل — 4 نوفمبر 2026 | 269 | [SRC-B9C3015420-L000269](OMARAI_REQUIREMENTS_REGISTER.md#L269) |
-| [docs/OMARAI_REQUIREMENTS_REGISTER.md](OMARAI_REQUIREMENTS_REGISTER.md#L282) | عنوان Markdown (H2) | متطلبات إضافية لفهم نية البحث — 8 نوفمبر 2026 | 282 | [SRC-B9C3015420-L000282](OMARAI_REQUIREMENTS_REGISTER.md#L282) |
+| [docs/OMARAI_REQUIREMENTS_REGISTER.md](OMARAI_REQUIREMENTS_REGISTER.md#L207) | عنوان Markdown (H2) | تحديث provenance لتقييم جودة الإجابات — 26 ديسمبر 2026 | 207 | [SRC-B9C3015420-L000207](OMARAI_REQUIREMENTS_REGISTER.md#L207) |
+| [docs/OMARAI_REQUIREMENTS_REGISTER.md](OMARAI_REQUIREMENTS_REGISTER.md#L213) | عنوان Markdown (H2) | تحديث أدلة تقييم الإجابات — 29 أكتوبر 2026 | 213 | [SRC-B9C3015420-L000213](OMARAI_REQUIREMENTS_REGISTER.md#L213) |
+| [docs/OMARAI_REQUIREMENTS_REGISTER.md](OMARAI_REQUIREMENTS_REGISTER.md#L219) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | NOT_MEASURED | 219 | [SRC-B9C3015420-L000219](OMARAI_REQUIREMENTS_REGISTER.md#L219) |
+| [docs/OMARAI_REQUIREMENTS_REGISTER.md](OMARAI_REQUIREMENTS_REGISTER.md#L222) | عنوان Markdown (H3) | دليل تحقق تقييم الجودة على PR #125 — 29 أكتوبر 2026 | 222 | [SRC-B9C3015420-L000222](OMARAI_REQUIREMENTS_REGISTER.md#L222) |
+| [docs/OMARAI_REQUIREMENTS_REGISTER.md](OMARAI_REQUIREMENTS_REGISTER.md#L231) | عنوان Markdown (H2) | ملحق تتبع بعد دمج منظومة التقييم — 29 أكتوبر 2026 | 231 | [SRC-B9C3015420-L000231](OMARAI_REQUIREMENTS_REGISTER.md#L231) |
+| [docs/OMARAI_REQUIREMENTS_REGISTER.md](OMARAI_REQUIREMENTS_REGISTER.md#L248) | عنوان Markdown (H2) | تحديث حاكم — تحقق حي بعد دمج مجموعة التقييم — 29 أكتوبر 2026 | 248 | [SRC-B9C3015420-L000248](OMARAI_REQUIREMENTS_REGISTER.md#L248) |
+| [docs/OMARAI_REQUIREMENTS_REGISTER.md](OMARAI_REQUIREMENTS_REGISTER.md#L257) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | PUBLIC_OMARAI_BUILD_SHA | 257 | [SRC-B9C3015420-L000257](OMARAI_REQUIREMENTS_REGISTER.md#L257) |
+| [docs/OMARAI_REQUIREMENTS_REGISTER.md](OMARAI_REQUIREMENTS_REGISTER.md#L261) | عنوان Markdown (H2) | ملحق متابعة واجهة مساحة العمل — 3 نوفمبر 2026 | 261 | [SRC-B9C3015420-L000261](OMARAI_REQUIREMENTS_REGISTER.md#L261) |
+| [docs/OMARAI_REQUIREMENTS_REGISTER.md](OMARAI_REQUIREMENTS_REGISTER.md#L266) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | ALLOWED_ROLES | 266 | [SRC-B9C3015420-L000266](OMARAI_REQUIREMENTS_REGISTER.md#L266) |
+| [docs/OMARAI_REQUIREMENTS_REGISTER.md](OMARAI_REQUIREMENTS_REGISTER.md#L275) | عنوان Markdown (H2) | ملحق مراجعة اتساق واجهة مساحة العمل — 4 نوفمبر 2026 | 275 | [SRC-B9C3015420-L000275](OMARAI_REQUIREMENTS_REGISTER.md#L275) |
+| [docs/OMARAI_REQUIREMENTS_REGISTER.md](OMARAI_REQUIREMENTS_REGISTER.md#L288) | عنوان Markdown (H2) | متطلبات إضافية لفهم نية البحث — 8 نوفمبر 2026 | 288 | [SRC-B9C3015420-L000288](OMARAI_REQUIREMENTS_REGISTER.md#L288) |
 | [docs/OMARAI_REQUIREMENTS_TRACEABILITY_AND_MATURITY_MODEL_AR.md](OMARAI_REQUIREMENTS_TRACEABILITY_AND_MATURITY_MODEL_AR.md#L1) | عنوان Markdown (H1) | Omarai — سجل المتطلبات والتتبع والنضج وبوابات الاعتماد | 1 | [SRC-65551FB29F-L000001](OMARAI_REQUIREMENTS_TRACEABILITY_AND_MATURITY_MODEL_AR.md#L1) |
 | [docs/OMARAI_REQUIREMENTS_TRACEABILITY_AND_MATURITY_MODEL_AR.md](OMARAI_REQUIREMENTS_TRACEABILITY_AND_MATURITY_MODEL_AR.md#L8) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_FOUNDATIONAL_ENGINEERING_CHARTER_AR | 8 | [SRC-65551FB29F-L000008](OMARAI_REQUIREMENTS_TRACEABILITY_AND_MATURITY_MODEL_AR.md#L8) |
 | [docs/OMARAI_REQUIREMENTS_TRACEABILITY_AND_MATURITY_MODEL_AR.md](OMARAI_REQUIREMENTS_TRACEABILITY_AND_MATURITY_MODEL_AR.md#L8) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_GLOBAL_PLATFORM_ENGINEERING_BASELINE_AR | 8 | [SRC-65551FB29F-L000008](OMARAI_REQUIREMENTS_TRACEABILITY_AND_MATURITY_MODEL_AR.md#L8) |
@@ -4228,6 +4267,7 @@
 | [README.md](../README.md#L149) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_LLM_TIMEOUT | 149 | [SRC-B335630551-L000149](../README.md#L149) |
 | [README.md](../README.md#L149) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_PLANNER_MODEL | 149 | [SRC-B335630551-L000149](../README.md#L149) |
 | [README.md](../README.md#L149) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_REVIEW_MODEL | 149 | [SRC-B335630551-L000149](../README.md#L149) |
+| [README.md](../README.md#L149) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_VERIFIER_MODEL | 149 | [SRC-B335630551-L000149](../README.md#L149) |
 | [README.md](../README.md#L153) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | RESEARCH_CONNECTORS_AR | 153 | [SRC-B335630551-L000153](../README.md#L153) |
 | [README.md](../README.md#L154) | عنوان Markdown (H2) | API | 154 | [SRC-B335630551-L000154](../README.md#L154) |
 | [README.md](../README.md#L175) | عنوان Markdown (H2) | Existing lead workspace | 175 | [SRC-B335630551-L000175](../README.md#L175) |
@@ -4245,24 +4285,24 @@
 | [render.yaml](../render.yaml#L12) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_ACCESS_TOKEN | 12 | [SRC-A64CF250B4-L000012](../render.yaml#L12) |
 | [render.yaml](../render.yaml#L13) | مفتاح إعداد YAML | sync | 13 | [SRC-A64CF250B4-L000013](../render.yaml#L13) |
 | [render.yaml](../render.yaml#L14) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OPENROUTER_API_KEY | 14 | [SRC-A64CF250B4-L000014](../render.yaml#L14) |
-| [scripts/compare_answer_quality_runs.py](../scripts/compare_answer_quality_runs.py#L19) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | DEFAULT_CORPUS | 19 | [SRC-70795F4B61-L000019](../scripts/compare_answer_quality_runs.py#L19) |
-| [scripts/compare_answer_quality_runs.py](../scripts/compare_answer_quality_runs.py#L20) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | REQUIRED_RUN_FIELDS | 20 | [SRC-70795F4B61-L000020](../scripts/compare_answer_quality_runs.py#L20) |
-| [scripts/compare_answer_quality_runs.py](../scripts/compare_answer_quality_runs.py#L83) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | NOT_SCORABLE_NO_DENOMINATOR | 83 | [SRC-70795F4B61-L000083](../scripts/compare_answer_quality_runs.py#L83) |
-| [scripts/compare_answer_quality_runs.py](../scripts/compare_answer_quality_runs.py#L100) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | SUCCESS_WITH_USABLE_RESULTS | 100 | [SRC-70795F4B61-L000100](../scripts/compare_answer_quality_runs.py#L100) |
-| [scripts/compare_answer_quality_runs.py](../scripts/compare_answer_quality_runs.py#L101) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | TOOL_FAILED | 101 | [SRC-70795F4B61-L000101](../scripts/compare_answer_quality_runs.py#L101) |
-| [scripts/compare_answer_quality_runs.py](../scripts/compare_answer_quality_runs.py#L102) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | ATTEMPTED_NO_USABLE_RESULTS | 102 | [SRC-70795F4B61-L000102](../scripts/compare_answer_quality_runs.py#L102) |
-| [scripts/compare_answer_quality_runs.py](../scripts/compare_answer_quality_runs.py#L136) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | COMPLETE_FOR_RETURNED_MODEL_CALLS | 136 | [SRC-70795F4B61-L000136](../scripts/compare_answer_quality_runs.py#L136) |
-| [scripts/compare_answer_quality_runs.py](../scripts/compare_answer_quality_runs.py#L141) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | RECONCILED_COMPLETE_REQUEST_COST | 141 | [SRC-70795F4B61-L000141](../scripts/compare_answer_quality_runs.py#L141) |
-| [scripts/compare_answer_quality_runs.py](../scripts/compare_answer_quality_runs.py#L155) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | NOT_MEASURED | 155 | [SRC-70795F4B61-L000155](../scripts/compare_answer_quality_runs.py#L155) |
-| [scripts/compare_answer_quality_runs.py](../scripts/compare_answer_quality_runs.py#L187) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | SCORED_FROM_EXPLICIT_TOOL_MATRIX | 187 | [SRC-70795F4B61-L000187](../scripts/compare_answer_quality_runs.py#L187) |
-| [scripts/compare_answer_quality_runs.py](../scripts/compare_answer_quality_runs.py#L189) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | NOT_MEASURED_REQUIRED_TOOL_MATRIX_TELEMETRY_MISSING | 189 | [SRC-70795F4B61-L000189](../scripts/compare_answer_quality_runs.py#L189) |
-| [scripts/compare_answer_quality_runs.py](../scripts/compare_answer_quality_runs.py#L202) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | PARTIAL_OR_PROVIDER_REPORTED_ONLY | 202 | [SRC-70795F4B61-L000202](../scripts/compare_answer_quality_runs.py#L202) |
-| [scripts/compare_answer_quality_runs.py](../scripts/compare_answer_quality_runs.py#L204) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | NOT_MEASURED_NO_PROVIDER_COST_REPORTED | 204 | [SRC-70795F4B61-L000204](../scripts/compare_answer_quality_runs.py#L204) |
-| [scripts/compare_answer_quality_runs.py](../scripts/compare_answer_quality_runs.py#L213) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | PARTIAL_EXTERNAL_COST_RECONCILIATION | 213 | [SRC-70795F4B61-L000213](../scripts/compare_answer_quality_runs.py#L213) |
-| [scripts/compare_answer_quality_runs.py](../scripts/compare_answer_quality_runs.py#L215) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | NOT_MEASURED_TOTAL_CONNECTOR_COSTS_NOT_EXPOSED | 215 | [SRC-70795F4B61-L000215](../scripts/compare_answer_quality_runs.py#L215) |
-| [scripts/compare_answer_quality_runs.py](../scripts/compare_answer_quality_runs.py#L298) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | NOT_SCORABLE_MISSING_ANNOTATED_DENOMINATOR | 298 | [SRC-70795F4B61-L000298](../scripts/compare_answer_quality_runs.py#L298) |
-| [scripts/compare_answer_quality_runs.py](../scripts/compare_answer_quality_runs.py#L395) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | NOT_MEASURED_OR_INCOMPLETE_RECONCILIATION | 395 | [SRC-70795F4B61-L000395](../scripts/compare_answer_quality_runs.py#L395) |
-| [scripts/compare_answer_quality_runs.py](../scripts/compare_answer_quality_runs.py#L492) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | COMPARABLE_WITH_REVIEWED_QUALITY_AND_BUILD_IDENTITIES | 492 | [SRC-70795F4B61-L000492](../scripts/compare_answer_quality_runs.py#L492) |
+| [scripts/compare_answer_quality_runs.py](../scripts/compare_answer_quality_runs.py#L20) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | DEFAULT_CORPUS | 20 | [SRC-70795F4B61-L000020](../scripts/compare_answer_quality_runs.py#L20) |
+| [scripts/compare_answer_quality_runs.py](../scripts/compare_answer_quality_runs.py#L21) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | REQUIRED_RUN_FIELDS | 21 | [SRC-70795F4B61-L000021](../scripts/compare_answer_quality_runs.py#L21) |
+| [scripts/compare_answer_quality_runs.py](../scripts/compare_answer_quality_runs.py#L84) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | NOT_SCORABLE_NO_DENOMINATOR | 84 | [SRC-70795F4B61-L000084](../scripts/compare_answer_quality_runs.py#L84) |
+| [scripts/compare_answer_quality_runs.py](../scripts/compare_answer_quality_runs.py#L101) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | SUCCESS_WITH_USABLE_RESULTS | 101 | [SRC-70795F4B61-L000101](../scripts/compare_answer_quality_runs.py#L101) |
+| [scripts/compare_answer_quality_runs.py](../scripts/compare_answer_quality_runs.py#L102) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | TOOL_FAILED | 102 | [SRC-70795F4B61-L000102](../scripts/compare_answer_quality_runs.py#L102) |
+| [scripts/compare_answer_quality_runs.py](../scripts/compare_answer_quality_runs.py#L103) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | ATTEMPTED_NO_USABLE_RESULTS | 103 | [SRC-70795F4B61-L000103](../scripts/compare_answer_quality_runs.py#L103) |
+| [scripts/compare_answer_quality_runs.py](../scripts/compare_answer_quality_runs.py#L137) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | COMPLETE_FOR_RETURNED_MODEL_CALLS | 137 | [SRC-70795F4B61-L000137](../scripts/compare_answer_quality_runs.py#L137) |
+| [scripts/compare_answer_quality_runs.py](../scripts/compare_answer_quality_runs.py#L142) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | RECONCILED_COMPLETE_REQUEST_COST | 142 | [SRC-70795F4B61-L000142](../scripts/compare_answer_quality_runs.py#L142) |
+| [scripts/compare_answer_quality_runs.py](../scripts/compare_answer_quality_runs.py#L156) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | NOT_MEASURED | 156 | [SRC-70795F4B61-L000156](../scripts/compare_answer_quality_runs.py#L156) |
+| [scripts/compare_answer_quality_runs.py](../scripts/compare_answer_quality_runs.py#L188) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | SCORED_FROM_EXPLICIT_TOOL_MATRIX | 188 | [SRC-70795F4B61-L000188](../scripts/compare_answer_quality_runs.py#L188) |
+| [scripts/compare_answer_quality_runs.py](../scripts/compare_answer_quality_runs.py#L190) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | NOT_MEASURED_REQUIRED_TOOL_MATRIX_TELEMETRY_MISSING | 190 | [SRC-70795F4B61-L000190](../scripts/compare_answer_quality_runs.py#L190) |
+| [scripts/compare_answer_quality_runs.py](../scripts/compare_answer_quality_runs.py#L203) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | PARTIAL_OR_PROVIDER_REPORTED_ONLY | 203 | [SRC-70795F4B61-L000203](../scripts/compare_answer_quality_runs.py#L203) |
+| [scripts/compare_answer_quality_runs.py](../scripts/compare_answer_quality_runs.py#L205) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | NOT_MEASURED_NO_PROVIDER_COST_REPORTED | 205 | [SRC-70795F4B61-L000205](../scripts/compare_answer_quality_runs.py#L205) |
+| [scripts/compare_answer_quality_runs.py](../scripts/compare_answer_quality_runs.py#L214) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | PARTIAL_EXTERNAL_COST_RECONCILIATION | 214 | [SRC-70795F4B61-L000214](../scripts/compare_answer_quality_runs.py#L214) |
+| [scripts/compare_answer_quality_runs.py](../scripts/compare_answer_quality_runs.py#L216) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | NOT_MEASURED_TOTAL_CONNECTOR_COSTS_NOT_EXPOSED | 216 | [SRC-70795F4B61-L000216](../scripts/compare_answer_quality_runs.py#L216) |
+| [scripts/compare_answer_quality_runs.py](../scripts/compare_answer_quality_runs.py#L348) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | NOT_SCORABLE_MISSING_ANNOTATED_DENOMINATOR | 348 | [SRC-70795F4B61-L000348](../scripts/compare_answer_quality_runs.py#L348) |
+| [scripts/compare_answer_quality_runs.py](../scripts/compare_answer_quality_runs.py#L451) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | NOT_MEASURED_OR_INCOMPLETE_RECONCILIATION | 451 | [SRC-70795F4B61-L000451](../scripts/compare_answer_quality_runs.py#L451) |
+| [scripts/compare_answer_quality_runs.py](../scripts/compare_answer_quality_runs.py#L548) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | COMPARABLE_WITH_REVIEWED_QUALITY_AND_BUILD_IDENTITIES | 548 | [SRC-70795F4B61-L000548](../scripts/compare_answer_quality_runs.py#L548) |
 | [scripts/hosted_smoke_test.py](../scripts/hosted_smoke_test.py#L18) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | HOSTED_SMOKE_BUDGET_MAX | 18 | [SRC-A8360B1B03-L000018](../scripts/hosted_smoke_test.py#L18) |
 | [scripts/hosted_smoke_test.py](../scripts/hosted_smoke_test.py#L26) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | LIVE_TEST_QUESTION | 26 | [SRC-A8360B1B03-L000026](../scripts/hosted_smoke_test.py#L26) |
 | [scripts/hosted_smoke_test.py](../scripts/hosted_smoke_test.py#L202) | مسار API/واجهة محتمل | /api/health | 202 | [SRC-A8360B1B03-L000202](../scripts/hosted_smoke_test.py#L202) |
@@ -4272,44 +4312,51 @@
 | [scripts/hosted_smoke_test.py](../scripts/hosted_smoke_test.py#L582) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_BASE_URL | 582 | [SRC-A8360B1B03-L000582](../scripts/hosted_smoke_test.py#L582) |
 | [scripts/hosted_smoke_test.py](../scripts/hosted_smoke_test.py#L586) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_EXPECTED_BUILD_SHA | 586 | [SRC-A8360B1B03-L000586](../scripts/hosted_smoke_test.py#L586) |
 | [scripts/run_answer_quality_benchmark.py](../scripts/run_answer_quality_benchmark.py#L11) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | NOT_TESTED | 11 | [SRC-4FFD5AFC54-L000011](../scripts/run_answer_quality_benchmark.py#L11) |
-| [scripts/run_answer_quality_benchmark.py](../scripts/run_answer_quality_benchmark.py#L40) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | DEFAULT_CORPUS | 40 | [SRC-4FFD5AFC54-L000040](../scripts/run_answer_quality_benchmark.py#L40) |
-| [scripts/run_answer_quality_benchmark.py](../scripts/run_answer_quality_benchmark.py#L41) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | MAX_RESPONSE_BYTES | 41 | [SRC-4FFD5AFC54-L000041](../scripts/run_answer_quality_benchmark.py#L41) |
-| [scripts/run_answer_quality_benchmark.py](../scripts/run_answer_quality_benchmark.py#L111) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | NOT_APPLICABLE | 111 | [SRC-4FFD5AFC54-L000111](../scripts/run_answer_quality_benchmark.py#L111) |
-| [scripts/run_answer_quality_benchmark.py](../scripts/run_answer_quality_benchmark.py#L113) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | TRANSPORT_FAILED | 113 | [SRC-4FFD5AFC54-L000113](../scripts/run_answer_quality_benchmark.py#L113) |
-| [scripts/run_answer_quality_benchmark.py](../scripts/run_answer_quality_benchmark.py#L116) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | UNKNOWN_SOURCE_COUNT | 116 | [SRC-4FFD5AFC54-L000116](../scripts/run_answer_quality_benchmark.py#L116) |
-| [scripts/run_answer_quality_benchmark.py](../scripts/run_answer_quality_benchmark.py#L118) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | INCONSISTENT_SEARCH_OUTCOME_NO_RETURNED_SOURCES | 118 | [SRC-4FFD5AFC54-L000118](../scripts/run_answer_quality_benchmark.py#L118) |
-| [scripts/run_answer_quality_benchmark.py](../scripts/run_answer_quality_benchmark.py#L120) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | SUCCESS_WITH_USABLE_RESULTS | 120 | [SRC-4FFD5AFC54-L000120](../scripts/run_answer_quality_benchmark.py#L120) |
-| [scripts/run_answer_quality_benchmark.py](../scripts/run_answer_quality_benchmark.py#L123) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | INCONSISTENT_SEARCH_OUTCOME_WITH_RETURNED_SOURCES | 123 | [SRC-4FFD5AFC54-L000123](../scripts/run_answer_quality_benchmark.py#L123) |
-| [scripts/run_answer_quality_benchmark.py](../scripts/run_answer_quality_benchmark.py#L125) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | ATTEMPTED_NO_USABLE_RESULTS | 125 | [SRC-4FFD5AFC54-L000125](../scripts/run_answer_quality_benchmark.py#L125) |
-| [scripts/run_answer_quality_benchmark.py](../scripts/run_answer_quality_benchmark.py#L127) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | TOOL_FAILED | 127 | [SRC-4FFD5AFC54-L000127](../scripts/run_answer_quality_benchmark.py#L127) |
-| [scripts/run_answer_quality_benchmark.py](../scripts/run_answer_quality_benchmark.py#L129) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | BUDGET_EXHAUSTED | 129 | [SRC-4FFD5AFC54-L000129](../scripts/run_answer_quality_benchmark.py#L129) |
-| [scripts/run_answer_quality_benchmark.py](../scripts/run_answer_quality_benchmark.py#L131) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | NOT_ATTEMPTED | 131 | [SRC-4FFD5AFC54-L000131](../scripts/run_answer_quality_benchmark.py#L131) |
-| [scripts/run_answer_quality_benchmark.py](../scripts/run_answer_quality_benchmark.py#L237) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | NO_MODEL_CALL_METADATA | 237 | [SRC-4FFD5AFC54-L000237](../scripts/run_answer_quality_benchmark.py#L237) |
-| [scripts/run_answer_quality_benchmark.py](../scripts/run_answer_quality_benchmark.py#L239) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | COMPLETE_FOR_RETURNED_MODEL_CALLS | 239 | [SRC-4FFD5AFC54-L000239](../scripts/run_answer_quality_benchmark.py#L239) |
-| [scripts/run_answer_quality_benchmark.py](../scripts/run_answer_quality_benchmark.py#L241) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | PARTIAL_PROVIDER_REPORTED_MODEL_COST | 241 | [SRC-4FFD5AFC54-L000241](../scripts/run_answer_quality_benchmark.py#L241) |
-| [scripts/run_answer_quality_benchmark.py](../scripts/run_answer_quality_benchmark.py#L243) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | PROVIDER_COST_NOT_REPORTED | 243 | [SRC-4FFD5AFC54-L000243](../scripts/run_answer_quality_benchmark.py#L243) |
-| [scripts/run_answer_quality_benchmark.py](../scripts/run_answer_quality_benchmark.py#L262) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | NOT_MEASURED_TOOL_REQUIREMENTS_OR_MATRIX_UNKNOWN | 262 | [SRC-4FFD5AFC54-L000262](../scripts/run_answer_quality_benchmark.py#L262) |
-| [scripts/run_answer_quality_benchmark.py](../scripts/run_answer_quality_benchmark.py#L264) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | SCORED_FROM_TOOL_EXECUTION_MATRIX | 264 | [SRC-4FFD5AFC54-L000264](../scripts/run_answer_quality_benchmark.py#L264) |
-| [scripts/run_answer_quality_benchmark.py](../scripts/run_answer_quality_benchmark.py#L266) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | INCOMPLETE_TOOL_STATUS_MATRIX | 266 | [SRC-4FFD5AFC54-L000266](../scripts/run_answer_quality_benchmark.py#L266) |
-| [scripts/run_answer_quality_benchmark.py](../scripts/run_answer_quality_benchmark.py#L276) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | NOT_MEASURED_TOTAL_CONNECTOR_COSTS_NOT_EXPOSED | 276 | [SRC-4FFD5AFC54-L000276](../scripts/run_answer_quality_benchmark.py#L276) |
-| [scripts/run_answer_quality_benchmark.py](../scripts/run_answer_quality_benchmark.py#L314) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_BENCHMARK_ALLOWED_ORIGIN | 314 | [SRC-4FFD5AFC54-L000314](../scripts/run_answer_quality_benchmark.py#L314) |
-| [scripts/run_answer_quality_benchmark.py](../scripts/run_answer_quality_benchmark.py#L338) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | REQUIRED_FIELDS | 338 | [SRC-4FFD5AFC54-L000338](../scripts/run_answer_quality_benchmark.py#L338) |
-| [scripts/run_answer_quality_benchmark.py](../scripts/run_answer_quality_benchmark.py#L350) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | ALLOWED_STRATEGIES | 350 | [SRC-4FFD5AFC54-L000350](../scripts/run_answer_quality_benchmark.py#L350) |
-| [scripts/run_answer_quality_benchmark.py](../scripts/run_answer_quality_benchmark.py#L351) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | ALLOWED_EVAL_MODES | 351 | [SRC-4FFD5AFC54-L000351](../scripts/run_answer_quality_benchmark.py#L351) |
-| [scripts/run_answer_quality_benchmark.py](../scripts/run_answer_quality_benchmark.py#L408) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OPENROUTER_API_KEY | 408 | [SRC-4FFD5AFC54-L000408](../scripts/run_answer_quality_benchmark.py#L408) |
-| [scripts/run_answer_quality_benchmark.py](../scripts/run_answer_quality_benchmark.py#L409) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_ACCESS_TOKEN | 409 | [SRC-4FFD5AFC54-L000409](../scripts/run_answer_quality_benchmark.py#L409) |
-| [scripts/run_answer_quality_benchmark.py](../scripts/run_answer_quality_benchmark.py#L410) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_LLM_API_KEY | 410 | [SRC-4FFD5AFC54-L000410](../scripts/run_answer_quality_benchmark.py#L410) |
-| [scripts/run_answer_quality_benchmark.py](../scripts/run_answer_quality_benchmark.py#L432) | مسار API/واجهة محتمل | /api/agent | 432 | [SRC-4FFD5AFC54-L000432](../scripts/run_answer_quality_benchmark.py#L432) |
-| [scripts/run_answer_quality_benchmark.py](../scripts/run_answer_quality_benchmark.py#L468) | مسار API/واجهة محتمل | /api/health | 468 | [SRC-4FFD5AFC54-L000468](../scripts/run_answer_quality_benchmark.py#L468) |
-| [scripts/run_answer_quality_benchmark.py](../scripts/run_answer_quality_benchmark.py#L600) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | RECONCILED_COMPLETE_REQUEST_COST | 600 | [SRC-4FFD5AFC54-L000600](../scripts/run_answer_quality_benchmark.py#L600) |
-| [scripts/run_answer_quality_benchmark.py](../scripts/run_answer_quality_benchmark.py#L603) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | PARTIAL_EXTERNAL_COST_RECONCILIATION | 603 | [SRC-4FFD5AFC54-L000603](../scripts/run_answer_quality_benchmark.py#L603) |
+| [scripts/run_answer_quality_benchmark.py](../scripts/run_answer_quality_benchmark.py#L41) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | DEFAULT_CORPUS | 41 | [SRC-4FFD5AFC54-L000041](../scripts/run_answer_quality_benchmark.py#L41) |
+| [scripts/run_answer_quality_benchmark.py](../scripts/run_answer_quality_benchmark.py#L42) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | MAX_RESPONSE_BYTES | 42 | [SRC-4FFD5AFC54-L000042](../scripts/run_answer_quality_benchmark.py#L42) |
+| [scripts/run_answer_quality_benchmark.py](../scripts/run_answer_quality_benchmark.py#L120) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | NOT_APPLICABLE | 120 | [SRC-4FFD5AFC54-L000120](../scripts/run_answer_quality_benchmark.py#L120) |
+| [scripts/run_answer_quality_benchmark.py](../scripts/run_answer_quality_benchmark.py#L122) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | TRANSPORT_FAILED | 122 | [SRC-4FFD5AFC54-L000122](../scripts/run_answer_quality_benchmark.py#L122) |
+| [scripts/run_answer_quality_benchmark.py](../scripts/run_answer_quality_benchmark.py#L125) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | UNKNOWN_SOURCE_COUNT | 125 | [SRC-4FFD5AFC54-L000125](../scripts/run_answer_quality_benchmark.py#L125) |
+| [scripts/run_answer_quality_benchmark.py](../scripts/run_answer_quality_benchmark.py#L127) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | INCONSISTENT_SEARCH_OUTCOME_NO_RETURNED_SOURCES | 127 | [SRC-4FFD5AFC54-L000127](../scripts/run_answer_quality_benchmark.py#L127) |
+| [scripts/run_answer_quality_benchmark.py](../scripts/run_answer_quality_benchmark.py#L129) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | SUCCESS_WITH_USABLE_RESULTS | 129 | [SRC-4FFD5AFC54-L000129](../scripts/run_answer_quality_benchmark.py#L129) |
+| [scripts/run_answer_quality_benchmark.py](../scripts/run_answer_quality_benchmark.py#L132) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | INCONSISTENT_SEARCH_OUTCOME_WITH_RETURNED_SOURCES | 132 | [SRC-4FFD5AFC54-L000132](../scripts/run_answer_quality_benchmark.py#L132) |
+| [scripts/run_answer_quality_benchmark.py](../scripts/run_answer_quality_benchmark.py#L134) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | ATTEMPTED_NO_USABLE_RESULTS | 134 | [SRC-4FFD5AFC54-L000134](../scripts/run_answer_quality_benchmark.py#L134) |
+| [scripts/run_answer_quality_benchmark.py](../scripts/run_answer_quality_benchmark.py#L136) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | TOOL_FAILED | 136 | [SRC-4FFD5AFC54-L000136](../scripts/run_answer_quality_benchmark.py#L136) |
+| [scripts/run_answer_quality_benchmark.py](../scripts/run_answer_quality_benchmark.py#L138) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | BUDGET_EXHAUSTED | 138 | [SRC-4FFD5AFC54-L000138](../scripts/run_answer_quality_benchmark.py#L138) |
+| [scripts/run_answer_quality_benchmark.py](../scripts/run_answer_quality_benchmark.py#L140) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | NOT_ATTEMPTED | 140 | [SRC-4FFD5AFC54-L000140](../scripts/run_answer_quality_benchmark.py#L140) |
+| [scripts/run_answer_quality_benchmark.py](../scripts/run_answer_quality_benchmark.py#L246) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | NO_MODEL_CALL_METADATA | 246 | [SRC-4FFD5AFC54-L000246](../scripts/run_answer_quality_benchmark.py#L246) |
+| [scripts/run_answer_quality_benchmark.py](../scripts/run_answer_quality_benchmark.py#L248) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | COMPLETE_FOR_RETURNED_MODEL_CALLS | 248 | [SRC-4FFD5AFC54-L000248](../scripts/run_answer_quality_benchmark.py#L248) |
+| [scripts/run_answer_quality_benchmark.py](../scripts/run_answer_quality_benchmark.py#L250) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | PARTIAL_PROVIDER_REPORTED_MODEL_COST | 250 | [SRC-4FFD5AFC54-L000250](../scripts/run_answer_quality_benchmark.py#L250) |
+| [scripts/run_answer_quality_benchmark.py](../scripts/run_answer_quality_benchmark.py#L252) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | PROVIDER_COST_NOT_REPORTED | 252 | [SRC-4FFD5AFC54-L000252](../scripts/run_answer_quality_benchmark.py#L252) |
+| [scripts/run_answer_quality_benchmark.py](../scripts/run_answer_quality_benchmark.py#L271) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | NOT_MEASURED_TOOL_REQUIREMENTS_OR_MATRIX_UNKNOWN | 271 | [SRC-4FFD5AFC54-L000271](../scripts/run_answer_quality_benchmark.py#L271) |
+| [scripts/run_answer_quality_benchmark.py](../scripts/run_answer_quality_benchmark.py#L273) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | SCORED_FROM_TOOL_EXECUTION_MATRIX | 273 | [SRC-4FFD5AFC54-L000273](../scripts/run_answer_quality_benchmark.py#L273) |
+| [scripts/run_answer_quality_benchmark.py](../scripts/run_answer_quality_benchmark.py#L275) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | INCOMPLETE_TOOL_STATUS_MATRIX | 275 | [SRC-4FFD5AFC54-L000275](../scripts/run_answer_quality_benchmark.py#L275) |
+| [scripts/run_answer_quality_benchmark.py](../scripts/run_answer_quality_benchmark.py#L285) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | NOT_MEASURED_TOTAL_CONNECTOR_COSTS_NOT_EXPOSED | 285 | [SRC-4FFD5AFC54-L000285](../scripts/run_answer_quality_benchmark.py#L285) |
+| [scripts/run_answer_quality_benchmark.py](../scripts/run_answer_quality_benchmark.py#L323) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_BENCHMARK_ALLOWED_ORIGIN | 323 | [SRC-4FFD5AFC54-L000323](../scripts/run_answer_quality_benchmark.py#L323) |
+| [scripts/run_answer_quality_benchmark.py](../scripts/run_answer_quality_benchmark.py#L347) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | REQUIRED_FIELDS | 347 | [SRC-4FFD5AFC54-L000347](../scripts/run_answer_quality_benchmark.py#L347) |
+| [scripts/run_answer_quality_benchmark.py](../scripts/run_answer_quality_benchmark.py#L359) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | ALLOWED_STRATEGIES | 359 | [SRC-4FFD5AFC54-L000359](../scripts/run_answer_quality_benchmark.py#L359) |
+| [scripts/run_answer_quality_benchmark.py](../scripts/run_answer_quality_benchmark.py#L360) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | ALLOWED_EVAL_MODES | 360 | [SRC-4FFD5AFC54-L000360](../scripts/run_answer_quality_benchmark.py#L360) |
+| [scripts/run_answer_quality_benchmark.py](../scripts/run_answer_quality_benchmark.py#L417) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OPENROUTER_API_KEY | 417 | [SRC-4FFD5AFC54-L000417](../scripts/run_answer_quality_benchmark.py#L417) |
+| [scripts/run_answer_quality_benchmark.py](../scripts/run_answer_quality_benchmark.py#L418) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_ACCESS_TOKEN | 418 | [SRC-4FFD5AFC54-L000418](../scripts/run_answer_quality_benchmark.py#L418) |
+| [scripts/run_answer_quality_benchmark.py](../scripts/run_answer_quality_benchmark.py#L419) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_LLM_API_KEY | 419 | [SRC-4FFD5AFC54-L000419](../scripts/run_answer_quality_benchmark.py#L419) |
+| [scripts/run_answer_quality_benchmark.py](../scripts/run_answer_quality_benchmark.py#L441) | مسار API/واجهة محتمل | /api/agent | 441 | [SRC-4FFD5AFC54-L000441](../scripts/run_answer_quality_benchmark.py#L441) |
+| [scripts/run_answer_quality_benchmark.py](../scripts/run_answer_quality_benchmark.py#L477) | مسار API/واجهة محتمل | /api/health | 477 | [SRC-4FFD5AFC54-L000477](../scripts/run_answer_quality_benchmark.py#L477) |
+| [scripts/run_answer_quality_benchmark.py](../scripts/run_answer_quality_benchmark.py#L609) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | RECONCILED_COMPLETE_REQUEST_COST | 609 | [SRC-4FFD5AFC54-L000609](../scripts/run_answer_quality_benchmark.py#L609) |
+| [scripts/run_answer_quality_benchmark.py](../scripts/run_answer_quality_benchmark.py#L612) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | PARTIAL_EXTERNAL_COST_RECONCILIATION | 612 | [SRC-4FFD5AFC54-L000612](../scripts/run_answer_quality_benchmark.py#L612) |
 | [scripts/score_answer_quality_reviews.py](../scripts/score_answer_quality_reviews.py#L5) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | NOT_TESTED | 5 | [SRC-03FF422A16-L000005](../scripts/score_answer_quality_reviews.py#L5) |
-| [scripts/score_answer_quality_reviews.py](../scripts/score_answer_quality_reviews.py#L18) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | DEFAULT_CORPUS | 18 | [SRC-03FF422A16-L000018](../scripts/score_answer_quality_reviews.py#L18) |
-| [scripts/score_answer_quality_reviews.py](../scripts/score_answer_quality_reviews.py#L19) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | ALLOWED_STATUSES | 19 | [SRC-03FF422A16-L000019](../scripts/score_answer_quality_reviews.py#L19) |
-| [scripts/score_answer_quality_reviews.py](../scripts/score_answer_quality_reviews.py#L20) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | COUNT_GROUPS | 20 | [SRC-03FF422A16-L000020](../scripts/score_answer_quality_reviews.py#L20) |
-| [scripts/score_answer_quality_reviews.py](../scripts/score_answer_quality_reviews.py#L134) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | NOT_SCORABLE_NO_ANNOTATED_DENOMINATOR | 134 | [SRC-03FF422A16-L000134](../scripts/score_answer_quality_reviews.py#L134) |
-| [scripts/score_answer_quality_reviews.py](../scripts/score_answer_quality_reviews.py#L134) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | SCORED_FROM_HUMAN_REVIEW | 134 | [SRC-03FF422A16-L000134](../scripts/score_answer_quality_reviews.py#L134) |
-| [scripts/score_answer_quality_reviews.py](../scripts/score_answer_quality_reviews.py#L209) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | NOT_SCORABLE_NO_HUMAN_SCORES | 209 | [SRC-03FF422A16-L000209](../scripts/score_answer_quality_reviews.py#L209) |
+| [scripts/score_answer_quality_reviews.py](../scripts/score_answer_quality_reviews.py#L20) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | DEFAULT_CORPUS | 20 | [SRC-03FF422A16-L000020](../scripts/score_answer_quality_reviews.py#L20) |
+| [scripts/score_answer_quality_reviews.py](../scripts/score_answer_quality_reviews.py#L21) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | ALLOWED_STATUSES | 21 | [SRC-03FF422A16-L000021](../scripts/score_answer_quality_reviews.py#L21) |
+| [scripts/score_answer_quality_reviews.py](../scripts/score_answer_quality_reviews.py#L22) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | REVIEW_SCHEMA_VERSION | 22 | [SRC-03FF422A16-L000022](../scripts/score_answer_quality_reviews.py#L22) |
+| [scripts/score_answer_quality_reviews.py](../scripts/score_answer_quality_reviews.py#L23) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | BUILD_SHA_RE | 23 | [SRC-03FF422A16-L000023](../scripts/score_answer_quality_reviews.py#L23) |
+| [scripts/score_answer_quality_reviews.py](../scripts/score_answer_quality_reviews.py#L24) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | RESPONSE_SHA256_RE | 24 | [SRC-03FF422A16-L000024](../scripts/score_answer_quality_reviews.py#L24) |
+| [scripts/score_answer_quality_reviews.py](../scripts/score_answer_quality_reviews.py#L25) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | REVIEWER_ID_RE | 25 | [SRC-03FF422A16-L000025](../scripts/score_answer_quality_reviews.py#L25) |
+| [scripts/score_answer_quality_reviews.py](../scripts/score_answer_quality_reviews.py#L26) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | REVIEW_PROVENANCE_FIELDS | 26 | [SRC-03FF422A16-L000026](../scripts/score_answer_quality_reviews.py#L26) |
+| [scripts/score_answer_quality_reviews.py](../scripts/score_answer_quality_reviews.py#L29) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | COUNT_GROUPS | 29 | [SRC-03FF422A16-L000029](../scripts/score_answer_quality_reviews.py#L29) |
+| [scripts/score_answer_quality_reviews.py](../scripts/score_answer_quality_reviews.py#L171) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | NOT_SCORABLE_NO_ANNOTATED_DENOMINATOR | 171 | [SRC-03FF422A16-L000171](../scripts/score_answer_quality_reviews.py#L171) |
+| [scripts/score_answer_quality_reviews.py](../scripts/score_answer_quality_reviews.py#L171) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | SCORED_FROM_HUMAN_REVIEW | 171 | [SRC-03FF422A16-L000171](../scripts/score_answer_quality_reviews.py#L171) |
+| [scripts/score_answer_quality_reviews.py](../scripts/score_answer_quality_reviews.py#L239) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | NO_REVIEWED_CASES | 239 | [SRC-03FF422A16-L000239](../scripts/score_answer_quality_reviews.py#L239) |
+| [scripts/score_answer_quality_reviews.py](../scripts/score_answer_quality_reviews.py#L239) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | RECORDED_PER_REVIEWED_CASE | 239 | [SRC-03FF422A16-L000239](../scripts/score_answer_quality_reviews.py#L239) |
+| [scripts/score_answer_quality_reviews.py](../scripts/score_answer_quality_reviews.py#L254) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | NOT_SCORABLE_NO_HUMAN_SCORES | 254 | [SRC-03FF422A16-L000254](../scripts/score_answer_quality_reviews.py#L254) |
 | [scripts/sqlite_backup_restore.py](../scripts/sqlite_backup_restore.py#L49) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | O_CREAT | 49 | [SRC-547CAF1FE3-L000049](../scripts/sqlite_backup_restore.py#L49) |
 | [scripts/sqlite_backup_restore.py](../scripts/sqlite_backup_restore.py#L49) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | O_EXCL | 49 | [SRC-547CAF1FE3-L000049](../scripts/sqlite_backup_restore.py#L49) |
 | [scripts/sqlite_backup_restore.py](../scripts/sqlite_backup_restore.py#L49) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | O_WRONLY | 49 | [SRC-547CAF1FE3-L000049](../scripts/sqlite_backup_restore.py#L49) |
@@ -4362,22 +4409,22 @@
 | [tests/fixtures/answer_quality_reviews_template.json](../tests/fixtures/answer_quality_reviews_template.json#L3) | مفتاح JSON | benchmark_id | 3 | [SRC-D4963BDA6A-L000003](../tests/fixtures/answer_quality_reviews_template.json#L3) |
 | [tests/fixtures/answer_quality_reviews_template.json](../tests/fixtures/answer_quality_reviews_template.json#L4) | مفتاح JSON | benchmark_version | 4 | [SRC-D4963BDA6A-L000004](../tests/fixtures/answer_quality_reviews_template.json#L4) |
 | [tests/fixtures/answer_quality_reviews_template.json](../tests/fixtures/answer_quality_reviews_template.json#L5) | مفتاح JSON | template_only | 5 | [SRC-D4963BDA6A-L000005](../tests/fixtures/answer_quality_reviews_template.json#L5) |
-| [tests/fixtures/answer_quality_reviews_template.json](../tests/fixtures/answer_quality_reviews_template.json#L6) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | NOT_TESTED | 6 | [SRC-D4963BDA6A-L000006](../tests/fixtures/answer_quality_reviews_template.json#L6) |
 | [tests/fixtures/answer_quality_reviews_template.json](../tests/fixtures/answer_quality_reviews_template.json#L6) | مفتاح JSON | warning | 6 | [SRC-D4963BDA6A-L000006](../tests/fixtures/answer_quality_reviews_template.json#L6) |
 | [tests/fixtures/answer_quality_reviews_template.json](../tests/fixtures/answer_quality_reviews_template.json#L7) | مفتاح JSON | reviews | 7 | [SRC-D4963BDA6A-L000007](../tests/fixtures/answer_quality_reviews_template.json#L7) |
 | [tests/fixtures/answer_quality_reviews_template.json](../tests/fixtures/answer_quality_reviews_template.json#L9) | مفتاح JSON | case_id | 9 | [SRC-D4963BDA6A-L000009](../tests/fixtures/answer_quality_reviews_template.json#L9) |
+| [tests/fixtures/answer_quality_reviews_template.json](../tests/fixtures/answer_quality_reviews_template.json#L10) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | NOT_TESTED | 10 | [SRC-D4963BDA6A-L000010](../tests/fixtures/answer_quality_reviews_template.json#L10) |
 | [tests/fixtures/answer_quality_reviews_template.json](../tests/fixtures/answer_quality_reviews_template.json#L10) | مفتاح JSON | status | 10 | [SRC-D4963BDA6A-L000010](../tests/fixtures/answer_quality_reviews_template.json#L10) |
 | [tests/fixtures/answer_quality_reviews_template.json](../tests/fixtures/answer_quality_reviews_template.json#L11) | مفتاح JSON | notes | 11 | [SRC-D4963BDA6A-L000011](../tests/fixtures/answer_quality_reviews_template.json#L11) |
-| [tests/test_answer_quality_comparison.py](../tests/test_answer_quality_comparison.py#L11) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | CORPUS_PATH | 11 | [SRC-6A7519AC10-L000011](../tests/test_answer_quality_comparison.py#L11) |
-| [tests/test_answer_quality_comparison.py](../tests/test_answer_quality_comparison.py#L41) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | SUCCESS_WITH_USABLE_RESULTS | 41 | [SRC-6A7519AC10-L000041](../tests/test_answer_quality_comparison.py#L41) |
-| [tests/test_answer_quality_comparison.py](../tests/test_answer_quality_comparison.py#L42) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | COMPLETE_FOR_RETURNED_MODEL_CALLS | 42 | [SRC-6A7519AC10-L000042](../tests/test_answer_quality_comparison.py#L42) |
-| [tests/test_answer_quality_comparison.py](../tests/test_answer_quality_comparison.py#L42) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | PROVIDER_COST_NOT_REPORTED | 42 | [SRC-6A7519AC10-L000042](../tests/test_answer_quality_comparison.py#L42) |
-| [tests/test_answer_quality_comparison.py](../tests/test_answer_quality_comparison.py#L43) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | NOT_MEASURED_TOTAL_CONNECTOR_COSTS_NOT_EXPOSED | 43 | [SRC-6A7519AC10-L000043](../tests/test_answer_quality_comparison.py#L43) |
-| [tests/test_answer_quality_comparison.py](../tests/test_answer_quality_comparison.py#L43) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | RECONCILED_COMPLETE_REQUEST_COST | 43 | [SRC-6A7519AC10-L000043](../tests/test_answer_quality_comparison.py#L43) |
-| [tests/test_answer_quality_comparison.py](../tests/test_answer_quality_comparison.py#L102) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | ATTEMPTED_NO_USABLE_RESULTS | 102 | [SRC-6A7519AC10-L000102](../tests/test_answer_quality_comparison.py#L102) |
-| [tests/test_answer_quality_comparison.py](../tests/test_answer_quality_comparison.py#L128) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | COMPARABLE_WITH_REVIEWED_QUALITY_AND_BUILD_IDENTITIES | 128 | [SRC-6A7519AC10-L000128](../tests/test_answer_quality_comparison.py#L128) |
-| [tests/test_answer_quality_comparison.py](../tests/test_answer_quality_comparison.py#L161) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | NOT_MEASURED | 161 | [SRC-6A7519AC10-L000161](../tests/test_answer_quality_comparison.py#L161) |
-| [tests/test_answer_quality_comparison.py](../tests/test_answer_quality_comparison.py#L214) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | PARTIAL_EXTERNAL_COST_RECONCILIATION | 214 | [SRC-6A7519AC10-L000214](../tests/test_answer_quality_comparison.py#L214) |
+| [tests/test_answer_quality_comparison.py](../tests/test_answer_quality_comparison.py#L12) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | CORPUS_PATH | 12 | [SRC-6A7519AC10-L000012](../tests/test_answer_quality_comparison.py#L12) |
+| [tests/test_answer_quality_comparison.py](../tests/test_answer_quality_comparison.py#L53) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | SUCCESS_WITH_USABLE_RESULTS | 53 | [SRC-6A7519AC10-L000053](../tests/test_answer_quality_comparison.py#L53) |
+| [tests/test_answer_quality_comparison.py](../tests/test_answer_quality_comparison.py#L54) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | COMPLETE_FOR_RETURNED_MODEL_CALLS | 54 | [SRC-6A7519AC10-L000054](../tests/test_answer_quality_comparison.py#L54) |
+| [tests/test_answer_quality_comparison.py](../tests/test_answer_quality_comparison.py#L54) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | PROVIDER_COST_NOT_REPORTED | 54 | [SRC-6A7519AC10-L000054](../tests/test_answer_quality_comparison.py#L54) |
+| [tests/test_answer_quality_comparison.py](../tests/test_answer_quality_comparison.py#L55) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | NOT_MEASURED_TOTAL_CONNECTOR_COSTS_NOT_EXPOSED | 55 | [SRC-6A7519AC10-L000055](../tests/test_answer_quality_comparison.py#L55) |
+| [tests/test_answer_quality_comparison.py](../tests/test_answer_quality_comparison.py#L55) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | RECONCILED_COMPLETE_REQUEST_COST | 55 | [SRC-6A7519AC10-L000055](../tests/test_answer_quality_comparison.py#L55) |
+| [tests/test_answer_quality_comparison.py](../tests/test_answer_quality_comparison.py#L125) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | ATTEMPTED_NO_USABLE_RESULTS | 125 | [SRC-6A7519AC10-L000125](../tests/test_answer_quality_comparison.py#L125) |
+| [tests/test_answer_quality_comparison.py](../tests/test_answer_quality_comparison.py#L151) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | COMPARABLE_WITH_REVIEWED_QUALITY_AND_BUILD_IDENTITIES | 151 | [SRC-6A7519AC10-L000151](../tests/test_answer_quality_comparison.py#L151) |
+| [tests/test_answer_quality_comparison.py](../tests/test_answer_quality_comparison.py#L185) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | NOT_MEASURED | 185 | [SRC-6A7519AC10-L000185](../tests/test_answer_quality_comparison.py#L185) |
+| [tests/test_answer_quality_comparison.py](../tests/test_answer_quality_comparison.py#L238) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | PARTIAL_EXTERNAL_COST_RECONCILIATION | 238 | [SRC-6A7519AC10-L000238](../tests/test_answer_quality_comparison.py#L238) |
 | [tests/test_answer_quality_corpus.py](../tests/test_answer_quality_corpus.py#L14) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | CORPUS_PATH | 14 | [SRC-4CCB1F172B-L000014](../tests/test_answer_quality_corpus.py#L14) |
 | [tests/test_answer_quality_corpus.py](../tests/test_answer_quality_corpus.py#L15) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | ANSWER_QUALITY_BENCHMARK_AR | 15 | [SRC-4CCB1F172B-L000015](../tests/test_answer_quality_corpus.py#L15) |
 | [tests/test_answer_quality_corpus.py](../tests/test_answer_quality_corpus.py#L15) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | DOCS_PATH | 15 | [SRC-4CCB1F172B-L000015](../tests/test_answer_quality_corpus.py#L15) |
@@ -4389,19 +4436,19 @@
 | [tests/test_answer_quality_corpus.py](../tests/test_answer_quality_corpus.py#L75) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | CASE_ID_RE | 75 | [SRC-4CCB1F172B-L000075](../tests/test_answer_quality_corpus.py#L75) |
 | [tests/test_answer_quality_corpus.py](../tests/test_answer_quality_corpus.py#L228) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | SEE_LOCAL_FILE | 228 | [SRC-4CCB1F172B-L000228](../tests/test_answer_quality_corpus.py#L228) |
 | [tests/test_answer_quality_corpus.py](../tests/test_answer_quality_corpus.py#L246) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | NOT_TESTED | 246 | [SRC-4CCB1F172B-L000246](../tests/test_answer_quality_corpus.py#L246) |
-| [tests/test_answer_quality_review_scorecard.py](../tests/test_answer_quality_review_scorecard.py#L10) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | CORPUS_PATH | 10 | [SRC-D186ED3822-L000010](../tests/test_answer_quality_review_scorecard.py#L10) |
-| [tests/test_answer_quality_review_scorecard.py](../tests/test_answer_quality_review_scorecard.py#L44) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | NOT_TESTED | 44 | [SRC-D186ED3822-L000044](../tests/test_answer_quality_review_scorecard.py#L44) |
-| [tests/test_answer_quality_review_scorecard.py](../tests/test_answer_quality_review_scorecard.py#L71) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | NOT_SCORABLE_NO_ANNOTATED_DENOMINATOR | 71 | [SRC-D186ED3822-L000071](../tests/test_answer_quality_review_scorecard.py#L71) |
+| [tests/test_answer_quality_review_scorecard.py](../tests/test_answer_quality_review_scorecard.py#L11) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | CORPUS_PATH | 11 | [SRC-D186ED3822-L000011](../tests/test_answer_quality_review_scorecard.py#L11) |
+| [tests/test_answer_quality_review_scorecard.py](../tests/test_answer_quality_review_scorecard.py#L61) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | NOT_TESTED | 61 | [SRC-D186ED3822-L000061](../tests/test_answer_quality_review_scorecard.py#L61) |
+| [tests/test_answer_quality_review_scorecard.py](../tests/test_answer_quality_review_scorecard.py#L88) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | NOT_SCORABLE_NO_ANNOTATED_DENOMINATOR | 88 | [SRC-D186ED3822-L000088](../tests/test_answer_quality_review_scorecard.py#L88) |
 | [tests/test_answer_quality_runner.py](../tests/test_answer_quality_runner.py#L35) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | NOT_TESTED | 35 | [SRC-B3062EB677-L000035](../tests/test_answer_quality_runner.py#L35) |
 | [tests/test_answer_quality_runner.py](../tests/test_answer_quality_runner.py#L94) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_ACCESS_TOKEN | 94 | [SRC-B3062EB677-L000094](../tests/test_answer_quality_runner.py#L94) |
 | [tests/test_answer_quality_runner.py](../tests/test_answer_quality_runner.py#L95) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OPENROUTER_API_KEY | 95 | [SRC-B3062EB677-L000095](../tests/test_answer_quality_runner.py#L95) |
-| [tests/test_answer_quality_runner.py](../tests/test_answer_quality_runner.py#L162) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_BENCHMARK_ALLOWED_ORIGIN | 162 | [SRC-B3062EB677-L000162](../tests/test_answer_quality_runner.py#L162) |
-| [tests/test_answer_quality_runner.py](../tests/test_answer_quality_runner.py#L249) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | TOOL_FAILED | 249 | [SRC-B3062EB677-L000249](../tests/test_answer_quality_runner.py#L249) |
-| [tests/test_answer_quality_runner.py](../tests/test_answer_quality_runner.py#L251) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | NOT_MEASURED_TOTAL_CONNECTOR_COSTS_NOT_EXPOSED | 251 | [SRC-B3062EB677-L000251](../tests/test_answer_quality_runner.py#L251) |
-| [tests/test_answer_quality_runner.py](../tests/test_answer_quality_runner.py#L295) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | SUCCESS_WITH_USABLE_RESULTS | 295 | [SRC-B3062EB677-L000295](../tests/test_answer_quality_runner.py#L295) |
-| [tests/test_answer_quality_runner.py](../tests/test_answer_quality_runner.py#L298) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | COMPLETE_FOR_RETURNED_MODEL_CALLS | 298 | [SRC-B3062EB677-L000298](../tests/test_answer_quality_runner.py#L298) |
-| [tests/test_answer_quality_runner.py](../tests/test_answer_quality_runner.py#L303) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | INCOMPLETE_TOOL_STATUS_MATRIX | 303 | [SRC-B3062EB677-L000303](../tests/test_answer_quality_runner.py#L303) |
-| [tests/test_answer_quality_runner.py](../tests/test_answer_quality_runner.py#L320) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | INCONSISTENT_SEARCH_OUTCOME_NO_RETURNED_SOURCES | 320 | [SRC-B3062EB677-L000320](../tests/test_answer_quality_runner.py#L320) |
+| [tests/test_answer_quality_runner.py](../tests/test_answer_quality_runner.py#L166) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_BENCHMARK_ALLOWED_ORIGIN | 166 | [SRC-B3062EB677-L000166](../tests/test_answer_quality_runner.py#L166) |
+| [tests/test_answer_quality_runner.py](../tests/test_answer_quality_runner.py#L263) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | TOOL_FAILED | 263 | [SRC-B3062EB677-L000263](../tests/test_answer_quality_runner.py#L263) |
+| [tests/test_answer_quality_runner.py](../tests/test_answer_quality_runner.py#L265) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | NOT_MEASURED_TOTAL_CONNECTOR_COSTS_NOT_EXPOSED | 265 | [SRC-B3062EB677-L000265](../tests/test_answer_quality_runner.py#L265) |
+| [tests/test_answer_quality_runner.py](../tests/test_answer_quality_runner.py#L309) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | SUCCESS_WITH_USABLE_RESULTS | 309 | [SRC-B3062EB677-L000309](../tests/test_answer_quality_runner.py#L309) |
+| [tests/test_answer_quality_runner.py](../tests/test_answer_quality_runner.py#L312) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | COMPLETE_FOR_RETURNED_MODEL_CALLS | 312 | [SRC-B3062EB677-L000312](../tests/test_answer_quality_runner.py#L312) |
+| [tests/test_answer_quality_runner.py](../tests/test_answer_quality_runner.py#L317) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | INCOMPLETE_TOOL_STATUS_MATRIX | 317 | [SRC-B3062EB677-L000317](../tests/test_answer_quality_runner.py#L317) |
+| [tests/test_answer_quality_runner.py](../tests/test_answer_quality_runner.py#L334) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | INCONSISTENT_SEARCH_OUTCOME_NO_RETURNED_SOURCES | 334 | [SRC-B3062EB677-L000334](../tests/test_answer_quality_runner.py#L334) |
 | [tests/test_answer_validation.py](../tests/test_answer_validation.py#L128) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | END_OMARAI_FINAL_ANSWER | 128 | [SRC-1C77C97630-L000128](../tests/test_answer_validation.py#L128) |
 | [tests/test_answer_validation.py](../tests/test_answer_validation.py#L128) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_FINAL_ANSWER | 128 | [SRC-1C77C97630-L000128](../tests/test_answer_validation.py#L128) |
 | [tests/test_answer_validation.py](../tests/test_answer_validation.py#L196) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | END_OMARAI_COVERAGE_REPAIR | 196 | [SRC-1C77C97630-L000196](../tests/test_answer_validation.py#L196) |
@@ -4536,6 +4583,7 @@
 | [tests/test_postgres_store.py](../tests/test_postgres_store.py#L3) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_TEST_DATABASE_URL | 3 | [SRC-851E7A87D6-L000003](../tests/test_postgres_store.py#L3) |
 | [tests/test_prospects_dashboard.py](../tests/test_prospects_dashboard.py#L17) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_ALLOW_LOOPBACK_AUTH | 17 | [SRC-8AC00E92F4-L000017](../tests/test_prospects_dashboard.py#L17) |
 | [tests/test_prospects_dashboard.py](../tests/test_prospects_dashboard.py#L18) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_PUBLIC_DEPLOYMENT | 18 | [SRC-8AC00E92F4-L000018](../tests/test_prospects_dashboard.py#L18) |
+| [tests/test_prospects_ui_regressions.py](../tests/test_prospects_ui_regressions.py#L81) | مسار API/واجهة محتمل | /api/session/logout | 81 | [SRC-3F58489BE1-L000081](../tests/test_prospects_ui_regressions.py#L81) |
 | [tests/test_proxy_origin.py](../tests/test_proxy_origin.py#L11) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | PUBLIC_NAME | 11 | [SRC-B106ADC5EF-L000011](../tests/test_proxy_origin.py#L11) |
 | [tests/test_proxy_origin.py](../tests/test_proxy_origin.py#L15) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_PUBLIC_DEPLOYMENT | 15 | [SRC-B106ADC5EF-L000015](../tests/test_proxy_origin.py#L15) |
 | [tests/test_proxy_origin.py](../tests/test_proxy_origin.py#L16) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_ACCESS_TOKEN | 16 | [SRC-B106ADC5EF-L000016](../tests/test_proxy_origin.py#L16) |
@@ -4741,147 +4789,151 @@
 | [web/agent.html](../web/agent.html#L102) | دالة JavaScript/TypeScript | apiHeaders | 102 | [SRC-DE7EABE998-L000102](../web/agent.html#L102) |
 | [web/agent.html](../web/agent.html#L103) | متغير JavaScript/TypeScript | history | 103 | [SRC-DE7EABE998-L000103](../web/agent.html#L103) |
 | [web/agent.html](../web/agent.html#L104) | متغير JavaScript/TypeScript | busy | 104 | [SRC-DE7EABE998-L000104](../web/agent.html#L104) |
-| [web/agent.html](../web/agent.html#L105) | متغير JavaScript/TypeScript | activeMode | 105 | [SRC-DE7EABE998-L000105](../web/agent.html#L105) |
-| [web/agent.html](../web/agent.html#L106) | متغير JavaScript/TypeScript | modeLabels | 106 | [SRC-DE7EABE998-L000106](../web/agent.html#L106) |
-| [web/agent.html](../web/agent.html#L107) | دالة JavaScript/TypeScript | escapeHtml | 107 | [SRC-DE7EABE998-L000107](../web/agent.html#L107) |
-| [web/agent.html](../web/agent.html#L108) | دالة JavaScript/TypeScript | answerMarkup | 108 | [SRC-DE7EABE998-L000108](../web/agent.html#L108) |
-| [web/agent.html](../web/agent.html#L109) | متغير JavaScript/TypeScript | escaped | 109 | [SRC-DE7EABE998-L000109](../web/agent.html#L109) |
-| [web/agent.html](../web/agent.html#L119) | دالة JavaScript/TypeScript | setStatus | 119 | [SRC-DE7EABE998-L000119](../web/agent.html#L119) |
-| [web/agent.html](../web/agent.html#L120) | دالة JavaScript/TypeScript | modeName | 120 | [SRC-DE7EABE998-L000120](../web/agent.html#L120) |
-| [web/agent.html](../web/agent.html#L121) | دالة JavaScript/TypeScript | safeSourceUrl | 121 | [SRC-DE7EABE998-L000121](../web/agent.html#L121) |
-| [web/agent.html](../web/agent.html#L123) | متغير JavaScript/TypeScript | parsed | 123 | [SRC-DE7EABE998-L000123](../web/agent.html#L123) |
-| [web/agent.html](../web/agent.html#L128) | دالة JavaScript/TypeScript | renderSource | 128 | [SRC-DE7EABE998-L000128](../web/agent.html#L128) |
-| [web/agent.html](../web/agent.html#L130) | متغير JavaScript/TypeScript | url | 130 | [SRC-DE7EABE998-L000130](../web/agent.html#L130) |
-| [web/agent.html](../web/agent.html#L131) | متغير JavaScript/TypeScript | title | 131 | [SRC-DE7EABE998-L000131](../web/agent.html#L131) |
-| [web/agent.html](../web/agent.html#L132) | متغير JavaScript/TypeScript | tags | 132 | [SRC-DE7EABE998-L000132](../web/agent.html#L132) |
-| [web/agent.html](../web/agent.html#L134) | متغير JavaScript/TypeScript | fetchStatus | 134 | [SRC-DE7EABE998-L000134](../web/agent.html#L134) |
-| [web/agent.html](../web/agent.html#L151) | متغير JavaScript/TypeScript | providers | 151 | [SRC-DE7EABE998-L000151](../web/agent.html#L151) |
-| [web/agent.html](../web/agent.html#L157) | متغير JavaScript/TypeScript | demandType | 157 | [SRC-DE7EABE998-L000157](../web/agent.html#L157) |
-| [web/agent.html](../web/agent.html#L158) | متغير JavaScript/TypeScript | demandLabels | 158 | [SRC-DE7EABE998-L000158](../web/agent.html#L158) |
-| [web/agent.html](../web/agent.html#L159) | متغير JavaScript/TypeScript | demandLabel | 159 | [SRC-DE7EABE998-L000159](../web/agent.html#L159) |
-| [web/agent.html](../web/agent.html#L162) | متغير JavaScript/TypeScript | heading | 162 | [SRC-DE7EABE998-L000162](../web/agent.html#L162) |
-| [web/agent.html](../web/agent.html#L165) | دالة JavaScript/TypeScript | renderReport | 165 | [SRC-DE7EABE998-L000165](../web/agent.html#L165) |
-| [web/agent.html](../web/agent.html#L166) | متغير JavaScript/TypeScript | r | 166 | [SRC-DE7EABE998-L000166](../web/agent.html#L166) |
-| [web/agent.html](../web/agent.html#L167) | متغير JavaScript/TypeScript | completion | 167 | [SRC-DE7EABE998-L000167](../web/agent.html#L167) |
-| [web/agent.html](../web/agent.html#L169) | متغير JavaScript/TypeScript | completionStatusLabels | 169 | [SRC-DE7EABE998-L000169](../web/agent.html#L169) |
-| [web/agent.html](../web/agent.html#L183) | متغير JavaScript/TypeScript | completionPhaseLabels | 183 | [SRC-DE7EABE998-L000183](../web/agent.html#L183) |
-| [web/agent.html](../web/agent.html#L188) | متغير JavaScript/TypeScript | completionStateLabels | 188 | [SRC-DE7EABE998-L000188](../web/agent.html#L188) |
-| [web/agent.html](../web/agent.html#L202) | متغير JavaScript/TypeScript | completionSummary | 202 | [SRC-DE7EABE998-L000202](../web/agent.html#L202) |
-| [web/agent.html](../web/agent.html#L205) | متغير JavaScript/TypeScript | completionPhaseRows | 205 | [SRC-DE7EABE998-L000205](../web/agent.html#L205) |
-| [web/agent.html](../web/agent.html#L208) | متغير JavaScript/TypeScript | completionCounters | 208 | [SRC-DE7EABE998-L000208](../web/agent.html#L208) |
-| [web/agent.html](../web/agent.html#L209) | متغير JavaScript/TypeScript | completionCounterRows | 209 | [SRC-DE7EABE998-L000209](../web/agent.html#L209) |
-| [web/agent.html](../web/agent.html#L224) | متغير JavaScript/TypeScript | completionCounterHtml | 224 | [SRC-DE7EABE998-L000224](../web/agent.html#L224) |
-| [web/agent.html](../web/agent.html#L225) | متغير JavaScript/TypeScript | consistency | 225 | [SRC-DE7EABE998-L000225](../web/agent.html#L225) |
-| [web/agent.html](../web/agent.html#L226) | متغير JavaScript/TypeScript | consistencyLabels | 226 | [SRC-DE7EABE998-L000226](../web/agent.html#L226) |
-| [web/agent.html](../web/agent.html#L227) | متغير JavaScript/TypeScript | consistencyHtml | 227 | [SRC-DE7EABE998-L000227](../web/agent.html#L227) |
-| [web/agent.html](../web/agent.html#L228) | متغير JavaScript/TypeScript | completionDetailsHtml | 228 | [SRC-DE7EABE998-L000228](../web/agent.html#L228) |
-| [web/agent.html](../web/agent.html#L231) | متغير JavaScript/TypeScript | e | 231 | [SRC-DE7EABE998-L000231](../web/agent.html#L231) |
-| [web/agent.html](../web/agent.html#L232) | متغير JavaScript/TypeScript | sources | 232 | [SRC-DE7EABE998-L000232](../web/agent.html#L232) |
-| [web/agent.html](../web/agent.html#L233) | متغير JavaScript/TypeScript | researchErrorOutcome | 233 | [SRC-DE7EABE998-L000233](../web/agent.html#L233) |
-| [web/agent.html](../web/agent.html#L234) | متغير JavaScript/TypeScript | lead | 234 | [SRC-DE7EABE998-L000234](../web/agent.html#L234) |
-| [web/agent.html](../web/agent.html#L235) | متغير JavaScript/TypeScript | leadResearchIncomplete | 235 | [SRC-DE7EABE998-L000235](../web/agent.html#L235) |
-| [web/agent.html](../web/agent.html#L236) | متغير JavaScript/TypeScript | leadSignalCount | 236 | [SRC-DE7EABE998-L000236](../web/agent.html#L236) |
-| [web/agent.html](../web/agent.html#L237) | متغير JavaScript/TypeScript | noQualifiedLeads | 237 | [SRC-DE7EABE998-L000237](../web/agent.html#L237) |
-| [web/agent.html](../web/agent.html#L238) | متغير JavaScript/TypeScript | scoreLabel | 238 | [SRC-DE7EABE998-L000238](../web/agent.html#L238) |
-| [web/agent.html](../web/agent.html#L239) | متغير JavaScript/TypeScript | metrics | 239 | [SRC-DE7EABE998-L000239](../web/agent.html#L239) |
-| [web/agent.html](../web/agent.html#L250) | متغير JavaScript/TypeScript | metricHtml | 250 | [SRC-DE7EABE998-L000250](../web/agent.html#L250) |
-| [web/agent.html](../web/agent.html#L251) | متغير JavaScript/TypeScript | operationalMetrics | 251 | [SRC-DE7EABE998-L000251](../web/agent.html#L251) |
-| [web/agent.html](../web/agent.html#L262) | متغير JavaScript/TypeScript | operationalHtml | 262 | [SRC-DE7EABE998-L000262](../web/agent.html#L262) |
-| [web/agent.html](../web/agent.html#L263) | متغير JavaScript/TypeScript | connectors | 263 | [SRC-DE7EABE998-L000263](../web/agent.html#L263) |
-| [web/agent.html](../web/agent.html#L264) | متغير JavaScript/TypeScript | connectorDetails | 264 | [SRC-DE7EABE998-L000264](../web/agent.html#L264) |
-| [web/agent.html](../web/agent.html#L265) | متغير JavaScript/TypeScript | integrity | 265 | [SRC-DE7EABE998-L000265](../web/agent.html#L265) |
-| [web/agent.html](../web/agent.html#L266) | متغير JavaScript/TypeScript | integrityNumbers | 266 | [SRC-DE7EABE998-L000266](../web/agent.html#L266) |
-| [web/agent.html](../web/agent.html#L267) | متغير JavaScript/TypeScript | integrityTargets | 267 | [SRC-DE7EABE998-L000267](../web/agent.html#L267) |
-| [web/agent.html](../web/agent.html#L268) | متغير JavaScript/TypeScript | requirementEvidence | 268 | [SRC-DE7EABE998-L000268](../web/agent.html#L268) |
-| [web/agent.html](../web/agent.html#L269) | متغير JavaScript/TypeScript | ids | 269 | [SRC-DE7EABE998-L000269](../web/agent.html#L269) |
-| [web/agent.html](../web/agent.html#L269) | متغير JavaScript/TypeScript | qids | 269 | [SRC-DE7EABE998-L000269](../web/agent.html#L269) |
-| [web/agent.html](../web/agent.html#L269) | متغير JavaScript/TypeScript | requirementEvidenceHtml | 269 | [SRC-DE7EABE998-L000269](../web/agent.html#L269) |
-| [web/agent.html](../web/agent.html#L269) | متغير JavaScript/TypeScript | statusText | 269 | [SRC-DE7EABE998-L000269](../web/agent.html#L269) |
-| [web/agent.html](../web/agent.html#L270) | متغير JavaScript/TypeScript | citationNumericSupport | 270 | [SRC-DE7EABE998-L000270](../web/agent.html#L270) |
-| [web/agent.html](../web/agent.html#L271) | متغير JavaScript/TypeScript | citedNumberIssues | 271 | [SRC-DE7EABE998-L000271](../web/agent.html#L271) |
-| [web/agent.html](../web/agent.html#L272) | متغير JavaScript/TypeScript | citedNumberHtml | 272 | [SRC-DE7EABE998-L000272](../web/agent.html#L272) |
-| [web/agent.html](../web/agent.html#L273) | متغير JavaScript/TypeScript | valueDiscrepancies | 273 | [SRC-DE7EABE998-L000273](../web/agent.html#L273) |
-| [web/agent.html](../web/agent.html#L274) | متغير JavaScript/TypeScript | valueDimensionLabels | 274 | [SRC-DE7EABE998-L000274](../web/agent.html#L274) |
-| [web/agent.html](../web/agent.html#L275) | متغير JavaScript/TypeScript | valueDiscrepancyHtml | 275 | [SRC-DE7EABE998-L000275](../web/agent.html#L275) |
-| [web/agent.html](../web/agent.html#L276) | متغير JavaScript/TypeScript | citationAlignment | 276 | [SRC-DE7EABE998-L000276](../web/agent.html#L276) |
-| [web/agent.html](../web/agent.html#L277) | متغير JavaScript/TypeScript | weakCitationAlignment | 277 | [SRC-DE7EABE998-L000277](../web/agent.html#L277) |
-| [web/agent.html](../web/agent.html#L278) | متغير JavaScript/TypeScript | citationAlignmentHtml | 278 | [SRC-DE7EABE998-L000278](../web/agent.html#L278) |
-| [web/agent.html](../web/agent.html#L279) | متغير JavaScript/TypeScript | integrityScope | 279 | [SRC-DE7EABE998-L000279](../web/agent.html#L279) |
-| [web/agent.html](../web/agent.html#L280) | متغير JavaScript/TypeScript | integritySummary | 280 | [SRC-DE7EABE998-L000280](../web/agent.html#L280) |
-| [web/agent.html](../web/agent.html#L281) | متغير JavaScript/TypeScript | taskFulfillmentStatus | 281 | [SRC-DE7EABE998-L000281](../web/agent.html#L281) |
-| [web/agent.html](../web/agent.html#L282) | متغير JavaScript/TypeScript | taskFulfillmentText | 282 | [SRC-DE7EABE998-L000282](../web/agent.html#L282) |
-| [web/agent.html](../web/agent.html#L289) | متغير JavaScript/TypeScript | taskFulfillmentHtml | 289 | [SRC-DE7EABE998-L000289](../web/agent.html#L289) |
-| [web/agent.html](../web/agent.html#L290) | متغير JavaScript/TypeScript | coverageRepairStatus | 290 | [SRC-DE7EABE998-L000290](../web/agent.html#L290) |
-| [web/agent.html](../web/agent.html#L291) | متغير JavaScript/TypeScript | coverageRepairMessages | 291 | [SRC-DE7EABE998-L000291](../web/agent.html#L291) |
-| [web/agent.html](../web/agent.html#L301) | متغير JavaScript/TypeScript | coverageRepairHtml | 301 | [SRC-DE7EABE998-L000301](../web/agent.html#L301) |
-| [web/agent.html](../web/agent.html#L302) | متغير JavaScript/TypeScript | criterionGapResearch | 302 | [SRC-DE7EABE998-L000302](../web/agent.html#L302) |
-| [web/agent.html](../web/agent.html#L303) | متغير JavaScript/TypeScript | criterionGapResearchStatus | 303 | [SRC-DE7EABE998-L000303](../web/agent.html#L303) |
-| [web/agent.html](../web/agent.html#L304) | متغير JavaScript/TypeScript | criterionGapResearchMessages | 304 | [SRC-DE7EABE998-L000304](../web/agent.html#L304) |
-| [web/agent.html](../web/agent.html#L316) | متغير JavaScript/TypeScript | criterionGapResearchHtml | 316 | [SRC-DE7EABE998-L000316](../web/agent.html#L316) |
-| [web/agent.html](../web/agent.html#L317) | متغير JavaScript/TypeScript | claimLedger | 317 | [SRC-DE7EABE998-L000317](../web/agent.html#L317) |
-| [web/agent.html](../web/agent.html#L318) | متغير JavaScript/TypeScript | claimSegments | 318 | [SRC-DE7EABE998-L000318](../web/agent.html#L318) |
-| [web/agent.html](../web/agent.html#L319) | متغير JavaScript/TypeScript | claimSummary | 319 | [SRC-DE7EABE998-L000319](../web/agent.html#L319) |
-| [web/agent.html](../web/agent.html#L320) | متغير JavaScript/TypeScript | claimEvidenceHtml | 320 | [SRC-DE7EABE998-L000320](../web/agent.html#L320) |
-| [web/agent.html](../web/agent.html#L321) | متغير JavaScript/TypeScript | integrityHtml | 321 | [SRC-DE7EABE998-L000321](../web/agent.html#L321) |
-| [web/agent.html](../web/agent.html#L322) | متغير JavaScript/TypeScript | providerCounts | 322 | [SRC-DE7EABE998-L000322](../web/agent.html#L322) |
-| [web/agent.html](../web/agent.html#L323) | متغير JavaScript/TypeScript | providerHtml | 323 | [SRC-DE7EABE998-L000323](../web/agent.html#L323) |
-| [web/agent.html](../web/agent.html#L324) | متغير JavaScript/TypeScript | notes | 324 | [SRC-DE7EABE998-L000324](../web/agent.html#L324) |
-| [web/agent.html](../web/agent.html#L325) | متغير JavaScript/TypeScript | queryList | 325 | [SRC-DE7EABE998-L000325](../web/agent.html#L325) |
-| [web/agent.html](../web/agent.html#L326) | متغير JavaScript/TypeScript | details | 326 | [SRC-DE7EABE998-L000326](../web/agent.html#L326) |
-| [web/agent.html](../web/agent.html#L327) | متغير JavaScript/TypeScript | coverageText | 327 | [SRC-DE7EABE998-L000327](../web/agent.html#L327) |
-| [web/agent.html](../web/agent.html#L336) | متغير JavaScript/TypeScript | usableSourceCount | 336 | [SRC-DE7EABE998-L000336](../web/agent.html#L336) |
-| [web/agent.html](../web/agent.html#L337) | متغير JavaScript/TypeScript | attemptText | 337 | [SRC-DE7EABE998-L000337](../web/agent.html#L337) |
-| [web/agent.html](../web/agent.html#L346) | متغير JavaScript/TypeScript | qualityText | 346 | [SRC-DE7EABE998-L000346](../web/agent.html#L346) |
-| [web/agent.html](../web/agent.html#L347) | متغير JavaScript/TypeScript | reviewText | 347 | [SRC-DE7EABE998-L000347](../web/agent.html#L347) |
-| [web/agent.html](../web/agent.html#L348) | متغير JavaScript/TypeScript | diversityText | 348 | [SRC-DE7EABE998-L000348](../web/agent.html#L348) |
-| [web/agent.html](../web/agent.html#L349) | متغير JavaScript/TypeScript | reportNotes | 349 | [SRC-DE7EABE998-L000349](../web/agent.html#L349) |
-| [web/agent.html](../web/agent.html#L350) | متغير JavaScript/TypeScript | review | 350 | [SRC-DE7EABE998-L000350](../web/agent.html#L350) |
-| [web/agent.html](../web/agent.html#L353) | دالة JavaScript/TypeScript | addMessage | 353 | [SRC-DE7EABE998-L000353](../web/agent.html#L353) |
-| [web/agent.html](../web/agent.html#L354) | متغير JavaScript/TypeScript | welcome | 354 | [SRC-DE7EABE998-L000354](../web/agent.html#L354) |
-| [web/agent.html](../web/agent.html#L355) | متغير JavaScript/TypeScript | box | 355 | [SRC-DE7EABE998-L000355](../web/agent.html#L355) |
-| [web/agent.html](../web/agent.html#L356) | متغير JavaScript/TypeScript | who | 356 | [SRC-DE7EABE998-L000356](../web/agent.html#L356) |
-| [web/agent.html](../web/agent.html#L359) | متغير JavaScript/TypeScript | linkedQuestion | 359 | [SRC-DE7EABE998-L000359](../web/agent.html#L359) |
-| [web/agent.html](../web/agent.html#L361) | متغير JavaScript/TypeScript | context | 361 | [SRC-DE7EABE998-L000361](../web/agent.html#L361) |
-| [web/agent.html](../web/agent.html#L364) | متغير JavaScript/TypeScript | bubble | 364 | [SRC-DE7EABE998-L000364](../web/agent.html#L364) |
-| [web/agent.html](../web/agent.html#L366) | متغير JavaScript/TypeScript | notice | 366 | [SRC-DE7EABE998-L000366](../web/agent.html#L366) |
-| [web/agent.html](../web/agent.html#L376) | متغير JavaScript/TypeScript | report | 376 | [SRC-DE7EABE998-L000376](../web/agent.html#L376) |
-| [web/agent.html](../web/agent.html#L379) | متغير JavaScript/TypeScript | warning | 379 | [SRC-DE7EABE998-L000379](../web/agent.html#L379) |
-| [web/agent.html](../web/agent.html#L382) | متغير JavaScript/TypeScript | rawSources | 382 | [SRC-DE7EABE998-L000382](../web/agent.html#L382) |
-| [web/agent.html](../web/agent.html#L383) | متغير JavaScript/TypeScript | usableSources | 383 | [SRC-DE7EABE998-L000383](../web/agent.html#L383) |
-| [web/agent.html](../web/agent.html#L388) | متغير JavaScript/TypeScript | no | 388 | [SRC-DE7EABE998-L000388](../web/agent.html#L388) |
-| [web/agent.html](../web/agent.html#L395) | دالة JavaScript/TypeScript | setBusy | 395 | [SRC-DE7EABE998-L000395](../web/agent.html#L395) |
-| [web/agent.html](../web/agent.html#L396) | دالة JavaScript/TypeScript | ask | 396 | [SRC-DE7EABE998-L000396](../web/agent.html#L396) |
-| [web/agent.html](../web/agent.html#L397) | متغير JavaScript/TypeScript | q | 397 | [SRC-DE7EABE998-L000397](../web/agent.html#L397) |
-| [web/agent.html](../web/agent.html#L400) | متغير JavaScript/TypeScript | pending | 400 | [SRC-DE7EABE998-L000400](../web/agent.html#L400) |
-| [web/agent.html](../web/agent.html#L403) | متغير JavaScript/TypeScript | controller | 403 | [SRC-DE7EABE998-L000403](../web/agent.html#L403) |
-| [web/agent.html](../web/agent.html#L404) | متغير JavaScript/TypeScript | requestTimedOut | 404 | [SRC-DE7EABE998-L000404](../web/agent.html#L404) |
-| [web/agent.html](../web/agent.html#L405) | متغير JavaScript/TypeScript | timeoutId | 405 | [SRC-DE7EABE998-L000405](../web/agent.html#L405) |
-| [web/agent.html](../web/agent.html#L407) | متغير JavaScript/TypeScript | response | 407 | [SRC-DE7EABE998-L000407](../web/agent.html#L407) |
-| [web/agent.html](../web/agent.html#L407) | مسار API/واجهة محتمل | /api/agent | 407 | [SRC-DE7EABE998-L000407](../web/agent.html#L407) |
-| [web/agent.html](../web/agent.html#L408) | متغير JavaScript/TypeScript | data | 408 | [SRC-DE7EABE998-L000408](../web/agent.html#L408) |
-| [web/agent.html](../web/agent.html#L431) | متغير JavaScript/TypeScript | timedOut | 431 | [SRC-DE7EABE998-L000431](../web/agent.html#L431) |
-| [web/agent.html](../web/agent.html#L432) | متغير JavaScript/TypeScript | safeMessage | 432 | [SRC-DE7EABE998-L000432](../web/agent.html#L432) |
-| [web/agent.html](../web/agent.html#L436) | متغير JavaScript/TypeScript | actions | 436 | [SRC-DE7EABE998-L000436](../web/agent.html#L436) |
-| [web/agent.html](../web/agent.html#L437) | متغير JavaScript/TypeScript | retry | 437 | [SRC-DE7EABE998-L000437](../web/agent.html#L437) |
-| [web/agent.html](../web/agent.html#L447) | دالة JavaScript/TypeScript | runDiagnostics | 447 | [SRC-DE7EABE998-L000447](../web/agent.html#L447) |
-| [web/agent.html](../web/agent.html#L448) | متغير JavaScript/TypeScript | button | 448 | [SRC-DE7EABE998-L000448](../web/agent.html#L448) |
-| [web/agent.html](../web/agent.html#L452) | مسار API/واجهة محتمل | /api/diagnostics | 452 | [SRC-DE7EABE998-L000452](../web/agent.html#L452) |
-| [web/agent.html](../web/agent.html#L454) | متغير JavaScript/TypeScript | labels | 454 | [SRC-DE7EABE998-L000454](../web/agent.html#L454) |
-| [web/agent.html](../web/agent.html#L455) | متغير JavaScript/TypeScript | lines | 455 | [SRC-DE7EABE998-L000455](../web/agent.html#L455) |
-| [web/agent.html](../web/agent.html#L457) | متغير JavaScript/TypeScript | item | 457 | [SRC-DE7EABE998-L000457](../web/agent.html#L457) |
-| [web/agent.html](../web/agent.html#L469) | دالة JavaScript/TypeScript | checkHealth | 469 | [SRC-DE7EABE998-L000469](../web/agent.html#L469) |
-| [web/agent.html](../web/agent.html#L471) | متغير JavaScript/TypeScript | a | 471 | [SRC-DE7EABE998-L000471](../web/agent.html#L471) |
-| [web/agent.html](../web/agent.html#L471) | متغير JavaScript/TypeScript | d | 471 | [SRC-DE7EABE998-L000471](../web/agent.html#L471) |
-| [web/agent.html](../web/agent.html#L471) | مسار API/واجهة محتمل | /api/health | 471 | [SRC-DE7EABE998-L000471](../web/agent.html#L471) |
-| [web/agent.html](../web/agent.html#L472) | متغير JavaScript/TypeScript | configured | 472 | [SRC-DE7EABE998-L000472](../web/agent.html#L472) |
-| [web/agent.html](../web/agent.html#L480) | متغير JavaScript/TypeScript | model | 480 | [SRC-DE7EABE998-L000480](../web/agent.html#L480) |
-| [web/agent.html](../web/agent.html#L488) | متغير JavaScript/TypeScript | active | 488 | [SRC-DE7EABE998-L000488](../web/agent.html#L488) |
-| [web/agent.html](../web/agent.html#L494) | دالة JavaScript/TypeScript | loginBrowserSession | 494 | [SRC-DE7EABE998-L000494](../web/agent.html#L494) |
-| [web/agent.html](../web/agent.html#L495) | متغير JavaScript/TypeScript | token | 495 | [SRC-DE7EABE998-L000495](../web/agent.html#L495) |
-| [web/agent.html](../web/agent.html#L498) | مسار API/واجهة محتمل | /api/session | 498 | [SRC-DE7EABE998-L000498](../web/agent.html#L498) |
-| [web/agent.html](../web/agent.html#L506) | دالة JavaScript/TypeScript | logoutBrowserSession | 506 | [SRC-DE7EABE998-L000506](../web/agent.html#L506) |
-| [web/agent.html](../web/agent.html#L508) | مسار API/واجهة محتمل | /api/session/logout | 508 | [SRC-DE7EABE998-L000508](../web/agent.html#L508) |
-| [web/agent.html](../web/agent.html#L515) | دالة JavaScript/TypeScript | checkBrowserSession | 515 | [SRC-DE7EABE998-L000515](../web/agent.html#L515) |
+| [web/agent.html](../web/agent.html#L105) | متغير JavaScript/TypeScript | chatGeneration | 105 | [SRC-DE7EABE998-L000105](../web/agent.html#L105) |
+| [web/agent.html](../web/agent.html#L106) | متغير JavaScript/TypeScript | activeAskController | 106 | [SRC-DE7EABE998-L000106](../web/agent.html#L106) |
+| [web/agent.html](../web/agent.html#L107) | متغير JavaScript/TypeScript | activeMode | 107 | [SRC-DE7EABE998-L000107](../web/agent.html#L107) |
+| [web/agent.html](../web/agent.html#L108) | متغير JavaScript/TypeScript | modeLabels | 108 | [SRC-DE7EABE998-L000108](../web/agent.html#L108) |
+| [web/agent.html](../web/agent.html#L109) | دالة JavaScript/TypeScript | escapeHtml | 109 | [SRC-DE7EABE998-L000109](../web/agent.html#L109) |
+| [web/agent.html](../web/agent.html#L110) | دالة JavaScript/TypeScript | answerMarkup | 110 | [SRC-DE7EABE998-L000110](../web/agent.html#L110) |
+| [web/agent.html](../web/agent.html#L111) | متغير JavaScript/TypeScript | escaped | 111 | [SRC-DE7EABE998-L000111](../web/agent.html#L111) |
+| [web/agent.html](../web/agent.html#L121) | دالة JavaScript/TypeScript | setStatus | 121 | [SRC-DE7EABE998-L000121](../web/agent.html#L121) |
+| [web/agent.html](../web/agent.html#L122) | دالة JavaScript/TypeScript | modeName | 122 | [SRC-DE7EABE998-L000122](../web/agent.html#L122) |
+| [web/agent.html](../web/agent.html#L123) | دالة JavaScript/TypeScript | safeSourceUrl | 123 | [SRC-DE7EABE998-L000123](../web/agent.html#L123) |
+| [web/agent.html](../web/agent.html#L125) | متغير JavaScript/TypeScript | parsed | 125 | [SRC-DE7EABE998-L000125](../web/agent.html#L125) |
+| [web/agent.html](../web/agent.html#L130) | دالة JavaScript/TypeScript | renderSource | 130 | [SRC-DE7EABE998-L000130](../web/agent.html#L130) |
+| [web/agent.html](../web/agent.html#L132) | متغير JavaScript/TypeScript | url | 132 | [SRC-DE7EABE998-L000132](../web/agent.html#L132) |
+| [web/agent.html](../web/agent.html#L133) | متغير JavaScript/TypeScript | title | 133 | [SRC-DE7EABE998-L000133](../web/agent.html#L133) |
+| [web/agent.html](../web/agent.html#L134) | متغير JavaScript/TypeScript | tags | 134 | [SRC-DE7EABE998-L000134](../web/agent.html#L134) |
+| [web/agent.html](../web/agent.html#L136) | متغير JavaScript/TypeScript | fetchStatus | 136 | [SRC-DE7EABE998-L000136](../web/agent.html#L136) |
+| [web/agent.html](../web/agent.html#L153) | متغير JavaScript/TypeScript | providers | 153 | [SRC-DE7EABE998-L000153](../web/agent.html#L153) |
+| [web/agent.html](../web/agent.html#L159) | متغير JavaScript/TypeScript | demandType | 159 | [SRC-DE7EABE998-L000159](../web/agent.html#L159) |
+| [web/agent.html](../web/agent.html#L160) | متغير JavaScript/TypeScript | demandLabels | 160 | [SRC-DE7EABE998-L000160](../web/agent.html#L160) |
+| [web/agent.html](../web/agent.html#L161) | متغير JavaScript/TypeScript | demandLabel | 161 | [SRC-DE7EABE998-L000161](../web/agent.html#L161) |
+| [web/agent.html](../web/agent.html#L164) | متغير JavaScript/TypeScript | heading | 164 | [SRC-DE7EABE998-L000164](../web/agent.html#L164) |
+| [web/agent.html](../web/agent.html#L167) | دالة JavaScript/TypeScript | renderReport | 167 | [SRC-DE7EABE998-L000167](../web/agent.html#L167) |
+| [web/agent.html](../web/agent.html#L168) | متغير JavaScript/TypeScript | r | 168 | [SRC-DE7EABE998-L000168](../web/agent.html#L168) |
+| [web/agent.html](../web/agent.html#L169) | متغير JavaScript/TypeScript | completion | 169 | [SRC-DE7EABE998-L000169](../web/agent.html#L169) |
+| [web/agent.html](../web/agent.html#L171) | متغير JavaScript/TypeScript | completionStatusLabels | 171 | [SRC-DE7EABE998-L000171](../web/agent.html#L171) |
+| [web/agent.html](../web/agent.html#L185) | متغير JavaScript/TypeScript | completionPhaseLabels | 185 | [SRC-DE7EABE998-L000185](../web/agent.html#L185) |
+| [web/agent.html](../web/agent.html#L190) | متغير JavaScript/TypeScript | completionStateLabels | 190 | [SRC-DE7EABE998-L000190](../web/agent.html#L190) |
+| [web/agent.html](../web/agent.html#L204) | متغير JavaScript/TypeScript | completionSummary | 204 | [SRC-DE7EABE998-L000204](../web/agent.html#L204) |
+| [web/agent.html](../web/agent.html#L207) | متغير JavaScript/TypeScript | completionPhaseRows | 207 | [SRC-DE7EABE998-L000207](../web/agent.html#L207) |
+| [web/agent.html](../web/agent.html#L210) | متغير JavaScript/TypeScript | completionCounters | 210 | [SRC-DE7EABE998-L000210](../web/agent.html#L210) |
+| [web/agent.html](../web/agent.html#L211) | متغير JavaScript/TypeScript | completionCounterRows | 211 | [SRC-DE7EABE998-L000211](../web/agent.html#L211) |
+| [web/agent.html](../web/agent.html#L226) | متغير JavaScript/TypeScript | completionCounterHtml | 226 | [SRC-DE7EABE998-L000226](../web/agent.html#L226) |
+| [web/agent.html](../web/agent.html#L227) | متغير JavaScript/TypeScript | consistency | 227 | [SRC-DE7EABE998-L000227](../web/agent.html#L227) |
+| [web/agent.html](../web/agent.html#L228) | متغير JavaScript/TypeScript | consistencyLabels | 228 | [SRC-DE7EABE998-L000228](../web/agent.html#L228) |
+| [web/agent.html](../web/agent.html#L229) | متغير JavaScript/TypeScript | consistencyHtml | 229 | [SRC-DE7EABE998-L000229](../web/agent.html#L229) |
+| [web/agent.html](../web/agent.html#L230) | متغير JavaScript/TypeScript | completionDetailsHtml | 230 | [SRC-DE7EABE998-L000230](../web/agent.html#L230) |
+| [web/agent.html](../web/agent.html#L233) | متغير JavaScript/TypeScript | e | 233 | [SRC-DE7EABE998-L000233](../web/agent.html#L233) |
+| [web/agent.html](../web/agent.html#L234) | متغير JavaScript/TypeScript | sources | 234 | [SRC-DE7EABE998-L000234](../web/agent.html#L234) |
+| [web/agent.html](../web/agent.html#L235) | متغير JavaScript/TypeScript | researchErrorOutcome | 235 | [SRC-DE7EABE998-L000235](../web/agent.html#L235) |
+| [web/agent.html](../web/agent.html#L236) | متغير JavaScript/TypeScript | lead | 236 | [SRC-DE7EABE998-L000236](../web/agent.html#L236) |
+| [web/agent.html](../web/agent.html#L237) | متغير JavaScript/TypeScript | leadResearchIncomplete | 237 | [SRC-DE7EABE998-L000237](../web/agent.html#L237) |
+| [web/agent.html](../web/agent.html#L238) | متغير JavaScript/TypeScript | leadSignalCount | 238 | [SRC-DE7EABE998-L000238](../web/agent.html#L238) |
+| [web/agent.html](../web/agent.html#L239) | متغير JavaScript/TypeScript | noQualifiedLeads | 239 | [SRC-DE7EABE998-L000239](../web/agent.html#L239) |
+| [web/agent.html](../web/agent.html#L240) | متغير JavaScript/TypeScript | scoreLabel | 240 | [SRC-DE7EABE998-L000240](../web/agent.html#L240) |
+| [web/agent.html](../web/agent.html#L241) | متغير JavaScript/TypeScript | metrics | 241 | [SRC-DE7EABE998-L000241](../web/agent.html#L241) |
+| [web/agent.html](../web/agent.html#L252) | متغير JavaScript/TypeScript | metricHtml | 252 | [SRC-DE7EABE998-L000252](../web/agent.html#L252) |
+| [web/agent.html](../web/agent.html#L253) | متغير JavaScript/TypeScript | operationalMetrics | 253 | [SRC-DE7EABE998-L000253](../web/agent.html#L253) |
+| [web/agent.html](../web/agent.html#L264) | متغير JavaScript/TypeScript | operationalHtml | 264 | [SRC-DE7EABE998-L000264](../web/agent.html#L264) |
+| [web/agent.html](../web/agent.html#L265) | متغير JavaScript/TypeScript | connectors | 265 | [SRC-DE7EABE998-L000265](../web/agent.html#L265) |
+| [web/agent.html](../web/agent.html#L266) | متغير JavaScript/TypeScript | connectorDetails | 266 | [SRC-DE7EABE998-L000266](../web/agent.html#L266) |
+| [web/agent.html](../web/agent.html#L267) | متغير JavaScript/TypeScript | integrity | 267 | [SRC-DE7EABE998-L000267](../web/agent.html#L267) |
+| [web/agent.html](../web/agent.html#L268) | متغير JavaScript/TypeScript | integrityNumbers | 268 | [SRC-DE7EABE998-L000268](../web/agent.html#L268) |
+| [web/agent.html](../web/agent.html#L269) | متغير JavaScript/TypeScript | integrityTargets | 269 | [SRC-DE7EABE998-L000269](../web/agent.html#L269) |
+| [web/agent.html](../web/agent.html#L270) | متغير JavaScript/TypeScript | requirementEvidence | 270 | [SRC-DE7EABE998-L000270](../web/agent.html#L270) |
+| [web/agent.html](../web/agent.html#L271) | متغير JavaScript/TypeScript | ids | 271 | [SRC-DE7EABE998-L000271](../web/agent.html#L271) |
+| [web/agent.html](../web/agent.html#L271) | متغير JavaScript/TypeScript | qids | 271 | [SRC-DE7EABE998-L000271](../web/agent.html#L271) |
+| [web/agent.html](../web/agent.html#L271) | متغير JavaScript/TypeScript | requirementEvidenceHtml | 271 | [SRC-DE7EABE998-L000271](../web/agent.html#L271) |
+| [web/agent.html](../web/agent.html#L271) | متغير JavaScript/TypeScript | statusText | 271 | [SRC-DE7EABE998-L000271](../web/agent.html#L271) |
+| [web/agent.html](../web/agent.html#L272) | متغير JavaScript/TypeScript | citationNumericSupport | 272 | [SRC-DE7EABE998-L000272](../web/agent.html#L272) |
+| [web/agent.html](../web/agent.html#L273) | متغير JavaScript/TypeScript | citedNumberIssues | 273 | [SRC-DE7EABE998-L000273](../web/agent.html#L273) |
+| [web/agent.html](../web/agent.html#L274) | متغير JavaScript/TypeScript | citedNumberHtml | 274 | [SRC-DE7EABE998-L000274](../web/agent.html#L274) |
+| [web/agent.html](../web/agent.html#L275) | متغير JavaScript/TypeScript | valueDiscrepancies | 275 | [SRC-DE7EABE998-L000275](../web/agent.html#L275) |
+| [web/agent.html](../web/agent.html#L276) | متغير JavaScript/TypeScript | valueDimensionLabels | 276 | [SRC-DE7EABE998-L000276](../web/agent.html#L276) |
+| [web/agent.html](../web/agent.html#L277) | متغير JavaScript/TypeScript | valueDiscrepancyHtml | 277 | [SRC-DE7EABE998-L000277](../web/agent.html#L277) |
+| [web/agent.html](../web/agent.html#L278) | متغير JavaScript/TypeScript | citationAlignment | 278 | [SRC-DE7EABE998-L000278](../web/agent.html#L278) |
+| [web/agent.html](../web/agent.html#L279) | متغير JavaScript/TypeScript | weakCitationAlignment | 279 | [SRC-DE7EABE998-L000279](../web/agent.html#L279) |
+| [web/agent.html](../web/agent.html#L280) | متغير JavaScript/TypeScript | citationAlignmentHtml | 280 | [SRC-DE7EABE998-L000280](../web/agent.html#L280) |
+| [web/agent.html](../web/agent.html#L281) | متغير JavaScript/TypeScript | integrityScope | 281 | [SRC-DE7EABE998-L000281](../web/agent.html#L281) |
+| [web/agent.html](../web/agent.html#L282) | متغير JavaScript/TypeScript | integritySummary | 282 | [SRC-DE7EABE998-L000282](../web/agent.html#L282) |
+| [web/agent.html](../web/agent.html#L283) | متغير JavaScript/TypeScript | taskFulfillmentStatus | 283 | [SRC-DE7EABE998-L000283](../web/agent.html#L283) |
+| [web/agent.html](../web/agent.html#L284) | متغير JavaScript/TypeScript | taskFulfillmentText | 284 | [SRC-DE7EABE998-L000284](../web/agent.html#L284) |
+| [web/agent.html](../web/agent.html#L291) | متغير JavaScript/TypeScript | taskFulfillmentHtml | 291 | [SRC-DE7EABE998-L000291](../web/agent.html#L291) |
+| [web/agent.html](../web/agent.html#L292) | متغير JavaScript/TypeScript | coverageRepairStatus | 292 | [SRC-DE7EABE998-L000292](../web/agent.html#L292) |
+| [web/agent.html](../web/agent.html#L293) | متغير JavaScript/TypeScript | coverageRepairMessages | 293 | [SRC-DE7EABE998-L000293](../web/agent.html#L293) |
+| [web/agent.html](../web/agent.html#L303) | متغير JavaScript/TypeScript | coverageRepairHtml | 303 | [SRC-DE7EABE998-L000303](../web/agent.html#L303) |
+| [web/agent.html](../web/agent.html#L304) | متغير JavaScript/TypeScript | criterionGapResearch | 304 | [SRC-DE7EABE998-L000304](../web/agent.html#L304) |
+| [web/agent.html](../web/agent.html#L305) | متغير JavaScript/TypeScript | criterionGapResearchStatus | 305 | [SRC-DE7EABE998-L000305](../web/agent.html#L305) |
+| [web/agent.html](../web/agent.html#L306) | متغير JavaScript/TypeScript | criterionGapResearchMessages | 306 | [SRC-DE7EABE998-L000306](../web/agent.html#L306) |
+| [web/agent.html](../web/agent.html#L318) | متغير JavaScript/TypeScript | criterionGapResearchHtml | 318 | [SRC-DE7EABE998-L000318](../web/agent.html#L318) |
+| [web/agent.html](../web/agent.html#L319) | متغير JavaScript/TypeScript | claimLedger | 319 | [SRC-DE7EABE998-L000319](../web/agent.html#L319) |
+| [web/agent.html](../web/agent.html#L320) | متغير JavaScript/TypeScript | claimSegments | 320 | [SRC-DE7EABE998-L000320](../web/agent.html#L320) |
+| [web/agent.html](../web/agent.html#L321) | متغير JavaScript/TypeScript | claimSummary | 321 | [SRC-DE7EABE998-L000321](../web/agent.html#L321) |
+| [web/agent.html](../web/agent.html#L322) | متغير JavaScript/TypeScript | claimEvidenceHtml | 322 | [SRC-DE7EABE998-L000322](../web/agent.html#L322) |
+| [web/agent.html](../web/agent.html#L323) | متغير JavaScript/TypeScript | integrityHtml | 323 | [SRC-DE7EABE998-L000323](../web/agent.html#L323) |
+| [web/agent.html](../web/agent.html#L324) | متغير JavaScript/TypeScript | providerCounts | 324 | [SRC-DE7EABE998-L000324](../web/agent.html#L324) |
+| [web/agent.html](../web/agent.html#L325) | متغير JavaScript/TypeScript | providerHtml | 325 | [SRC-DE7EABE998-L000325](../web/agent.html#L325) |
+| [web/agent.html](../web/agent.html#L326) | متغير JavaScript/TypeScript | notes | 326 | [SRC-DE7EABE998-L000326](../web/agent.html#L326) |
+| [web/agent.html](../web/agent.html#L327) | متغير JavaScript/TypeScript | queryList | 327 | [SRC-DE7EABE998-L000327](../web/agent.html#L327) |
+| [web/agent.html](../web/agent.html#L328) | متغير JavaScript/TypeScript | details | 328 | [SRC-DE7EABE998-L000328](../web/agent.html#L328) |
+| [web/agent.html](../web/agent.html#L329) | متغير JavaScript/TypeScript | coverageText | 329 | [SRC-DE7EABE998-L000329](../web/agent.html#L329) |
+| [web/agent.html](../web/agent.html#L338) | متغير JavaScript/TypeScript | usableSourceCount | 338 | [SRC-DE7EABE998-L000338](../web/agent.html#L338) |
+| [web/agent.html](../web/agent.html#L339) | متغير JavaScript/TypeScript | attemptText | 339 | [SRC-DE7EABE998-L000339](../web/agent.html#L339) |
+| [web/agent.html](../web/agent.html#L348) | متغير JavaScript/TypeScript | qualityText | 348 | [SRC-DE7EABE998-L000348](../web/agent.html#L348) |
+| [web/agent.html](../web/agent.html#L349) | متغير JavaScript/TypeScript | reviewText | 349 | [SRC-DE7EABE998-L000349](../web/agent.html#L349) |
+| [web/agent.html](../web/agent.html#L350) | متغير JavaScript/TypeScript | diversityText | 350 | [SRC-DE7EABE998-L000350](../web/agent.html#L350) |
+| [web/agent.html](../web/agent.html#L351) | متغير JavaScript/TypeScript | reportNotes | 351 | [SRC-DE7EABE998-L000351](../web/agent.html#L351) |
+| [web/agent.html](../web/agent.html#L352) | متغير JavaScript/TypeScript | review | 352 | [SRC-DE7EABE998-L000352](../web/agent.html#L352) |
+| [web/agent.html](../web/agent.html#L355) | دالة JavaScript/TypeScript | addMessage | 355 | [SRC-DE7EABE998-L000355](../web/agent.html#L355) |
+| [web/agent.html](../web/agent.html#L356) | متغير JavaScript/TypeScript | welcome | 356 | [SRC-DE7EABE998-L000356](../web/agent.html#L356) |
+| [web/agent.html](../web/agent.html#L357) | متغير JavaScript/TypeScript | box | 357 | [SRC-DE7EABE998-L000357](../web/agent.html#L357) |
+| [web/agent.html](../web/agent.html#L358) | متغير JavaScript/TypeScript | who | 358 | [SRC-DE7EABE998-L000358](../web/agent.html#L358) |
+| [web/agent.html](../web/agent.html#L361) | متغير JavaScript/TypeScript | linkedQuestion | 361 | [SRC-DE7EABE998-L000361](../web/agent.html#L361) |
+| [web/agent.html](../web/agent.html#L363) | متغير JavaScript/TypeScript | context | 363 | [SRC-DE7EABE998-L000363](../web/agent.html#L363) |
+| [web/agent.html](../web/agent.html#L366) | متغير JavaScript/TypeScript | bubble | 366 | [SRC-DE7EABE998-L000366](../web/agent.html#L366) |
+| [web/agent.html](../web/agent.html#L368) | متغير JavaScript/TypeScript | notice | 368 | [SRC-DE7EABE998-L000368](../web/agent.html#L368) |
+| [web/agent.html](../web/agent.html#L378) | متغير JavaScript/TypeScript | report | 378 | [SRC-DE7EABE998-L000378](../web/agent.html#L378) |
+| [web/agent.html](../web/agent.html#L381) | متغير JavaScript/TypeScript | warning | 381 | [SRC-DE7EABE998-L000381](../web/agent.html#L381) |
+| [web/agent.html](../web/agent.html#L384) | متغير JavaScript/TypeScript | rawSources | 384 | [SRC-DE7EABE998-L000384](../web/agent.html#L384) |
+| [web/agent.html](../web/agent.html#L385) | متغير JavaScript/TypeScript | usableSources | 385 | [SRC-DE7EABE998-L000385](../web/agent.html#L385) |
+| [web/agent.html](../web/agent.html#L390) | متغير JavaScript/TypeScript | no | 390 | [SRC-DE7EABE998-L000390](../web/agent.html#L390) |
+| [web/agent.html](../web/agent.html#L397) | دالة JavaScript/TypeScript | setBusy | 397 | [SRC-DE7EABE998-L000397](../web/agent.html#L397) |
+| [web/agent.html](../web/agent.html#L398) | دالة JavaScript/TypeScript | ask | 398 | [SRC-DE7EABE998-L000398](../web/agent.html#L398) |
+| [web/agent.html](../web/agent.html#L399) | متغير JavaScript/TypeScript | q | 399 | [SRC-DE7EABE998-L000399](../web/agent.html#L399) |
+| [web/agent.html](../web/agent.html#L400) | متغير JavaScript/TypeScript | requestGeneration | 400 | [SRC-DE7EABE998-L000400](../web/agent.html#L400) |
+| [web/agent.html](../web/agent.html#L403) | متغير JavaScript/TypeScript | pending | 403 | [SRC-DE7EABE998-L000403](../web/agent.html#L403) |
+| [web/agent.html](../web/agent.html#L406) | متغير JavaScript/TypeScript | controller | 406 | [SRC-DE7EABE998-L000406](../web/agent.html#L406) |
+| [web/agent.html](../web/agent.html#L408) | متغير JavaScript/TypeScript | requestTimedOut | 408 | [SRC-DE7EABE998-L000408](../web/agent.html#L408) |
+| [web/agent.html](../web/agent.html#L409) | متغير JavaScript/TypeScript | timeoutId | 409 | [SRC-DE7EABE998-L000409](../web/agent.html#L409) |
+| [web/agent.html](../web/agent.html#L411) | متغير JavaScript/TypeScript | response | 411 | [SRC-DE7EABE998-L000411](../web/agent.html#L411) |
+| [web/agent.html](../web/agent.html#L411) | مسار API/واجهة محتمل | /api/agent | 411 | [SRC-DE7EABE998-L000411](../web/agent.html#L411) |
+| [web/agent.html](../web/agent.html#L413) | متغير JavaScript/TypeScript | data | 413 | [SRC-DE7EABE998-L000413](../web/agent.html#L413) |
+| [web/agent.html](../web/agent.html#L438) | متغير JavaScript/TypeScript | timedOut | 438 | [SRC-DE7EABE998-L000438](../web/agent.html#L438) |
+| [web/agent.html](../web/agent.html#L439) | متغير JavaScript/TypeScript | safeMessage | 439 | [SRC-DE7EABE998-L000439](../web/agent.html#L439) |
+| [web/agent.html](../web/agent.html#L443) | متغير JavaScript/TypeScript | actions | 443 | [SRC-DE7EABE998-L000443](../web/agent.html#L443) |
+| [web/agent.html](../web/agent.html#L444) | متغير JavaScript/TypeScript | retry | 444 | [SRC-DE7EABE998-L000444](../web/agent.html#L444) |
+| [web/agent.html](../web/agent.html#L457) | دالة JavaScript/TypeScript | clearConversation | 457 | [SRC-DE7EABE998-L000457](../web/agent.html#L457) |
+| [web/agent.html](../web/agent.html#L468) | دالة JavaScript/TypeScript | runDiagnostics | 468 | [SRC-DE7EABE998-L000468](../web/agent.html#L468) |
+| [web/agent.html](../web/agent.html#L469) | متغير JavaScript/TypeScript | button | 469 | [SRC-DE7EABE998-L000469](../web/agent.html#L469) |
+| [web/agent.html](../web/agent.html#L473) | مسار API/واجهة محتمل | /api/diagnostics | 473 | [SRC-DE7EABE998-L000473](../web/agent.html#L473) |
+| [web/agent.html](../web/agent.html#L475) | متغير JavaScript/TypeScript | labels | 475 | [SRC-DE7EABE998-L000475](../web/agent.html#L475) |
+| [web/agent.html](../web/agent.html#L476) | متغير JavaScript/TypeScript | lines | 476 | [SRC-DE7EABE998-L000476](../web/agent.html#L476) |
+| [web/agent.html](../web/agent.html#L478) | متغير JavaScript/TypeScript | item | 478 | [SRC-DE7EABE998-L000478](../web/agent.html#L478) |
+| [web/agent.html](../web/agent.html#L490) | دالة JavaScript/TypeScript | checkHealth | 490 | [SRC-DE7EABE998-L000490](../web/agent.html#L490) |
+| [web/agent.html](../web/agent.html#L492) | متغير JavaScript/TypeScript | a | 492 | [SRC-DE7EABE998-L000492](../web/agent.html#L492) |
+| [web/agent.html](../web/agent.html#L492) | متغير JavaScript/TypeScript | d | 492 | [SRC-DE7EABE998-L000492](../web/agent.html#L492) |
+| [web/agent.html](../web/agent.html#L492) | مسار API/واجهة محتمل | /api/health | 492 | [SRC-DE7EABE998-L000492](../web/agent.html#L492) |
+| [web/agent.html](../web/agent.html#L493) | متغير JavaScript/TypeScript | configured | 493 | [SRC-DE7EABE998-L000493](../web/agent.html#L493) |
+| [web/agent.html](../web/agent.html#L501) | متغير JavaScript/TypeScript | model | 501 | [SRC-DE7EABE998-L000501](../web/agent.html#L501) |
+| [web/agent.html](../web/agent.html#L509) | متغير JavaScript/TypeScript | active | 509 | [SRC-DE7EABE998-L000509](../web/agent.html#L509) |
+| [web/agent.html](../web/agent.html#L515) | دالة JavaScript/TypeScript | loginBrowserSession | 515 | [SRC-DE7EABE998-L000515](../web/agent.html#L515) |
+| [web/agent.html](../web/agent.html#L516) | متغير JavaScript/TypeScript | token | 516 | [SRC-DE7EABE998-L000516](../web/agent.html#L516) |
+| [web/agent.html](../web/agent.html#L519) | مسار API/واجهة محتمل | /api/session | 519 | [SRC-DE7EABE998-L000519](../web/agent.html#L519) |
+| [web/agent.html](../web/agent.html#L527) | دالة JavaScript/TypeScript | logoutBrowserSession | 527 | [SRC-DE7EABE998-L000527](../web/agent.html#L527) |
+| [web/agent.html](../web/agent.html#L529) | مسار API/واجهة محتمل | /api/session/logout | 529 | [SRC-DE7EABE998-L000529](../web/agent.html#L529) |
+| [web/agent.html](../web/agent.html#L536) | دالة JavaScript/TypeScript | checkBrowserSession | 536 | [SRC-DE7EABE998-L000536](../web/agent.html#L536) |
 | [web/dashboard.html](../web/dashboard.html#L4) | قيمة سمة HTML (name) | viewport | 4 | [SRC-A16FA6D4B5-L000004](../web/dashboard.html#L4) |
 | [web/dashboard.html](../web/dashboard.html#L5) | قيمة سمة HTML (name) | theme-color | 5 | [SRC-A16FA6D4B5-L000005](../web/dashboard.html#L5) |
 | [web/dashboard.html](../web/dashboard.html#L7) | متغير CSS مخصص | amber | 7 | [SRC-A16FA6D4B5-L000007](../web/dashboard.html#L7) |
@@ -5058,6 +5110,7 @@
 | [web/prospects.html](../web/prospects.html#L14) | محدد id في CSS | fbfcffed | 14 | [SRC-C2504176C5-L000014](../web/prospects.html#L14) |
 | [web/prospects.html](../web/prospects.html#L14) | محدد id في CSS | fff | 14 | [SRC-C2504176C5-L000014](../web/prospects.html#L14) |
 | [web/prospects.html](../web/prospects.html#L16) | محدد id في CSS | dce4f0 | 16 | [SRC-C2504176C5-L000016](../web/prospects.html#L16) |
+| [web/prospects.html](../web/prospects.html#L24) | قيمة سمة HTML (id) | logout | 24 | [SRC-C2504176C5-L000024](../web/prospects.html#L24) |
 | [web/prospects.html](../web/prospects.html#L24) | قيمة سمة HTML (id) | roleLabel | 24 | [SRC-C2504176C5-L000024](../web/prospects.html#L24) |
 | [web/prospects.html](../web/prospects.html#L26) | قيمة سمة HTML (id) | connection | 26 | [SRC-C2504176C5-L000026](../web/prospects.html#L26) |
 | [web/prospects.html](../web/prospects.html#L26) | قيمة سمة HTML (id) | refresh | 26 | [SRC-C2504176C5-L000026](../web/prospects.html#L26) |
@@ -5102,45 +5155,51 @@
 | [web/prospects.html](../web/prospects.html#L44) | دالة JavaScript/TypeScript | cls | 44 | [SRC-C2504176C5-L000044](../web/prospects.html#L44) |
 | [web/prospects.html](../web/prospects.html#L45) | دالة JavaScript/TypeScript | safeUrl | 45 | [SRC-C2504176C5-L000045](../web/prospects.html#L45) |
 | [web/prospects.html](../web/prospects.html#L45) | متغير JavaScript/TypeScript | u | 45 | [SRC-C2504176C5-L000045](../web/prospects.html#L45) |
-| [web/prospects.html](../web/prospects.html#L46) | دالة JavaScript/TypeScript | api | 46 | [SRC-C2504176C5-L000046](../web/prospects.html#L46) |
-| [web/prospects.html](../web/prospects.html#L46) | متغير JavaScript/TypeScript | r | 46 | [SRC-C2504176C5-L000046](../web/prospects.html#L46) |
-| [web/prospects.html](../web/prospects.html#L47) | دالة JavaScript/TypeScript | connection | 47 | [SRC-C2504176C5-L000047](../web/prospects.html#L47) |
-| [web/prospects.html](../web/prospects.html#L48) | دالة JavaScript/TypeScript | render | 48 | [SRC-C2504176C5-L000048](../web/prospects.html#L48) |
-| [web/prospects.html](../web/prospects.html#L48) | متغير JavaScript/TypeScript | q | 48 | [SRC-C2504176C5-L000048](../web/prospects.html#L48) |
-| [web/prospects.html](../web/prospects.html#L50) | متغير JavaScript/TypeScript | n | 50 | [SRC-C2504176C5-L000050](../web/prospects.html#L50) |
-| [web/prospects.html](../web/prospects.html#L51) | دالة JavaScript/TypeScript | td | 51 | [SRC-C2504176C5-L000051](../web/prospects.html#L51) |
-| [web/prospects.html](../web/prospects.html#L51) | متغير JavaScript/TypeScript | aCell | 51 | [SRC-C2504176C5-L000051](../web/prospects.html#L51) |
-| [web/prospects.html](../web/prospects.html#L51) | متغير JavaScript/TypeScript | b | 51 | [SRC-C2504176C5-L000051](../web/prospects.html#L51) |
-| [web/prospects.html](../web/prospects.html#L51) | متغير JavaScript/TypeScript | dateCell | 51 | [SRC-C2504176C5-L000051](../web/prospects.html#L51) |
-| [web/prospects.html](../web/prospects.html#L51) | متغير JavaScript/TypeScript | ev | 51 | [SRC-C2504176C5-L000051](../web/prospects.html#L51) |
-| [web/prospects.html](../web/prospects.html#L51) | متغير JavaScript/TypeScript | first | 51 | [SRC-C2504176C5-L000051](../web/prospects.html#L51) |
-| [web/prospects.html](../web/prospects.html#L51) | متغير JavaScript/TypeScript | pill | 51 | [SRC-C2504176C5-L000051](../web/prospects.html#L51) |
-| [web/prospects.html](../web/prospects.html#L51) | متغير JavaScript/TypeScript | statusCell | 51 | [SRC-C2504176C5-L000051](../web/prospects.html#L51) |
-| [web/prospects.html](../web/prospects.html#L51) | متغير JavaScript/TypeScript | stCell | 51 | [SRC-C2504176C5-L000051](../web/prospects.html#L51) |
-| [web/prospects.html](../web/prospects.html#L51) | متغير JavaScript/TypeScript | sub | 51 | [SRC-C2504176C5-L000051](../web/prospects.html#L51) |
-| [web/prospects.html](../web/prospects.html#L51) | متغير JavaScript/TypeScript | tbody | 51 | [SRC-C2504176C5-L000051](../web/prospects.html#L51) |
-| [web/prospects.html](../web/prospects.html#L51) | متغير JavaScript/TypeScript | tr | 51 | [SRC-C2504176C5-L000051](../web/prospects.html#L51) |
-| [web/prospects.html](../web/prospects.html#L51) | متغير JavaScript/TypeScript | x | 51 | [SRC-C2504176C5-L000051](../web/prospects.html#L51) |
-| [web/prospects.html](../web/prospects.html#L53) | دالة JavaScript/TypeScript | renderCards | 53 | [SRC-C2504176C5-L000053](../web/prospects.html#L53) |
-| [web/prospects.html](../web/prospects.html#L53) | متغير JavaScript/TypeScript | c | 53 | [SRC-C2504176C5-L000053](../web/prospects.html#L53) |
-| [web/prospects.html](../web/prospects.html#L53) | متغير JavaScript/TypeScript | h | 53 | [SRC-C2504176C5-L000053](../web/prospects.html#L53) |
-| [web/prospects.html](../web/prospects.html#L53) | متغير JavaScript/TypeScript | p | 53 | [SRC-C2504176C5-L000053](../web/prospects.html#L53) |
-| [web/prospects.html](../web/prospects.html#L53) | متغير JavaScript/TypeScript | root | 53 | [SRC-C2504176C5-L000053](../web/prospects.html#L53) |
-| [web/prospects.html](../web/prospects.html#L54) | دالة JavaScript/TypeScript | openLead | 54 | [SRC-C2504176C5-L000054](../web/prospects.html#L54) |
-| [web/prospects.html](../web/prospects.html#L54) | متغير JavaScript/TypeScript | url | 54 | [SRC-C2504176C5-L000054](../web/prospects.html#L54) |
-| [web/prospects.html](../web/prospects.html#L55) | متغير JavaScript/TypeScript | editor | 55 | [SRC-C2504176C5-L000055](../web/prospects.html#L55) |
-| [web/prospects.html](../web/prospects.html#L55) | متغير JavaScript/TypeScript | o | 55 | [SRC-C2504176C5-L000055](../web/prospects.html#L55) |
-| [web/prospects.html](../web/prospects.html#L55) | متغير JavaScript/TypeScript | save | 55 | [SRC-C2504176C5-L000055](../web/prospects.html#L55) |
-| [web/prospects.html](../web/prospects.html#L55) | متغير JavaScript/TypeScript | sel | 55 | [SRC-C2504176C5-L000055](../web/prospects.html#L55) |
-| [web/prospects.html](../web/prospects.html#L55) | مسار API/واجهة محتمل | /api/leads/ | 55 | [SRC-C2504176C5-L000055](../web/prospects.html#L55) |
-| [web/prospects.html](../web/prospects.html#L56) | دالة JavaScript/TypeScript | load | 56 | [SRC-C2504176C5-L000056](../web/prospects.html#L56) |
-| [web/prospects.html](../web/prospects.html#L56) | متغير JavaScript/TypeScript | select | 56 | [SRC-C2504176C5-L000056](../web/prospects.html#L56) |
-| [web/prospects.html](../web/prospects.html#L56) | متغير JavaScript/TypeScript | sources | 56 | [SRC-C2504176C5-L000056](../web/prospects.html#L56) |
-| [web/prospects.html](../web/prospects.html#L57) | دالة JavaScript/TypeScript | bootstrap | 57 | [SRC-C2504176C5-L000057](../web/prospects.html#L57) |
-| [web/prospects.html](../web/prospects.html#L57) | متغير JavaScript/TypeScript | s | 57 | [SRC-C2504176C5-L000057](../web/prospects.html#L57) |
-| [web/prospects.html](../web/prospects.html#L57) | مسار API/واجهة محتمل | /api/session | 57 | [SRC-C2504176C5-L000057](../web/prospects.html#L57) |
-| [web/prospects.html](../web/prospects.html#L58) | متغير JavaScript/TypeScript | btn | 58 | [SRC-C2504176C5-L000058](../web/prospects.html#L58) |
-| [web/prospects.html](../web/prospects.html#L61) | دالة JavaScript/TypeScript | view | 61 | [SRC-C2504176C5-L000061](../web/prospects.html#L61) |
+| [web/prospects.html](../web/prospects.html#L46) | دالة JavaScript/TypeScript | clearProspectsSession | 46 | [SRC-C2504176C5-L000046](../web/prospects.html#L46) |
+| [web/prospects.html](../web/prospects.html#L47) | دالة JavaScript/TypeScript | api | 47 | [SRC-C2504176C5-L000047](../web/prospects.html#L47) |
+| [web/prospects.html](../web/prospects.html#L47) | متغير JavaScript/TypeScript | r | 47 | [SRC-C2504176C5-L000047](../web/prospects.html#L47) |
+| [web/prospects.html](../web/prospects.html#L47) | متغير JavaScript/TypeScript | requestSessionVersion | 47 | [SRC-C2504176C5-L000047](../web/prospects.html#L47) |
+| [web/prospects.html](../web/prospects.html#L48) | دالة JavaScript/TypeScript | connection | 48 | [SRC-C2504176C5-L000048](../web/prospects.html#L48) |
+| [web/prospects.html](../web/prospects.html#L49) | دالة JavaScript/TypeScript | render | 49 | [SRC-C2504176C5-L000049](../web/prospects.html#L49) |
+| [web/prospects.html](../web/prospects.html#L49) | متغير JavaScript/TypeScript | q | 49 | [SRC-C2504176C5-L000049](../web/prospects.html#L49) |
+| [web/prospects.html](../web/prospects.html#L51) | متغير JavaScript/TypeScript | n | 51 | [SRC-C2504176C5-L000051](../web/prospects.html#L51) |
+| [web/prospects.html](../web/prospects.html#L52) | دالة JavaScript/TypeScript | td | 52 | [SRC-C2504176C5-L000052](../web/prospects.html#L52) |
+| [web/prospects.html](../web/prospects.html#L52) | متغير JavaScript/TypeScript | aCell | 52 | [SRC-C2504176C5-L000052](../web/prospects.html#L52) |
+| [web/prospects.html](../web/prospects.html#L52) | متغير JavaScript/TypeScript | b | 52 | [SRC-C2504176C5-L000052](../web/prospects.html#L52) |
+| [web/prospects.html](../web/prospects.html#L52) | متغير JavaScript/TypeScript | dateCell | 52 | [SRC-C2504176C5-L000052](../web/prospects.html#L52) |
+| [web/prospects.html](../web/prospects.html#L52) | متغير JavaScript/TypeScript | ev | 52 | [SRC-C2504176C5-L000052](../web/prospects.html#L52) |
+| [web/prospects.html](../web/prospects.html#L52) | متغير JavaScript/TypeScript | first | 52 | [SRC-C2504176C5-L000052](../web/prospects.html#L52) |
+| [web/prospects.html](../web/prospects.html#L52) | متغير JavaScript/TypeScript | pill | 52 | [SRC-C2504176C5-L000052](../web/prospects.html#L52) |
+| [web/prospects.html](../web/prospects.html#L52) | متغير JavaScript/TypeScript | statusCell | 52 | [SRC-C2504176C5-L000052](../web/prospects.html#L52) |
+| [web/prospects.html](../web/prospects.html#L52) | متغير JavaScript/TypeScript | stCell | 52 | [SRC-C2504176C5-L000052](../web/prospects.html#L52) |
+| [web/prospects.html](../web/prospects.html#L52) | متغير JavaScript/TypeScript | sub | 52 | [SRC-C2504176C5-L000052](../web/prospects.html#L52) |
+| [web/prospects.html](../web/prospects.html#L52) | متغير JavaScript/TypeScript | tbody | 52 | [SRC-C2504176C5-L000052](../web/prospects.html#L52) |
+| [web/prospects.html](../web/prospects.html#L52) | متغير JavaScript/TypeScript | tr | 52 | [SRC-C2504176C5-L000052](../web/prospects.html#L52) |
+| [web/prospects.html](../web/prospects.html#L52) | متغير JavaScript/TypeScript | x | 52 | [SRC-C2504176C5-L000052](../web/prospects.html#L52) |
+| [web/prospects.html](../web/prospects.html#L54) | دالة JavaScript/TypeScript | renderCards | 54 | [SRC-C2504176C5-L000054](../web/prospects.html#L54) |
+| [web/prospects.html](../web/prospects.html#L54) | متغير JavaScript/TypeScript | c | 54 | [SRC-C2504176C5-L000054](../web/prospects.html#L54) |
+| [web/prospects.html](../web/prospects.html#L54) | متغير JavaScript/TypeScript | h | 54 | [SRC-C2504176C5-L000054](../web/prospects.html#L54) |
+| [web/prospects.html](../web/prospects.html#L54) | متغير JavaScript/TypeScript | p | 54 | [SRC-C2504176C5-L000054](../web/prospects.html#L54) |
+| [web/prospects.html](../web/prospects.html#L54) | متغير JavaScript/TypeScript | root | 54 | [SRC-C2504176C5-L000054](../web/prospects.html#L54) |
+| [web/prospects.html](../web/prospects.html#L55) | دالة JavaScript/TypeScript | openLead | 55 | [SRC-C2504176C5-L000055](../web/prospects.html#L55) |
+| [web/prospects.html](../web/prospects.html#L55) | متغير JavaScript/TypeScript | url | 55 | [SRC-C2504176C5-L000055](../web/prospects.html#L55) |
+| [web/prospects.html](../web/prospects.html#L56) | متغير JavaScript/TypeScript | editor | 56 | [SRC-C2504176C5-L000056](../web/prospects.html#L56) |
+| [web/prospects.html](../web/prospects.html#L56) | متغير JavaScript/TypeScript | o | 56 | [SRC-C2504176C5-L000056](../web/prospects.html#L56) |
+| [web/prospects.html](../web/prospects.html#L56) | متغير JavaScript/TypeScript | save | 56 | [SRC-C2504176C5-L000056](../web/prospects.html#L56) |
+| [web/prospects.html](../web/prospects.html#L56) | متغير JavaScript/TypeScript | sel | 56 | [SRC-C2504176C5-L000056](../web/prospects.html#L56) |
+| [web/prospects.html](../web/prospects.html#L56) | مسار API/واجهة محتمل | /api/leads/ | 56 | [SRC-C2504176C5-L000056](../web/prospects.html#L56) |
+| [web/prospects.html](../web/prospects.html#L57) | دالة JavaScript/TypeScript | load | 57 | [SRC-C2504176C5-L000057](../web/prospects.html#L57) |
+| [web/prospects.html](../web/prospects.html#L57) | متغير JavaScript/TypeScript | select | 57 | [SRC-C2504176C5-L000057](../web/prospects.html#L57) |
+| [web/prospects.html](../web/prospects.html#L57) | متغير JavaScript/TypeScript | sources | 57 | [SRC-C2504176C5-L000057](../web/prospects.html#L57) |
+| [web/prospects.html](../web/prospects.html#L58) | دالة JavaScript/TypeScript | bootstrap | 58 | [SRC-C2504176C5-L000058](../web/prospects.html#L58) |
+| [web/prospects.html](../web/prospects.html#L58) | متغير JavaScript/TypeScript | s | 58 | [SRC-C2504176C5-L000058](../web/prospects.html#L58) |
+| [web/prospects.html](../web/prospects.html#L58) | مسار API/واجهة محتمل | /api/session | 58 | [SRC-C2504176C5-L000058](../web/prospects.html#L58) |
+| [web/prospects.html](../web/prospects.html#L59) | دالة JavaScript/TypeScript | logout | 59 | [SRC-C2504176C5-L000059](../web/prospects.html#L59) |
+| [web/prospects.html](../web/prospects.html#L59) | متغير JavaScript/TypeScript | button | 59 | [SRC-C2504176C5-L000059](../web/prospects.html#L59) |
+| [web/prospects.html](../web/prospects.html#L59) | متغير JavaScript/TypeScript | serverConfirmed | 59 | [SRC-C2504176C5-L000059](../web/prospects.html#L59) |
+| [web/prospects.html](../web/prospects.html#L59) | مسار API/واجهة محتمل | /api/session/logout | 59 | [SRC-C2504176C5-L000059](../web/prospects.html#L59) |
+| [web/prospects.html](../web/prospects.html#L60) | متغير JavaScript/TypeScript | btn | 60 | [SRC-C2504176C5-L000060](../web/prospects.html#L60) |
+| [web/prospects.html](../web/prospects.html#L63) | دالة JavaScript/TypeScript | view | 63 | [SRC-C2504176C5-L000063](../web/prospects.html#L63) |
 | [web/workspace.html](../web/workspace.html#L5) | قيمة سمة HTML (name) | viewport | 5 | [SRC-2C8F288796-L000005](../web/workspace.html#L5) |
 | [web/workspace.html](../web/workspace.html#L6) | قيمة سمة HTML (name) | theme-color | 6 | [SRC-2C8F288796-L000006](../web/workspace.html#L6) |
 | [web/workspace.html](../web/workspace.html#L9) | متغير CSS مخصص | amber | 9 | [SRC-2C8F288796-L000009](../web/workspace.html#L9) |
