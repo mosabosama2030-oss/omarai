@@ -4,7 +4,7 @@
 
 - الصفحة: **021**
 - سجلات الأسطر: **800**
-- النطاق: SRC-1AE03B9EC3-L006153 إلى SRC-1AE03B9EC3-L006952
+- النطاق: SRC-1AE03B9EC3-L006145 إلى SRC-1AE03B9EC3-L006944
 - الفهرس الرئيسي: [SOURCE LINES INDEX](../SOURCE_LINES_INDEX.md)
 
 ## الوكيل والمنطق
@@ -16,6 +16,14 @@
 
 | كود السطر | السطر | النص الكامل للسطر | كود الوسم |
 |---|---:|---|---|
+| [SRC-1AE03B9EC3-L006145](../../agents/web_agent.py#L6145) | 6145 | `"                    \"queries\": source.get(\"queries\", []),"` | — |
+| [SRC-1AE03B9EC3-L006146](../../agents/web_agent.py#L6146) | 6146 | `"                    \"platform\": source.get(\"platform\", \"web\"),"` | — |
+| [SRC-1AE03B9EC3-L006147](../../agents/web_agent.py#L6147) | 6147 | `"                    \"domain\": source.get(\"domain\", \"\"),"` | — |
+| [SRC-1AE03B9EC3-L006148](../../agents/web_agent.py#L6148) | 6148 | `"                    \"source_class\": source.get(\"source_class\", \"general\"),"` | — |
+| [SRC-1AE03B9EC3-L006149](../../agents/web_agent.py#L6149) | 6149 | `"                    \"published_at\": source.get(\"published_at\", \"\"),"` | — |
+| [SRC-1AE03B9EC3-L006150](../../agents/web_agent.py#L6150) | 6150 | `"                    \"publisher_name\": source.get(\"publisher_name\", \"\"),"` | — |
+| [SRC-1AE03B9EC3-L006151](../../agents/web_agent.py#L6151) | 6151 | `"                    \"publisher_url\": source.get(\"publisher_url\", \"\"),"` | — |
+| [SRC-1AE03B9EC3-L006152](../../agents/web_agent.py#L6152) | 6152 | `"                    \"rank_score\": round(float(source.get(\"rank_score\", 0)), 6),"` | — |
 | [SRC-1AE03B9EC3-L006153](../../agents/web_agent.py#L6153) | 6153 | `"                    \"lead_qualification\": \"related_result_not_lead\","` | — |
 | [SRC-1AE03B9EC3-L006154](../../agents/web_agent.py#L6154) | 6154 | `"                } for source in sources]"` | — |
 | [SRC-1AE03B9EC3-L006155](../../agents/web_agent.py#L6155) | 6155 | `"                return {"` | — |
@@ -808,11 +816,3 @@
 | [SRC-1AE03B9EC3-L006942](../../agents/web_agent.py#L6942) | 6942 | `"                        report.setdefault(\"source_guardrails\", {})["` | — |
 | [SRC-1AE03B9EC3-L006943](../../agents/web_agent.py#L6943) | 6943 | `"                            \"criterion_gap_repair\""` | — |
 | [SRC-1AE03B9EC3-L006944](../../agents/web_agent.py#L6944) | 6944 | `"                        ] = {"` | — |
-| [SRC-1AE03B9EC3-L006945](../../agents/web_agent.py#L6945) | 6945 | `"                            **gap_guardrail_report,"` | — |
-| [SRC-1AE03B9EC3-L006946](../../agents/web_agent.py#L6946) | 6946 | `"                            \"candidates_before_filter\": gap_sources_before_guardrails,"` | — |
-| [SRC-1AE03B9EC3-L006947](../../agents/web_agent.py#L6947) | 6947 | `"                        }"` | — |
-| [SRC-1AE03B9EC3-L006948](../../agents/web_agent.py#L6948) | 6948 | `"                        if gap_guardrail_report[\"rejected_sources\"]:"` | — |
-| [SRC-1AE03B9EC3-L006949](../../agents/web_agent.py#L6949) | 6949 | `"                            search_warnings.append("` | — |
-| [SRC-1AE03B9EC3-L006950](../../agents/web_agent.py#L6950) | 6950 | `"                                \"رُفضت بعض نتائج البحث الإضافي لأنها لم تستوفِ شروط قبول \""` | — |
-| [SRC-1AE03B9EC3-L006951](../../agents/web_agent.py#L6951) | 6951 | `"                                \"الأدلة الخاصة بالسؤال.\""` | — |
-| [SRC-1AE03B9EC3-L006952](../../agents/web_agent.py#L6952) | 6952 | `"                            )"` | — |

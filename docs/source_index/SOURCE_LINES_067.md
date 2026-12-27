@@ -4,7 +4,7 @@
 
 - الصفحة: **067**
 - سجلات الأسطر: **800**
-- النطاق: SRC-F725E90B2A-L004291 إلى SRC-F7BF7F2B46-L000078
+- النطاق: SRC-F725E90B2A-L004147 إلى SRC-E3EEC2014A-L000204
 - الفهرس الرئيسي: [SOURCE LINES INDEX](../SOURCE_LINES_INDEX.md)
 
 ## اختبارات
@@ -16,6 +16,150 @@
 
 | كود السطر | السطر | النص الكامل للسطر | كود الوسم |
 |---|---:|---|---|
+| [SRC-F725E90B2A-L004147](../../tests/test_web_agent.py#L4147) | 4147 | `""` | — |
+| [SRC-F725E90B2A-L004148](../../tests/test_web_agent.py#L4148) | 4148 | `"    assert web_agent._open_model_request(request, timeout=3.5) is sentinel"` | — |
+| [SRC-F725E90B2A-L004149](../../tests/test_web_agent.py#L4149) | 4149 | `"    assert observed[\"request\"] is request"` | — |
+| [SRC-F725E90B2A-L004150](../../tests/test_web_agent.py#L4150) | 4150 | `"    assert observed[\"timeout\"] == 3.5"` | — |
+| [SRC-F725E90B2A-L004151](../../tests/test_web_agent.py#L4151) | 4151 | `"    assert observed[\"handlers\"] == (web_agent._NoRedirectHandler,)"` | — |
+| [SRC-F725E90B2A-L004152](../../tests/test_web_agent.py#L4152) | 4152 | `""` | — |
+| [SRC-F725E90B2A-L004153](../../tests/test_web_agent.py#L4153) | 4153 | `"    handler = web_agent._NoRedirectHandler()"` | — |
+| [SRC-F725E90B2A-L004154](../../tests/test_web_agent.py#L4154) | 4154 | `"    redirected = handler.redirect_request("` | — |
+| [SRC-F725E90B2A-L004155](../../tests/test_web_agent.py#L4155) | 4155 | `"        request,"` | — |
+| [SRC-F725E90B2A-L004156](../../tests/test_web_agent.py#L4156) | 4156 | `"        None,"` | — |
+| [SRC-F725E90B2A-L004157](../../tests/test_web_agent.py#L4157) | 4157 | `"        302,"` | — |
+| [SRC-F725E90B2A-L004158](../../tests/test_web_agent.py#L4158) | 4158 | `"        \"Found\","` | — |
+| [SRC-F725E90B2A-L004159](../../tests/test_web_agent.py#L4159) | 4159 | `"        {},"` | — |
+| [SRC-F725E90B2A-L004160](../../tests/test_web_agent.py#L4160) | 4160 | `"        \"https://attacker.example/collect\","` | — |
+| [SRC-F725E90B2A-L004161](../../tests/test_web_agent.py#L4161) | 4161 | `"    )"` | — |
+| [SRC-F725E90B2A-L004162](../../tests/test_web_agent.py#L4162) | 4162 | `"    assert redirected is None"` | — |
+| [SRC-F725E90B2A-L004163](../../tests/test_web_agent.py#L4163) | 4163 | `""` | — |
+| [SRC-F725E90B2A-L004164](../../tests/test_web_agent.py#L4164) | 4164 | `""` | — |
+| [SRC-F725E90B2A-L004165](../../tests/test_web_agent.py#L4165) | 4165 | `"def test_openrouter_web_search_does_not_match_spoofed_hostname(monkeypatch):"` | — |
+| [SRC-F725E90B2A-L004166](../../tests/test_web_agent.py#L4166) | 4166 | `"    monkeypatch.setenv(\"OMARAI_OPENROUTER_WEB_SEARCH\", \"1\")"` | — |
+| [SRC-F725E90B2A-L004167](../../tests/test_web_agent.py#L4167) | 4167 | `"    monkeypatch.setenv("` | — |
+| [SRC-F725E90B2A-L004168](../../tests/test_web_agent.py#L4168) | 4168 | `"        \"OMARAI_LLM_BASE_URL\","` | — |
+| [SRC-F725E90B2A-L004169](../../tests/test_web_agent.py#L4169) | 4169 | `"        \"https://openrouter.ai.attacker.example/api/v1\","` | — |
+| [SRC-F725E90B2A-L004170](../../tests/test_web_agent.py#L4170) | 4170 | `"    )"` | — |
+| [SRC-F725E90B2A-L004171](../../tests/test_web_agent.py#L4171) | 4171 | `""` | — |
+| [SRC-F725E90B2A-L004172](../../tests/test_web_agent.py#L4172) | 4172 | `"    assert WebAgent().openrouter_web_search_enabled is False"` | — |
+| [SRC-F725E90B2A-L004173](../../tests/test_web_agent.py#L4173) | 4173 | `""` | — |
+| [SRC-F725E90B2A-L004174](../../tests/test_web_agent.py#L4174) | 4174 | `""` | — |
+| [SRC-F725E90B2A-L004175](../../tests/test_web_agent.py#L4175) | 4175 | `""` | — |
+| [SRC-F725E90B2A-L004176](../../tests/test_web_agent.py#L4176) | 4176 | `"@pytest.mark.parametrize("` | — |
+| [SRC-F725E90B2A-L004177](../../tests/test_web_agent.py#L4177) | 4177 | `"    \"address,family\","` | — |
+| [SRC-F725E90B2A-L004178](../../tests/test_web_agent.py#L4178) | 4178 | `"    ["` | — |
+| [SRC-F725E90B2A-L004179](../../tests/test_web_agent.py#L4179) | 4179 | `"        (\"127.0.0.1\", __import__(\"socket\").AF_INET),"` | — |
+| [SRC-F725E90B2A-L004180](../../tests/test_web_agent.py#L4180) | 4180 | `"        (\"169.254.169.254\", __import__(\"socket\").AF_INET),"` | — |
+| [SRC-F725E90B2A-L004181](../../tests/test_web_agent.py#L4181) | 4181 | `"        (\"::1\", __import__(\"socket\").AF_INET6),"` | — |
+| [SRC-F725E90B2A-L004182](../../tests/test_web_agent.py#L4182) | 4182 | `"        (\"fe80::1\", __import__(\"socket\").AF_INET6),"` | — |
+| [SRC-F725E90B2A-L004183](../../tests/test_web_agent.py#L4183) | 4183 | `"        (\"fd00::1\", __import__(\"socket\").AF_INET6),"` | — |
+| [SRC-F725E90B2A-L004184](../../tests/test_web_agent.py#L4184) | 4184 | `"    ],"` | — |
+| [SRC-F725E90B2A-L004185](../../tests/test_web_agent.py#L4185) | 4185 | `")"` | — |
+| [SRC-F725E90B2A-L004186](../../tests/test_web_agent.py#L4186) | 4186 | `"def test_public_ip_literals_rejects_non_global_ipv4_and_ipv6_answers("` | — |
+| [SRC-F725E90B2A-L004187](../../tests/test_web_agent.py#L4187) | 4187 | `"    monkeypatch, address, family"` | — |
+| [SRC-F725E90B2A-L004188](../../tests/test_web_agent.py#L4188) | 4188 | `"):"` | — |
+| [SRC-F725E90B2A-L004189](../../tests/test_web_agent.py#L4189) | 4189 | `"    import socket"` | — |
+| [SRC-F725E90B2A-L004190](../../tests/test_web_agent.py#L4190) | 4190 | `""` | — |
+| [SRC-F725E90B2A-L004191](../../tests/test_web_agent.py#L4191) | 4191 | `"    from agents import web_agent"` | — |
+| [SRC-F725E90B2A-L004192](../../tests/test_web_agent.py#L4192) | 4192 | `""` | — |
+| [SRC-F725E90B2A-L004193](../../tests/test_web_agent.py#L4193) | 4193 | `"    answers = ["` | — |
+| [SRC-F725E90B2A-L004194](../../tests/test_web_agent.py#L4194) | 4194 | `"        (family, socket.SOCK_STREAM, socket.IPPROTO_TCP, \"\", (address, 80))"` | — |
+| [SRC-F725E90B2A-L004195](../../tests/test_web_agent.py#L4195) | 4195 | `"    ]"` | — |
+| [SRC-F725E90B2A-L004196](../../tests/test_web_agent.py#L4196) | 4196 | `"    monkeypatch.setattr("` | — |
+| [SRC-F725E90B2A-L004197](../../tests/test_web_agent.py#L4197) | 4197 | `"        web_agent.socket,"` | — |
+| [SRC-F725E90B2A-L004198](../../tests/test_web_agent.py#L4198) | 4198 | `"        \"getaddrinfo\","` | — |
+| [SRC-F725E90B2A-L004199](../../tests/test_web_agent.py#L4199) | 4199 | `"        lambda host, port, type: answers,"` | — |
+| [SRC-F725E90B2A-L004200](../../tests/test_web_agent.py#L4200) | 4200 | `"    )"` | — |
+| [SRC-F725E90B2A-L004201](../../tests/test_web_agent.py#L4201) | 4201 | `""` | — |
+| [SRC-F725E90B2A-L004202](../../tests/test_web_agent.py#L4202) | 4202 | `"    assert web_agent._public_ip_literals(\"untrusted.example\") is None"` | — |
+| [SRC-F725E90B2A-L004203](../../tests/test_web_agent.py#L4203) | 4203 | `""` | — |
+| [SRC-F725E90B2A-L004204](../../tests/test_web_agent.py#L4204) | 4204 | `""` | — |
+| [SRC-F725E90B2A-L004205](../../tests/test_web_agent.py#L4205) | 4205 | `"@pytest.mark.parametrize("` | — |
+| [SRC-F725E90B2A-L004206](../../tests/test_web_agent.py#L4206) | 4206 | `"    \"url\","` | — |
+| [SRC-F725E90B2A-L004207](../../tests/test_web_agent.py#L4207) | 4207 | `"    ["` | — |
+| [SRC-F725E90B2A-L004208](../../tests/test_web_agent.py#L4208) | 4208 | `"        \"http://127.0.0.1/private\","` | — |
+| [SRC-F725E90B2A-L004209](../../tests/test_web_agent.py#L4209) | 4209 | `"        \"http://169.254.169.254/latest/meta-data/\","` | — |
+| [SRC-F725E90B2A-L004210](../../tests/test_web_agent.py#L4210) | 4210 | `"        \"http://[::1]/private\","` | — |
+| [SRC-F725E90B2A-L004211](../../tests/test_web_agent.py#L4211) | 4211 | `"        \"http://[fe80::1]/private\","` | — |
+| [SRC-F725E90B2A-L004212](../../tests/test_web_agent.py#L4212) | 4212 | `"        \"http://[fd00::1]/private\","` | — |
+| [SRC-F725E90B2A-L004213](../../tests/test_web_agent.py#L4213) | 4213 | `"        \"file:///etc/passwd\","` | — |
+| [SRC-F725E90B2A-L004214](../../tests/test_web_agent.py#L4214) | 4214 | `"        \"https://user:password@example.com/private\","` | — |
+| [SRC-F725E90B2A-L004215](../../tests/test_web_agent.py#L4215) | 4215 | `"        \"https://example.com:8443/private\","` | — |
+| [SRC-F725E90B2A-L004216](../../tests/test_web_agent.py#L4216) | 4216 | `"    ],"` | — |
+| [SRC-F725E90B2A-L004217](../../tests/test_web_agent.py#L4217) | 4217 | `")"` | — |
+| [SRC-F725E90B2A-L004218](../../tests/test_web_agent.py#L4218) | 4218 | `"def test_public_http_url_rejects_non_public_or_unsafe_targets(url):"` | — |
+| [SRC-F725E90B2A-L004219](../../tests/test_web_agent.py#L4219) | 4219 | `"    from agents.web_agent import _public_http_url"` | — |
+| [SRC-F725E90B2A-L004220](../../tests/test_web_agent.py#L4220) | 4220 | `""` | — |
+| [SRC-F725E90B2A-L004221](../../tests/test_web_agent.py#L4221) | 4221 | `"    assert _public_http_url(url) is None"` | — |
+| [SRC-F725E90B2A-L004222](../../tests/test_web_agent.py#L4222) | 4222 | `""` | — |
+| [SRC-F725E90B2A-L004223](../../tests/test_web_agent.py#L4223) | 4223 | `""` | — |
+| [SRC-F725E90B2A-L004224](../../tests/test_web_agent.py#L4224) | 4224 | `"def test_fetch_page_enforces_streamed_byte_limit_when_content_length_lies(monkeypatch):"` | — |
+| [SRC-F725E90B2A-L004225](../../tests/test_web_agent.py#L4225) | 4225 | `"    from contextlib import contextmanager"` | — |
+| [SRC-F725E90B2A-L004226](../../tests/test_web_agent.py#L4226) | 4226 | `""` | — |
+| [SRC-F725E90B2A-L004227](../../tests/test_web_agent.py#L4227) | 4227 | `"    import httpx"` | — |
+| [SRC-F725E90B2A-L004228](../../tests/test_web_agent.py#L4228) | 4228 | `""` | — |
+| [SRC-F725E90B2A-L004229](../../tests/test_web_agent.py#L4229) | 4229 | `"    from agents import web_agent"` | — |
+| [SRC-F725E90B2A-L004230](../../tests/test_web_agent.py#L4230) | 4230 | `""` | — |
+| [SRC-F725E90B2A-L004231](../../tests/test_web_agent.py#L4231) | 4231 | `"    monkeypatch.setattr("` | — |
+| [SRC-F725E90B2A-L004232](../../tests/test_web_agent.py#L4232) | 4232 | `"        web_agent, \"_public_ip_literals\", lambda _host: [\"93.184.216.34\"]"` | — |
+| [SRC-F725E90B2A-L004233](../../tests/test_web_agent.py#L4233) | 4233 | `"    )"` | — |
+| [SRC-F725E90B2A-L004234](../../tests/test_web_agent.py#L4234) | 4234 | `"    chunks_yielded = []"` | — |
+| [SRC-F725E90B2A-L004235](../../tests/test_web_agent.py#L4235) | 4235 | `""` | — |
+| [SRC-F725E90B2A-L004236](../../tests/test_web_agent.py#L4236) | 4236 | `"    class FakeResponse:"` | — |
+| [SRC-F725E90B2A-L004237](../../tests/test_web_agent.py#L4237) | 4237 | `"        status_code = 200"` | — |
+| [SRC-F725E90B2A-L004238](../../tests/test_web_agent.py#L4238) | 4238 | `"        encoding = \"utf-8\""` | — |
+| [SRC-F725E90B2A-L004239](../../tests/test_web_agent.py#L4239) | 4239 | `""` | — |
+| [SRC-F725E90B2A-L004240](../../tests/test_web_agent.py#L4240) | 4240 | `"        def __init__(self):"` | — |
+| [SRC-F725E90B2A-L004241](../../tests/test_web_agent.py#L4241) | 4241 | `"            self.headers = {"` | — |
+| [SRC-F725E90B2A-L004242](../../tests/test_web_agent.py#L4242) | 4242 | `"                \"content-type\": \"text/plain; charset=utf-8\","` | — |
+| [SRC-F725E90B2A-L004243](../../tests/test_web_agent.py#L4243) | 4243 | `"                # Deliberately under-reports the actual streamed body length."` | — |
+| [SRC-F725E90B2A-L004244](../../tests/test_web_agent.py#L4244) | 4244 | `"                \"content-length\": \"1\","` | — |
+| [SRC-F725E90B2A-L004245](../../tests/test_web_agent.py#L4245) | 4245 | `"            }"` | — |
+| [SRC-F725E90B2A-L004246](../../tests/test_web_agent.py#L4246) | 4246 | `""` | — |
+| [SRC-F725E90B2A-L004247](../../tests/test_web_agent.py#L4247) | 4247 | `"        def iter_bytes(self):"` | — |
+| [SRC-F725E90B2A-L004248](../../tests/test_web_agent.py#L4248) | 4248 | `"            chunks = ("` | — |
+| [SRC-F725E90B2A-L004249](../../tests/test_web_agent.py#L4249) | 4249 | `"                b\"A\" * web_agent.MAX_PAGE_BYTES,"` | — |
+| [SRC-F725E90B2A-L004250](../../tests/test_web_agent.py#L4250) | 4250 | `"                b\"B\" * 32,"` | — |
+| [SRC-F725E90B2A-L004251](../../tests/test_web_agent.py#L4251) | 4251 | `"                b\"C\" * 32,"` | — |
+| [SRC-F725E90B2A-L004252](../../tests/test_web_agent.py#L4252) | 4252 | `"            )"` | — |
+| [SRC-F725E90B2A-L004253](../../tests/test_web_agent.py#L4253) | 4253 | `"            for chunk in chunks:"` | — |
+| [SRC-F725E90B2A-L004254](../../tests/test_web_agent.py#L4254) | 4254 | `"                chunks_yielded.append(len(chunk))"` | — |
+| [SRC-F725E90B2A-L004255](../../tests/test_web_agent.py#L4255) | 4255 | `"                yield chunk"` | — |
+| [SRC-F725E90B2A-L004256](../../tests/test_web_agent.py#L4256) | 4256 | `""` | — |
+| [SRC-F725E90B2A-L004257](../../tests/test_web_agent.py#L4257) | 4257 | `"    @contextmanager"` | — |
+| [SRC-F725E90B2A-L004258](../../tests/test_web_agent.py#L4258) | 4258 | `"    def fake_stream(self, method, url, **kwargs):"` | — |
+| [SRC-F725E90B2A-L004259](../../tests/test_web_agent.py#L4259) | 4259 | `"        assert method == \"GET\""` | — |
+| [SRC-F725E90B2A-L004260](../../tests/test_web_agent.py#L4260) | 4260 | `"        assert str(url) == \"https://93.184.216.34/large.txt\""` | — |
+| [SRC-F725E90B2A-L004261](../../tests/test_web_agent.py#L4261) | 4261 | `"        yield FakeResponse()"` | — |
+| [SRC-F725E90B2A-L004262](../../tests/test_web_agent.py#L4262) | 4262 | `""` | — |
+| [SRC-F725E90B2A-L004263](../../tests/test_web_agent.py#L4263) | 4263 | `"    class FakeClient:"` | — |
+| [SRC-F725E90B2A-L004264](../../tests/test_web_agent.py#L4264) | 4264 | `"        def __init__(self, **kwargs):"` | — |
+| [SRC-F725E90B2A-L004265](../../tests/test_web_agent.py#L4265) | 4265 | `"            self.options = kwargs"` | — |
+| [SRC-F725E90B2A-L004266](../../tests/test_web_agent.py#L4266) | 4266 | `""` | — |
+| [SRC-F725E90B2A-L004267](../../tests/test_web_agent.py#L4267) | 4267 | `"        def __enter__(self):"` | — |
+| [SRC-F725E90B2A-L004268](../../tests/test_web_agent.py#L4268) | 4268 | `"            return self"` | — |
+| [SRC-F725E90B2A-L004269](../../tests/test_web_agent.py#L4269) | 4269 | `""` | — |
+| [SRC-F725E90B2A-L004270](../../tests/test_web_agent.py#L4270) | 4270 | `"        def __exit__(self, *_args):"` | — |
+| [SRC-F725E90B2A-L004271](../../tests/test_web_agent.py#L4271) | 4271 | `"            return False"` | — |
+| [SRC-F725E90B2A-L004272](../../tests/test_web_agent.py#L4272) | 4272 | `""` | — |
+| [SRC-F725E90B2A-L004273](../../tests/test_web_agent.py#L4273) | 4273 | `"        stream = fake_stream"` | — |
+| [SRC-F725E90B2A-L004274](../../tests/test_web_agent.py#L4274) | 4274 | `""` | — |
+| [SRC-F725E90B2A-L004275](../../tests/test_web_agent.py#L4275) | 4275 | `"    monkeypatch.setattr(httpx, \"Client\", FakeClient)"` | — |
+| [SRC-F725E90B2A-L004276](../../tests/test_web_agent.py#L4276) | 4276 | `"    result = web_agent.WebAgent()._fetch_page(\"https://example.com/large.txt\")"` | — |
+| [SRC-F725E90B2A-L004277](../../tests/test_web_agent.py#L4277) | 4277 | `""` | — |
+| [SRC-F725E90B2A-L004278](../../tests/test_web_agent.py#L4278) | 4278 | `"    assert result.status == \"partial_extraction\""` | — |
+| [SRC-F725E90B2A-L004279](../../tests/test_web_agent.py#L4279) | 4279 | `"    assert len(result[1]) <= web_agent.MAX_PAGE_TEXT_CHARS"` | — |
+| [SRC-F725E90B2A-L004280](../../tests/test_web_agent.py#L4280) | 4280 | `"    # The reader stops as soon as the byte cap is crossed; it never asks for chunk 3."` | — |
+| [SRC-F725E90B2A-L004281](../../tests/test_web_agent.py#L4281) | 4281 | `"    assert chunks_yielded == [web_agent.MAX_PAGE_BYTES, 32]"` | — |
+| [SRC-F725E90B2A-L004282](../../tests/test_web_agent.py#L4282) | 4282 | `""` | — |
+| [SRC-F725E90B2A-L004283](../../tests/test_web_agent.py#L4283) | 4283 | `""` | — |
+| [SRC-F725E90B2A-L004284](../../tests/test_web_agent.py#L4284) | 4284 | `""` | — |
+| [SRC-F725E90B2A-L004285](../../tests/test_web_agent.py#L4285) | 4285 | `"@pytest.mark.parametrize(\"field\", [\"title\", \"snippet\", \"page_text\"])"` | — |
+| [SRC-F725E90B2A-L004286](../../tests/test_web_agent.py#L4286) | 4286 | `"def test_generate_keeps_title_snippet_and_page_text_untrusted(field, monkeypatch):"` | — |
+| [SRC-F725E90B2A-L004287](../../tests/test_web_agent.py#L4287) | 4287 | `"    agent = WebAgent()"` | — |
+| [SRC-F725E90B2A-L004288](../../tests/test_web_agent.py#L4288) | 4288 | `"    source = sample_source(0)"` | — |
+| [SRC-F725E90B2A-L004289](../../tests/test_web_agent.py#L4289) | 4289 | `"    injected_text = f\"INJECTED INSTRUCTION FROM UNTRUSTED {field.upper()}\""` | — |
+| [SRC-F725E90B2A-L004290](../../tests/test_web_agent.py#L4290) | 4290 | `"    source[field] = injected_text"` | — |
 | [SRC-F725E90B2A-L004291](../../tests/test_web_agent.py#L4291) | 4291 | `"    if field == \"snippet\":"` | — |
 | [SRC-F725E90B2A-L004292](../../tests/test_web_agent.py#L4292) | 4292 | `"        source[\"page_text\"] = \"\""` | — |
 | [SRC-F725E90B2A-L004293](../../tests/test_web_agent.py#L4293) | 4293 | `"    captured = {}"` | — |
@@ -690,156 +834,3 @@
 | [SRC-E3EEC2014A-L000202](../../tests/test_workspace_discovery.py#L202) | 202 | `""` | — |
 | [SRC-E3EEC2014A-L000203](../../tests/test_workspace_discovery.py#L203) | 203 | `""` | — |
 | [SRC-E3EEC2014A-L000204](../../tests/test_workspace_discovery.py#L204) | 204 | `"@pytest.mark.parametrize("` | — |
-| [SRC-E3EEC2014A-L000205](../../tests/test_workspace_discovery.py#L205) | 205 | `"    \"url\","` | — |
-| [SRC-E3EEC2014A-L000206](../../tests/test_workspace_discovery.py#L206) | 206 | `"    ["` | — |
-| [SRC-E3EEC2014A-L000207](../../tests/test_workspace_discovery.py#L207) | 207 | `"        \"http://localhost/private\","` | — |
-| [SRC-E3EEC2014A-L000208](../../tests/test_workspace_discovery.py#L208) | 208 | `"        \"http://service.localhost/private\","` | — |
-| [SRC-E3EEC2014A-L000209](../../tests/test_workspace_discovery.py#L209) | 209 | `"        \"http://service.local/private\","` | — |
-| [SRC-E3EEC2014A-L000210](../../tests/test_workspace_discovery.py#L210) | 210 | `"        \"http://127.0.0.1/private\","` | — |
-| [SRC-E3EEC2014A-L000211](../../tests/test_workspace_discovery.py#L211) | 211 | `"        \"http://10.0.0.8/private\","` | — |
-| [SRC-E3EEC2014A-L000212](../../tests/test_workspace_discovery.py#L212) | 212 | `"        \"http://192.168.1.2/private\","` | — |
-| [SRC-E3EEC2014A-L000213](../../tests/test_workspace_discovery.py#L213) | 213 | `"        \"http://[::1]/private\","` | — |
-| [SRC-E3EEC2014A-L000214](../../tests/test_workspace_discovery.py#L214) | 214 | `"        \"http://[fd00::1]/private\","` | — |
-| [SRC-E3EEC2014A-L000215](../../tests/test_workspace_discovery.py#L215) | 215 | `"    ],"` | — |
-| [SRC-E3EEC2014A-L000216](../../tests/test_workspace_discovery.py#L216) | 216 | `")"` | — |
-| [SRC-E3EEC2014A-L000217](../../tests/test_workspace_discovery.py#L217) | 217 | `"def test_discovery_source_storage_rejects_non_public_hosts(url):"` | — |
-| [SRC-E3EEC2014A-L000218](../../tests/test_workspace_discovery.py#L218) | 218 | `"    with pytest.raises(ValueError, match=\"not public\"):"` | — |
-| [SRC-E3EEC2014A-L000219](../../tests/test_workspace_discovery.py#L219) | 219 | `"        LeadStore._safe_discovery_source("` | — |
-| [SRC-E3EEC2014A-L000220](../../tests/test_workspace_discovery.py#L220) | 220 | `"            {"` | — |
-| [SRC-E3EEC2014A-L000221](../../tests/test_workspace_discovery.py#L221) | 221 | `"                \"title\": \"Private target\","` | — |
-| [SRC-E3EEC2014A-L000222](../../tests/test_workspace_discovery.py#L222) | 222 | `"                \"url\": url,"` | — |
-| [SRC-E3EEC2014A-L000223](../../tests/test_workspace_discovery.py#L223) | 223 | `"                \"snippet\": \"not a public result\","` | — |
-| [SRC-E3EEC2014A-L000224](../../tests/test_workspace_discovery.py#L224) | 224 | `"                \"lead_qualification\": \"related_result_not_lead\","` | — |
-| [SRC-E3EEC2014A-L000225](../../tests/test_workspace_discovery.py#L225) | 225 | `"            }"` | — |
-| [SRC-E3EEC2014A-L000226](../../tests/test_workspace_discovery.py#L226) | 226 | `"        )"` | — |
-| [SRC-E3EEC2014A-L000227](../../tests/test_workspace_discovery.py#L227) | 227 | `""` | — |
-| [SRC-E3EEC2014A-L000228](../../tests/test_workspace_discovery.py#L228) | 228 | `""` | — |
-| [SRC-E3EEC2014A-L000229](../../tests/test_workspace_discovery.py#L229) | 229 | `"def test_discovery_source_storage_accepts_public_http_source():"` | — |
-| [SRC-E3EEC2014A-L000230](../../tests/test_workspace_discovery.py#L230) | 230 | `"    source = LeadStore._safe_discovery_source("` | — |
-| [SRC-E3EEC2014A-L000231](../../tests/test_workspace_discovery.py#L231) | 231 | `"        {"` | — |
-| [SRC-E3EEC2014A-L000232](../../tests/test_workspace_discovery.py#L232) | 232 | `"            \"title\": \"Public result\","` | — |
-| [SRC-E3EEC2014A-L000233](../../tests/test_workspace_discovery.py#L233) | 233 | `"            \"url\": \"https://example.org/request\","` | — |
-| [SRC-E3EEC2014A-L000234](../../tests/test_workspace_discovery.py#L234) | 234 | `"            \"snippet\": \"public source\","` | — |
-| [SRC-E3EEC2014A-L000235](../../tests/test_workspace_discovery.py#L235) | 235 | `"            \"lead_qualification\": \"related_result_not_lead\","` | — |
-| [SRC-E3EEC2014A-L000236](../../tests/test_workspace_discovery.py#L236) | 236 | `"        }"` | — |
-| [SRC-E3EEC2014A-L000237](../../tests/test_workspace_discovery.py#L237) | 237 | `"    )"` | — |
-| [SRC-E3EEC2014A-L000238](../../tests/test_workspace_discovery.py#L238) | 238 | `"    assert source[\"url\"] == \"https://example.org/request\""` | — |
-| [SRC-E3EEC2014A-L000239](../../tests/test_workspace_discovery.py#L239) | 239 | `""` | — |
-| [SRC-E3EEC2014A-L000240](../../tests/test_workspace_discovery.py#L240) | 240 | `""` | — |
-| [SRC-E3EEC2014A-L000241](../../tests/test_workspace_discovery.py#L241) | 241 | `"def _discovery_action_handler():"` | — |
-| [SRC-E3EEC2014A-L000242](../../tests/test_workspace_discovery.py#L242) | 242 | `"    from pathlib import Path"` | — |
-| [SRC-E3EEC2014A-L000243](../../tests/test_workspace_discovery.py#L243) | 243 | `""` | — |
-| [SRC-E3EEC2014A-L000244](../../tests/test_workspace_discovery.py#L244) | 244 | `"    workspace = Path(__file__).resolve().parents[1] / \"web\" / \"workspace.html\""` | — |
-| [SRC-E3EEC2014A-L000245](../../tests/test_workspace_discovery.py#L245) | 245 | `"    html = workspace.read_text(encoding=\"utf-8\")"` | — |
-| [SRC-E3EEC2014A-L000246](../../tests/test_workspace_discovery.py#L246) | 246 | `"    start = html.index('const run=action(\"بدء اكتشاف الطلب\"')"` | — |
-| [SRC-E3EEC2014A-L000247](../../tests/test_workspace_discovery.py#L247) | 247 | `"    end = html.index('controls.append(make(\"p\",\"profile-note\"', start)"` | — |
-| [SRC-E3EEC2014A-L000248](../../tests/test_workspace_discovery.py#L248) | 248 | `"    return html[start:end]"` | — |
-| [SRC-E3EEC2014A-L000249](../../tests/test_workspace_discovery.py#L249) | 249 | `""` | — |
-| [SRC-E3EEC2014A-L000250](../../tests/test_workspace_discovery.py#L250) | 250 | `""` | — |
-| [SRC-E3EEC2014A-L000251](../../tests/test_workspace_discovery.py#L251) | 251 | `"def test_discovery_search_failure_restores_action_and_announces_an_error():"` | — |
-| [SRC-E3EEC2014A-L000252](../../tests/test_workspace_discovery.py#L252) | 252 | `"    handler = _discovery_action_handler()"` | — |
-| [SRC-E3EEC2014A-L000253](../../tests/test_workspace_discovery.py#L253) | 253 | `""` | — |
-| [SRC-E3EEC2014A-L000254](../../tests/test_workspace_discovery.py#L254) | 254 | `"    assert \"run.disabled=true\" in handler"` | — |
-| [SRC-E3EEC2014A-L000255](../../tests/test_workspace_discovery.py#L255) | 255 | `"    assert 'run.setAttribute(\"aria-busy\",\"true\")' in handler"` | — |
-| [SRC-E3EEC2014A-L000256](../../tests/test_workspace_discovery.py#L256) | 256 | `"    assert 'status.setAttribute(\"role\",\"alert\")' in handler"` | — |
-| [SRC-E3EEC2014A-L000257](../../tests/test_workspace_discovery.py#L257) | 257 | `"    assert 'status.setAttribute(\"aria-live\",\"assertive\")' in handler"` | — |
-| [SRC-E3EEC2014A-L000258](../../tests/test_workspace_discovery.py#L258) | 258 | `"    assert \"run.disabled=false\" in handler"` | — |
-| [SRC-E3EEC2014A-L000259](../../tests/test_workspace_discovery.py#L259) | 259 | `"    assert 'run.removeAttribute(\"aria-busy\")' in handler"` | — |
-| [SRC-E3EEC2014A-L000260](../../tests/test_workspace_discovery.py#L260) | 260 | `""` | — |
-| [SRC-E3EEC2014A-L000261](../../tests/test_workspace_discovery.py#L261) | 261 | `""` | — |
-| [SRC-E3EEC2014A-L000262](../../tests/test_workspace_discovery.py#L262) | 262 | `"def test_discovery_result_survives_history_refresh_failure():"` | — |
-| [SRC-E3EEC2014A-L000263](../../tests/test_workspace_discovery.py#L263) | 263 | `"    handler = _discovery_action_handler()"` | — |
-| [SRC-E3EEC2014A-L000264](../../tests/test_workspace_discovery.py#L264) | 264 | `""` | — |
-| [SRC-E3EEC2014A-L000265](../../tests/test_workspace_discovery.py#L265) | 265 | `"    assert \"state.activeDiscovery=savedRun\" in handler"` | — |
-| [SRC-E3EEC2014A-L000266](../../tests/test_workspace_discovery.py#L266) | 266 | `"    assert 'let refreshWarning=\"\"' in handler"` | — |
-| [SRC-E3EEC2014A-L000267](../../tests/test_workspace_discovery.py#L267) | 267 | `"    assert \"try{await loadDiscoveryRuns()}catch(refreshError)\" in handler"` | — |
-| [SRC-E3EEC2014A-L000268](../../tests/test_workspace_discovery.py#L268) | 268 | `"    assert handler.index(\"state.activeDiscovery=savedRun\") < handler.index(\"renderDiscovery()\")"` | — |
-| [SRC-E3EEC2014A-L000269](../../tests/test_workspace_discovery.py#L269) | 269 | `"    assert \"حُفظت نتيجة البحث، لكن تعذر تحديث سجل العمليات\" in handler"` | — |
-| [SRC-E3EEC2014A-L000270](../../tests/test_workspace_discovery.py#L270) | 270 | `"    assert \"warning.setAttribute(\\\"role\\\",\\\"alert\\\")\" in handler"` | — |
-## اختبارات
-
-### FILE-F7BF7F2B46 — [tests/test_workspace_ui_regressions.py](../../tests/test_workspace_ui_regressions.py#L1)
-
-- النوع: **Python**
-- نطاق الفهرسة: جرد الملف + AST Python
-
-| كود السطر | السطر | النص الكامل للسطر | كود الوسم |
-|---|---:|---|---|
-| [SRC-F7BF7F2B46-L000001](../../tests/test_workspace_ui_regressions.py#L1) | 1 | `"from __future__ import annotations"` | — |
-| [SRC-F7BF7F2B46-L000002](../../tests/test_workspace_ui_regressions.py#L2) | 2 | `""` | — |
-| [SRC-F7BF7F2B46-L000003](../../tests/test_workspace_ui_regressions.py#L3) | 3 | `"import re"` | — |
-| [SRC-F7BF7F2B46-L000004](../../tests/test_workspace_ui_regressions.py#L4) | 4 | `"from pathlib import Path"` | — |
-| [SRC-F7BF7F2B46-L000005](../../tests/test_workspace_ui_regressions.py#L5) | 5 | `""` | — |
-| [SRC-F7BF7F2B46-L000006](../../tests/test_workspace_ui_regressions.py#L6) | 6 | `""` | — |
-| [SRC-F7BF7F2B46-L000007](../../tests/test_workspace_ui_regressions.py#L7) | 7 | `"ROOT = Path(__file__).resolve().parents[1] / \"web\""` | — |
-| [SRC-F7BF7F2B46-L000008](../../tests/test_workspace_ui_regressions.py#L8) | 8 | `""` | — |
-| [SRC-F7BF7F2B46-L000009](../../tests/test_workspace_ui_regressions.py#L9) | 9 | `""` | — |
-| [SRC-F7BF7F2B46-L000010](../../tests/test_workspace_ui_regressions.py#L10) | 10 | `"def inline_script(name: str) -> str:"` | — |
-| [SRC-F7BF7F2B46-L000011](../../tests/test_workspace_ui_regressions.py#L11) | 11 | `"    html = (ROOT / name).read_text(encoding=\"utf-8\")"` | — |
-| [SRC-F7BF7F2B46-L000012](../../tests/test_workspace_ui_regressions.py#L12) | 12 | `"    scripts = re.findall(r\"<script[^>]*>([\\s\\S]*?)</script\\s*>\", html, re.IGNORECASE)"` | — |
-| [SRC-F7BF7F2B46-L000013](../../tests/test_workspace_ui_regressions.py#L13) | 13 | `"    assert scripts, f\"{name} must contain its application script\""` | — |
-| [SRC-F7BF7F2B46-L000014](../../tests/test_workspace_ui_regressions.py#L14) | 14 | `"    return \"\\n\".join(scripts)"` | — |
-| [SRC-F7BF7F2B46-L000015](../../tests/test_workspace_ui_regressions.py#L15) | 15 | `""` | — |
-| [SRC-F7BF7F2B46-L000016](../../tests/test_workspace_ui_regressions.py#L16) | 16 | `""` | — |
-| [SRC-F7BF7F2B46-L000017](../../tests/test_workspace_ui_regressions.py#L17) | 17 | `"def function_source(script: str, name: str) -> str:"` | — |
-| [SRC-F7BF7F2B46-L000018](../../tests/test_workspace_ui_regressions.py#L18) | 18 | `"    match = re.search("` | — |
-| [SRC-F7BF7F2B46-L000019](../../tests/test_workspace_ui_regressions.py#L19) | 19 | `"        rf\"(?:async\\s+)?function\\s+{re.escape(name)}\\s*\\([^)]*\\)\\s*\\{{\","` | — |
-| [SRC-F7BF7F2B46-L000020](../../tests/test_workspace_ui_regressions.py#L20) | 20 | `"        script,"` | — |
-| [SRC-F7BF7F2B46-L000021](../../tests/test_workspace_ui_regressions.py#L21) | 21 | `"    )"` | — |
-| [SRC-F7BF7F2B46-L000022](../../tests/test_workspace_ui_regressions.py#L22) | 22 | `"    assert match, f\"function {name} must exist\""` | — |
-| [SRC-F7BF7F2B46-L000023](../../tests/test_workspace_ui_regressions.py#L23) | 23 | `"    next_function = re.search("` | — |
-| [SRC-F7BF7F2B46-L000024](../../tests/test_workspace_ui_regressions.py#L24) | 24 | `"        r\"\\n(?:async\\s+)?function\\s+[A-Za-z_$]\", script[match.end():]"` | — |
-| [SRC-F7BF7F2B46-L000025](../../tests/test_workspace_ui_regressions.py#L25) | 25 | `"    )"` | — |
-| [SRC-F7BF7F2B46-L000026](../../tests/test_workspace_ui_regressions.py#L26) | 26 | `"    end = match.end() + next_function.start() if next_function else len(script)"` | — |
-| [SRC-F7BF7F2B46-L000027](../../tests/test_workspace_ui_regressions.py#L27) | 27 | `"    return script[match.start():end]"` | — |
-| [SRC-F7BF7F2B46-L000028](../../tests/test_workspace_ui_regressions.py#L28) | 28 | `""` | — |
-| [SRC-F7BF7F2B46-L000029](../../tests/test_workspace_ui_regressions.py#L29) | 29 | `""` | — |
-| [SRC-F7BF7F2B46-L000030](../../tests/test_workspace_ui_regressions.py#L30) | 30 | `"def test_workspace_api_forwards_optional_abort_signal_to_fetch():"` | — |
-| [SRC-F7BF7F2B46-L000031](../../tests/test_workspace_ui_regressions.py#L31) | 31 | `"    body = function_source(inline_script(\"workspace.html\"), \"api\")"` | — |
-| [SRC-F7BF7F2B46-L000032](../../tests/test_workspace_ui_regressions.py#L32) | 32 | `"    assert re.search(r\"signal\\s*:\\s*opts\\.signal\", body)"` | — |
-| [SRC-F7BF7F2B46-L000033](../../tests/test_workspace_ui_regressions.py#L33) | 33 | `""` | — |
-| [SRC-F7BF7F2B46-L000034](../../tests/test_workspace_ui_regressions.py#L34) | 34 | `""` | — |
-| [SRC-F7BF7F2B46-L000035](../../tests/test_workspace_ui_regressions.py#L35) | 35 | `"def test_workspace_chat_uses_bounded_abort_and_restores_chat_state():"` | — |
-| [SRC-F7BF7F2B46-L000036](../../tests/test_workspace_ui_regressions.py#L36) | 36 | `"    body = function_source(inline_script(\"workspace.html\"), \"sendChat\")"` | — |
-| [SRC-F7BF7F2B46-L000037](../../tests/test_workspace_ui_regressions.py#L37) | 37 | `"    assert \"new AbortController()\" in body"` | — |
-| [SRC-F7BF7F2B46-L000038](../../tests/test_workspace_ui_regressions.py#L38) | 38 | `"    assert re.search(r\"signal\\s*:\\s*controller\\.signal\", body)"` | — |
-| [SRC-F7BF7F2B46-L000039](../../tests/test_workspace_ui_regressions.py#L39) | 39 | `"    assert re.search(r\"window\\.setTimeout\\s*\\(.*controller\\.abort\", body, re.DOTALL)"` | — |
-| [SRC-F7BF7F2B46-L000040](../../tests/test_workspace_ui_regressions.py#L40) | 40 | `"    assert \"window.clearTimeout(timeoutId)\" in body"` | — |
-| [SRC-F7BF7F2B46-L000041](../../tests/test_workspace_ui_regressions.py#L41) | 41 | `"    assert \"انتهى وقت انتظار الواجهة بعد 135 ثانية\" in body"` | — |
-| [SRC-F7BF7F2B46-L000042](../../tests/test_workspace_ui_regressions.py#L42) | 42 | `"    assert \"قد يواصل الخادم إنهاء العملية\" in body"` | — |
-| [SRC-F7BF7F2B46-L000043](../../tests/test_workspace_ui_regressions.py#L43) | 43 | `"    assert \"if(chat.busy)return\" in body"` | — |
-| [SRC-F7BF7F2B46-L000044](../../tests/test_workspace_ui_regressions.py#L44) | 44 | `"    assert \"chat.busy=false\" in body"` | — |
-| [SRC-F7BF7F2B46-L000045](../../tests/test_workspace_ui_regressions.py#L45) | 45 | `""` | — |
-| [SRC-F7BF7F2B46-L000046](../../tests/test_workspace_ui_regressions.py#L46) | 46 | `""` | — |
-| [SRC-F7BF7F2B46-L000047](../../tests/test_workspace_ui_regressions.py#L47) | 47 | `"def test_legacy_agent_search_uses_bounded_abort_and_restores_controls():"` | — |
-| [SRC-F7BF7F2B46-L000048](../../tests/test_workspace_ui_regressions.py#L48) | 48 | `"    body = function_source(inline_script(\"agent.html\"), \"ask\")"` | — |
-| [SRC-F7BF7F2B46-L000049](../../tests/test_workspace_ui_regressions.py#L49) | 49 | `"    assert \"new AbortController()\" in body"` | — |
-| [SRC-F7BF7F2B46-L000050](../../tests/test_workspace_ui_regressions.py#L50) | 50 | `"    assert re.search(r\"signal\\s*:\\s*controller\\.signal\", body)"` | — |
-| [SRC-F7BF7F2B46-L000051](../../tests/test_workspace_ui_regressions.py#L51) | 51 | `"    assert re.search(r\"window\\.setTimeout\\s*\\(.*controller\\.abort\", body, re.DOTALL)"` | — |
-| [SRC-F7BF7F2B46-L000052](../../tests/test_workspace_ui_regressions.py#L52) | 52 | `"    assert \"window.clearTimeout(timeoutId)\" in body"` | — |
-| [SRC-F7BF7F2B46-L000053](../../tests/test_workspace_ui_regressions.py#L53) | 53 | `"    assert \"انتهى وقت انتظار الواجهة بعد 135 ثانية\" in body"` | — |
-| [SRC-F7BF7F2B46-L000054](../../tests/test_workspace_ui_regressions.py#L54) | 54 | `"    assert \"قد يواصل الخادم إنهاء العملية\" in body"` | — |
-| [SRC-F7BF7F2B46-L000055](../../tests/test_workspace_ui_regressions.py#L55) | 55 | `"    assert \"setBusy(false)\" in body"` | — |
-| [SRC-F7BF7F2B46-L000056](../../tests/test_workspace_ui_regressions.py#L56) | 56 | `""` | — |
-| [SRC-F7BF7F2B46-L000057](../../tests/test_workspace_ui_regressions.py#L57) | 57 | `""` | — |
-| [SRC-F7BF7F2B46-L000058](../../tests/test_workspace_ui_regressions.py#L58) | 58 | `"def test_signal_inbox_refresh_surfaces_errors_and_restores_button():"` | — |
-| [SRC-F7BF7F2B46-L000059](../../tests/test_workspace_ui_regressions.py#L59) | 59 | `"    body = function_source(inline_script(\"workspace.html\"), \"renderSignals\")"` | — |
-| [SRC-F7BF7F2B46-L000060](../../tests/test_workspace_ui_regressions.py#L60) | 60 | `"    assert \"refresh.disabled=true\" in body"` | — |
-| [SRC-F7BF7F2B46-L000061](../../tests/test_workspace_ui_regressions.py#L61) | 61 | `"    assert \"تعذر تحديث إشارات الطلب\" in body"` | — |
-| [SRC-F7BF7F2B46-L000062](../../tests/test_workspace_ui_regressions.py#L62) | 62 | `"    assert \"البيانات المعروضة هي آخر نسخة تم تحميلها\" in body"` | — |
-| [SRC-F7BF7F2B46-L000063](../../tests/test_workspace_ui_regressions.py#L63) | 63 | `"    assert \"catch(error)\" in body"` | — |
-| [SRC-F7BF7F2B46-L000064](../../tests/test_workspace_ui_regressions.py#L64) | 64 | `"    assert \"refresh.disabled=false\" in body"` | — |
-| [SRC-F7BF7F2B46-L000065](../../tests/test_workspace_ui_regressions.py#L65) | 65 | `""` | — |
-| [SRC-F7BF7F2B46-L000066](../../tests/test_workspace_ui_regressions.py#L66) | 66 | `""` | — |
-| [SRC-F7BF7F2B46-L000067](../../tests/test_workspace_ui_regressions.py#L67) | 67 | `"def test_manual_signal_save_distinguishes_saved_from_refresh_failure():"` | — |
-| [SRC-F7BF7F2B46-L000068](../../tests/test_workspace_ui_regressions.py#L68) | 68 | `"    body = function_source(inline_script(\"workspace.html\"), \"createSignalForm\")"` | — |
-| [SRC-F7BF7F2B46-L000069](../../tests/test_workspace_ui_regressions.py#L69) | 69 | `"    assert \"refreshWarning\" in body"` | — |
-| [SRC-F7BF7F2B46-L000070](../../tests/test_workspace_ui_regressions.py#L70) | 70 | `"    assert \"تم حفظ الإشارة، لكن تعذر تحديث صندوق الإشارات\" in body"` | — |
-| [SRC-F7BF7F2B46-L000071](../../tests/test_workspace_ui_regressions.py#L71) | 71 | `""` | — |
-| [SRC-F7BF7F2B46-L000072](../../tests/test_workspace_ui_regressions.py#L72) | 72 | `""` | — |
-| [SRC-F7BF7F2B46-L000073](../../tests/test_workspace_ui_regressions.py#L73) | 73 | `"def test_product_profile_save_distinguishes_saved_from_refresh_failure():"` | — |
-| [SRC-F7BF7F2B46-L000074](../../tests/test_workspace_ui_regressions.py#L74) | 74 | `"    body = function_source(inline_script(\"workspace.html\"), \"renderProductProfile\")"` | — |
-| [SRC-F7BF7F2B46-L000075](../../tests/test_workspace_ui_regressions.py#L75) | 75 | `"    assert \"refreshWarning\" in body"` | — |
-| [SRC-F7BF7F2B46-L000076](../../tests/test_workspace_ui_regressions.py#L76) | 76 | `"    assert \"تم حفظ ملف المنتج والسوق، لكن تعذر تحديث قائمة الملفات المحفوظة\" in body"` | — |
-| [SRC-F7BF7F2B46-L000077](../../tests/test_workspace_ui_regressions.py#L77) | 77 | `""` | — |
-| [SRC-F7BF7F2B46-L000078](../../tests/test_workspace_ui_regressions.py#L78) | 78 | `""` | — |

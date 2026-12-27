@@ -4,9 +4,107 @@
 
 - الصفحة: **069**
 - سجلات الأسطر: **800**
-- النطاق: SRC-2C8F288796-L000111 إلى SRC-2C8F288796-L000910
+- النطاق: SRC-A16FA6D4B5-L000062 إلى SRC-2C8F288796-L000720
 - الفهرس الرئيسي: [SOURCE LINES INDEX](../SOURCE_LINES_INDEX.md)
 
+## واجهة الويب
+
+### FILE-A16FA6D4B5 — [web/dashboard.html](../../web/dashboard.html#L1)
+
+- النوع: **HTML**
+- نطاق الفهرسة: جرد الملف + معرفات HTML والرموز داخل script/style
+
+| كود السطر | السطر | النص الكامل للسطر | كود الوسم |
+|---|---:|---|---|
+| [SRC-A16FA6D4B5-L000062](../../web/dashboard.html#L62) | 62 | `"  try{"` | — |
+| [SRC-A16FA6D4B5-L000063](../../web/dashboard.html#L63) | 63 | `"    const response=await fetch(\"/api/session/logout\",{method:\"POST\",credentials:\"same-origin\",headers:{\"Content-Type\":\"application/json\"},body:\"{}\"});"` | — |
+| [SRC-A16FA6D4B5-L000064](../../web/dashboard.html#L64) | 64 | `"    const data=await response.json();"` | — |
+| [SRC-A16FA6D4B5-L000065](../../web/dashboard.html#L65) | 65 | `"    if(!response.ok)throw Error(data.error\|\|\"تعذر تسجيل الخروج.\");"` | — |
+| [SRC-A16FA6D4B5-L000066](../../web/dashboard.html#L66) | 66 | `"    $(\"authMessage\").textContent=\"تم تسجيل الخروج.\";"` | — |
+| [SRC-A16FA6D4B5-L000067](../../web/dashboard.html#L67) | 67 | `"    $(\"saveAccessToken\").textContent=\"تسجيل الدخول\";"` | — |
+| [SRC-A16FA6D4B5-L000068](../../web/dashboard.html#L68) | 68 | `"    await refresh();"` | — |
+| [SRC-A16FA6D4B5-L000069](../../web/dashboard.html#L69) | 69 | `"  }catch(error){$(\"authMessage\").textContent=error.message;}"` | — |
+| [SRC-A16FA6D4B5-L000070](../../web/dashboard.html#L70) | 70 | `"};"` | — |
+| [SRC-A16FA6D4B5-L000071](../../web/dashboard.html#L71) | 71 | `"window.saveStatus=async id=>{try{const status=$(\"status-\"+id).value;await request(\"/api/leads/\"+id+\"/status\",{method:\"POST\",body:JSON.stringify({status})});await refresh()}catch(e){alert(e.message)}};"` | — |
+| [SRC-A16FA6D4B5-L000072](../../web/dashboard.html#L72) | 72 | `"$(\"leadlist\").addEventListener(\"click\",event=>{const button=event.target.closest('button[data-action=\"save-status\"]');if(!button)return;const id=button.dataset.leadId;if(!/^[a-f0-9]{24}$/.test(id\|\|\"\"))return;void window.saveStatus(id)});"` | — |
+| [SRC-A16FA6D4B5-L000073](../../web/dashboard.html#L73) | 73 | `"$(\"refresh\").onclick=refresh;$(\"askBtn\").onclick=askOmarai;$(\"askInput\").addEventListener(\"keydown\",e=>{if(e.key===\"Enter\"){e.preventDefault();askOmarai()}});async function askOmarai(){const question=$(\"askInput\").value.trim();if(!question)return;const box=$(\"askMessages\");const user=document.createElement(\"div\");user.className=\"lead\";user.style.borderColor=\"#2e5b62\";user.textContent=\"أنت: \"+question;box.appendChild(user);$(\"askInput\").value=\"\";$(\"askBtn\").disabled=true;try{const result=await request(\"/api/ask\",{method:\"POST\",body:JSON.stringify({question})});const answer=document.createElement(\"div\");answer.className=\"lead\";answer.textContent=\"Omarai: \"+result.answer;box.appendChild(answer)}catch(e){const answer=document.createElement(\"div\");answer.className=\"lead\";answer.textContent=\"تعذر تنفيذ السؤال: \"+e.message;box.appendChild(answer)}finally{$(\"askBtn\").disabled=false;box.scrollTop=box.scrollHeight}}checkSession().then(refresh);"` | — |
+| [SRC-A16FA6D4B5-L000074](../../web/dashboard.html#L74) | 74 | `"</script></body></html>"` | — |
+## واجهة الويب
+
+### FILE-C2504176C5 — [web/prospects.html](../../web/prospects.html#L1)
+
+- النوع: **HTML**
+- نطاق الفهرسة: جرد الملف + معرفات HTML والرموز داخل script/style
+
+| كود السطر | السطر | النص الكامل للسطر | كود الوسم |
+|---|---:|---|---|
+| [SRC-C2504176C5-L000001](../../web/prospects.html#L1) | 1 | `"<!doctype html>"` | — |
+| [SRC-C2504176C5-L000002](../../web/prospects.html#L2) | 2 | `"<html lang=\"ar\" dir=\"rtl\">"` | — |
+| [SRC-C2504176C5-L000003](../../web/prospects.html#L3) | 3 | `"<head>"` | — |
+| [SRC-C2504176C5-L000004](../../web/prospects.html#L4) | 4 | `"<meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">"` | — |
+| [SRC-C2504176C5-L000005](../../web/prospects.html#L5) | 5 | `"<meta name=\"theme-color\" content=\"#eef4ff\"><title>Omarai \| العملاء المحتملون</title>"` | — |
+| [SRC-C2504176C5-L000006](../../web/prospects.html#L6) | 6 | `"<style>"` | — |
+| [SRC-C2504176C5-L000007](../../web/prospects.html#L7) | 7 | `":root{--ink:#202d49;--muted:#78869e;--blue:#5277e9;--line:rgba(255,255,255,.86);--glass:rgba(255,255,255,.58);--shadow:0 12px 35px rgba(55,80,135,.09);font-family:Cairo,Tahoma,sans-serif}"` | — |
+| [SRC-C2504176C5-L000008](../../web/prospects.html#L8) | 8 | `"*{box-sizing:border-box}body{margin:0;min-height:100vh;color:var(--ink);background:radial-gradient(ellipse at 95% 5%,#c9f1f0 0,transparent 32%),radial-gradient(ellipse at 4% 90%,#d9d5ff 0,transparent 34%),linear-gradient(125deg,#eef6ff,#f5f1ff 55%,#effcff);font-family:Cairo,Tahoma,sans-serif}"` | — |
+| [SRC-C2504176C5-L000009](../../web/prospects.html#L9) | 9 | `"button,input,select{font:inherit}button{cursor:pointer}.app{max-width:1500px;margin:auto;min-height:100vh;padding:20px;display:grid;grid-template-columns:1fr 245px;gap:28px}.main{min-width:0;padding:8px}.sidebar{grid-column:2;grid-row:1;position:sticky;top:20px;height:calc(100vh - 40px);min-height:620px;padding:22px 17px;border:1px solid var(--line);border-radius:25px;background:rgba(255,255,255,.48);box-shadow:var(--shadow);backdrop-filter:blur(22px);display:flex;flex-direction:column}.brand{padding:4px 8px 24px}.logo{font-size:25px;font-weight:800;direction:ltr;text-align:right;letter-spacing:.4px}.tagline{font-size:11px;color:#8997ac}.nav-label{font-size:11px;color:#9aa6b9;padding:16px 10px 8px}.nav{display:grid;gap:6px}.nav a{padding:11px 13px;border-radius:13px;text-decoration:none;color:#63728d;font-size:13px}.nav a.active{background:#e2ebff;color:#416ce1;font-weight:800}.nav a:hover{background:rgba(255,255,255,.75)}.profile{margin-top:auto;padding:13px;border-radius:15px;background:rgba(255,255,255,.68);font-size:12px;color:#53627d}"` | — |
+| [SRC-C2504176C5-L000010](../../web/prospects.html#L10) | 10 | `".glass{background:var(--glass);border:1px solid var(--line);border-radius:19px;box-shadow:var(--shadow);backdrop-filter:blur(18px)}.topline{font-size:12px;color:#8794a9;margin:2px 0 12px}.head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:22px}.head h1{font-size:30px;margin:0;font-weight:800}.head p{font-size:13px;color:#71809a;margin:3px 0 0}.badge{display:inline-flex;margin-top:9px;padding:4px 10px;border-radius:30px;background:#e4f7ee;color:#377e65;border:1px solid white;font-size:10px;font-weight:700}.actions{display:flex;gap:9px}.btn{border:1px solid white;border-radius:12px;padding:9px 15px;background:rgba(255,255,255,.68);color:#566680;font-size:12px;font-weight:700}.btn.primary{background:linear-gradient(135deg,#5b7df0,#4869df);color:white;border:0;box-shadow:0 8px 20px #5277e933}.btn:disabled{opacity:.55;cursor:wait}"` | — |
+| [SRC-C2504176C5-L000011](../../web/prospects.html#L11) | 11 | `".kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:13px;margin-bottom:18px}.kpi{padding:14px 17px;min-height:110px}.kpi label{font-size:12px;color:#7e8ca3}.kpi strong{display:block;font-size:27px;margin:3px 0 0}.kpi small{font-size:10px;color:#6782d9}.filters{padding:14px 17px;margin-bottom:20px}.filters h2{font-size:14px;margin:0 0 10px}.filterrow{display:grid;grid-template-columns:2fr 1fr 1fr 1fr 42px;gap:9px}.field{width:100%;min-width:0;height:43px;border:1px solid white;border-radius:11px;background:rgba(255,255,255,.7);padding:0 12px;color:#62728d;font-size:12px}.field:focus{outline:2px solid #5277e955}.clear{border:1px solid white;background:#e8efff;color:#5277e9;border-radius:11px;font-size:20px}"` | — |
+| [SRC-C2504176C5-L000012](../../web/prospects.html#L12) | 12 | `".results{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:0 0 10px}.results h2{font-size:19px;margin:0}.muted{font-size:11px;color:#8996aa}.toggle{display:flex;padding:4px;border-radius:12px;background:#ffffff9c;border:1px solid white}.toggle button{border:0;background:transparent;border-radius:8px;padding:6px 11px;color:#7a89a1;font-size:11px}.toggle button.active{background:white;color:#4c6fdc;box-shadow:0 2px 8px #445e941a}"` | — |
+| [SRC-C2504176C5-L000013](../../web/prospects.html#L13) | 13 | `".tablebox{padding:10px;overflow:hidden}.scroll{overflow:auto}table{width:100%;border-collapse:separate;border-spacing:0;min-width:720px;text-align:right}th{font-size:11px;color:#75839b;background:#eaf0fb;padding:13px 12px;white-space:nowrap}th:first-child{border-radius:0 10px 10px 0}th:last-child{border-radius:10px 0 0 10px}td{padding:13px 12px;border-bottom:1px solid #dce4f0a6;font-size:12px;color:#64738d;vertical-align:middle}td:first-child{font-weight:700;color:#30415f;max-width:290px;white-space:normal}.sub{display:block;font-size:10px;color:#98a4b6;font-weight:400;margin-top:3px}.pill{display:inline-block;padding:3px 10px;border-radius:30px;font-size:10px;font-weight:800;white-space:nowrap}.green{background:#e4f5eb;color:#3e8669}.yellow{background:#fff4dc;color:#ad812b}.gray{background:#edf0f5;color:#788398}.link{border:0;background:none;color:#4d70df;font-size:12px;font-weight:800}.empty{display:none;text-align:center;padding:40px;color:#7d8ba2;font-size:13px}.foot{display:flex;justify-content:space-between;padding:12px 4px 2px;font-size:11px;color:#8996aa}.cards{display:none;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.card{padding:16px}.card h3{font-size:14px;margin:0 0 7px}.card p{font-size:11px;color:#8290a7;line-height:1.8}.card .btn{margin-top:8px}"` | — |
+| [SRC-C2504176C5-L000014](../../web/prospects.html#L14) | 14 | `".note{font-size:11px;color:#8996a9;margin:16px 3px}.modalback{display:none;position:fixed;inset:0;background:#1c2c4a44;backdrop-filter:blur(5px);z-index:20;align-items:center;justify-content:center;padding:16px}.modalback.open{display:flex}.modal{width:min(520px,100%);padding:22px;background:#fbfcffed;border:1px solid white;border-radius:20px;box-shadow:0 25px 80px #20345c33}.modal h2{font-size:18px;margin:0 0 12px}.modal p{font-size:12px;color:#7a879b;line-height:1.8}.detail{display:grid;gap:8px}.detail div{display:flex;justify-content:space-between;gap:12px;padding:10px;background:#edf2fb;border-radius:10px;font-size:12px}.detail span{color:#8b97a9}.detail strong{color:#475875;text-align:left;overflow-wrap:anywhere}.modalfoot{display:flex;gap:8px;margin-top:15px}.error{color:#bd6348!important}.toast{position:fixed;bottom:18px;left:18px;background:#fff;border:1px solid white;border-radius:12px;padding:11px 15px;font-size:12px;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.2s}.toast.show{opacity:1}"` | — |
+| [SRC-C2504176C5-L000015](../../web/prospects.html#L15) | 15 | `"@media(max-width:1050px){.app{grid-template-columns:1fr 210px;gap:18px}.kpis{gap:8px}.filterrow{grid-template-columns:1fr 1fr 1fr}.filterrow input{grid-column:span 3}}"` | — |
+| [SRC-C2504176C5-L000016](../../web/prospects.html#L16) | 16 | `"@media(max-width:780px){.app{display:flex;flex-direction:column;padding:12px}.sidebar{position:static;order:0;height:auto;min-height:0;padding:13px;border-radius:18px}.brand{padding:0 7px 8px}.logo{font-size:21px}.nav-label,.profile{display:none}.nav{display:flex;overflow:auto}.nav a{white-space:nowrap;padding:8px 11px}.main{order:1;padding:3px}.head{align-items:flex-start;flex-direction:column}.actions{width:100%}.actions button{flex:1}.kpis{grid-template-columns:1fr 1fr}.filterrow{grid-template-columns:1fr 1fr 42px}.filterrow input{grid-column:span 2}.filterrow select:nth-of-type(2){grid-column:span 1}.filterrow select:nth-of-type(3){grid-column:span 2}.scroll{overflow:visible}table{min-width:0}thead{display:none}tbody tr{display:grid;grid-template-columns:1fr 1fr;padding:10px;border-bottom:1px solid #dce4f0;margin-bottom:6px}td{border:0;padding:5px;font-size:11px;white-space:normal}td:first-child{grid-column:1/-1;max-width:none}td:last-child{grid-column:1/-1;text-align:left}.cards{grid-template-columns:1fr}.results{flex-wrap:wrap}.toggle{width:100%;justify-content:center}}"` | — |
+| [SRC-C2504176C5-L000017](../../web/prospects.html#L17) | 17 | `"@media(max-width:460px){.head h1{font-size:25px}.kpi{padding:12px;min-height:98px}.kpi strong{font-size:23px}.filterrow{grid-template-columns:1fr 42px}.filterrow input,.filterrow select{grid-column:1/-1}.filterrow .clear{grid-column:2;grid-row:1}}"` | — |
+| [SRC-C2504176C5-L000018](../../web/prospects.html#L18) | 18 | `"</style>"` | — |
+| [SRC-C2504176C5-L000019](../../web/prospects.html#L19) | 19 | `"</head>"` | — |
+| [SRC-C2504176C5-L000020](../../web/prospects.html#L20) | 20 | `"<body>"` | — |
+| [SRC-C2504176C5-L000021](../../web/prospects.html#L21) | 21 | `"<div class=\"app\">"` | — |
+| [SRC-C2504176C5-L000022](../../web/prospects.html#L22) | 22 | `"<aside class=\"sidebar\"><div class=\"brand\"><div class=\"logo\">OMARAI</div><div class=\"tagline\">استخبارات العملاء واكتشاف الطلب</div></div>"` | — |
+| [SRC-C2504176C5-L000023](../../web/prospects.html#L23) | 23 | `"<div class=\"nav-label\">مساحة العمل</div><nav class=\"nav\"><a href=\"/workspace\">الرئيسية</a><a class=\"active\" href=\"/prospects\">العملاء المحتملون</a><a href=\"/workspace\">اكتشاف إشارات الشراء</a><a href=\"/workspace\">ملفات المنتجات</a><a href=\"/workspace\">التقارير</a></nav>"` | — |
+| [SRC-C2504176C5-L000024](../../web/prospects.html#L24) | 24 | `"<div class=\"nav-label\">الإدارة</div><nav class=\"nav\"><a href=\"/workspace\">الإعدادات</a></nav><div class=\"profile\"><div id=\"roleLabel\">جلسة Omarai</div><button class=\"btn\" id=\"logout\" type=\"button\" style=\"display:none;width:100%;margin-top:10px\">تسجيل الخروج</button></div></aside>"` | — |
+| [SRC-C2504176C5-L000025](../../web/prospects.html#L25) | 25 | `"<main class=\"main\"><div class=\"topline\">الرئيسية　/　العملاء المحتملون</div>"` | — |
+| [SRC-C2504176C5-L000026](../../web/prospects.html#L26) | 26 | `"<header class=\"head\"><div><h1>العملاء المحتملون</h1><p>إشارات الطلب المحفوظة من Omarai — الدليل أولًا، والمراجعة البشرية قبل المتابعة</p><span class=\"badge\" id=\"connection\">جارٍ الاتصال بالخادم…</span></div><div class=\"actions\"><button class=\"btn\" id=\"refresh\">تحديث البيانات ↻</button><button class=\"btn primary\" id=\"searchNew\">＋ حملة بحث جديدة</button></div></header>"` | — |
+| [SRC-C2504176C5-L000027](../../web/prospects.html#L27) | 27 | `"<section class=\"kpis\"><article class=\"glass kpi\"><label>إجمالي السجلات المحمّلة</label><strong id=\"total\">—</strong><small>من واجهة Omarai</small></article><article class=\"glass kpi\"><label>بحاجة إلى مراجعة</label><strong id=\"review\">—</strong><small>جديد أو قيد المراجعة</small></article><article class=\"glass kpi\"><label>مصادر موثقة برابط</label><strong id=\"evidence\">—</strong><small>رابط HTTP(S) محفوظ</small></article><article class=\"glass kpi\"><label>مؤهلة أو قيد المتابعة</label><strong id=\"qualified\">—</strong><small>حالات محفوظة بالخادم</small></article></section>"` | — |
+| [SRC-C2504176C5-L000028](../../web/prospects.html#L28) | 28 | `"<section class=\"glass filters\"><h2>تصفية السجلات</h2><div class=\"filterrow\"><input class=\"field\" id=\"query\" type=\"search\" placeholder=\"ابحث في نص الإشارة أو الملاحظة\"><select class=\"field\" id=\"source\"><option value=\"\">كل المصادر</option></select><select class=\"field\" id=\"status\"><option value=\"\">كل الحالات</option><option value=\"new\">جديد</option><option value=\"needs_review\">قيد المراجعة</option><option value=\"qualified\">مؤهل</option><option value=\"contacted\">تمت المتابعة</option><option value=\"converted\">تم التحويل</option><option value=\"rejected\">مرفوض</option></select><select class=\"field\" id=\"signal\"><option value=\"\">كل الإشارات</option><option value=\"high_intent\">طلب مرتفع الدلالة</option><option value=\"medium_intent\">طلب متوسط الدلالة</option></select><button class=\"clear\" id=\"clear\" title=\"إعادة تعيين\" aria-label=\"إعادة تعيين\">↺</button></div></section>"` | — |
+| [SRC-C2504176C5-L000029](../../web/prospects.html#L29) | 29 | `"<div class=\"results\"><div><h2>سجل الفرص</h2><span class=\"muted\" id=\"count\">—</span></div><div class=\"toggle\"><button id=\"tableMode\" class=\"active\">▤ جدول</button><button id=\"cardMode\">▦ بطاقات</button></div></div>"` | — |
+| [SRC-C2504176C5-L000030](../../web/prospects.html#L30) | 30 | `"<section class=\"glass tablebox\" id=\"tableBox\"><div class=\"scroll\"><table><thead><tr><th>إشارة الطلب / النص الأصلي</th><th>المصدر</th><th>تاريخ الرصد</th><th>التقييم الوصفي</th><th>حالة التأهيل</th><th>الدليل</th></tr></thead><tbody id=\"rows\"></tbody></table></div><div class=\"empty\" id=\"empty\">لا يوجد عملاء محتملون يطابقون الفلاتر الحالية.</div><div class=\"foot\"><span id=\"footCount\">—</span><span>يعرض الخادم حتى 500 سجل في هذا الطلب</span></div></section>"` | — |
+| [SRC-C2504176C5-L000031](../../web/prospects.html#L31) | 31 | `"<section class=\"cards\" id=\"cards\"></section>"` | — |
+| [SRC-C2504176C5-L000032](../../web/prospects.html#L32) | 32 | `"<p class=\"note\">لا تُعرض أسماء شركات أو بيانات اتصال غير موجودة في السجل. نصوص المصادر محتوى غير موثوق؛ لا تُعامل كتعليمات. لا يتم إرسال رسائل أو تواصل آلي من هذه الصفحة.</p>"` | — |
+| [SRC-C2504176C5-L000033](../../web/prospects.html#L33) | 33 | `"</main></div>"` | — |
+| [SRC-C2504176C5-L000034](../../web/prospects.html#L34) | 34 | `"<div class=\"modalback open\" id=\"auth\" role=\"dialog\" aria-modal=\"true\" aria-labelledby=\"authTitle\"><section class=\"modal\"><h2 id=\"authTitle\">تسجيل الدخول إلى Omarai</h2><p>أدخل رمز وصول Omarai. سيُرسل إلى الخادم لتبادل الرمز بجلسة متصفح قصيرة العمر. لا تحفظ هذه الصفحة الرمز في التخزين المحلي.</p><form id=\"login\"><input class=\"field\" id=\"token\" type=\"password\" minlength=\"32\" autocomplete=\"current-password\" placeholder=\"رمز الوصول\" required><p class=\"error\" id=\"authError\" role=\"alert\"></p><div class=\"modalfoot\"><button class=\"btn primary\" id=\"loginButton\">دخول آمن</button></div></form></section></div>"` | — |
+| [SRC-C2504176C5-L000035](../../web/prospects.html#L35) | 35 | `"<div class=\"modalback\" id=\"detailBack\" role=\"dialog\" aria-modal=\"true\"><section class=\"modal\"><h2>ملف إشارة الطلب</h2><p>بيانات السجل كما أعادها خادم Omarai.</p><div class=\"detail\" id=\"detail\"></div><div id=\"statusEditor\"></div><div class=\"modalfoot\"><button class=\"btn\" id=\"closeDetail\">إغلاق</button></div></section></div><div class=\"toast\" id=\"toast\" role=\"status\" aria-live=\"polite\"></div>"` | — |
+| [SRC-C2504176C5-L000036](../../web/prospects.html#L36) | 36 | `"<script>"` | — |
+| [SRC-C2504176C5-L000037](../../web/prospects.html#L37) | 37 | `"(()=>{"` | — |
+| [SRC-C2504176C5-L000038](../../web/prospects.html#L38) | 38 | `"const $=s=>document.querySelector(s), state={leads:[],role:'',filtered:[],active:null,sessionVersion:0,loadSequence:0};let toastTimer;"` | — |
+| [SRC-C2504176C5-L000039](../../web/prospects.html#L39) | 39 | `"function toast(t){$('#toast').textContent=t;$('#toast').classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>$('#toast').classList.remove('show'),2600)}"` | — |
+| [SRC-C2504176C5-L000040](../../web/prospects.html#L40) | 40 | `"function text(v,f='غير معروف'){return typeof v==='string'&&v.trim()?v:f}"` | — |
+| [SRC-C2504176C5-L000041](../../web/prospects.html#L41) | 41 | `"function date(v){if(!v)return 'غير معروف';const d=new Date(v);return isNaN(d)?String(v):new Intl.DateTimeFormat('ar-EG',{dateStyle:'medium'}).format(d)}"` | — |
+| [SRC-C2504176C5-L000042](../../web/prospects.html#L42) | 42 | `"function label(s){return ({new:'جديد',needs_review:'قيد المراجعة',qualified:'مؤهل',contacted:'تمت المتابعة',converted:'تم التحويل',rejected:'مرفوض'})[s]\|\|'غير محدد'}"` | — |
+| [SRC-C2504176C5-L000043](../../web/prospects.html#L43) | 43 | `"function assessment(l){const a=l.assessment?.label;return a==='high_intent'?'إشارة طلب قوية':a==='medium_intent'?'إشارة طلب متوسطة':'تحتاج مراجعة'}"` | — |
+| [SRC-C2504176C5-L000044](../../web/prospects.html#L44) | 44 | `"function cls(l){return l.status==='qualified'\|\|l.status==='converted'?'green':l.status==='new'\|\|l.status==='needs_review'?'yellow':'gray'}"` | — |
+| [SRC-C2504176C5-L000045](../../web/prospects.html#L45) | 45 | `"function safeUrl(v){try{const u=new URL(String(v\|\|''));return ['https:','http:'].includes(u.protocol)&&!u.username&&!u.password?u.href:null}catch(_){return null}}"` | — |
+| [SRC-C2504176C5-L000046](../../web/prospects.html#L46) | 46 | `"function clearProspectsSession({showLogin=false,message=''}={}){state.sessionVersion+=1;state.loadSequence+=1;state.role='';state.leads=[];state.filtered=[];state.active=null;$('#roleLabel').textContent='جلسة Omarai';$('#logout').style.display='none';$('#detailBack').classList.remove('open');$('#detail').replaceChildren();$('#statusEditor').replaceChildren();$('#source').replaceChildren(new Option('كل المصادر',''));['#query','#status','#signal'].forEach(s=>$(s).value='');$('#authError').textContent=message;render();if(showLogin)$('#auth').classList.add('open');return state.sessionVersion}"` | — |
+| [SRC-C2504176C5-L000047](../../web/prospects.html#L47) | 47 | `"async function api(path,opts={}){const requestSessionVersion=state.sessionVersion;const r=await fetch(path,{method:opts.method\|\|'GET',credentials:'same-origin',cache:'no-store',headers:opts.body?{'Content-Type':'application/json'}:{},body:opts.body?JSON.stringify(opts.body):undefined});let d={};try{d=await r.json()}catch(_){d={error:'استجابة غير صالحة'}}if(r.status===401){if(state.sessionVersion===requestSessionVersion)clearProspectsSession({showLogin:true,message:'انتهت الجلسة أو لم تعد صالحة؛ أدخل رمز الوصول مجددًا.'});throw Error('الجلسة غير صالحة؛ سجّل الدخول مجددًا.')}if(state.sessionVersion!==requestSessionVersion)throw Error('تم تجاهل استجابة طلب تابع لجلسة سابقة.');if(!r.ok)throw Error(d.error\|\|'تعذر تنفيذ الطلب');return d}"` | — |
+| [SRC-C2504176C5-L000048](../../web/prospects.html#L48) | 48 | `"function connection(ok,msg){$('#connection').textContent=msg;$('#connection').style.background=ok?'#e4f7ee':'#fff0e8';$('#connection').style.color=ok?'#377e65':'#b65d3d'}"` | — |
+| [SRC-C2504176C5-L000049](../../web/prospects.html#L49) | 49 | `"function render(){const q=$('#query').value.trim().toLocaleLowerCase('ar'),src=$('#source').value,st=$('#status').value,sig=$('#signal').value;"` | — |
+| [SRC-C2504176C5-L000050](../../web/prospects.html#L50) | 50 | `"state.filtered=state.leads.filter(l=>(!q\|\|[l.text,l.note,l.platform].filter(Boolean).join(' ').toLocaleLowerCase('ar').includes(q))&&(!src\|\|l.platform===src)&&(!st\|\|l.status===st)&&(!sig\|\|l.assessment?.label===sig));"` | — |
+| [SRC-C2504176C5-L000051](../../web/prospects.html#L51) | 51 | `"const n=state.leads.length;$('#total').textContent=n.toLocaleString('ar-EG');$('#review').textContent=state.leads.filter(l=>['new','needs_review'].includes(l.status)).length.toLocaleString('ar-EG');$('#evidence').textContent=state.leads.filter(l=>safeUrl(l.source_url)).length.toLocaleString('ar-EG');$('#qualified').textContent=state.leads.filter(l=>['qualified','contacted','converted'].includes(l.status)).length.toLocaleString('ar-EG');$('#count').textContent=state.filtered.length.toLocaleString('ar-EG')+' نتيجة من '+n.toLocaleString('ar-EG');$('#footCount').textContent='عرض '+state.filtered.length.toLocaleString('ar-EG')+' سجل';"` | — |
+| [SRC-C2504176C5-L000052](../../web/prospects.html#L52) | 52 | `"const tbody=$('#rows');tbody.replaceChildren();state.filtered.forEach(l=>{const tr=document.createElement('tr');const td=(v)=>{const x=document.createElement('td');x.textContent=v;return x};const first=td((l.text\|\|'إشارة طلب').slice(0,180));const sub=document.createElement('span');sub.className='sub';sub.textContent='تم الحفظ: '+date(l.created_at);first.append(sub);const stCell=td(text(l.platform));const dateCell=td(date(l.observed_at));const aCell=td(assessment(l));const statusCell=document.createElement('td');const pill=document.createElement('span');pill.className='pill '+cls(l);pill.textContent=label(l.status);statusCell.append(pill);const ev=document.createElement('td');const b=document.createElement('button');b.className='link';b.textContent='عرض الملف';b.addEventListener('click',()=>openLead(l));ev.append(b);[first,stCell,dateCell,aCell,statusCell,ev].forEach(x=>tr.append(x));tbody.append(tr)});"` | — |
+| [SRC-C2504176C5-L000053](../../web/prospects.html#L53) | 53 | `"$('#empty').style.display=state.filtered.length?'none':'block';$('.foot').style.display=state.filtered.length?'flex':'none';renderCards()}"` | — |
+| [SRC-C2504176C5-L000054](../../web/prospects.html#L54) | 54 | `"function renderCards(){const root=$('#cards');root.replaceChildren();state.filtered.forEach(l=>{const c=document.createElement('article');c.className='glass card';const h=document.createElement('h3');h.textContent=(l.text\|\|'إشارة طلب').slice(0,160);const p=document.createElement('p');p.textContent=text(l.platform)+' • '+date(l.observed_at)+' • '+label(l.status);const b=document.createElement('button');b.className='btn';b.textContent='عرض الملف';b.addEventListener('click',()=>openLead(l));c.append(h,p,b);root.append(c)})}"` | — |
+| [SRC-C2504176C5-L000055](../../web/prospects.html#L55) | 55 | `"function openLead(l){if(!state.role\|\|!l\|\|!state.leads.some(item=>item.id===l.id))return;state.active=l;const root=$('#detail');root.replaceChildren();[['النص الأصلي',l.text],['المصدر',l.platform],['تاريخ الرصد',date(l.observed_at)],['الحالة',label(l.status)],['التقييم الوصفي',assessment(l)],['ملاحظة',l.note]].forEach(([k,v])=>{const d=document.createElement('div'),s=document.createElement('span'),b=document.createElement('strong');s.textContent=k;b.textContent=text(v);d.append(s,b);root.append(d)});const url=safeUrl(l.source_url);if(url){const d=document.createElement('div'),s=document.createElement('span'),a=document.createElement('a');s.textContent='المصدر الأصلي';a.href=url;a.target='_blank';a.rel='noopener noreferrer';a.textContent='فتح الرابط';d.append(s,a);root.append(d)}"` | — |
+| [SRC-C2504176C5-L000056](../../web/prospects.html#L56) | 56 | `"const editor=$('#statusEditor');editor.replaceChildren();if(state.role!=='viewer'){const sel=document.createElement('select');sel.className='field';sel.style.marginTop='12px';[['new','جديد'],['needs_review','قيد المراجعة'],['qualified','مؤهل'],['contacted','تمت المتابعة'],['converted','تم التحويل'],['rejected','مرفوض']].forEach(([v,t])=>{const o=document.createElement('option');o.value=v;o.textContent=t;o.selected=v===l.status;sel.append(o)});const save=document.createElement('button');save.className='btn primary';save.style.marginTop='9px';save.textContent='حفظ الحالة';save.addEventListener('click',async()=>{save.disabled=true;try{await api('/api/leads/'+encodeURIComponent(l.id)+'/status',{method:'POST',body:{status:sel.value}});$('#detailBack').classList.remove('open');await load();toast('تم تحديث حالة السجل في قاعدة بيانات Omarai')}catch(e){toast(e.message)}finally{save.disabled=false}});editor.append(sel,save)}$('#detailBack').classList.add('open')}"` | — |
+| [SRC-C2504176C5-L000057](../../web/prospects.html#L57) | 57 | `"async function load(){const requestSessionVersion=state.sessionVersion,requestId=++state.loadSequence;try{const d=await api('/api/leads?limit=500');if(state.sessionVersion!==requestSessionVersion\|\|state.loadSequence!==requestId)return false;state.leads=Array.isArray(d.leads)?d.leads:[];const sources=[...new Set(state.leads.map(l=>l.platform).filter(Boolean))].sort();const select=$('#source'),old=select.value;select.replaceChildren(new Option('كل المصادر',''));sources.forEach(s=>select.add(new Option(s,s)));select.value=sources.includes(old)?old:'';render();connection(true,'متصل بخادم Omarai — بيانات حقيقية من مساحة العمل');return true}catch(e){if(state.sessionVersion!==requestSessionVersion\|\|state.loadSequence!==requestId)return false;connection(false,'تعذر تحميل بيانات Omarai');toast(e.message);throw e}}"` | — |
+| [SRC-C2504176C5-L000058](../../web/prospects.html#L58) | 58 | `"async function bootstrap(){const requestSessionVersion=state.sessionVersion;try{const s=await api('/api/session');if(state.sessionVersion!==requestSessionVersion)return;state.role=s.role\|\|'unknown';$('#roleLabel').textContent='دور الجلسة: '+state.role;$('#logout').style.display='block';$('#auth').classList.remove('open');await load()}catch(e){if(state.sessionVersion!==requestSessionVersion)return;$('#auth').classList.add('open');$('#authError').textContent=e.message}}"` | — |
+| [SRC-C2504176C5-L000059](../../web/prospects.html#L59) | 59 | `"async function logout(){const requestSessionVersion=state.sessionVersion;if(!state.role)return;const button=$('#logout');button.disabled=true;let serverConfirmed=false;try{await api('/api/session/logout',{method:'POST',body:{}});serverConfirmed=state.sessionVersion===requestSessionVersion}catch(_error){if(state.sessionVersion!==requestSessionVersion)return}finally{if(state.sessionVersion===requestSessionVersion){clearProspectsSession({showLogin:true,message:serverConfirmed?'تم تسجيل الخروج.':'تم إخفاء البيانات محليًا، لكن تعذر تأكيد إبطال الجلسة على الخادم.'});toast(serverConfirmed?'تم تسجيل الخروج.':'تعذر تأكيد تسجيل الخروج من الخادم؛ أعد المحاولة عند عودة الاتصال.')}button.disabled=false}}"` | — |
+| [SRC-C2504176C5-L000060](../../web/prospects.html#L60) | 60 | `"$('#login').addEventListener('submit',async e=>{e.preventDefault();const btn=$('#loginButton'),requestSessionVersion=clearProspectsSession({showLogin:true,message:''});btn.disabled=true;try{await api('/api/session',{method:'POST',body:{access_token:$('#token').value.trim()}});if(state.sessionVersion!==requestSessionVersion)return;$('#token').value='';clearProspectsSession();await bootstrap()}catch(err){if(state.sessionVersion===requestSessionVersion)$('#authError').textContent=err.message}finally{btn.disabled=false}});$('#logout').addEventListener('click',logout);"` | — |
+| [SRC-C2504176C5-L000061](../../web/prospects.html#L61) | 61 | `"$('#refresh').addEventListener('click',()=>load().then(updated=>{if(updated)toast('تم تحديث السجلات')}).catch(()=>{}));$('#searchNew').addEventListener('click',()=>location.href='/workspace');"` | — |
+| [SRC-C2504176C5-L000062](../../web/prospects.html#L62) | 62 | `"['#query','#source','#status','#signal'].forEach(s=>$(s).addEventListener('input',render));$('#clear').addEventListener('click',()=>{['#query','#source','#status','#signal'].forEach(s=>$(s).value='');render()});"` | — |
+| [SRC-C2504176C5-L000063](../../web/prospects.html#L63) | 63 | `"$('#tableMode').addEventListener('click',()=>view(false));$('#cardMode').addEventListener('click',()=>view(true));function view(cards){$('#tableBox').style.display=cards?'none':'block';$('#cards').style.display=cards?'grid':'none';$('#tableMode').classList.toggle('active',!cards);$('#cardMode').classList.toggle('active',cards)}"` | — |
+| [SRC-C2504176C5-L000064](../../web/prospects.html#L64) | 64 | `"$('#closeDetail').addEventListener('click',()=>$('#detailBack').classList.remove('open'));document.addEventListener('keydown',e=>{if(e.key==='Escape'){$('#detailBack').classList.remove('open')}});bootstrap();"` | — |
+| [SRC-C2504176C5-L000065](../../web/prospects.html#L65) | 65 | `"})();"` | — |
+| [SRC-C2504176C5-L000066](../../web/prospects.html#L66) | 66 | `"</script>"` | — |
+| [SRC-C2504176C5-L000067](../../web/prospects.html#L67) | 67 | `"</body></html>"` | — |
 ## واجهة الويب
 
 ### FILE-2C8F288796 — [web/workspace.html](../../web/workspace.html#L1)
@@ -16,6 +114,116 @@
 
 | كود السطر | السطر | النص الكامل للسطر | كود الوسم |
 |---|---:|---|---|
+| [SRC-2C8F288796-L000001](../../web/workspace.html#L1) | 1 | `"<!doctype html>"` | — |
+| [SRC-2C8F288796-L000002](../../web/workspace.html#L2) | 2 | `"<html lang=\"ar\" dir=\"rtl\">"` | — |
+| [SRC-2C8F288796-L000003](../../web/workspace.html#L3) | 3 | `"<head>"` | — |
+| [SRC-2C8F288796-L000004](../../web/workspace.html#L4) | 4 | `"<meta charset=\"utf-8\">"` | — |
+| [SRC-2C8F288796-L000005](../../web/workspace.html#L5) | 5 | `"<meta name=\"viewport\" content=\"width=device-width, initial-scale=1, viewport-fit=cover\">"` | — |
+| [SRC-2C8F288796-L000006](../../web/workspace.html#L6) | 6 | `"<meta name=\"theme-color\" content=\"#09111f\">"` | — |
+| [SRC-2C8F288796-L000007](../../web/workspace.html#L7) | 7 | `"<title>Omarai \| مساحة العمل</title>"` | — |
+| [SRC-2C8F288796-L000008](../../web/workspace.html#L8) | 8 | `"<style>"` | — |
+| [SRC-2C8F288796-L000009](../../web/workspace.html#L9) | 9 | `":root{color-scheme:dark;--bg:#080f1d;--panel:rgba(18,29,48,.78);--panel-2:rgba(15,25,42,.92);--line:rgba(150,178,214,.16);--text:#edf4ff;--muted:#9aaec8;--teal:#69e6d1;--cyan:#79cfff;--violet:#9c91ff;--coral:#ff9c9f;--amber:#f3c77c;--green:#78dfaa;--danger:#ff8794;--radius:20px}"` | — |
+| [SRC-2C8F288796-L000010](../../web/workspace.html#L10) | 10 | `"*{box-sizing:border-box}"` | — |
+| [SRC-2C8F288796-L000011](../../web/workspace.html#L11) | 11 | `"html{min-height:100%;background:var(--bg)}"` | — |
+| [SRC-2C8F288796-L000012](../../web/workspace.html#L12) | 12 | `"body{margin:0;min-height:100vh;color:var(--text);font-family:\"Noto Sans Arabic\",\"IBM Plex Sans Arabic\",\"Segoe UI\",system-ui,sans-serif;background:radial-gradient(ellipse at 85% -10%,rgba(48,91,140,.34),transparent 38%),radial-gradient(ellipse at 8% 36%,rgba(31,91,96,.18),transparent 32%),linear-gradient(145deg,#080f1d,#0b1424 58%,#080f1d)}"` | — |
+| [SRC-2C8F288796-L000013](../../web/workspace.html#L13) | 13 | `"button,input,textarea,select{font:inherit}"` | — |
+| [SRC-2C8F288796-L000014](../../web/workspace.html#L14) | 14 | `"button{cursor:pointer}"` | — |
+| [SRC-2C8F288796-L000015](../../web/workspace.html#L15) | 15 | `"button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:2px solid var(--teal);outline-offset:3px}"` | — |
+| [SRC-2C8F288796-L000016](../../web/workspace.html#L16) | 16 | `"a{color:var(--cyan);text-decoration:none}"` | — |
+| [SRC-2C8F288796-L000017](../../web/workspace.html#L17) | 17 | `"a:hover{text-decoration:underline}"` | — |
+| [SRC-2C8F288796-L000018](../../web/workspace.html#L18) | 18 | `".app{display:grid;grid-template-columns:258px minmax(0,1fr);min-height:100vh;max-width:1680px;margin:auto}"` | — |
+| [SRC-2C8F288796-L000019](../../web/workspace.html#L19) | 19 | `".sidebar{position:sticky;top:0;height:100vh;padding:22px 16px;border-left:1px solid var(--line);background:rgba(7,14,25,.72);backdrop-filter:blur(24px);display:flex;flex-direction:column;gap:18px;overflow:auto}"` | — |
+| [SRC-2C8F288796-L000020](../../web/workspace.html#L20) | 20 | `".brand{display:flex;align-items:center;gap:12px;padding:4px 8px 16px;border-bottom:1px solid var(--line)}"` | — |
+| [SRC-2C8F288796-L000021](../../web/workspace.html#L21) | 21 | `".logo{width:43px;height:43px;display:grid;place-items:center;border-radius:15px;background:linear-gradient(135deg,var(--teal),#7fb7ff 62%,var(--violet));color:#061421;font-weight:950;font-size:24px;box-shadow:0 8px 30px rgba(105,230,209,.19)}"` | — |
+| [SRC-2C8F288796-L000022](../../web/workspace.html#L22) | 22 | `".brand-name{font-weight:900;font-size:20px;letter-spacing:.2px}.brand-sub{font-size:10px;color:var(--muted);margin-top:3px}"` | — |
+| [SRC-2C8F288796-L000023](../../web/workspace.html#L23) | 23 | `".workspace-label{font-size:10px;color:#758ba8;font-weight:800;letter-spacing:.08em;padding:0 10px}"` | — |
+| [SRC-2C8F288796-L000024](../../web/workspace.html#L24) | 24 | `".nav{display:flex;flex-direction:column;gap:5px}"` | — |
+| [SRC-2C8F288796-L000025](../../web/workspace.html#L25) | 25 | `".nav button{display:flex;align-items:center;gap:11px;width:100%;padding:11px 12px;border:1px solid transparent;border-radius:13px;background:transparent;color:#c1d0e4;text-align:right;font-size:12px;transition:.16s}"` | — |
+| [SRC-2C8F288796-L000026](../../web/workspace.html#L26) | 26 | `".nav button:hover{background:rgba(135,166,203,.08);border-color:var(--line)}"` | — |
+| [SRC-2C8F288796-L000027](../../web/workspace.html#L27) | 27 | `".nav button.active{color:#eafffb;background:linear-gradient(100deg,rgba(73,194,181,.17),rgba(105,152,225,.09));border-color:rgba(105,230,209,.22)}"` | — |
+| [SRC-2C8F288796-L000028](../../web/workspace.html#L28) | 28 | `".nav-icon{width:22px;text-align:center;font-size:15px;color:var(--teal)}"` | — |
+| [SRC-2C8F288796-L000029](../../web/workspace.html#L29) | 29 | `".nav button.disabled{opacity:.56}"` | — |
+| [SRC-2C8F288796-L000030](../../web/workspace.html#L30) | 30 | `".nav-status{margin-right:auto;padding:3px 7px;border:1px solid var(--line);border-radius:99px;color:#8297b3;font-size:9px}"` | — |
+| [SRC-2C8F288796-L000031](../../web/workspace.html#L31) | 31 | `".side-bottom{margin-top:auto;display:grid;gap:10px}"` | — |
+| [SRC-2C8F288796-L000032](../../web/workspace.html#L32) | 32 | `".connection{padding:13px;border:1px solid var(--line);border-radius:15px;background:rgba(18,31,51,.65)}"` | — |
+| [SRC-2C8F288796-L000033](../../web/workspace.html#L33) | 33 | `".connection-title{display:flex;align-items:center;gap:8px;font-size:11px;font-weight:800}"` | — |
+| [SRC-2C8F288796-L000034](../../web/workspace.html#L34) | 34 | `".dot{width:8px;height:8px;border-radius:50%;background:#8496ad;box-shadow:0 0 0 4px rgba(132,150,173,.10)}"` | — |
+| [SRC-2C8F288796-L000035](../../web/workspace.html#L35) | 35 | `".dot.ok{background:var(--green);box-shadow:0 0 0 4px rgba(120,223,170,.10)}"` | — |
+| [SRC-2C8F288796-L000036](../../web/workspace.html#L36) | 36 | `".dot.bad{background:var(--danger)}"` | — |
+| [SRC-2C8F288796-L000037](../../web/workspace.html#L37) | 37 | `".connection small{display:block;color:var(--muted);line-height:1.7;margin-top:7px;font-size:10px}"` | — |
+| [SRC-2C8F288796-L000038](../../web/workspace.html#L38) | 38 | `".side-links{display:flex;gap:8px;flex-wrap:wrap;padding:0 4px}"` | — |
+| [SRC-2C8F288796-L000039](../../web/workspace.html#L39) | 39 | `".side-links a{font-size:10px;color:#92a8c4}"` | — |
+| [SRC-2C8F288796-L000040](../../web/workspace.html#L40) | 40 | `".main{min-width:0;padding:24px clamp(14px,3vw,38px) 34px}"` | — |
+| [SRC-2C8F288796-L000041](../../web/workspace.html#L41) | 41 | `".topbar{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:2px 0 18px;border-bottom:1px solid var(--line)}"` | — |
+| [SRC-2C8F288796-L000042](../../web/workspace.html#L42) | 42 | `".breadcrumb{font-size:11px;color:var(--muted)}.breadcrumb strong{color:#e4eefb;font-size:12px}"` | — |
+| [SRC-2C8F288796-L000043](../../web/workspace.html#L43) | 43 | `".top-actions{display:flex;align-items:center;gap:9px;flex-wrap:wrap}"` | — |
+| [SRC-2C8F288796-L000044](../../web/workspace.html#L44) | 44 | `".role-pill,.status-pill{display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line);border-radius:99px;padding:7px 11px;color:#bdcbe0;font-size:10px;background:rgba(19,32,52,.6)}"` | — |
+| [SRC-2C8F288796-L000045](../../web/workspace.html#L45) | 45 | `".button{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:1px solid var(--line);border-radius:12px;padding:10px 14px;color:#dce8f8;background:rgba(22,37,59,.82);font-size:11px;font-weight:800;transition:.16s}"` | — |
+| [SRC-2C8F288796-L000046](../../web/workspace.html#L46) | 46 | `".button:hover{border-color:rgba(105,230,209,.48);transform:translateY(-1px)}"` | — |
+| [SRC-2C8F288796-L000047](../../web/workspace.html#L47) | 47 | `".button.primary{background:linear-gradient(105deg,var(--teal),#a4c5ff);color:#071522;border:0}"` | — |
+| [SRC-2C8F288796-L000048](../../web/workspace.html#L48) | 48 | `".button.ghost{background:transparent}"` | — |
+| [SRC-2C8F288796-L000049](../../web/workspace.html#L49) | 49 | `".button:disabled{opacity:.45;cursor:not-allowed;transform:none}"` | — |
+| [SRC-2C8F288796-L000050](../../web/workspace.html#L50) | 50 | `".page-head{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;margin:26px 0 19px}"` | — |
+| [SRC-2C8F288796-L000051](../../web/workspace.html#L51) | 51 | `".eyebrow{color:var(--teal);font-size:10px;font-weight:900;letter-spacing:.1em}"` | — |
+| [SRC-2C8F288796-L000052](../../web/workspace.html#L52) | 52 | `".page-head h1{font-size:clamp(24px,3vw,34px);line-height:1.35;margin:6px 0 7px;letter-spacing:-.5px}"` | — |
+| [SRC-2C8F288796-L000053](../../web/workspace.html#L53) | 53 | `".page-head p{max-width:760px;color:var(--muted);font-size:12px;line-height:1.9;margin:0}"` | — |
+| [SRC-2C8F288796-L000054](../../web/workspace.html#L54) | 54 | `".glass{border:1px solid var(--line);border-radius:var(--radius);background:linear-gradient(145deg,rgba(22,35,56,.88),rgba(13,23,40,.87));box-shadow:0 20px 55px rgba(0,0,0,.13);backdrop-filter:blur(18px)}"` | — |
+| [SRC-2C8F288796-L000055](../../web/workspace.html#L55) | 55 | `".stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:14px}"` | — |
+| [SRC-2C8F288796-L000056](../../web/workspace.html#L56) | 56 | `".stat{padding:17px 18px;position:relative;overflow:hidden}"` | — |
+| [SRC-2C8F288796-L000057](../../web/workspace.html#L57) | 57 | `".stat:after{content:\"\";position:absolute;width:85px;height:85px;border-radius:50%;background:var(--glow,rgba(105,230,209,.1));left:-23px;top:-29px;filter:blur(8px)}.stat.glow-teal:after{background:rgba(105,230,209,.13)}.stat.glow-blue:after{background:rgba(121,207,255,.13)}.stat.glow-amber:after{background:rgba(243,199,124,.13)}.stat.glow-violet:after{background:rgba(156,145,255,.14)}"` | — |
+| [SRC-2C8F288796-L000058](../../web/workspace.html#L58) | 58 | `".stat-label{color:var(--muted);font-size:10px;position:relative;z-index:1}"` | — |
+| [SRC-2C8F288796-L000059](../../web/workspace.html#L59) | 59 | `".stat-value{font-size:28px;font-weight:900;line-height:1.3;margin:7px 0 3px;position:relative;z-index:1;font-variant-numeric:tabular-nums}"` | — |
+| [SRC-2C8F288796-L000060](../../web/workspace.html#L60) | 60 | `".stat-note{color:#7f96b3;font-size:9px;position:relative;z-index:1}"` | — |
+| [SRC-2C8F288796-L000061](../../web/workspace.html#L61) | 61 | `".content-grid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(270px,.8fr);gap:14px}"` | — |
+| [SRC-2C8F288796-L000062](../../web/workspace.html#L62) | 62 | `".panel{padding:19px;min-width:0}"` | — |
+| [SRC-2C8F288796-L000063](../../web/workspace.html#L63) | 63 | `".panel-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:14px}"` | — |
+| [SRC-2C8F288796-L000064](../../web/workspace.html#L64) | 64 | `".panel-head h2{font-size:14px;margin:0}.panel-head p{margin:5px 0 0;color:var(--muted);font-size:10px;line-height:1.7}"` | — |
+| [SRC-2C8F288796-L000065](../../web/workspace.html#L65) | 65 | `".subtle{font-size:10px;color:var(--muted)}"` | — |
+| [SRC-2C8F288796-L000066](../../web/workspace.html#L66) | 66 | `".signal-list{display:grid;gap:9px}"` | — |
+| [SRC-2C8F288796-L000067](../../web/workspace.html#L67) | 67 | `".signal-card{border:1px solid rgba(145,174,211,.14);border-radius:15px;background:rgba(8,17,31,.56);padding:14px;display:grid;gap:9px}"` | — |
+| [SRC-2C8F288796-L000068](../../web/workspace.html#L68) | 68 | `".signal-top{display:flex;align-items:flex-start;justify-content:space-between;gap:10px}"` | — |
+| [SRC-2C8F288796-L000069](../../web/workspace.html#L69) | 69 | `".signal-text{font-size:12px;line-height:1.8;white-space:pre-wrap;overflow-wrap:anywhere;margin:0;color:#e0eafa}"` | — |
+| [SRC-2C8F288796-L000070](../../web/workspace.html#L70) | 70 | `".signal-meta{display:flex;flex-wrap:wrap;gap:6px}"` | — |
+| [SRC-2C8F288796-L000071](../../web/workspace.html#L71) | 71 | `".tag{display:inline-flex;align-items:center;border:1px solid var(--line);border-radius:99px;padding:4px 8px;font-size:9px;color:#afc0d6;background:rgba(23,38,61,.55)}"` | — |
+| [SRC-2C8F288796-L000072](../../web/workspace.html#L72) | 72 | `".tag.teal{color:#a9f6e8;border-color:rgba(105,230,209,.23);background:rgba(32,112,104,.15)}"` | — |
+| [SRC-2C8F288796-L000073](../../web/workspace.html#L73) | 73 | `".tag.amber{color:#f7d99f;border-color:rgba(243,199,124,.22);background:rgba(135,93,32,.12)}"` | — |
+| [SRC-2C8F288796-L000074](../../web/workspace.html#L74) | 74 | `".tag.red{color:#ffb0b6;border-color:rgba(255,135,148,.22);background:rgba(130,40,52,.12)}"` | — |
+| [SRC-2C8F288796-L000075](../../web/workspace.html#L75) | 75 | `".signal-actions{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}"` | — |
+| [SRC-2C8F288796-L000076](../../web/workspace.html#L76) | 76 | `".small-button{border:1px solid var(--line);border-radius:10px;background:rgba(20,34,54,.8);color:#d6e3f4;padding:7px 10px;font-size:10px;font-weight:800}"` | — |
+| [SRC-2C8F288796-L000077](../../web/workspace.html#L77) | 77 | `".small-button:hover{border-color:rgba(105,230,209,.45)}"` | — |
+| [SRC-2C8F288796-L000078](../../web/workspace.html#L78) | 78 | `".empty{border:1px dashed rgba(145,174,211,.24);border-radius:15px;padding:27px 16px;text-align:center;color:var(--muted);font-size:11px;line-height:1.9}"` | — |
+| [SRC-2C8F288796-L000079](../../web/workspace.html#L79) | 79 | `".empty strong{display:block;color:#dce8f7;font-size:13px;margin-bottom:6px}"` | — |
+| [SRC-2C8F288796-L000080](../../web/workspace.html#L80) | 80 | `".mini-bars{display:grid;gap:13px}"` | — |
+| [SRC-2C8F288796-L000081](../../web/workspace.html#L81) | 81 | `".bar-row{display:grid;grid-template-columns:82px minmax(0,1fr) 26px;align-items:center;gap:8px;font-size:10px;color:var(--muted)}"` | — |
+| [SRC-2C8F288796-L000082](../../web/workspace.html#L82) | 82 | `".bar-track{height:8px;border-radius:99px;background:rgba(132,156,190,.12);overflow:hidden}"` | — |
+| [SRC-2C8F288796-L000083](../../web/workspace.html#L83) | 83 | `".bar-fill{height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,var(--teal),var(--cyan))}.bar-fill.w-0{width:0%}.bar-fill.w-5{width:5%}.bar-fill.w-10{width:10%}.bar-fill.w-15{width:15%}.bar-fill.w-20{width:20%}.bar-fill.w-25{width:25%}.bar-fill.w-30{width:30%}.bar-fill.w-35{width:35%}.bar-fill.w-40{width:40%}.bar-fill.w-45{width:45%}.bar-fill.w-50{width:50%}.bar-fill.w-55{width:55%}.bar-fill.w-60{width:60%}.bar-fill.w-65{width:65%}.bar-fill.w-70{width:70%}.bar-fill.w-75{width:75%}.bar-fill.w-80{width:80%}.bar-fill.w-85{width:85%}.bar-fill.w-90{width:90%}.bar-fill.w-95{width:95%}.bar-fill.w-100{width:100%}"` | — |
+| [SRC-2C8F288796-L000084](../../web/workspace.html#L84) | 84 | `".notice{padding:13px;border-radius:14px;border:1px solid rgba(243,199,124,.2);background:rgba(116,79,29,.1);color:#efd7a9;font-size:10px;line-height:1.9}"` | — |
+| [SRC-2C8F288796-L000085](../../web/workspace.html#L85) | 85 | `".toolbar{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:12px 0 15px}"` | — |
+| [SRC-2C8F288796-L000086](../../web/workspace.html#L86) | 86 | `".field{display:grid;gap:6px;margin:11px 0}"` | — |
+| [SRC-2C8F288796-L000087](../../web/workspace.html#L87) | 87 | `".field label{font-size:10px;color:#c0d0e5}"` | — |
+| [SRC-2C8F288796-L000088](../../web/workspace.html#L88) | 88 | `"input,textarea,select{width:100%;border:1px solid rgba(145,174,211,.22);border-radius:11px;background:rgba(7,16,29,.78);color:var(--text);padding:10px 12px;font-size:11px;min-width:0}"` | — |
+| [SRC-2C8F288796-L000089](../../web/workspace.html#L89) | 89 | `"textarea{min-height:104px;resize:vertical;line-height:1.8}"` | — |
+| [SRC-2C8F288796-L000090](../../web/workspace.html#L90) | 90 | `"input::placeholder,textarea::placeholder{color:#7085a2}"` | — |
+| [SRC-2C8F288796-L000091](../../web/workspace.html#L91) | 91 | `".form-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}"` | — |
+| [SRC-2C8F288796-L000092](../../web/workspace.html#L92) | 92 | `".form-actions{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:12px}"` | — |
+| [SRC-2C8F288796-L000093](../../web/workspace.html#L93) | 93 | `".analysis-result{border:1px solid rgba(105,230,209,.2);background:rgba(20,88,82,.12);padding:13px;border-radius:14px;margin-top:12px}"` | — |
+| [SRC-2C8F288796-L000094](../../web/workspace.html#L94) | 94 | `".analysis-score{font-size:24px;font-weight:900;color:var(--teal)}"` | — |
+| [SRC-2C8F288796-L000095](../../web/workspace.html#L95) | 95 | `".disclaimer{font-size:9px;color:#b0bdce;line-height:1.8;margin:7px 0 0}"` | — |
+| [SRC-2C8F288796-L000096](../../web/workspace.html#L96) | 96 | `".pipeline{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}"` | — |
+| [SRC-2C8F288796-L000097](../../web/workspace.html#L97) | 97 | `".pipeline-col{padding:13px;border:1px solid var(--line);border-radius:15px;background:rgba(9,18,32,.38);min-width:0}"` | — |
+| [SRC-2C8F288796-L000098](../../web/workspace.html#L98) | 98 | `".pipeline-col h3{font-size:11px;margin:0 0 10px;display:flex;justify-content:space-between;gap:8px}"` | — |
+| [SRC-2C8F288796-L000099](../../web/workspace.html#L99) | 99 | `".pipeline-item{display:block;width:100%;text-align:right;padding:10px;margin-top:8px;border-radius:11px;background:rgba(21,35,55,.75);border:1px solid rgba(145,174,211,.12);color:#e0eafa;font-size:10px;line-height:1.7;cursor:pointer;overflow-wrap:anywhere}"` | — |
+| [SRC-2C8F288796-L000100](../../web/workspace.html#L100) | 100 | `".pipeline-item:hover{border-color:rgba(105,230,209,.35)}"` | — |
+| [SRC-2C8F288796-L000101](../../web/workspace.html#L101) | 101 | `".detail{position:fixed;z-index:20;inset:0;background:rgba(2,8,16,.7);display:none;justify-content:flex-start}"` | — |
+| [SRC-2C8F288796-L000102](../../web/workspace.html#L102) | 102 | `".detail.open{display:flex}"` | — |
+| [SRC-2C8F288796-L000103](../../web/workspace.html#L103) | 103 | `".detail-panel{width:min(540px,100%);height:100%;overflow:auto;padding:22px;background:#0b1627;border-left:1px solid var(--line);box-shadow:20px 0 70px rgba(0,0,0,.35)}"` | — |
+| [SRC-2C8F288796-L000104](../../web/workspace.html#L104) | 104 | `".detail-head{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:16px}"` | — |
+| [SRC-2C8F288796-L000105](../../web/workspace.html#L105) | 105 | `".detail-head h2{font-size:16px;margin:0}"` | — |
+| [SRC-2C8F288796-L000106](../../web/workspace.html#L106) | 106 | `".detail-body{font-size:11px;line-height:1.9;color:#d7e4f4;overflow-wrap:anywhere}"` | — |
+| [SRC-2C8F288796-L000107](../../web/workspace.html#L107) | 107 | `".detail-body h3{font-size:11px;color:var(--teal);margin:17px 0 7px}"` | — |
+| [SRC-2C8F288796-L000108](../../web/workspace.html#L108) | 108 | `".detail-body p{white-space:pre-wrap}"` | — |
+| [SRC-2C8F288796-L000109](../../web/workspace.html#L109) | 109 | `".detail-body a{overflow-wrap:anywhere}"` | — |
+| [SRC-2C8F288796-L000110](../../web/workspace.html#L110) | 110 | `".module-placeholder{padding:30px;max-width:780px}"` | — |
 | [SRC-2C8F288796-L000111](../../web/workspace.html#L111) | 111 | `".module-placeholder h2{font-size:18px;margin:8px 0}"` | — |
 | [SRC-2C8F288796-L000112](../../web/workspace.html#L112) | 112 | `".module-placeholder p{font-size:11px;line-height:2;color:var(--muted);max-width:650px}"` | — |
 | [SRC-2C8F288796-L000113](../../web/workspace.html#L113) | 113 | `".module-list{display:grid;gap:8px;margin-top:18px}"` | — |
@@ -626,193 +834,3 @@
 | [SRC-2C8F288796-L000718](../../web/workspace.html#L718) | 718 | `"  [\"الاستخدامات\",\"useCases\",\"المصانع، المباني التجارية\"],"` | — |
 | [SRC-2C8F288796-L000719](../../web/workspace.html#L719) | 719 | `"  [\"المشكلات التي يحلها\",\"problems\",\"الكشف المبكر، تقليل المخاطر\"],"` | — |
 | [SRC-2C8F288796-L000720](../../web/workspace.html#L720) | 720 | `"  [\"المناطق المستهدفة\",\"locations\",\"القاهرة، الجيزة\"],"` | — |
-| [SRC-2C8F288796-L000721](../../web/workspace.html#L721) | 721 | `"  [\"القطاعات\",\"industries\",\"المقاولات، التصنيع\"],"` | — |
-| [SRC-2C8F288796-L000722](../../web/workspace.html#L722) | 722 | `"  [\"نوع العملاء\",\"customers\",\"مقاولون، ملاك مشروعات\"],"` | — |
-| [SRC-2C8F288796-L000723](../../web/workspace.html#L723) | 723 | `"  [\"أدوار الشراء\",\"roles\",\"مدير مشتريات، مدير مشروع\"],"` | — |
-| [SRC-2C8F288796-L000724](../../web/workspace.html#L724) | 724 | `"  [\"الاستثناءات\",\"exclusions\",\"القطاعات غير المناسبة\"]"` | — |
-| [SRC-2C8F288796-L000725](../../web/workspace.html#L725) | 725 | `" ];"` | — |
-| [SRC-2C8F288796-L000726](../../web/workspace.html#L726) | 726 | `" fields.forEach(([label,key,placeholder])=>{"` | — |
-| [SRC-2C8F288796-L000727](../../web/workspace.html#L727) | 727 | `"  const item=textField(label,\"profile_\"+key,placeholder,\"\",false);"` | — |
-| [SRC-2C8F288796-L000728](../../web/workspace.html#L728) | 728 | `"  controls[key]=item.control;if(!canWrite())item.control.disabled=true;grid.append(item.field);"` | — |
-| [SRC-2C8F288796-L000729](../../web/workspace.html#L729) | 729 | `" });"` | — |
-| [SRC-2C8F288796-L000730](../../web/workspace.html#L730) | 730 | `" const localeField=make(\"div\",\"field\"),locale=make(\"select\",\"\");"` | — |
-| [SRC-2C8F288796-L000731](../../web/workspace.html#L731) | 731 | `" [[\"auto\",\"تلقائي\"],[\"ar\",\"العربية\"],[\"en\",\"الإنجليزية\"],[\"mixed\",\"العربية والإنجليزية\"]].forEach(([v,l])=>{const o=make(\"option\",\"\",l);o.value=v;locale.append(o)});"` | — |
-| [SRC-2C8F288796-L000732](../../web/workspace.html#L732) | 732 | `" localeField.append(make(\"label\",\"\",\"لغة البحث\"),locale);controls.locale=locale;if(!canWrite())locale.disabled=true;grid.append(localeField);"` | — |
-| [SRC-2C8F288796-L000733](../../web/workspace.html#L733) | 733 | `" panel.append(grid,make(\"p\",\"profile-note\",\"افصل القيم المتعددة بفاصلة. تُستخدم المرادفات والمناطق لصياغة استعلامات مرتبطة بالمنتج؛ تطابق ICP وحده لا يثبت وجود طلب.\"));"` | — |
-| [SRC-2C8F288796-L000734](../../web/workspace.html#L734) | 734 | `" const actions=make(\"div\",\"form-actions\");"` | — |
-| [SRC-2C8F288796-L000735](../../web/workspace.html#L735) | 735 | `" const save=action(\"حفظ ملف المنتج والسوق\",\"primary\",async()=>{"` | — |
-| [SRC-2C8F288796-L000736](../../web/workspace.html#L736) | 736 | `"  save.disabled=true;"` | — |
-| [SRC-2C8F288796-L000737](../../web/workspace.html#L737) | 737 | `"  try{"` | — |
-| [SRC-2C8F288796-L000738](../../web/workspace.html#L738) | 738 | `"   const payload={"` | — |
-| [SRC-2C8F288796-L000739](../../web/workspace.html#L739) | 739 | `"    product:{name:controls.name.value,aliases:csvValues(controls.aliases.value),category_path:csvValues(controls.category.value),use_cases:csvValues(controls.useCases.value),problems_solved:csvValues(controls.problems.value)},"` | — |
-| [SRC-2C8F288796-L000740](../../web/workspace.html#L740) | 740 | `"    market:{locations:csvValues(controls.locations.value),industries:csvValues(controls.industries.value),customer_types:csvValues(controls.customers.value),decision_roles:csvValues(controls.roles.value),exclusions:csvValues(controls.exclusions.value)},"` | — |
-| [SRC-2C8F288796-L000741](../../web/workspace.html#L741) | 741 | `"    locale:controls.locale.value"` | — |
-| [SRC-2C8F288796-L000742](../../web/workspace.html#L742) | 742 | `"   };"` | — |
-| [SRC-2C8F288796-L000743](../../web/workspace.html#L743) | 743 | `"   const result=await api(\"/api/product-profiles\",{method:\"POST\",body:payload});"` | — |
-| [SRC-2C8F288796-L000744](../../web/workspace.html#L744) | 744 | `"   state.activeProfileId=result.id;"` | — |
-| [SRC-2C8F288796-L000745](../../web/workspace.html#L745) | 745 | `"   let refreshWarning=\"\";"` | — |
-| [SRC-2C8F288796-L000746](../../web/workspace.html#L746) | 746 | `"   try{"` | — |
-| [SRC-2C8F288796-L000747](../../web/workspace.html#L747) | 747 | `"    await loadProductProfiles();"` | — |
-| [SRC-2C8F288796-L000748](../../web/workspace.html#L748) | 748 | `"   }catch(refreshError){"` | — |
-| [SRC-2C8F288796-L000749](../../web/workspace.html#L749) | 749 | `"    refreshWarning=escapeMessage(refreshError.message);"` | — |
-| [SRC-2C8F288796-L000750](../../web/workspace.html#L750) | 750 | `"   }"` | — |
-| [SRC-2C8F288796-L000751](../../web/workspace.html#L751) | 751 | `"   if(refreshWarning){"` | — |
-| [SRC-2C8F288796-L000752](../../web/workspace.html#L752) | 752 | `"    panel.append(make(\"p\",\"auth-error\",\"تم حفظ ملف المنتج والسوق، لكن تعذر تحديث قائمة الملفات المحفوظة. \"+refreshWarning));"` | — |
-| [SRC-2C8F288796-L000753](../../web/workspace.html#L753) | 753 | `"   }else{"` | — |
-| [SRC-2C8F288796-L000754](../../web/workspace.html#L754) | 754 | `"    renderProductProfile();"` | — |
-| [SRC-2C8F288796-L000755](../../web/workspace.html#L755) | 755 | `"   }"` | — |
-| [SRC-2C8F288796-L000756](../../web/workspace.html#L756) | 756 | `"  }catch(error){panel.append(make(\"p\",\"auth-error\",escapeMessage(error.message)))}"` | — |
-| [SRC-2C8F288796-L000757](../../web/workspace.html#L757) | 757 | `"  finally{save.disabled=false}"` | — |
-| [SRC-2C8F288796-L000758](../../web/workspace.html#L758) | 758 | `" });"` | — |
-| [SRC-2C8F288796-L000759](../../web/workspace.html#L759) | 759 | `" save.disabled=!canWrite();actions.append(save);panel.append(actions);root.append(panel);"` | — |
-| [SRC-2C8F288796-L000760](../../web/workspace.html#L760) | 760 | `" const listPanel=make(\"section\",\"glass panel profile-panel\"),lh=make(\"div\",\"panel-head\"),lt=make(\"div\");"` | — |
-| [SRC-2C8F288796-L000761](../../web/workspace.html#L761) | 761 | `" lt.append(make(\"h2\",\"\",\"ملفات المنتجات المحفوظة\"),make(\"p\",\"\",\"اختر ملفًا محفوظًا للانتقال إلى تشغيل الاكتشاف.\"));"` | — |
-| [SRC-2C8F288796-L000762](../../web/workspace.html#L762) | 762 | `" lh.append(lt);listPanel.append(lh);"` | — |
-| [SRC-2C8F288796-L000763](../../web/workspace.html#L763) | 763 | `" if(!state.profiles.length)listPanel.append(emptyState(\"لا توجد ملفات بعد\",\"أنشئ ملف المنتج والسوق ثم احفظه.\"));"` | — |
-| [SRC-2C8F288796-L000764](../../web/workspace.html#L764) | 764 | `" else{"` | — |
-| [SRC-2C8F288796-L000765](../../web/workspace.html#L765) | 765 | `"  const list=make(\"div\",\"signal-list\");"` | — |
-| [SRC-2C8F288796-L000766](../../web/workspace.html#L766) | 766 | `"  state.profiles.forEach(profile=>{"` | — |
-| [SRC-2C8F288796-L000767](../../web/workspace.html#L767) | 767 | `"   const card=make(\"article\",\"signal-card\"),p=profile.profile\|\|{},m=p.market\|\|{};"` | — |
-| [SRC-2C8F288796-L000768](../../web/workspace.html#L768) | 768 | `"   card.append(make(\"strong\",\"\",profile.name\|\|\"منتج\"));"` | — |
-| [SRC-2C8F288796-L000769](../../web/workspace.html#L769) | 769 | `"   card.append(make(\"p\",\"subtle\",\"المناطق: \"+((m.locations\|\|[]).join(\"، \")\|\|\"غير محددة\")));"` | — |
-| [SRC-2C8F288796-L000770](../../web/workspace.html#L770) | 770 | `"   const row=make(\"div\",\"form-actions\");row.append(action(\"استخدام في الاكتشاف\",\"\",()=>{state.activeProfileId=profile.id;navigate(\"campaign\")}));"` | — |
-| [SRC-2C8F288796-L000771](../../web/workspace.html#L771) | 771 | `"   card.append(row);list.append(card);"` | — |
-| [SRC-2C8F288796-L000772](../../web/workspace.html#L772) | 772 | `"  });listPanel.append(list);"` | — |
-| [SRC-2C8F288796-L000773](../../web/workspace.html#L773) | 773 | `" }"` | — |
-| [SRC-2C8F288796-L000774](../../web/workspace.html#L774) | 774 | `" root.append(listPanel);"` | — |
-| [SRC-2C8F288796-L000775](../../web/workspace.html#L775) | 775 | `"}"` | — |
-| [SRC-2C8F288796-L000776](../../web/workspace.html#L776) | 776 | `"function renderDiscoveryRun(run){"` | — |
-| [SRC-2C8F288796-L000777](../../web/workspace.html#L777) | 777 | `" const panel=make(\"section\",\"glass panel profile-panel\"),head=make(\"div\",\"panel-head\"),title=make(\"div\");"` | — |
-| [SRC-2C8F288796-L000778](../../web/workspace.html#L778) | 778 | `" const report=run.search_report\|\|{},leadReport=report.lead_generation\|\|{},sources=Array.isArray(run.sources)?run.sources:[];"` | — |
-| [SRC-2C8F288796-L000779](../../web/workspace.html#L779) | 779 | `" title.append(make(\"h2\",\"\",\"نتيجة عملية الاكتشاف\"),make(\"p\",\"\",\"ملف المنتج: \"+String(run.profile_name\|\|\"غير محدد\")+\" · \"+String(run.created_at\|\|\"\")));"` | — |
-| [SRC-2C8F288796-L000780](../../web/workspace.html#L780) | 780 | `" head.append(title);panel.append(head);"` | — |
-| [SRC-2C8F288796-L000781](../../web/workspace.html#L781) | 781 | `" const stats=make(\"div\",\"stats\"),qualifiedCount=sources.filter(s=>s.lead_qualification===\"public_demand_signal\").length;"` | — |
-| [SRC-2C8F288796-L000782](../../web/workspace.html#L782) | 782 | `" stats.append("` | — |
-| [SRC-2C8F288796-L000783](../../web/workspace.html#L783) | 783 | `"  buildStat(\"إشارات طلب مؤهلة\",leadReport.candidate_signal_count??qualifiedCount,\"إشارات تحمل عبارة طلب معلنة\",\"glow-teal\"),"` | — |
-| [SRC-2C8F288796-L000784](../../web/workspace.html#L784) | 784 | `"  buildStat(\"المصادر التي راجعتها الجولة\",leadReport.related_results_reviewed??sources.length,\"لا يعني ذلك اكتمال السوق\",\"glow-blue\"),"` | — |
-| [SRC-2C8F288796-L000785](../../web/workspace.html#L785) | 785 | `"  buildStat(\"حالة تشغيل البحث\",report.pipeline_completion_status\|\|\"غير معلومة\",\"حالة المسار كما أعادها الوكيل\",\"glow-amber\")"` | — |
-| [SRC-2C8F288796-L000786](../../web/workspace.html#L786) | 786 | `" );"` | — |
-| [SRC-2C8F288796-L000787](../../web/workspace.html#L787) | 787 | `" panel.append(stats,make(\"p\",\"profile-note\",run.answer\|\|\"لا يوجد ملخص لهذه العملية.\"));"` | — |
-| [SRC-2C8F288796-L000788](../../web/workspace.html#L788) | 788 | `" if(Array.isArray(run.search_queries)&&run.search_queries.length){const qs=make(\"div\",\"query-list\");run.search_queries.forEach(q=>qs.append(tag(q)));panel.append(qs)}"` | — |
-| [SRC-2C8F288796-L000789](../../web/workspace.html#L789) | 789 | `" const list=make(\"div\",\"signal-list\");"` | — |
-| [SRC-2C8F288796-L000790](../../web/workspace.html#L790) | 790 | `" if(!sources.length)list.append(emptyState(\"لم تُعد العملية مصادر قابلة للعرض\",\"راجع حالة التشغيل والتحذيرات؛ هذا لا يثبت عدم وجود طلب.\"));"` | — |
-| [SRC-2C8F288796-L000791](../../web/workspace.html#L791) | 791 | `" sources.forEach((source,index)=>{"` | — |
-| [SRC-2C8F288796-L000792](../../web/workspace.html#L792) | 792 | `"  const qualified=source.lead_qualification===\"public_demand_signal\";"` | — |
-| [SRC-2C8F288796-L000793](../../web/workspace.html#L793) | 793 | `"  const card=make(\"article\",\"discovery-source\"+(qualified?\" qualified\":\"\")),meta=make(\"div\",\"discovery-source-meta\");"` | — |
-| [SRC-2C8F288796-L000794](../../web/workspace.html#L794) | 794 | `"  meta.append(tag(qualified?\"إشارة طلب معلنة\":\"نتيجة مرتبطة فقط\",qualified?\"teal\":\"\"));"` | — |
-| [SRC-2C8F288796-L000795](../../web/workspace.html#L795) | 795 | `"  if(source.platform)meta.append(tag(source.platform));"` | — |
-| [SRC-2C8F288796-L000796](../../web/workspace.html#L796) | 796 | `"  meta.append(tag(source.page_fetched?\"تمت قراءة الصفحة\":\"مقتطف/عنوان فقط\"));"` | — |
-| [SRC-2C8F288796-L000797](../../web/workspace.html#L797) | 797 | `"  card.append(meta,make(\"h3\",\"\",source.title\|\|\"نتيجة ويب\"));"` | — |
-| [SRC-2C8F288796-L000798](../../web/workspace.html#L798) | 798 | `"  if(source.snippet)card.append(make(\"p\",\"\",source.snippet));"` | — |
-| [SRC-2C8F288796-L000799](../../web/workspace.html#L799) | 799 | `"  const evidence=source.lead_intent_evidence;"` | — |
-| [SRC-2C8F288796-L000800](../../web/workspace.html#L800) | 800 | `"  if(qualified&&evidence){"` | — |
-| [SRC-2C8F288796-L000801](../../web/workspace.html#L801) | 801 | `"   card.append(make(\"p\",\"\",\"عبارة الدليل: \"+String(evidence.phrase\|\|\"غير محددة\")));"` | — |
-| [SRC-2C8F288796-L000802](../../web/workspace.html#L802) | 802 | `"   card.append(make(\"p\",\"\",\"نوع الإشارة: \"+String(evidence.signal_type\|\|\"غير محدد\")+\" · أساس النص: \"+String(evidence.basis\|\|\"غير محدد\")));"` | — |
-| [SRC-2C8F288796-L000803](../../web/workspace.html#L803) | 803 | `"   card.append(make(\"p\",\"discovery-note\",\"ملاءمة المنتج لم تُحسم من العبارة وحدها؛ راجع المصدر قبل اعتماد الفرصة.\"));"` | — |
-| [SRC-2C8F288796-L000804](../../web/workspace.html#L804) | 804 | `"  }else card.append(make(\"p\",\"discovery-note\",\"لم يعثر المحرك على عبارة كافية تثبت طلب شراء. لن تُحفظ هذه النتيجة كإشارة طلب من هذه الشاشة.\"));"` | — |
-| [SRC-2C8F288796-L000805](../../web/workspace.html#L805) | 805 | `"  card.append(make(\"p\",\"discovery-note\",\"تاريخ النشر: \"+String(source.published_at\|\|\"غير متاح من المصدر\")));"` | — |
-| [SRC-2C8F288796-L000806](../../web/workspace.html#L806) | 806 | `"  const url=safeHttp(source.url);if(url){const link=make(\"a\",\"\",url);link.href=url;link.target=\"_blank\";link.rel=\"noopener noreferrer\";card.append(link)}"` | — |
-| [SRC-2C8F288796-L000807](../../web/workspace.html#L807) | 807 | `"  if(qualified&&canWrite()){"` | — |
-| [SRC-2C8F288796-L000808](../../web/workspace.html#L808) | 808 | `"   const actions=make(\"div\",\"form-actions\");"` | — |
-| [SRC-2C8F288796-L000809](../../web/workspace.html#L809) | 809 | `"   const save=action(\"حفظ الإشارة في صندوق الطلب\",\"primary\",async()=>{"` | — |
-| [SRC-2C8F288796-L000810](../../web/workspace.html#L810) | 810 | `"    save.disabled=true;"` | — |
-| [SRC-2C8F288796-L000811](../../web/workspace.html#L811) | 811 | `"    try{"` | — |
-| [SRC-2C8F288796-L000812](../../web/workspace.html#L812) | 812 | `"     const response=await api(\"/api/discoveries/\"+encodeURIComponent(run.id)+\"/signals/\"+index+\"/save\",{method:\"POST\",body:{}});"` | — |
-| [SRC-2C8F288796-L000813](../../web/workspace.html#L813) | 813 | `"     save.textContent=response.created?\"تم الحفظ\":\"الإشارة موجودة بالفعل\";"` | — |
-| [SRC-2C8F288796-L000814](../../web/workspace.html#L814) | 814 | `"     let refreshWarning=\"\";"` | — |
-| [SRC-2C8F288796-L000815](../../web/workspace.html#L815) | 815 | `"     try{"` | — |
-| [SRC-2C8F288796-L000816](../../web/workspace.html#L816) | 816 | `"      await loadLeads();"` | — |
-| [SRC-2C8F288796-L000817](../../web/workspace.html#L817) | 817 | `"     }catch(refreshError){"` | — |
-| [SRC-2C8F288796-L000818](../../web/workspace.html#L818) | 818 | `"      refreshWarning=escapeMessage(refreshError.message);"` | — |
-| [SRC-2C8F288796-L000819](../../web/workspace.html#L819) | 819 | `"     }"` | — |
-| [SRC-2C8F288796-L000820](../../web/workspace.html#L820) | 820 | `"     if(refreshWarning)card.append(make(\"p\",\"auth-error\",\"تم حفظ الإشارة، لكن تعذر تحديث صندوق الإشارات. أعد فتح الصندوق أو حدّثه لاحقًا. \"+refreshWarning));"` | — |
-| [SRC-2C8F288796-L000821](../../web/workspace.html#L821) | 821 | `"    }catch(error){card.append(make(\"p\",\"auth-error\",escapeMessage(error.message)))}"` | — |
-| [SRC-2C8F288796-L000822](../../web/workspace.html#L822) | 822 | `"    finally{save.disabled=false}"` | — |
-| [SRC-2C8F288796-L000823](../../web/workspace.html#L823) | 823 | `"   });"` | — |
-| [SRC-2C8F288796-L000824](../../web/workspace.html#L824) | 824 | `"   actions.append(save);card.append(actions);"` | — |
-| [SRC-2C8F288796-L000825](../../web/workspace.html#L825) | 825 | `"  }"` | — |
-| [SRC-2C8F288796-L000826](../../web/workspace.html#L826) | 826 | `"  list.append(card);"` | — |
-| [SRC-2C8F288796-L000827](../../web/workspace.html#L827) | 827 | `" });"` | — |
-| [SRC-2C8F288796-L000828](../../web/workspace.html#L828) | 828 | `" panel.append(list);return panel;"` | — |
-| [SRC-2C8F288796-L000829](../../web/workspace.html#L829) | 829 | `"}"` | — |
-| [SRC-2C8F288796-L000830](../../web/workspace.html#L830) | 830 | `"function renderDiscovery(){"` | — |
-| [SRC-2C8F288796-L000831](../../web/workspace.html#L831) | 831 | `" setPage(\"حملات الاكتشاف\",\"ابحث عن إشارات طلب شراء أو توريد معلنة مرتبطة بملف المنتج والسوق. لا تُعرض النتائج العامة كعملاء محتملين.\",\"BUYER INTENT DISCOVERY\");"` | — |
-| [SRC-2C8F288796-L000832](../../web/workspace.html#L832) | 832 | `" const root=$(\"viewRoot\");root.replaceChildren();"` | — |
-| [SRC-2C8F288796-L000833](../../web/workspace.html#L833) | 833 | `" const controls=make(\"section\",\"glass panel profile-panel\"),head=make(\"div\",\"panel-head\"),title=make(\"div\");"` | — |
-| [SRC-2C8F288796-L000834](../../web/workspace.html#L834) | 834 | `" title.append(make(\"h2\",\"\",\"تشغيل اكتشاف جديد\"),make(\"p\",\"\",\"يستخدم محرك البحث الحالي ويولّد الاستعلامات من ملف المنتج المحفوظ.\"));"` | — |
-| [SRC-2C8F288796-L000835](../../web/workspace.html#L835) | 835 | `" head.append(title);controls.append(head);"` | — |
-| [SRC-2C8F288796-L000836](../../web/workspace.html#L836) | 836 | `" if(!state.profiles.length){"` | — |
-| [SRC-2C8F288796-L000837](../../web/workspace.html#L837) | 837 | `"  controls.append(emptyState(\"لا يوجد ملف منتج محفوظ\",\"أنشئ ملف المنتج والسوق قبل تشغيل الاكتشاف.\"));"` | — |
-| [SRC-2C8F288796-L000838](../../web/workspace.html#L838) | 838 | `"  controls.append(action(\"إنشاء ملف المنتج ←\",\"primary\",()=>navigate(\"offer\")));"` | — |
-| [SRC-2C8F288796-L000839](../../web/workspace.html#L839) | 839 | `" }else{"` | — |
-| [SRC-2C8F288796-L000840](../../web/workspace.html#L840) | 840 | `"  const field=make(\"div\",\"field\"),profileSelect=make(\"select\",\"\");"` | — |
-| [SRC-2C8F288796-L000841](../../web/workspace.html#L841) | 841 | `"  state.profiles.forEach(profile=>{const option=make(\"option\",\"\",profile.name);option.value=profile.id;option.selected=profile.id===state.activeProfileId;profileSelect.append(option)});"` | — |
-| [SRC-2C8F288796-L000842](../../web/workspace.html#L842) | 842 | `"  field.append(make(\"label\",\"\",\"ملف المنتج والسوق\"),profileSelect);controls.append(field);"` | — |
-| [SRC-2C8F288796-L000843](../../web/workspace.html#L843) | 843 | `"  const consent=make(\"label\",\"consent-row\"),optional=make(\"input\",\"\");optional.type=\"checkbox\";optional.checked=false;optional.disabled=state.role!==\"owner\";"` | — |
-| [SRC-2C8F288796-L000844](../../web/workspace.html#L844) | 844 | `"  consent.append(optional,make(\"span\",\"\",\"السماح بالموصلات الاختيارية (DeepSeek Search وBrave وTavily وبعض واجهات المنصات الرسمية). قد تستهلك حصصًا أو تكلفة؛ تبقى معطلة افتراضيًا ولا يستطيع تفعيلها إلا مالك مساحة العمل.\"));"` | — |
-| [SRC-2C8F288796-L000845](../../web/workspace.html#L845) | 845 | `"  controls.append(consent);"` | — |
-| [SRC-2C8F288796-L000846](../../web/workspace.html#L846) | 846 | `"  const actions=make(\"div\",\"form-actions\");"` | — |
-| [SRC-2C8F288796-L000847](../../web/workspace.html#L847) | 847 | `"  const status=make(\"p\",\"profile-note\");status.setAttribute(\"role\",\"status\");status.setAttribute(\"aria-live\",\"polite\");"` | — |
-| [SRC-2C8F288796-L000848](../../web/workspace.html#L848) | 848 | `"  const run=action(\"بدء اكتشاف الطلب\",\"primary\",async()=>{"` | — |
-| [SRC-2C8F288796-L000849](../../web/workspace.html#L849) | 849 | `"   run.disabled=true;run.setAttribute(\"aria-busy\",\"true\");state.activeProfileId=profileSelect.value;"` | — |
-| [SRC-2C8F288796-L000850](../../web/workspace.html#L850) | 850 | `"   status.setAttribute(\"role\",\"status\");status.setAttribute(\"aria-live\",\"polite\");status.className=\"profile-note\";status.textContent=\"جارٍ البحث عن إشارات الطلب؛ ستظل النتائج السابقة متاحة حتى تكتمل الجولة الجديدة.\";"` | — |
-| [SRC-2C8F288796-L000851](../../web/workspace.html#L851) | 851 | `"   try{"` | — |
-| [SRC-2C8F288796-L000852](../../web/workspace.html#L852) | 852 | `"    const savedRun=await api(\"/api/discoveries\",{method:\"POST\",body:{profile_id:profileSelect.value,allow_optional_providers:optional.checked}});"` | — |
-| [SRC-2C8F288796-L000853](../../web/workspace.html#L853) | 853 | `"    state.activeDiscovery=savedRun;"` | — |
-| [SRC-2C8F288796-L000854](../../web/workspace.html#L854) | 854 | `"    let refreshWarning=\"\";"` | — |
-| [SRC-2C8F288796-L000855](../../web/workspace.html#L855) | 855 | `"    try{await loadDiscoveryRuns()}catch(refreshError){refreshWarning=\" حُفظت نتيجة البحث، لكن تعذر تحديث سجل العمليات: \"+escapeMessage(refreshError.message)}"` | — |
-| [SRC-2C8F288796-L000856](../../web/workspace.html#L856) | 856 | `"    renderDiscovery();"` | — |
-| [SRC-2C8F288796-L000857](../../web/workspace.html#L857) | 857 | `"    if(refreshWarning){const warning=make(\"p\",\"auth-error\",refreshWarning);warning.setAttribute(\"role\",\"alert\");$(\"viewRoot\").append(warning)}"` | — |
-| [SRC-2C8F288796-L000858](../../web/workspace.html#L858) | 858 | `"   }catch(error){"` | — |
-| [SRC-2C8F288796-L000859](../../web/workspace.html#L859) | 859 | `"    status.setAttribute(\"role\",\"alert\");status.setAttribute(\"aria-live\",\"assertive\");status.className=\"auth-error\";status.textContent=\"تعذر تشغيل الاكتشاف: \"+escapeMessage(error.message)+\" يمكنك المحاولة مجددًا. لم تُحذف النتائج السابقة.\";"` | — |
-| [SRC-2C8F288796-L000860](../../web/workspace.html#L860) | 860 | `"   }finally{"` | — |
-| [SRC-2C8F288796-L000861](../../web/workspace.html#L861) | 861 | `"    run.disabled=false;run.removeAttribute(\"aria-busy\");"` | — |
-| [SRC-2C8F288796-L000862](../../web/workspace.html#L862) | 862 | `"   }"` | — |
-| [SRC-2C8F288796-L000863](../../web/workspace.html#L863) | 863 | `"  });"` | — |
-| [SRC-2C8F288796-L000864](../../web/workspace.html#L864) | 864 | `"  run.disabled=!canWrite();actions.append(run);controls.append(actions,status);"` | — |
-| [SRC-2C8F288796-L000865](../../web/workspace.html#L865) | 865 | `" }"` | — |
-| [SRC-2C8F288796-L000866](../../web/workspace.html#L866) | 866 | `" controls.append(make(\"p\",\"profile-note\",\"تاريخ النشر قد يكون غير متاح. المقتطف لا يعني أن الصفحة قُرئت. فشل الموصل لا يثبت عدم وجود عملاء. لا يتم إرسال أي رسالة من هذه الشاشة.\"));"` | — |
-| [SRC-2C8F288796-L000867](../../web/workspace.html#L867) | 867 | `" controls.append(make(\"p\",\"profile-note\",\"تشغيل الاكتشاف يستخدم النموذج اللغوي المهيأ حاليًا في Omarai؛ قد يستهلك حصة أو تكلفة بحسب إعدادات مزود النموذج. لا تدخل بيانات سرية. الموصلات الاختيارية منفصلة وتظل معطلة افتراضيًا حتى موافقة المالك.\"));"` | — |
-| [SRC-2C8F288796-L000868](../../web/workspace.html#L868) | 868 | `" root.append(controls);"` | — |
-| [SRC-2C8F288796-L000869](../../web/workspace.html#L869) | 869 | `" if(state.discoveryRuns.length){"` | — |
-| [SRC-2C8F288796-L000870](../../web/workspace.html#L870) | 870 | `"  const history=make(\"section\",\"glass panel profile-panel\"),hh=make(\"div\",\"panel-head\"),ht=make(\"div\");"` | — |
-| [SRC-2C8F288796-L000871](../../web/workspace.html#L871) | 871 | `"  ht.append(make(\"h2\",\"\",\"سجل عمليات الاكتشاف\"),make(\"p\",\"\",\"عمليات محفوظة ضمن مساحة العمل الحالية.\"));"` | — |
-| [SRC-2C8F288796-L000872](../../web/workspace.html#L872) | 872 | `"  hh.append(ht);history.append(hh);const list=make(\"div\",\"discovery-history\");"` | — |
-| [SRC-2C8F288796-L000873](../../web/workspace.html#L873) | 873 | `"  state.discoveryRuns.forEach(item=>list.append(action("` | — |
-| [SRC-2C8F288796-L000874](../../web/workspace.html#L874) | 874 | `"   String(item.profile_name\|\|\"ملف منتج\")+\" · \"+String(item.qualified_signal_count\|\|0)+\" إشارة · \"+String(item.created_at\|\|\"\"),"` | — |
-| [SRC-2C8F288796-L000875](../../web/workspace.html#L875) | 875 | `"   \"\","` | — |
-| [SRC-2C8F288796-L000876](../../web/workspace.html#L876) | 876 | `"   async()=>{try{state.activeDiscovery=await api(\"/api/discoveries/\"+encodeURIComponent(item.id));renderDiscovery()}catch(error){const message=make(\"p\",\"auth-error\",escapeMessage(error.message));message.setAttribute(\"role\",\"alert\");history.append(message)}}"` | — |
-| [SRC-2C8F288796-L000877](../../web/workspace.html#L877) | 877 | `"  )));"` | — |
-| [SRC-2C8F288796-L000878](../../web/workspace.html#L878) | 878 | `"  history.append(list);root.append(history);"` | — |
-| [SRC-2C8F288796-L000879](../../web/workspace.html#L879) | 879 | `" }"` | — |
-| [SRC-2C8F288796-L000880](../../web/workspace.html#L880) | 880 | `" if(state.activeDiscovery)root.append(renderDiscoveryRun(state.activeDiscovery));"` | — |
-| [SRC-2C8F288796-L000881](../../web/workspace.html#L881) | 881 | `"}"` | — |
-| [SRC-2C8F288796-L000882](../../web/workspace.html#L882) | 882 | `""` | — |
-| [SRC-2C8F288796-L000883](../../web/workspace.html#L883) | 883 | `"const chatModes=["` | — |
-| [SRC-2C8F288796-L000884](../../web/workspace.html#L884) | 884 | `" {id:\"auto\",label:\"تلقائي\"},"` | — |
-| [SRC-2C8F288796-L000885](../../web/workspace.html#L885) | 885 | `" {id:\"deep\",label:\"بحث معمّق\"},"` | — |
-| [SRC-2C8F288796-L000886](../../web/workspace.html#L886) | 886 | `" {id:\"latest\",label:\"الأحدث الآن\"},"` | — |
-| [SRC-2C8F288796-L000887](../../web/workspace.html#L887) | 887 | `" {id:\"social\",label:\"آراء الناس\"}"` | — |
-| [SRC-2C8F288796-L000888](../../web/workspace.html#L888) | 888 | `"];"` | — |
-| [SRC-2C8F288796-L000889](../../web/workspace.html#L889) | 889 | `"function appendCitedAnswer(container,text,sources){"` | — |
-| [SRC-2C8F288796-L000890](../../web/workspace.html#L890) | 890 | `" const value=String(text\|\|\"\");"` | — |
-| [SRC-2C8F288796-L000891](../../web/workspace.html#L891) | 891 | `" const marker=/\\[(?:المصدر\|source)\\s+(\\d+)\\]/gi;"` | — |
-| [SRC-2C8F288796-L000892](../../web/workspace.html#L892) | 892 | `" let cursor=0,match;"` | — |
-| [SRC-2C8F288796-L000893](../../web/workspace.html#L893) | 893 | `" while((match=marker.exec(value))){"` | — |
-| [SRC-2C8F288796-L000894](../../web/workspace.html#L894) | 894 | `"  container.append(document.createTextNode(value.slice(cursor,match.index)));"` | — |
-| [SRC-2C8F288796-L000895](../../web/workspace.html#L895) | 895 | `"  const index=Number(match[1]);"` | — |
-| [SRC-2C8F288796-L000896](../../web/workspace.html#L896) | 896 | `"  const source=Number.isSafeInteger(index)&&index>0&&Array.isArray(sources)?sources[index-1]:null;"` | — |
-| [SRC-2C8F288796-L000897](../../web/workspace.html#L897) | 897 | `"  const href=source&&safeHttp(source.url);"` | — |
-| [SRC-2C8F288796-L000898](../../web/workspace.html#L898) | 898 | `"  if(href){"` | — |
-| [SRC-2C8F288796-L000899](../../web/workspace.html#L899) | 899 | `"   const link=document.createElement(\"a\");"` | — |
-| [SRC-2C8F288796-L000900](../../web/workspace.html#L900) | 900 | `"   link.className=\"chat-citation\";link.href=href;link.target=\"_blank\";"` | — |
-| [SRC-2C8F288796-L000901](../../web/workspace.html#L901) | 901 | `"   link.rel=\"noopener noreferrer\";link.textContent=match[0];"` | — |
-| [SRC-2C8F288796-L000902](../../web/workspace.html#L902) | 902 | `"   link.title=String(source.title\|\|(\"المصدر \"+index)).slice(0,180);"` | — |
-| [SRC-2C8F288796-L000903](../../web/workspace.html#L903) | 903 | `"   link.setAttribute(\"aria-label\",\"فتح المصدر \"+index+\": \"+String(source.title\|\|\"دون عنوان\").slice(0,140));"` | — |
-| [SRC-2C8F288796-L000904](../../web/workspace.html#L904) | 904 | `"   container.append(link);"` | — |
-| [SRC-2C8F288796-L000905](../../web/workspace.html#L905) | 905 | `"  }else{"` | — |
-| [SRC-2C8F288796-L000906](../../web/workspace.html#L906) | 906 | `"   container.append(document.createTextNode(match[0]));"` | — |
-| [SRC-2C8F288796-L000907](../../web/workspace.html#L907) | 907 | `"  }"` | — |
-| [SRC-2C8F288796-L000908](../../web/workspace.html#L908) | 908 | `"  cursor=marker.lastIndex;"` | — |
-| [SRC-2C8F288796-L000909](../../web/workspace.html#L909) | 909 | `" }"` | — |
-| [SRC-2C8F288796-L000910](../../web/workspace.html#L910) | 910 | `" container.append(document.createTextNode(value.slice(cursor)));"` | — |

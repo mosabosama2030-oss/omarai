@@ -4,7 +4,7 @@
 
 - الصفحة: **016**
 - سجلات الأسطر: **800**
-- النطاق: SRC-1AE03B9EC3-L002153 إلى SRC-1AE03B9EC3-L002952
+- النطاق: SRC-1AE03B9EC3-L002145 إلى SRC-1AE03B9EC3-L002944
 - الفهرس الرئيسي: [SOURCE LINES INDEX](../SOURCE_LINES_INDEX.md)
 
 ## الوكيل والمنطق
@@ -16,6 +16,14 @@
 
 | كود السطر | السطر | النص الكامل للسطر | كود الوسم |
 |---|---:|---|---|
+| [SRC-1AE03B9EC3-L002145](../../agents/web_agent.py#L2145) | 2145 | `"            # run_one so budget, timeouts, public-URL/SSRF, blocklist and relevance"` | — |
+| [SRC-1AE03B9EC3-L002146](../../agents/web_agent.py#L2146) | 2146 | `"            # validation are identical to ordinary search connectors."` | — |
+| [SRC-1AE03B9EC3-L002147](../../agents/web_agent.py#L2147) | 2147 | `"            academic_markers = ("` | — |
+| [SRC-1AE03B9EC3-L002148](../../agents/web_agent.py#L2148) | 2148 | `"                \"دراسة علمية\", \"دراسات\", \"ابحاث\", \"أبحاث\", \"بحث علمي\","` | — |
+| [SRC-1AE03B9EC3-L002149](../../agents/web_agent.py#L2149) | 2149 | `"                \"ورقة علمية\", \"أوراق علمية\", \"academic\", \"research\","` | — |
+| [SRC-1AE03B9EC3-L002150](../../agents/web_agent.py#L2150) | 2150 | `"                \"scientific study\", \"research paper\", \"peer reviewed\","` | — |
+| [SRC-1AE03B9EC3-L002151](../../agents/web_agent.py#L2151) | 2151 | `"                \"peer-reviewed\", \"scholarly\", \"literature review\","` | — |
+| [SRC-1AE03B9EC3-L002152](../../agents/web_agent.py#L2152) | 2152 | `"                \"systematic review\", \"arxiv\", \"openalex\", \"crossref\","` | — |
 | [SRC-1AE03B9EC3-L002153](../../agents/web_agent.py#L2153) | 2153 | `"            )"` | — |
 | [SRC-1AE03B9EC3-L002154](../../agents/web_agent.py#L2154) | 2154 | `"            if len(combined) < 3 and any(marker in search_query.casefold() for marker in academic_markers):"` | — |
 | [SRC-1AE03B9EC3-L002155](../../agents/web_agent.py#L2155) | 2155 | `"                academic_adapters: list[tuple[str, Any]] = ["` | — |
@@ -808,11 +816,3 @@
 | [SRC-1AE03B9EC3-L002942](../../agents/web_agent.py#L2942) | 2942 | `"                warnings.append(\"YouTube Data API unavailable for this request\")"` | — |
 | [SRC-1AE03B9EC3-L002943](../../agents/web_agent.py#L2943) | 2943 | `"        elif \"youtube\" in platforms:"` | — |
 | [SRC-1AE03B9EC3-L002944](../../agents/web_agent.py#L2944) | 2944 | `"            warnings.append(\"YouTube direct API is not configured; indexed public YouTube pages are still searched.\")"` | — |
-| [SRC-1AE03B9EC3-L002945](../../agents/web_agent.py#L2945) | 2945 | `""` | — |
-| [SRC-1AE03B9EC3-L002946](../../agents/web_agent.py#L2946) | 2946 | `"        return results, warnings"` | — |
-| [SRC-1AE03B9EC3-L002947](../../agents/web_agent.py#L2947) | 2947 | `""` | — |
-| [SRC-1AE03B9EC3-L002948](../../agents/web_agent.py#L2948) | 2948 | `"    def _fetch_page(self, url: str) -> tuple[str, str]:"` | — |
-| [SRC-1AE03B9EC3-L002949](../../agents/web_agent.py#L2949) | 2949 | `"        \"\"\"Fetch a public page with bounded redirects and an inspectable extraction outcome.\"\"\""` | — |
-| [SRC-1AE03B9EC3-L002950](../../agents/web_agent.py#L2950) | 2950 | `"        def result("` | — |
-| [SRC-1AE03B9EC3-L002951](../../agents/web_agent.py#L2951) | 2951 | `"            title: str = \"\","` | — |
-| [SRC-1AE03B9EC3-L002952](../../agents/web_agent.py#L2952) | 2952 | `"            page_text: str = \"\","` | — |

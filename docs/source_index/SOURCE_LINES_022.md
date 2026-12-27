@@ -4,7 +4,7 @@
 
 - الصفحة: **022**
 - سجلات الأسطر: **800**
-- النطاق: SRC-1AE03B9EC3-L006953 إلى SRC-EEF2E6447C-L000178
+- النطاق: SRC-1AE03B9EC3-L006945 إلى SRC-EEF2E6447C-L000170
 - الفهرس الرئيسي: [SOURCE LINES INDEX](../SOURCE_LINES_INDEX.md)
 
 ## الوكيل والمنطق
@@ -16,6 +16,14 @@
 
 | كود السطر | السطر | النص الكامل للسطر | كود الوسم |
 |---|---:|---|---|
+| [SRC-1AE03B9EC3-L006945](../../agents/web_agent.py#L6945) | 6945 | `"                            **gap_guardrail_report,"` | — |
+| [SRC-1AE03B9EC3-L006946](../../agents/web_agent.py#L6946) | 6946 | `"                            \"candidates_before_filter\": gap_sources_before_guardrails,"` | — |
+| [SRC-1AE03B9EC3-L006947](../../agents/web_agent.py#L6947) | 6947 | `"                        }"` | — |
+| [SRC-1AE03B9EC3-L006948](../../agents/web_agent.py#L6948) | 6948 | `"                        if gap_guardrail_report[\"rejected_sources\"]:"` | — |
+| [SRC-1AE03B9EC3-L006949](../../agents/web_agent.py#L6949) | 6949 | `"                            search_warnings.append("` | — |
+| [SRC-1AE03B9EC3-L006950](../../agents/web_agent.py#L6950) | 6950 | `"                                \"رُفضت بعض نتائج البحث الإضافي لأنها لم تستوفِ شروط قبول \""` | — |
+| [SRC-1AE03B9EC3-L006951](../../agents/web_agent.py#L6951) | 6951 | `"                                \"الأدلة الخاصة بالسؤال.\""` | — |
+| [SRC-1AE03B9EC3-L006952](../../agents/web_agent.py#L6952) | 6952 | `"                            )"` | — |
 | [SRC-1AE03B9EC3-L006953](../../agents/web_agent.py#L6953) | 6953 | `"                        evidence_updated = False"` | — |
 | [SRC-1AE03B9EC3-L006954](../../agents/web_agent.py#L6954) | 6954 | `"                        for candidate in gap_sources:"` | — |
 | [SRC-1AE03B9EC3-L006955](../../agents/web_agent.py#L6955) | 6955 | `"                            if not isinstance(candidate, dict):"` | — |
@@ -826,11 +834,3 @@
 | [SRC-EEF2E6447C-L000168](../../api/omarai.py#L168) | 168 | `""` | — |
 | [SRC-EEF2E6447C-L000169](../../api/omarai.py#L169) | 169 | `"    The standard buffered readline can wait indefinitely for a newline if a"` | — |
 | [SRC-EEF2E6447C-L000170](../../api/omarai.py#L170) | 170 | `"    client keeps trickling bytes. This reader checks the same deadline before"` | — |
-| [SRC-EEF2E6447C-L000171](../../api/omarai.py#L171) | 171 | `"    every socket read and buffers only bounded look-ahead so request body bytes"` | — |
-| [SRC-EEF2E6447C-L000172](../../api/omarai.py#L172) | 172 | `"    received with the headers are preserved for read1()."` | — |
-| [SRC-EEF2E6447C-L000173](../../api/omarai.py#L173) | 173 | `"    \"\"\""` | — |
-| [SRC-EEF2E6447C-L000174](../../api/omarai.py#L174) | 174 | `""` | — |
-| [SRC-EEF2E6447C-L000175](../../api/omarai.py#L175) | 175 | `"    def __init__(self, connection, handler):"` | — |
-| [SRC-EEF2E6447C-L000176](../../api/omarai.py#L176) | 176 | `"        self.connection = connection"` | — |
-| [SRC-EEF2E6447C-L000177](../../api/omarai.py#L177) | 177 | `"        self.handler = handler"` | — |
-| [SRC-EEF2E6447C-L000178](../../api/omarai.py#L178) | 178 | `"        self._buffer = bytearray()"` | — |

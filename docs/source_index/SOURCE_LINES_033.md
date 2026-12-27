@@ -4,7 +4,7 @@
 
 - الصفحة: **033**
 - سجلات الأسطر: **800**
-- النطاق: SRC-62CE5126F9-L000662 إلى SRC-65551FB29F-L000472
+- النطاق: SRC-62CE5126F9-L000654 إلى SRC-65551FB29F-L000462
 - الفهرس الرئيسي: [SOURCE LINES INDEX](../SOURCE_LINES_INDEX.md)
 
 ## وثائق وفهرسة
@@ -16,42 +16,52 @@
 
 | كود السطر | السطر | النص الكامل للسطر | كود الوسم |
 |---|---:|---|---|
-| [SRC-62CE5126F9-L000662](../OMARAI_REMEDIATION_REGISTER_AR.md#L662) | 662 | `""` | — |
-| [SRC-62CE5126F9-L000663](../OMARAI_REMEDIATION_REGISTER_AR.md#L663) | 663 | `"### دليل الاختبار والحدود"` | — |
+| [SRC-62CE5126F9-L000654](../OMARAI_REMEDIATION_REGISTER_AR.md#L654) | 654 | `""` | — |
+| [SRC-62CE5126F9-L000655](../OMARAI_REMEDIATION_REGISTER_AR.md#L655) | 655 | `"**الأولوية:** P1 — صحة نوع المهمة وعدد الأدلة المطلوب."` | — |
+| [SRC-62CE5126F9-L000656](../OMARAI_REMEDIATION_REGISTER_AR.md#L656) | 656 | ``"**الحالة:** FIXED_AND_TESTED على الفرع `fix/intent-routing-navigation-2026-11-08`؛ لم يُدمج ولم يُنشر."`` | — |
+| [SRC-62CE5126F9-L000657](../OMARAI_REMEDIATION_REGISTER_AR.md#L657) | 657 | ``"**خط الأساس:** `main` عند SHA `850c8c83aeaeb6838dd0f0474e5b8ef9c43e7e6f`."`` | — |
+| [SRC-62CE5126F9-L000658](../OMARAI_REMEDIATION_REGISTER_AR.md#L658) | 658 | `""` | — |
+| [SRC-62CE5126F9-L000659](../OMARAI_REMEDIATION_REGISTER_AR.md#L659) | 659 | `"### العيب المثبت والمعالجة"` | — |
+| [SRC-62CE5126F9-L000660](../OMARAI_REMEDIATION_REGISTER_AR.md#L660) | 660 | `""` | — |
+| [SRC-62CE5126F9-L000661](../OMARAI_REMEDIATION_REGISTER_AR.md#L661) | 661 | `"- كان ذكر «موقع» في سؤال جغرافي مثل «ما موقع مصر جغرافيًا؟» قد يصنّف المسار كتنقل إلى موقع ويب. وهذا قد يفعّل استثناء بحث صفحة واحدة بدل البحث العام المؤيد بأدلة متعددة."` | — |
+| [SRC-62CE5126F9-L000662](../OMARAI_REMEDIATION_REGISTER_AR.md#L662) | 662 | `"- أصبحت دلالة الموقع الجغرافي مميزة عن أفعال/علامات طلب عنوان ويب صريح، مع الإبقاء على اكتشاف «الموقع الرسمي» ورابط الويب."` | — |
+| [SRC-62CE5126F9-L000663](../OMARAI_REMEDIATION_REGISTER_AR.md#L663) | 663 | `"- أضيفت اختبارات انحدار للموقع الجغرافي، ولسؤال قدرة يتضمن بحثًا، ولعلامات الوصول إلى موقع ويب."` | — |
 | [SRC-62CE5126F9-L000664](../OMARAI_REMEDIATION_REGISTER_AR.md#L664) | 664 | `""` | — |
-| [SRC-62CE5126F9-L000665](../OMARAI_REMEDIATION_REGISTER_AR.md#L665) | 665 | ``"- الدليل المحلي هو تشغيل المجموعة الكاملة المذكور في OMR-SEARCH-004 على الفرع وSHA الأساس نفسيهما: **927 passed, 2 skipped**؛ Ruff و`git diff --check` ناجحان."`` | — |
-| [SRC-62CE5126F9-L000666](../OMARAI_REMEDIATION_REGISTER_AR.md#L666) | 666 | `"- **NOT_RUN:** اختبار النتائج الحية أو مراجعة بشرية لكل الصياغات العربية. يظل تصنيف اللغة الطبيعية بحاجة إلى corpus عربي موسوم ومراجعة فعلية."` | — |
-| [SRC-62CE5126F9-L000667](../OMARAI_REMEDIATION_REGISTER_AR.md#L667) | 667 | `"- يلزم تشغيل CI ثم مراجعة بشرية ودمج، ثم قبول حي منفصل قبل اعتبار السلوك فعالًا للمستخدمين."` | — |
-| [SRC-62CE5126F9-L000668](../OMARAI_REMEDIATION_REGISTER_AR.md#L668) | 668 | `""` | — |
-| [SRC-62CE5126F9-L000669](../OMARAI_REMEDIATION_REGISTER_AR.md#L669) | 669 | `"---"` | — |
+| [SRC-62CE5126F9-L000665](../OMARAI_REMEDIATION_REGISTER_AR.md#L665) | 665 | `"### دليل الاختبار والحدود"` | — |
+| [SRC-62CE5126F9-L000666](../OMARAI_REMEDIATION_REGISTER_AR.md#L666) | 666 | `""` | — |
+| [SRC-62CE5126F9-L000667](../OMARAI_REMEDIATION_REGISTER_AR.md#L667) | 667 | ``"- الدليل المحلي هو تشغيل المجموعة الكاملة المذكور في OMR-SEARCH-004 على الفرع وSHA الأساس نفسيهما: **927 passed, 2 skipped**؛ Ruff و`git diff --check` ناجحان."`` | — |
+| [SRC-62CE5126F9-L000668](../OMARAI_REMEDIATION_REGISTER_AR.md#L668) | 668 | `"- **NOT_RUN:** اختبار النتائج الحية أو مراجعة بشرية لكل الصياغات العربية. يظل تصنيف اللغة الطبيعية بحاجة إلى corpus عربي موسوم ومراجعة فعلية."` | — |
+| [SRC-62CE5126F9-L000669](../OMARAI_REMEDIATION_REGISTER_AR.md#L669) | 669 | `"- يلزم تشغيل CI ثم مراجعة بشرية ودمج، ثم قبول حي منفصل قبل اعتبار السلوك فعالًا للمستخدمين."` | — |
 | [SRC-62CE5126F9-L000670](../OMARAI_REMEDIATION_REGISTER_AR.md#L670) | 670 | `""` | — |
-| [SRC-62CE5126F9-L000671](../OMARAI_REMEDIATION_REGISTER_AR.md#L671) | 671 | `"## SEARCH-QUALITY-002 — سلامة موصلات البحث وحفظ اتفاق المزودين — 8 نوفمبر 2026"` | — |
+| [SRC-62CE5126F9-L000671](../OMARAI_REMEDIATION_REGISTER_AR.md#L671) | 671 | `"---"` | — |
 | [SRC-62CE5126F9-L000672](../OMARAI_REMEDIATION_REGISTER_AR.md#L672) | 672 | `""` | — |
-| [SRC-62CE5126F9-L000673](../OMARAI_REMEDIATION_REGISTER_AR.md#L673) | 673 | ``"**الحالة:** FIXED_AND_TESTED على فرع PR #165 بعد إعادة تأسيس التغيير على `main` الحالي؛ غير مدمج."`` | — |
+| [SRC-62CE5126F9-L000673](../OMARAI_REMEDIATION_REGISTER_AR.md#L673) | 673 | `"## SEARCH-QUALITY-002 — سلامة موصلات البحث وحفظ اتفاق المزودين — 8 نوفمبر 2026"` | — |
 | [SRC-62CE5126F9-L000674](../OMARAI_REMEDIATION_REGISTER_AR.md#L674) | 674 | `""` | — |
-| [SRC-62CE5126F9-L000675](../OMARAI_REMEDIATION_REGISTER_AR.md#L675) | 675 | `"### العيوب المثبتة"` | — |
-| [SRC-62CE5126F9-L000676](../OMARAI_REMEDIATION_REGISTER_AR.md#L676) | 676 | `"- إزالة التكرار العامة قبل RRF كانت تفقد اكتشافات المزودين الآخرين للصفحة نفسها."` | — |
-| [SRC-62CE5126F9-L000677](../OMARAI_REMEDIATION_REGISTER_AR.md#L677) | 677 | `"- إزالة التكرار داخل المزود كانت تعتمد على URL خام ولا توحد معاملات التتبع والـfragment."` | — |
-| [SRC-62CE5126F9-L000678](../OMARAI_REMEDIATION_REGISTER_AR.md#L678) | 678 | `"- كانت درجة الصلة تُستخدم للترشيح دون حفظها لتدقيق/كسر تعادل RRF."` | — |
-| [SRC-62CE5126F9-L000679](../OMARAI_REMEDIATION_REGISTER_AR.md#L679) | 679 | `"- كان تصنيف الاستثناءات يعتمد على نص HTTP فقط، فلا يصنف HTTPX structured errors."` | — |
-| [SRC-62CE5126F9-L000680](../OMARAI_REMEDIATION_REGISTER_AR.md#L680) | 680 | `""` | — |
-| [SRC-62CE5126F9-L000681](../OMARAI_REMEDIATION_REGISTER_AR.md#L681) | 681 | `"### الإصلاح"` | — |
-| [SRC-62CE5126F9-L000682](../OMARAI_REMEDIATION_REGISTER_AR.md#L682) | 682 | ``"- حفظ `retrieval_relevance_score` في المجال [0, 1] بعد اجتياز حد الصلة القائم دون تغييره."`` | — |
-| [SRC-62CE5126F9-L000683](../OMARAI_REMEDIATION_REGISTER_AR.md#L683) | 683 | `"- إزالة التكرار داخل المزود باستخدام URL مطبّع، وإبقاء اكتشافات المزودين المختلفين حتى RRF."` | — |
-| [SRC-62CE5126F9-L000684](../OMARAI_REMEDIATION_REGISTER_AR.md#L684) | 684 | `"- استخدام درجة الصلة فقط لكسر تعادل RRF الدقيق؛ ليست درجة ثقة أو حقيقة أو نية شراء."` | — |
-| [SRC-62CE5126F9-L000685](../OMARAI_REMEDIATION_REGISTER_AR.md#L685) | 685 | `"- التحقق من finite scores ورفض bool وNaN وInfinity والقيم خارج النطاق."` | — |
-| [SRC-62CE5126F9-L000686](../OMARAI_REMEDIATION_REGISTER_AR.md#L686) | 686 | `"- تصنيف HTTPX TimeoutException وDecodingError وHTTPStatusError من النوع والحالة الفعلية."` | — |
-| [SRC-62CE5126F9-L000687](../OMARAI_REMEDIATION_REGISTER_AR.md#L687) | 687 | `"- الحفاظ على عقد الحالة المتوافق مع PR #173: HTTP 202 = blocked، و3xx = http_error، و429 = rate_limited، و401/403 = unauthorized."` | — |
-| [SRC-62CE5126F9-L000688](../OMARAI_REMEDIATION_REGISTER_AR.md#L688) | 688 | `"- تقليل تفاصيل التشخيص حتى لا تكشف URL أو body أو بيانات الاعتماد."` | — |
-| [SRC-62CE5126F9-L000689](../OMARAI_REMEDIATION_REGISTER_AR.md#L689) | 689 | `""` | — |
-| [SRC-62CE5126F9-L000690](../OMARAI_REMEDIATION_REGISTER_AR.md#L690) | 690 | `"### الاختبارات والتحقق"` | — |
-| [SRC-62CE5126F9-L000691](../OMARAI_REMEDIATION_REGISTER_AR.md#L691) | 691 | `"- اختبارات اتفاق المزودين والتكرار داخل المزود ودرجات الصلة وتعادل RRF والقيم غير الصالحة."` | — |
-| [SRC-62CE5126F9-L000692](../OMARAI_REMEDIATION_REGISTER_AR.md#L692) | 692 | `"- اختبارات HTTPX status/timeout/decoding diagnostics."` | — |
-| [SRC-62CE5126F9-L000693](../OMARAI_REMEDIATION_REGISTER_AR.md#L693) | 693 | `"- RED سابق على فرع التغيير: 11 فشلًا مستهدفًا كشف العيوب."` | — |
-| [SRC-62CE5126F9-L000694](../OMARAI_REMEDIATION_REGISTER_AR.md#L694) | 694 | `"- GREEN: سيُثبت على SHA الفرع بعد اكتمال CI؛ لا تستخدم هذه الوثيقة وحدها لإثبات نجاح الاختبارات."` | — |
-| [SRC-62CE5126F9-L000695](../OMARAI_REMEDIATION_REGISTER_AR.md#L695) | 695 | `""` | — |
-| [SRC-62CE5126F9-L000696](../OMARAI_REMEDIATION_REGISTER_AR.md#L696) | 696 | `"### الحدود"` | — |
-| [SRC-62CE5126F9-L000697](../OMARAI_REMEDIATION_REGISTER_AR.md#L697) | 697 | `"هذه تغييرات provenance وترتيب الاسترجاع وتشخيص الموصلات؛ لا تثبت صحة الادعاءات أو الاستقلال التحريري أو نية الشراء. **NOT_RUN:** قبول الموصلات الحية على SnapDeploy وbenchmark precision/recall/NDCG على مجموعة استعلامات موسومة بشريًا. لم تُجرَ مكالمات Firecrawl مدفوعة ولا تعديلات على أسرار أو إعدادات الاستضافة."` | — |
+| [SRC-62CE5126F9-L000675](../OMARAI_REMEDIATION_REGISTER_AR.md#L675) | 675 | ``"**الحالة:** FIXED_AND_TESTED على فرع PR #165 بعد إعادة تأسيس التغيير على `main` الحالي؛ غير مدمج."`` | — |
+| [SRC-62CE5126F9-L000676](../OMARAI_REMEDIATION_REGISTER_AR.md#L676) | 676 | `""` | — |
+| [SRC-62CE5126F9-L000677](../OMARAI_REMEDIATION_REGISTER_AR.md#L677) | 677 | `"### العيوب المثبتة"` | — |
+| [SRC-62CE5126F9-L000678](../OMARAI_REMEDIATION_REGISTER_AR.md#L678) | 678 | `"- إزالة التكرار العامة قبل RRF كانت تفقد اكتشافات المزودين الآخرين للصفحة نفسها."` | — |
+| [SRC-62CE5126F9-L000679](../OMARAI_REMEDIATION_REGISTER_AR.md#L679) | 679 | `"- إزالة التكرار داخل المزود كانت تعتمد على URL خام ولا توحد معاملات التتبع والـfragment."` | — |
+| [SRC-62CE5126F9-L000680](../OMARAI_REMEDIATION_REGISTER_AR.md#L680) | 680 | `"- كانت درجة الصلة تُستخدم للترشيح دون حفظها لتدقيق/كسر تعادل RRF."` | — |
+| [SRC-62CE5126F9-L000681](../OMARAI_REMEDIATION_REGISTER_AR.md#L681) | 681 | `"- كان تصنيف الاستثناءات يعتمد على نص HTTP فقط، فلا يصنف HTTPX structured errors."` | — |
+| [SRC-62CE5126F9-L000682](../OMARAI_REMEDIATION_REGISTER_AR.md#L682) | 682 | `""` | — |
+| [SRC-62CE5126F9-L000683](../OMARAI_REMEDIATION_REGISTER_AR.md#L683) | 683 | `"### الإصلاح"` | — |
+| [SRC-62CE5126F9-L000684](../OMARAI_REMEDIATION_REGISTER_AR.md#L684) | 684 | ``"- حفظ `retrieval_relevance_score` في المجال [0, 1] بعد اجتياز حد الصلة القائم دون تغييره."`` | — |
+| [SRC-62CE5126F9-L000685](../OMARAI_REMEDIATION_REGISTER_AR.md#L685) | 685 | `"- إزالة التكرار داخل المزود باستخدام URL مطبّع، وإبقاء اكتشافات المزودين المختلفين حتى RRF."` | — |
+| [SRC-62CE5126F9-L000686](../OMARAI_REMEDIATION_REGISTER_AR.md#L686) | 686 | `"- استخدام درجة الصلة فقط لكسر تعادل RRF الدقيق؛ ليست درجة ثقة أو حقيقة أو نية شراء."` | — |
+| [SRC-62CE5126F9-L000687](../OMARAI_REMEDIATION_REGISTER_AR.md#L687) | 687 | `"- التحقق من finite scores ورفض bool وNaN وInfinity والقيم خارج النطاق."` | — |
+| [SRC-62CE5126F9-L000688](../OMARAI_REMEDIATION_REGISTER_AR.md#L688) | 688 | `"- تصنيف HTTPX TimeoutException وDecodingError وHTTPStatusError من النوع والحالة الفعلية."` | — |
+| [SRC-62CE5126F9-L000689](../OMARAI_REMEDIATION_REGISTER_AR.md#L689) | 689 | `"- الحفاظ على عقد الحالة المتوافق مع PR #173: HTTP 202 = blocked، و3xx = http_error، و429 = rate_limited، و401/403 = unauthorized."` | — |
+| [SRC-62CE5126F9-L000690](../OMARAI_REMEDIATION_REGISTER_AR.md#L690) | 690 | `"- تقليل تفاصيل التشخيص حتى لا تكشف URL أو body أو بيانات الاعتماد."` | — |
+| [SRC-62CE5126F9-L000691](../OMARAI_REMEDIATION_REGISTER_AR.md#L691) | 691 | `""` | — |
+| [SRC-62CE5126F9-L000692](../OMARAI_REMEDIATION_REGISTER_AR.md#L692) | 692 | `"### الاختبارات والتحقق"` | — |
+| [SRC-62CE5126F9-L000693](../OMARAI_REMEDIATION_REGISTER_AR.md#L693) | 693 | `"- اختبارات اتفاق المزودين والتكرار داخل المزود ودرجات الصلة وتعادل RRF والقيم غير الصالحة."` | — |
+| [SRC-62CE5126F9-L000694](../OMARAI_REMEDIATION_REGISTER_AR.md#L694) | 694 | `"- اختبارات HTTPX status/timeout/decoding diagnostics."` | — |
+| [SRC-62CE5126F9-L000695](../OMARAI_REMEDIATION_REGISTER_AR.md#L695) | 695 | `"- RED سابق على فرع التغيير: 11 فشلًا مستهدفًا كشف العيوب."` | — |
+| [SRC-62CE5126F9-L000696](../OMARAI_REMEDIATION_REGISTER_AR.md#L696) | 696 | `"- GREEN: سيُثبت على SHA الفرع بعد اكتمال CI؛ لا تستخدم هذه الوثيقة وحدها لإثبات نجاح الاختبارات."` | — |
+| [SRC-62CE5126F9-L000697](../OMARAI_REMEDIATION_REGISTER_AR.md#L697) | 697 | `""` | — |
+| [SRC-62CE5126F9-L000698](../OMARAI_REMEDIATION_REGISTER_AR.md#L698) | 698 | `"### الحدود"` | — |
+| [SRC-62CE5126F9-L000699](../OMARAI_REMEDIATION_REGISTER_AR.md#L699) | 699 | `"هذه تغييرات provenance وترتيب الاسترجاع وتشخيص الموصلات؛ لا تثبت صحة الادعاءات أو الاستقلال التحريري أو نية الشراء. **NOT_RUN:** قبول الموصلات الحية على SnapDeploy وbenchmark precision/recall/NDCG على مجموعة استعلامات موسومة بشريًا. لم تُجرَ مكالمات Firecrawl مدفوعة ولا تعديلات على أسرار أو إعدادات الاستضافة."` | — |
 ## وثائق وفهرسة
 
 ### FILE-B9C3015420 — [docs/OMARAI_REQUIREMENTS_REGISTER.md](../OMARAI_REQUIREMENTS_REGISTER.md#L1)
@@ -824,13 +834,3 @@
 | [SRC-65551FB29F-L000460](../OMARAI_REQUIREMENTS_TRACEABILITY_AND_MATURITY_MODEL_AR.md#L460) | 460 | `"- طوابير موزعة أو event streaming."` | — |
 | [SRC-65551FB29F-L000461](../OMARAI_REQUIREMENTS_TRACEABILITY_AND_MATURITY_MODEL_AR.md#L461) | 461 | `"- بنية مراقبة متقدمة أو SBOM/provenance موسع."` | — |
 | [SRC-65551FB29F-L000462](../OMARAI_REQUIREMENTS_TRACEABILITY_AND_MATURITY_MODEL_AR.md#L462) | 462 | `"- سياسات قانونية/تنظيمية حسب السوق والبيانات."` | — |
-| [SRC-65551FB29F-L000463](../OMARAI_REQUIREMENTS_TRACEABILITY_AND_MATURITY_MODEL_AR.md#L463) | 463 | `"- مراجعات خارجية أو شهادات رسمية حين يطلبها عقد أو سوق."` | — |
-| [SRC-65551FB29F-L000464](../OMARAI_REQUIREMENTS_TRACEABILITY_AND_MATURITY_MODEL_AR.md#L464) | 464 | `""` | — |
-| [SRC-65551FB29F-L000465](../OMARAI_REQUIREMENTS_TRACEABILITY_AND_MATURITY_MODEL_AR.md#L465) | 465 | `"لا يؤخر غياب هذه القدرات بناء الأساس الصحيح، ولا يعني عدم تفعيلها مبكرًا أن المشروع غير احترافي."` | — |
-| [SRC-65551FB29F-L000466](../OMARAI_REQUIREMENTS_TRACEABILITY_AND_MATURITY_MODEL_AR.md#L466) | 466 | `""` | — |
-| [SRC-65551FB29F-L000467](../OMARAI_REQUIREMENTS_TRACEABILITY_AND_MATURITY_MODEL_AR.md#L467) | 467 | `"---"` | — |
-| [SRC-65551FB29F-L000468](../OMARAI_REQUIREMENTS_TRACEABILITY_AND_MATURITY_MODEL_AR.md#L468) | 468 | `""` | — |
-| [SRC-65551FB29F-L000469](../OMARAI_REQUIREMENTS_TRACEABILITY_AND_MATURITY_MODEL_AR.md#L469) | 469 | `"# الجزء الثامن — تعريف النجاح ومراقبة اكتمال المتطلبات"` | — |
-| [SRC-65551FB29F-L000470](../OMARAI_REQUIREMENTS_TRACEABILITY_AND_MATURITY_MODEL_AR.md#L470) | 470 | `""` | — |
-| [SRC-65551FB29F-L000471](../OMARAI_REQUIREMENTS_TRACEABILITY_AND_MATURITY_MODEL_AR.md#L471) | 471 | `"## 27. كيف نعرف أن منظومة المتطلبات نفسها ناجحة؟"` | — |
-| [SRC-65551FB29F-L000472](../OMARAI_REQUIREMENTS_TRACEABILITY_AND_MATURITY_MODEL_AR.md#L472) | 472 | `""` | — |

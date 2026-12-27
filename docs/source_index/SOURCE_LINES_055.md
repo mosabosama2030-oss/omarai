@@ -4,7 +4,7 @@
 
 - الصفحة: **055**
 - سجلات الأسطر: **800**
-- النطاق: SRC-4405E7912C-L000341 إلى SRC-3D0DE98F65-L000164
+- النطاق: SRC-4405E7912C-L000331 إلى SRC-3D0DE98F65-L000062
 - الفهرس الرئيسي: [SOURCE LINES INDEX](../SOURCE_LINES_INDEX.md)
 
 ## اختبارات
@@ -16,6 +16,16 @@
 
 | كود السطر | السطر | النص الكامل للسطر | كود الوسم |
 |---|---:|---|---|
+| [SRC-4405E7912C-L000331](../../tests/test_multitenant_api.py#L331) | 331 | `"    tenant_api, monkeypatch"` | — |
+| [SRC-4405E7912C-L000332](../../tests/test_multitenant_api.py#L332) | 332 | `"):"` | — |
+| [SRC-4405E7912C-L000333](../../tests/test_multitenant_api.py#L333) | 333 | `"    from api.omarai import WebAgent"` | — |
+| [SRC-4405E7912C-L000334](../../tests/test_multitenant_api.py#L334) | 334 | `""` | — |
+| [SRC-4405E7912C-L000335](../../tests/test_multitenant_api.py#L335) | 335 | `"    base, store = tenant_api"` | — |
+| [SRC-4405E7912C-L000336](../../tests/test_multitenant_api.py#L336) | 336 | `"    tenant_id = store.create_tenant(\"Smoke Profile Owner\", \"smoke-profile-owner\")"` | — |
+| [SRC-4405E7912C-L000337](../../tests/test_multitenant_api.py#L337) | 337 | `"    user_id = store.create_user(\"smoke-profile@example.test\", \"Smoke Profile Owner\")"` | — |
+| [SRC-4405E7912C-L000338](../../tests/test_multitenant_api.py#L338) | 338 | `"    store.add_membership(tenant_id, user_id, \"sales_agent\")"` | — |
+| [SRC-4405E7912C-L000339](../../tests/test_multitenant_api.py#L339) | 339 | `"    token = \"smoke-profile-token-\" + \"P\" * 32"` | — |
+| [SRC-4405E7912C-L000340](../../tests/test_multitenant_api.py#L340) | 340 | `"    store.create_api_token(token, tenant_id, user_id)"` | — |
 | [SRC-4405E7912C-L000341](../../tests/test_multitenant_api.py#L341) | 341 | `"    observed = {}"` | — |
 | [SRC-4405E7912C-L000342](../../tests/test_multitenant_api.py#L342) | 342 | `""` | — |
 | [SRC-4405E7912C-L000343](../../tests/test_multitenant_api.py#L343) | 343 | `"    def fake_answer(self, question, history=None, mode=\"auto\", *, budget_profile=\"default\"):"` | — |
@@ -595,6 +605,107 @@
 | [SRC-8AC00E92F4-L000048](../../tests/test_prospects_dashboard.py#L48) | 48 | `"        assert \"fonts.googleapis.com\" not in body"` | — |
 ## اختبارات
 
+### FILE-3F58489BE1 — [tests/test_prospects_ui_regressions.py](../../tests/test_prospects_ui_regressions.py#L1)
+
+- النوع: **Python**
+- نطاق الفهرسة: جرد الملف + AST Python
+
+| كود السطر | السطر | النص الكامل للسطر | كود الوسم |
+|---|---:|---|---|
+| [SRC-3F58489BE1-L000001](../../tests/test_prospects_ui_regressions.py#L1) | 1 | `"from __future__ import annotations"` | — |
+| [SRC-3F58489BE1-L000002](../../tests/test_prospects_ui_regressions.py#L2) | 2 | `""` | — |
+| [SRC-3F58489BE1-L000003](../../tests/test_prospects_ui_regressions.py#L3) | 3 | `"import re"` | — |
+| [SRC-3F58489BE1-L000004](../../tests/test_prospects_ui_regressions.py#L4) | 4 | `"from pathlib import Path"` | — |
+| [SRC-3F58489BE1-L000005](../../tests/test_prospects_ui_regressions.py#L5) | 5 | `""` | — |
+| [SRC-3F58489BE1-L000006](../../tests/test_prospects_ui_regressions.py#L6) | 6 | `""` | — |
+| [SRC-3F58489BE1-L000007](../../tests/test_prospects_ui_regressions.py#L7) | 7 | `"ROOT = Path(__file__).resolve().parents[1] / \"web\""` | — |
+| [SRC-3F58489BE1-L000008](../../tests/test_prospects_ui_regressions.py#L8) | 8 | `""` | — |
+| [SRC-3F58489BE1-L000009](../../tests/test_prospects_ui_regressions.py#L9) | 9 | `""` | — |
+| [SRC-3F58489BE1-L000010](../../tests/test_prospects_ui_regressions.py#L10) | 10 | `"def inline_script() -> str:"` | — |
+| [SRC-3F58489BE1-L000011](../../tests/test_prospects_ui_regressions.py#L11) | 11 | `"    html = (ROOT / \"prospects.html\").read_text(encoding=\"utf-8\")"` | — |
+| [SRC-3F58489BE1-L000012](../../tests/test_prospects_ui_regressions.py#L12) | 12 | `"    scripts = re.findall(r\"<script[^>]*>([\\s\\S]*?)</script\\s*>\", html, re.IGNORECASE)"` | — |
+| [SRC-3F58489BE1-L000013](../../tests/test_prospects_ui_regressions.py#L13) | 13 | `"    assert scripts, \"prospects.html must contain its application script\""` | — |
+| [SRC-3F58489BE1-L000014](../../tests/test_prospects_ui_regressions.py#L14) | 14 | `"    return \"\\n\".join(scripts)"` | — |
+| [SRC-3F58489BE1-L000015](../../tests/test_prospects_ui_regressions.py#L15) | 15 | `""` | — |
+| [SRC-3F58489BE1-L000016](../../tests/test_prospects_ui_regressions.py#L16) | 16 | `""` | — |
+| [SRC-3F58489BE1-L000017](../../tests/test_prospects_ui_regressions.py#L17) | 17 | `"def function_source(script: str, name: str) -> str:"` | — |
+| [SRC-3F58489BE1-L000018](../../tests/test_prospects_ui_regressions.py#L18) | 18 | `"    match = re.search("` | — |
+| [SRC-3F58489BE1-L000019](../../tests/test_prospects_ui_regressions.py#L19) | 19 | `"        rf\"(?:async\\s+)?function\\s+{re.escape(name)}\\s*\\([^)]*\\)\\s*\\{{\","` | — |
+| [SRC-3F58489BE1-L000020](../../tests/test_prospects_ui_regressions.py#L20) | 20 | `"        script,"` | — |
+| [SRC-3F58489BE1-L000021](../../tests/test_prospects_ui_regressions.py#L21) | 21 | `"    )"` | — |
+| [SRC-3F58489BE1-L000022](../../tests/test_prospects_ui_regressions.py#L22) | 22 | `"    assert match, f\"function {name} must exist\""` | — |
+| [SRC-3F58489BE1-L000023](../../tests/test_prospects_ui_regressions.py#L23) | 23 | `"    next_function = re.search("` | — |
+| [SRC-3F58489BE1-L000024](../../tests/test_prospects_ui_regressions.py#L24) | 24 | `"        r\"\\n(?:async\\s+)?function\\s+[A-Za-z_$]\", script[match.end():]"` | — |
+| [SRC-3F58489BE1-L000025](../../tests/test_prospects_ui_regressions.py#L25) | 25 | `"    )"` | — |
+| [SRC-3F58489BE1-L000026](../../tests/test_prospects_ui_regressions.py#L26) | 26 | `"    end = match.end() + next_function.start() if next_function else len(script)"` | — |
+| [SRC-3F58489BE1-L000027](../../tests/test_prospects_ui_regressions.py#L27) | 27 | `"    return script[match.start():end]"` | — |
+| [SRC-3F58489BE1-L000028](../../tests/test_prospects_ui_regressions.py#L28) | 28 | `""` | — |
+| [SRC-3F58489BE1-L000029](../../tests/test_prospects_ui_regressions.py#L29) | 29 | `""` | — |
+| [SRC-3F58489BE1-L000030](../../tests/test_prospects_ui_regressions.py#L30) | 30 | `"def test_prospects_api_discards_responses_from_an_expired_session():"` | — |
+| [SRC-3F58489BE1-L000031](../../tests/test_prospects_ui_regressions.py#L31) | 31 | `"    body = function_source(inline_script(), \"api\")"` | — |
+| [SRC-3F58489BE1-L000032](../../tests/test_prospects_ui_regressions.py#L32) | 32 | `"    assert \"const requestSessionVersion=state.sessionVersion\" in body"` | — |
+| [SRC-3F58489BE1-L000033](../../tests/test_prospects_ui_regressions.py#L33) | 33 | `"    assert \"state.sessionVersion!==requestSessionVersion\" in body"` | — |
+| [SRC-3F58489BE1-L000034](../../tests/test_prospects_ui_regressions.py#L34) | 34 | `"    assert \"clearProspectsSession({showLogin:true\" in body"` | — |
+| [SRC-3F58489BE1-L000035](../../tests/test_prospects_ui_regressions.py#L35) | 35 | `""` | — |
+| [SRC-3F58489BE1-L000036](../../tests/test_prospects_ui_regressions.py#L36) | 36 | `""` | — |
+| [SRC-3F58489BE1-L000037](../../tests/test_prospects_ui_regressions.py#L37) | 37 | `"def test_session_invalidation_clears_tenant_scoped_ui_state_and_detail():"` | — |
+| [SRC-3F58489BE1-L000038](../../tests/test_prospects_ui_regressions.py#L38) | 38 | `"    body = function_source(inline_script(), \"clearProspectsSession\")"` | — |
+| [SRC-3F58489BE1-L000039](../../tests/test_prospects_ui_regressions.py#L39) | 39 | `"    for required in ("` | — |
+| [SRC-3F58489BE1-L000040](../../tests/test_prospects_ui_regressions.py#L40) | 40 | `"        \"state.sessionVersion+=1\","` | — |
+| [SRC-3F58489BE1-L000041](../../tests/test_prospects_ui_regressions.py#L41) | 41 | `"        \"state.role=''\","` | — |
+| [SRC-3F58489BE1-L000042](../../tests/test_prospects_ui_regressions.py#L42) | 42 | `"        \"state.leads=[]\","` | — |
+| [SRC-3F58489BE1-L000043](../../tests/test_prospects_ui_regressions.py#L43) | 43 | `"        \"state.filtered=[]\","` | — |
+| [SRC-3F58489BE1-L000044](../../tests/test_prospects_ui_regressions.py#L44) | 44 | `"        \"state.active=null\","` | — |
+| [SRC-3F58489BE1-L000045](../../tests/test_prospects_ui_regressions.py#L45) | 45 | `"        \"$('#detailBack').classList.remove('open')\","` | — |
+| [SRC-3F58489BE1-L000046](../../tests/test_prospects_ui_regressions.py#L46) | 46 | `"        \"$('#detail').replaceChildren()\","` | — |
+| [SRC-3F58489BE1-L000047](../../tests/test_prospects_ui_regressions.py#L47) | 47 | `"        \"$('#statusEditor').replaceChildren()\","` | — |
+| [SRC-3F58489BE1-L000048](../../tests/test_prospects_ui_regressions.py#L48) | 48 | `"        \"render()\","` | — |
+| [SRC-3F58489BE1-L000049](../../tests/test_prospects_ui_regressions.py#L49) | 49 | `"        \"if(showLogin)$('#auth').classList.add('open')\","` | — |
+| [SRC-3F58489BE1-L000050](../../tests/test_prospects_ui_regressions.py#L50) | 50 | `"    ):"` | — |
+| [SRC-3F58489BE1-L000051](../../tests/test_prospects_ui_regressions.py#L51) | 51 | `"        assert required in body"` | — |
+| [SRC-3F58489BE1-L000052](../../tests/test_prospects_ui_regressions.py#L52) | 52 | `""` | — |
+| [SRC-3F58489BE1-L000053](../../tests/test_prospects_ui_regressions.py#L53) | 53 | `""` | — |
+| [SRC-3F58489BE1-L000054](../../tests/test_prospects_ui_regressions.py#L54) | 54 | `"def test_prospects_load_does_not_apply_or_surface_a_stale_session_failure():"` | — |
+| [SRC-3F58489BE1-L000055](../../tests/test_prospects_ui_regressions.py#L55) | 55 | `"    body = function_source(inline_script(), \"load\")"` | — |
+| [SRC-3F58489BE1-L000056](../../tests/test_prospects_ui_regressions.py#L56) | 56 | `"    assert \"const requestSessionVersion=state.sessionVersion,requestId=++state.loadSequence\" in body"` | — |
+| [SRC-3F58489BE1-L000057](../../tests/test_prospects_ui_regressions.py#L57) | 57 | `"    guard = \"if(state.sessionVersion!==requestSessionVersion\|\|state.loadSequence!==requestId)return false\""` | — |
+| [SRC-3F58489BE1-L000058](../../tests/test_prospects_ui_regressions.py#L58) | 58 | `"    assert body.count(guard) == 2"` | — |
+| [SRC-3F58489BE1-L000059](../../tests/test_prospects_ui_regressions.py#L59) | 59 | `"    assert body.index(guard) < body.index(\"state.leads=Array.isArray\")"` | — |
+| [SRC-3F58489BE1-L000060](../../tests/test_prospects_ui_regressions.py#L60) | 60 | `"    assert body.rindex(guard) < body.index(\"connection(false\")"` | — |
+| [SRC-3F58489BE1-L000061](../../tests/test_prospects_ui_regressions.py#L61) | 61 | `""` | — |
+| [SRC-3F58489BE1-L000062](../../tests/test_prospects_ui_regressions.py#L62) | 62 | `""` | — |
+| [SRC-3F58489BE1-L000063](../../tests/test_prospects_ui_regressions.py#L63) | 63 | `"def test_prospects_session_reset_invalidates_in_flight_loads():"` | — |
+| [SRC-3F58489BE1-L000064](../../tests/test_prospects_ui_regressions.py#L64) | 64 | `"    state = inline_script().split(\"state={\", 1)[1].split(\"};let toastTimer\", 1)[0]"` | — |
+| [SRC-3F58489BE1-L000065](../../tests/test_prospects_ui_regressions.py#L65) | 65 | `"    reset = function_source(inline_script(), \"clearProspectsSession\")"` | — |
+| [SRC-3F58489BE1-L000066](../../tests/test_prospects_ui_regressions.py#L66) | 66 | `"    assert \"loadSequence:0\" in state"` | — |
+| [SRC-3F58489BE1-L000067](../../tests/test_prospects_ui_regressions.py#L67) | 67 | `"    assert \"state.loadSequence+=1\" in reset"` | — |
+| [SRC-3F58489BE1-L000068](../../tests/test_prospects_ui_regressions.py#L68) | 68 | `""` | — |
+| [SRC-3F58489BE1-L000069](../../tests/test_prospects_ui_regressions.py#L69) | 69 | `""` | — |
+| [SRC-3F58489BE1-L000070](../../tests/test_prospects_ui_regressions.py#L70) | 70 | `"def test_prospects_login_invalidates_pending_requests_before_authenticating():"` | — |
+| [SRC-3F58489BE1-L000071](../../tests/test_prospects_ui_regressions.py#L71) | 71 | `"    script = inline_script()"` | — |
+| [SRC-3F58489BE1-L000072](../../tests/test_prospects_ui_regressions.py#L72) | 72 | `"    handler = script.split(\"$('#login').addEventListener\", 1)[1].split(\"$('#logout').addEventListener\", 1)[0]"` | — |
+| [SRC-3F58489BE1-L000073](../../tests/test_prospects_ui_regressions.py#L73) | 73 | `"    assert \"requestSessionVersion=clearProspectsSession({showLogin:true,message:''})\" in handler"` | — |
+| [SRC-3F58489BE1-L000074](../../tests/test_prospects_ui_regressions.py#L74) | 74 | `"    assert \"if(state.sessionVersion!==requestSessionVersion)return\" in handler"` | — |
+| [SRC-3F58489BE1-L000075](../../tests/test_prospects_ui_regressions.py#L75) | 75 | `"    assert handler.index(\"clearProspectsSession()\") < handler.index(\"await bootstrap()\")"` | — |
+| [SRC-3F58489BE1-L000076](../../tests/test_prospects_ui_regressions.py#L76) | 76 | `""` | — |
+| [SRC-3F58489BE1-L000077](../../tests/test_prospects_ui_regressions.py#L77) | 77 | `""` | — |
+| [SRC-3F58489BE1-L000078](../../tests/test_prospects_ui_regressions.py#L78) | 78 | `"def test_prospects_dashboard_exposes_server_side_logout_and_clears_local_data():"` | — |
+| [SRC-3F58489BE1-L000079](../../tests/test_prospects_ui_regressions.py#L79) | 79 | `"    script = inline_script()"` | — |
+| [SRC-3F58489BE1-L000080](../../tests/test_prospects_ui_regressions.py#L80) | 80 | `"    logout = function_source(script, \"logout\")"` | — |
+| [SRC-3F58489BE1-L000081](../../tests/test_prospects_ui_regressions.py#L81) | 81 | `"    assert \"api('/api/session/logout'\" in logout"` | — |
+| [SRC-3F58489BE1-L000082](../../tests/test_prospects_ui_regressions.py#L82) | 82 | `"    assert \"clearProspectsSession({showLogin:true\" in logout"` | — |
+| [SRC-3F58489BE1-L000083](../../tests/test_prospects_ui_regressions.py#L83) | 83 | `"    assert \"تعذر تأكيد إبطال الجلسة على الخادم\" in script"` | — |
+| [SRC-3F58489BE1-L000084](../../tests/test_prospects_ui_regressions.py#L84) | 84 | `"    assert 'id=\"logout\"' in (ROOT / \"prospects.html\").read_text(encoding=\"utf-8\")"` | — |
+| [SRC-3F58489BE1-L000085](../../tests/test_prospects_ui_regressions.py#L85) | 85 | `""` | — |
+| [SRC-3F58489BE1-L000086](../../tests/test_prospects_ui_regressions.py#L86) | 86 | `""` | — |
+| [SRC-3F58489BE1-L000087](../../tests/test_prospects_ui_regressions.py#L87) | 87 | `"def test_prospects_dashboard_never_injects_lead_text_as_html_and_opens_links_safely():"` | — |
+| [SRC-3F58489BE1-L000088](../../tests/test_prospects_ui_regressions.py#L88) | 88 | `"    script = inline_script()"` | — |
+| [SRC-3F58489BE1-L000089](../../tests/test_prospects_ui_regressions.py#L89) | 89 | `"    assert \"innerHTML\" not in script"` | — |
+| [SRC-3F58489BE1-L000090](../../tests/test_prospects_ui_regressions.py#L90) | 90 | `"    assert \"textContent\" in script"` | — |
+| [SRC-3F58489BE1-L000091](../../tests/test_prospects_ui_regressions.py#L91) | 91 | `"    assert \"['https:','http:'].includes(u.protocol)\" in script"` | — |
+| [SRC-3F58489BE1-L000092](../../tests/test_prospects_ui_regressions.py#L92) | 92 | `"    assert \"a.rel='noopener noreferrer'\" in script"` | — |
+## اختبارات
+
 ### FILE-B106ADC5EF — [tests/test_proxy_origin.py](../../tests/test_proxy_origin.py#L1)
 
 - النوع: **Python**
@@ -759,105 +870,3 @@
 | [SRC-3D0DE98F65-L000060](../../tests/test_question_requirement_loop.py#L60) | 60 | `"                \"depth\": \"deep\","` | — |
 | [SRC-3D0DE98F65-L000061](../../tests/test_question_requirement_loop.py#L61) | 61 | `"                \"platforms\": [],"` | — |
 | [SRC-3D0DE98F65-L000062](../../tests/test_question_requirement_loop.py#L62) | 62 | `"            }"` | — |
-| [SRC-3D0DE98F65-L000063](../../tests/test_question_requirement_loop.py#L63) | 63 | `"        ),"` | — |
-| [SRC-3D0DE98F65-L000064](../../tests/test_question_requirement_loop.py#L64) | 64 | `"    )"` | — |
-| [SRC-3D0DE98F65-L000065](../../tests/test_question_requirement_loop.py#L65) | 65 | `""` | — |
-| [SRC-3D0DE98F65-L000066](../../tests/test_question_requirement_loop.py#L66) | 66 | `"    plan = agent._plan_search(QUESTION, [])"` | — |
-| [SRC-3D0DE98F65-L000067](../../tests/test_question_requirement_loop.py#L67) | 67 | `""` | — |
-| [SRC-3D0DE98F65-L000068](../../tests/test_question_requirement_loop.py#L68) | 68 | `"    assert plan[\"coverage_targets\"] == [\"السعر\", \"البطارية\", \"الكاميرا\"]"` | — |
-| [SRC-3D0DE98F65-L000069](../../tests/test_question_requirement_loop.py#L69) | 69 | `"    assert all(item[\"query\"] in plan[\"queries\"] for item in plan[\"requirement_queries\"])"` | — |
-| [SRC-3D0DE98F65-L000070](../../tests/test_question_requirement_loop.py#L70) | 70 | `"    assert len(plan[\"queries\"]) <= MAX_PLAN_QUERIES"` | — |
-| [SRC-3D0DE98F65-L000071](../../tests/test_question_requirement_loop.py#L71) | 71 | `""` | — |
-| [SRC-3D0DE98F65-L000072](../../tests/test_question_requirement_loop.py#L72) | 72 | `""` | — |
-| [SRC-3D0DE98F65-L000073](../../tests/test_question_requirement_loop.py#L73) | 73 | `"def test_requirement_evidence_ledger_distinguishes_candidate_from_query_only_result() -> None:"` | — |
-| [SRC-3D0DE98F65-L000074](../../tests/test_question_requirement_loop.py#L74) | 74 | `"    plan = fallback_plan(QUESTION)"` | — |
-| [SRC-3D0DE98F65-L000075](../../tests/test_question_requirement_loop.py#L75) | 75 | `"    queries = plan[\"requirement_queries\"]"` | — |
-| [SRC-3D0DE98F65-L000076](../../tests/test_question_requirement_loop.py#L76) | 76 | `"    price_query = next(item[\"query\"] for item in queries if item[\"target\"] == \"السعر\")"` | — |
-| [SRC-3D0DE98F65-L000077](../../tests/test_question_requirement_loop.py#L77) | 77 | `"    battery_query = next(item[\"query\"] for item in queries if item[\"target\"] == \"البطارية\")"` | — |
-| [SRC-3D0DE98F65-L000078](../../tests/test_question_requirement_loop.py#L78) | 78 | `"    sources = ["` | — |
-| [SRC-3D0DE98F65-L000079](../../tests/test_question_requirement_loop.py#L79) | 79 | `"        {"` | — |
-| [SRC-3D0DE98F65-L000080](../../tests/test_question_requirement_loop.py#L80) | 80 | `"            \"url\": \"https://example.com/price\","` | — |
-| [SRC-3D0DE98F65-L000081](../../tests/test_question_requirement_loop.py#L81) | 81 | `"            \"title\": \"Phone pricing\","` | — |
-| [SRC-3D0DE98F65-L000082](../../tests/test_question_requirement_loop.py#L82) | 82 | `"            \"snippet\": \"The current price is listed for both phone models.\","` | — |
-| [SRC-3D0DE98F65-L000083](../../tests/test_question_requirement_loop.py#L83) | 83 | `"            \"page_text\": \"The current price is 100 EGP.\","` | — |
-| [SRC-3D0DE98F65-L000084](../../tests/test_question_requirement_loop.py#L84) | 84 | `"            \"page_fetched\": True,"` | — |
-| [SRC-3D0DE98F65-L000085](../../tests/test_question_requirement_loop.py#L85) | 85 | `"            \"queries\": [price_query],"` | — |
-| [SRC-3D0DE98F65-L000086](../../tests/test_question_requirement_loop.py#L86) | 86 | `"        },"` | — |
-| [SRC-3D0DE98F65-L000087](../../tests/test_question_requirement_loop.py#L87) | 87 | `"        {"` | — |
-| [SRC-3D0DE98F65-L000088](../../tests/test_question_requirement_loop.py#L88) | 88 | `"            \"url\": \"https://example.net/specs\","` | — |
-| [SRC-3D0DE98F65-L000089](../../tests/test_question_requirement_loop.py#L89) | 89 | `"            \"title\": \"General technical specifications\","` | — |
-| [SRC-3D0DE98F65-L000090](../../tests/test_question_requirement_loop.py#L90) | 90 | `"            \"snippet\": \"Technical specifications for the two products are listed here.\","` | — |
-| [SRC-3D0DE98F65-L000091](../../tests/test_question_requirement_loop.py#L91) | 91 | `"            \"page_fetched\": False,"` | — |
-| [SRC-3D0DE98F65-L000092](../../tests/test_question_requirement_loop.py#L92) | 92 | `"            \"queries\": [battery_query],"` | — |
-| [SRC-3D0DE98F65-L000093](../../tests/test_question_requirement_loop.py#L93) | 93 | `"        },"` | — |
-| [SRC-3D0DE98F65-L000094](../../tests/test_question_requirement_loop.py#L94) | 94 | `"    ]"` | — |
-| [SRC-3D0DE98F65-L000095](../../tests/test_question_requirement_loop.py#L95) | 95 | `""` | — |
-| [SRC-3D0DE98F65-L000096](../../tests/test_question_requirement_loop.py#L96) | 96 | `"    ledger = build_requirement_evidence_ledger(plan[\"coverage_targets\"], sources, queries)"` | — |
-| [SRC-3D0DE98F65-L000097](../../tests/test_question_requirement_loop.py#L97) | 97 | `"    by_target = {item[\"target\"]: item for item in ledger}"` | — |
-| [SRC-3D0DE98F65-L000098](../../tests/test_question_requirement_loop.py#L98) | 98 | `""` | — |
-| [SRC-3D0DE98F65-L000099](../../tests/test_question_requirement_loop.py#L99) | 99 | `"    assert by_target[\"السعر\"][\"status\"] == \"candidate_evidence_found_not_verified\""` | — |
-| [SRC-3D0DE98F65-L000100](../../tests/test_question_requirement_loop.py#L100) | 100 | `"    assert by_target[\"السعر\"][\"candidate_source_indexes\"] == [1]"` | — |
-| [SRC-3D0DE98F65-L000101](../../tests/test_question_requirement_loop.py#L101) | 101 | `"    assert by_target[\"البطارية\"][\"status\"] == \"query_returned_candidates_no_lexical_signal\""` | — |
-| [SRC-3D0DE98F65-L000102](../../tests/test_question_requirement_loop.py#L102) | 102 | `"    assert by_target[\"البطارية\"][\"query_result_source_indexes\"] == [2]"` | — |
-| [SRC-3D0DE98F65-L000103](../../tests/test_question_requirement_loop.py#L103) | 103 | `"    assert by_target[\"الكاميرا\"][\"status\"] == \"no_candidate_evidence_found\""` | — |
-| [SRC-3D0DE98F65-L000104](../../tests/test_question_requirement_loop.py#L104) | 104 | `"    assert all(item[\"semantic_verification\"] is False for item in ledger)"` | — |
-| [SRC-3D0DE98F65-L000105](../../tests/test_question_requirement_loop.py#L105) | 105 | `"    assert all(item[\"source_entailment_verified\"] is False for item in ledger)"` | — |
-| [SRC-3D0DE98F65-L000106](../../tests/test_question_requirement_loop.py#L106) | 106 | `""` | — |
-| [SRC-3D0DE98F65-L000107](../../tests/test_question_requirement_loop.py#L107) | 107 | `""` | — |
-| [SRC-3D0DE98F65-L000108](../../tests/test_question_requirement_loop.py#L108) | 108 | `""` | — |
-| [SRC-3D0DE98F65-L000109](../../tests/test_question_requirement_loop.py#L109) | 109 | `"def test_research_keeps_a_relevant_source_for_each_criterion_before_page_fetch(monkeypatch) -> None:"` | — |
-| [SRC-3D0DE98F65-L000110](../../tests/test_question_requirement_loop.py#L110) | 110 | `"    agent = WebAgent()"` | — |
-| [SRC-3D0DE98F65-L000111](../../tests/test_question_requirement_loop.py#L111) | 111 | `"    targets = [\"price\", \"battery\", \"camera\", \"warranty\"]"` | — |
-| [SRC-3D0DE98F65-L000112](../../tests/test_question_requirement_loop.py#L112) | 112 | `"    requirement_queries = ["` | — |
-| [SRC-3D0DE98F65-L000113](../../tests/test_question_requirement_loop.py#L113) | 113 | `"        {\"target\": target, \"query\": f\"sample product {target}\"}"` | — |
-| [SRC-3D0DE98F65-L000114](../../tests/test_question_requirement_loop.py#L114) | 114 | `"        for target in targets"` | — |
-| [SRC-3D0DE98F65-L000115](../../tests/test_question_requirement_loop.py#L115) | 115 | `"    ]"` | — |
-| [SRC-3D0DE98F65-L000116](../../tests/test_question_requirement_loop.py#L116) | 116 | `"    plan = {"` | — |
-| [SRC-3D0DE98F65-L000117](../../tests/test_question_requirement_loop.py#L117) | 117 | `"        \"queries\": [item[\"query\"] for item in requirement_queries],"` | — |
-| [SRC-3D0DE98F65-L000118](../../tests/test_question_requirement_loop.py#L118) | 118 | `"        \"coverage_targets\": targets,"` | — |
-| [SRC-3D0DE98F65-L000119](../../tests/test_question_requirement_loop.py#L119) | 119 | `"        \"requirement_queries\": requirement_queries,"` | — |
-| [SRC-3D0DE98F65-L000120](../../tests/test_question_requirement_loop.py#L120) | 120 | `"        \"direct_urls\": [],"` | — |
-| [SRC-3D0DE98F65-L000121](../../tests/test_question_requirement_loop.py#L121) | 121 | `"        \"social_focus\": False,"` | — |
-| [SRC-3D0DE98F65-L000122](../../tests/test_question_requirement_loop.py#L122) | 122 | `"        \"freshness\": \"any\","` | — |
-| [SRC-3D0DE98F65-L000123](../../tests/test_question_requirement_loop.py#L123) | 123 | `"        \"depth\": \"standard\","` | — |
-| [SRC-3D0DE98F65-L000124](../../tests/test_question_requirement_loop.py#L124) | 124 | `"        \"platforms\": [],"` | — |
-| [SRC-3D0DE98F65-L000125](../../tests/test_question_requirement_loop.py#L125) | 125 | `"        \"planning_method\": \"test\","` | — |
-| [SRC-3D0DE98F65-L000126](../../tests/test_question_requirement_loop.py#L126) | 126 | `"    }"` | — |
-| [SRC-3D0DE98F65-L000127](../../tests/test_question_requirement_loop.py#L127) | 127 | `"    query_index = {"` | — |
-| [SRC-3D0DE98F65-L000128](../../tests/test_question_requirement_loop.py#L128) | 128 | `"        item[\"query\"].casefold(): index"` | — |
-| [SRC-3D0DE98F65-L000129](../../tests/test_question_requirement_loop.py#L129) | 129 | `"        for index, item in enumerate(requirement_queries)"` | — |
-| [SRC-3D0DE98F65-L000130](../../tests/test_question_requirement_loop.py#L130) | 130 | `"    }"` | — |
-| [SRC-3D0DE98F65-L000131](../../tests/test_question_requirement_loop.py#L131) | 131 | `""` | — |
-| [SRC-3D0DE98F65-L000132](../../tests/test_question_requirement_loop.py#L132) | 132 | `"    def fake_search(query: str):"` | — |
-| [SRC-3D0DE98F65-L000133](../../tests/test_question_requirement_loop.py#L133) | 133 | `"        index = query_index[query.casefold()]"` | — |
-| [SRC-3D0DE98F65-L000134](../../tests/test_question_requirement_loop.py#L134) | 134 | `"        rows = []"` | — |
-| [SRC-3D0DE98F65-L000135](../../tests/test_question_requirement_loop.py#L135) | 135 | `"        for rank in range(1, 7):"` | — |
-| [SRC-3D0DE98F65-L000136](../../tests/test_question_requirement_loop.py#L136) | 136 | `"            title = ("` | — |
-| [SRC-3D0DE98F65-L000137](../../tests/test_question_requirement_loop.py#L137) | 137 | `"                f\"{targets[index]} detailed evidence\""` | — |
-| [SRC-3D0DE98F65-L000138](../../tests/test_question_requirement_loop.py#L138) | 138 | `"                if rank == 6"` | — |
-| [SRC-3D0DE98F65-L000139](../../tests/test_question_requirement_loop.py#L139) | 139 | `"                else f\"Generic product listing {index}-{rank}\""` | — |
-| [SRC-3D0DE98F65-L000140](../../tests/test_question_requirement_loop.py#L140) | 140 | `"            )"` | — |
-| [SRC-3D0DE98F65-L000141](../../tests/test_question_requirement_loop.py#L141) | 141 | `"            rows.append({"` | — |
-| [SRC-3D0DE98F65-L000142](../../tests/test_question_requirement_loop.py#L142) | 142 | `"                \"title\": title,"` | — |
-| [SRC-3D0DE98F65-L000143](../../tests/test_question_requirement_loop.py#L143) | 143 | `"                \"url\": f\"https://s{index}-r{rank}.example.com/item\","` | — |
-| [SRC-3D0DE98F65-L000144](../../tests/test_question_requirement_loop.py#L144) | 144 | `"                \"snippet\": title if rank == 6 else \"General product listing with no criterion detail.\","` | — |
-| [SRC-3D0DE98F65-L000145](../../tests/test_question_requirement_loop.py#L145) | 145 | `"                \"provider\": \"test_search\","` | — |
-| [SRC-3D0DE98F65-L000146](../../tests/test_question_requirement_loop.py#L146) | 146 | `"                \"provider_rank\": rank,"` | — |
-| [SRC-3D0DE98F65-L000147](../../tests/test_question_requirement_loop.py#L147) | 147 | `"                \"domain\": f\"s{index}-r{rank}.example.com\","` | — |
-| [SRC-3D0DE98F65-L000148](../../tests/test_question_requirement_loop.py#L148) | 148 | `"            })"` | — |
-| [SRC-3D0DE98F65-L000149](../../tests/test_question_requirement_loop.py#L149) | 149 | `"        return rows"` | — |
-| [SRC-3D0DE98F65-L000150](../../tests/test_question_requirement_loop.py#L150) | 150 | `""` | — |
-| [SRC-3D0DE98F65-L000151](../../tests/test_question_requirement_loop.py#L151) | 151 | `"    def fake_fetch(url: str):"` | — |
-| [SRC-3D0DE98F65-L000152](../../tests/test_question_requirement_loop.py#L152) | 152 | `"        hostname = url.split(\"://\", 1)[1].split(\"/\", 1)[0]"` | — |
-| [SRC-3D0DE98F65-L000153](../../tests/test_question_requirement_loop.py#L153) | 153 | `"        index = int(hostname.split(\"-r\", 1)[0][1:])"` | — |
-| [SRC-3D0DE98F65-L000154](../../tests/test_question_requirement_loop.py#L154) | 154 | `"        target = targets[index]"` | — |
-| [SRC-3D0DE98F65-L000155](../../tests/test_question_requirement_loop.py#L155) | 155 | `"        return f\"{target} page\", f\"{target} evidence and detailed specifications.\""` | — |
-| [SRC-3D0DE98F65-L000156](../../tests/test_question_requirement_loop.py#L156) | 156 | `""` | — |
-| [SRC-3D0DE98F65-L000157](../../tests/test_question_requirement_loop.py#L157) | 157 | `"    monkeypatch.setattr(agent, \"_search_web\", fake_search)"` | — |
-| [SRC-3D0DE98F65-L000158](../../tests/test_question_requirement_loop.py#L158) | 158 | `"    monkeypatch.setattr(agent, \"_fetch_page\", fake_fetch)"` | — |
-| [SRC-3D0DE98F65-L000159](../../tests/test_question_requirement_loop.py#L159) | 159 | `""` | — |
-| [SRC-3D0DE98F65-L000160](../../tests/test_question_requirement_loop.py#L160) | 160 | `"    sources, _warnings, report = agent._collect_research(plan)"` | — |
-| [SRC-3D0DE98F65-L000161](../../tests/test_question_requirement_loop.py#L161) | 161 | `""` | — |
-| [SRC-3D0DE98F65-L000162](../../tests/test_question_requirement_loop.py#L162) | 162 | `"    assert len(sources) <= 18"` | — |
-| [SRC-3D0DE98F65-L000163](../../tests/test_question_requirement_loop.py#L163) | 163 | `"    for item in requirement_queries:"` | — |
-| [SRC-3D0DE98F65-L000164](../../tests/test_question_requirement_loop.py#L164) | 164 | `"        matched = ["` | — |

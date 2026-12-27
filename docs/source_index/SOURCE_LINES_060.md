@@ -4,9 +4,91 @@
 
 - الصفحة: **060**
 - سجلات الأسطر: **800**
-- النطاق: SRC-1C0D3D1206-L000072 إلى SRC-AFEDC2645A-L000688
+- النطاق: SRC-D033B34F41-L000017 إلى SRC-AFEDC2645A-L000544
 - الفهرس الرئيسي: [SOURCE LINES INDEX](../SOURCE_LINES_INDEX.md)
 
+## اختبارات
+
+### FILE-D033B34F41 — [tests/test_source_metadata_audit.py](../../tests/test_source_metadata_audit.py#L1)
+
+- النوع: **Python**
+- نطاق الفهرسة: جرد الملف + AST Python
+
+| كود السطر | السطر | النص الكامل للسطر | كود الوسم |
+|---|---:|---|---|
+| [SRC-D033B34F41-L000017](../../tests/test_source_metadata_audit.py#L17) | 17 | `"    audit = result[\"source_metadata_audit\"]"` | — |
+| [SRC-D033B34F41-L000018](../../tests/test_source_metadata_audit.py#L18) | 18 | `"    assert audit[\"status\"] == \"metadata_gaps_found\""` | — |
+| [SRC-D033B34F41-L000019](../../tests/test_source_metadata_audit.py#L19) | 19 | `"    assert audit[\"population_claim_context_detected\"] is True"` | — |
+| [SRC-D033B34F41-L000020](../../tests/test_source_metadata_audit.py#L20) | 20 | `"    assert audit[\"sources_missing_or_invalid_url_count\"] == 1"` | — |
+| [SRC-D033B34F41-L000021](../../tests/test_source_metadata_audit.py#L21) | 21 | `"    assert audit[\"sources_missing_publication_date_count\"] == 1"` | — |
+| [SRC-D033B34F41-L000022](../../tests/test_source_metadata_audit.py#L22) | 22 | `"    assert audit[\"sources_missing_data_reference_period_count\"] == 1"` | — |
+| [SRC-D033B34F41-L000023](../../tests/test_source_metadata_audit.py#L23) | 23 | `"    assert audit[\"sources_missing_publication_or_data_date_count\"] == 1"` | — |
+| [SRC-D033B34F41-L000024](../../tests/test_source_metadata_audit.py#L24) | 24 | `"    assert audit[\"sources_missing_geographic_scope_count\"] == 1"` | — |
+| [SRC-D033B34F41-L000025](../../tests/test_source_metadata_audit.py#L25) | 25 | `"    assert audit[\"semantic_verification\"] is False"` | — |
+| [SRC-D033B34F41-L000026](../../tests/test_source_metadata_audit.py#L26) | 26 | `"    assert audit[\"source_entailment_verified\"] is False"` | — |
+| [SRC-D033B34F41-L000027](../../tests/test_source_metadata_audit.py#L27) | 27 | `""` | — |
+| [SRC-D033B34F41-L000028](../../tests/test_source_metadata_audit.py#L28) | 28 | `""` | — |
+| [SRC-D033B34F41-L000029](../../tests/test_source_metadata_audit.py#L29) | 29 | `"def test_population_source_metadata_presence_does_not_claim_truth_verification():"` | — |
+| [SRC-D033B34F41-L000030](../../tests/test_source_metadata_audit.py#L30) | 30 | `"    result = audit_answer_integrity("` | — |
+| [SRC-D033B34F41-L000031](../../tests/test_source_metadata_audit.py#L31) | 31 | `"        \"ما عدد سكان القاهرة؟\","` | — |
+| [SRC-D033B34F41-L000032](../../tests/test_source_metadata_audit.py#L32) | 32 | `"        \"العدد وفق المصدر [المصدر 1].\","` | — |
+| [SRC-D033B34F41-L000033](../../tests/test_source_metadata_audit.py#L33) | 33 | `"        [{"` | — |
+| [SRC-D033B34F41-L000034](../../tests/test_source_metadata_audit.py#L34) | 34 | `"            \"title\": \"Population report\","` | — |
+| [SRC-D033B34F41-L000035](../../tests/test_source_metadata_audit.py#L35) | 35 | `"            \"publisher\": \"Example Statistics Office\","` | — |
+| [SRC-D033B34F41-L000036](../../tests/test_source_metadata_audit.py#L36) | 36 | `"            \"url\": \"https://example.org/population\","` | — |
+| [SRC-D033B34F41-L000037](../../tests/test_source_metadata_audit.py#L37) | 37 | `"            \"published_at\": \"2025-06-01\","` | — |
+| [SRC-D033B34F41-L000038](../../tests/test_source_metadata_audit.py#L38) | 38 | `"            \"data_reference_period\": \"2025 estimate\","` | — |
+| [SRC-D033B34F41-L000039](../../tests/test_source_metadata_audit.py#L39) | 39 | `"            \"geographic_scope\": \"Cairo Governorate administrative boundary\","` | — |
+| [SRC-D033B34F41-L000040](../../tests/test_source_metadata_audit.py#L40) | 40 | `"            \"snippet\": \"Population estimate for Cairo Governorate.\","` | — |
+| [SRC-D033B34F41-L000041](../../tests/test_source_metadata_audit.py#L41) | 41 | `"            \"page_fetched\": False,"` | — |
+| [SRC-D033B34F41-L000042](../../tests/test_source_metadata_audit.py#L42) | 42 | `"        }],"` | — |
+| [SRC-D033B34F41-L000043](../../tests/test_source_metadata_audit.py#L43) | 43 | `"    )"` | — |
+| [SRC-D033B34F41-L000044](../../tests/test_source_metadata_audit.py#L44) | 44 | `""` | — |
+| [SRC-D033B34F41-L000045](../../tests/test_source_metadata_audit.py#L45) | 45 | `"    audit = result[\"source_metadata_audit\"]"` | — |
+| [SRC-D033B34F41-L000046](../../tests/test_source_metadata_audit.py#L46) | 46 | `"    assert audit[\"status\"] == \"minimum_metadata_present\""` | — |
+| [SRC-D033B34F41-L000047](../../tests/test_source_metadata_audit.py#L47) | 47 | `"    assert audit[\"sources_missing_or_invalid_url_count\"] == 0"` | — |
+| [SRC-D033B34F41-L000048](../../tests/test_source_metadata_audit.py#L48) | 48 | `"    assert audit[\"sources_missing_publisher_identity_count\"] == 0"` | — |
+| [SRC-D033B34F41-L000049](../../tests/test_source_metadata_audit.py#L49) | 49 | `"    assert audit[\"sources_missing_publication_date_count\"] == 0"` | — |
+| [SRC-D033B34F41-L000050](../../tests/test_source_metadata_audit.py#L50) | 50 | `"    assert audit[\"sources_missing_data_reference_period_count\"] == 0"` | — |
+| [SRC-D033B34F41-L000051](../../tests/test_source_metadata_audit.py#L51) | 51 | `"    assert audit[\"sources_missing_publication_or_data_date_count\"] == 0"` | — |
+| [SRC-D033B34F41-L000052](../../tests/test_source_metadata_audit.py#L52) | 52 | `"    assert audit[\"sources_missing_geographic_scope_count\"] == 0"` | — |
+| [SRC-D033B34F41-L000053](../../tests/test_source_metadata_audit.py#L53) | 53 | `"    assert audit[\"semantic_verification\"] is False"` | — |
+| [SRC-D033B34F41-L000054](../../tests/test_source_metadata_audit.py#L54) | 54 | `"    assert audit[\"source_entailment_verified\"] is False"` | — |
+| [SRC-D033B34F41-L000055](../../tests/test_source_metadata_audit.py#L55) | 55 | `""` | — |
+| [SRC-D033B34F41-L000056](../../tests/test_source_metadata_audit.py#L56) | 56 | `""` | — |
+| [SRC-D033B34F41-L000057](../../tests/test_source_metadata_audit.py#L57) | 57 | `"def test_zero_sources_are_not_reported_as_metadata_complete():"` | — |
+| [SRC-D033B34F41-L000058](../../tests/test_source_metadata_audit.py#L58) | 58 | `"    result = audit_answer_integrity("` | — |
+| [SRC-D033B34F41-L000059](../../tests/test_source_metadata_audit.py#L59) | 59 | `"        \"ما عدد سكان القاهرة؟\","` | — |
+| [SRC-D033B34F41-L000060](../../tests/test_source_metadata_audit.py#L60) | 60 | `"        \"لا تتوفر لدي مصادر قابلة للمراجعة.\","` | — |
+| [SRC-D033B34F41-L000061](../../tests/test_source_metadata_audit.py#L61) | 61 | `"        [],"` | — |
+| [SRC-D033B34F41-L000062](../../tests/test_source_metadata_audit.py#L62) | 62 | `"    )"` | — |
+| [SRC-D033B34F41-L000063](../../tests/test_source_metadata_audit.py#L63) | 63 | `""` | — |
+| [SRC-D033B34F41-L000064](../../tests/test_source_metadata_audit.py#L64) | 64 | `"    audit = result[\"source_metadata_audit\"]"` | — |
+| [SRC-D033B34F41-L000065](../../tests/test_source_metadata_audit.py#L65) | 65 | `"    assert audit[\"status\"] == \"no_sources_to_audit\""` | — |
+| [SRC-D033B34F41-L000066](../../tests/test_source_metadata_audit.py#L66) | 66 | `"    assert audit[\"source_count_checked\"] == 0"` | — |
+| [SRC-D033B34F41-L000067](../../tests/test_source_metadata_audit.py#L67) | 67 | `"    assert audit[\"semantic_verification\"] is False"` | — |
+| [SRC-D033B34F41-L000068](../../tests/test_source_metadata_audit.py#L68) | 68 | `"    assert audit[\"source_entailment_verified\"] is False"` | — |
+| [SRC-D033B34F41-L000069](../../tests/test_source_metadata_audit.py#L69) | 69 | `""` | — |
+| [SRC-D033B34F41-L000070](../../tests/test_source_metadata_audit.py#L70) | 70 | `""` | — |
+| [SRC-D033B34F41-L000071](../../tests/test_source_metadata_audit.py#L71) | 71 | `"def test_population_scope_is_required_even_when_answer_uses_only_a_number():"` | — |
+| [SRC-D033B34F41-L000072](../../tests/test_source_metadata_audit.py#L72) | 72 | `"    result = audit_answer_integrity("` | — |
+| [SRC-D033B34F41-L000073](../../tests/test_source_metadata_audit.py#L73) | 73 | `"        \"How many people live in Cairo?\","` | — |
+| [SRC-D033B34F41-L000074](../../tests/test_source_metadata_audit.py#L74) | 74 | `"        \"The estimate is 9.7 million.\","` | — |
+| [SRC-D033B34F41-L000075](../../tests/test_source_metadata_audit.py#L75) | 75 | `"        [{"` | — |
+| [SRC-D033B34F41-L000076](../../tests/test_source_metadata_audit.py#L76) | 76 | `"            \"title\": \"Population estimate\","` | — |
+| [SRC-D033B34F41-L000077](../../tests/test_source_metadata_audit.py#L77) | 77 | `"            \"publisher\": \"Example Statistics Office\","` | — |
+| [SRC-D033B34F41-L000078](../../tests/test_source_metadata_audit.py#L78) | 78 | `"            \"url\": \"https://example.org/cairo\","` | — |
+| [SRC-D033B34F41-L000079](../../tests/test_source_metadata_audit.py#L79) | 79 | `"            \"published_at\": \"2025-06-01\","` | — |
+| [SRC-D033B34F41-L000080](../../tests/test_source_metadata_audit.py#L80) | 80 | `"            \"data_year\": 2025,"` | — |
+| [SRC-D033B34F41-L000081](../../tests/test_source_metadata_audit.py#L81) | 81 | `"            \"snippet\": \"An estimate for Cairo.\","` | — |
+| [SRC-D033B34F41-L000082](../../tests/test_source_metadata_audit.py#L82) | 82 | `"            \"page_fetched\": False,"` | — |
+| [SRC-D033B34F41-L000083](../../tests/test_source_metadata_audit.py#L83) | 83 | `"        }],"` | — |
+| [SRC-D033B34F41-L000084](../../tests/test_source_metadata_audit.py#L84) | 84 | `"    )"` | — |
+| [SRC-D033B34F41-L000085](../../tests/test_source_metadata_audit.py#L85) | 85 | `""` | — |
+| [SRC-D033B34F41-L000086](../../tests/test_source_metadata_audit.py#L86) | 86 | `"    audit = result[\"source_metadata_audit\"]"` | — |
+| [SRC-D033B34F41-L000087](../../tests/test_source_metadata_audit.py#L87) | 87 | `"    assert audit[\"population_claim_context_detected\"] is True"` | — |
+| [SRC-D033B34F41-L000088](../../tests/test_source_metadata_audit.py#L88) | 88 | `"    assert audit[\"sources_missing_geographic_scope_count\"] == 1"` | — |
+| [SRC-D033B34F41-L000089](../../tests/test_source_metadata_audit.py#L89) | 89 | `"    assert \"geographic_scope_for_population_claim\" in audit[\"sources\"][0][\"missing_fields\"]"` | — |
 ## اختبارات
 
 ### FILE-1C0D3D1206 — [tests/test_sqlite_backup_restore.py](../../tests/test_sqlite_backup_restore.py#L1)
@@ -16,6 +98,77 @@
 
 | كود السطر | السطر | النص الكامل للسطر | كود الوسم |
 |---|---:|---|---|
+| [SRC-1C0D3D1206-L000001](../../tests/test_sqlite_backup_restore.py#L1) | 1 | `"from __future__ import annotations"` | — |
+| [SRC-1C0D3D1206-L000002](../../tests/test_sqlite_backup_restore.py#L2) | 2 | `""` | — |
+| [SRC-1C0D3D1206-L000003](../../tests/test_sqlite_backup_restore.py#L3) | 3 | `"import sqlite3"` | — |
+| [SRC-1C0D3D1206-L000004](../../tests/test_sqlite_backup_restore.py#L4) | 4 | `""` | — |
+| [SRC-1C0D3D1206-L000005](../../tests/test_sqlite_backup_restore.py#L5) | 5 | `"import pytest"` | — |
+| [SRC-1C0D3D1206-L000006](../../tests/test_sqlite_backup_restore.py#L6) | 6 | `""` | — |
+| [SRC-1C0D3D1206-L000007](../../tests/test_sqlite_backup_restore.py#L7) | 7 | `"from agents.omarai import LeadStore"` | — |
+| [SRC-1C0D3D1206-L000008](../../tests/test_sqlite_backup_restore.py#L8) | 8 | `"from scripts.sqlite_backup_restore import BackupError, backup_database, restore_database"` | — |
+| [SRC-1C0D3D1206-L000009](../../tests/test_sqlite_backup_restore.py#L9) | 9 | `""` | — |
+| [SRC-1C0D3D1206-L000010](../../tests/test_sqlite_backup_restore.py#L10) | 10 | `""` | — |
+| [SRC-1C0D3D1206-L000011](../../tests/test_sqlite_backup_restore.py#L11) | 11 | `"def test_backup_and_restore_preserve_omarai_leads(tmp_path):"` | — |
+| [SRC-1C0D3D1206-L000012](../../tests/test_sqlite_backup_restore.py#L12) | 12 | `"    source_path = tmp_path / \"live.sqlite3\""` | — |
+| [SRC-1C0D3D1206-L000013](../../tests/test_sqlite_backup_restore.py#L13) | 13 | `"    source = LeadStore(source_path)"` | — |
+| [SRC-1C0D3D1206-L000014](../../tests/test_sqlite_backup_restore.py#L14) | 14 | `"    first, created_first = source.add("` | — |
+| [SRC-1C0D3D1206-L000015](../../tests/test_sqlite_backup_restore.py#L15) | 15 | `"        \"بدور على شقة في التجمع وممكن معاينة\","` | — |
+| [SRC-1C0D3D1206-L000016](../../tests/test_sqlite_backup_restore.py#L16) | 16 | `"        \"https://example.com/posts/1\","` | — |
+| [SRC-1C0D3D1206-L000017](../../tests/test_sqlite_backup_restore.py#L17) | 17 | `"        platform=\"manual\","` | — |
+| [SRC-1C0D3D1206-L000018](../../tests/test_sqlite_backup_restore.py#L18) | 18 | `"        note=\"سجل اختبار أول\","` | — |
+| [SRC-1C0D3D1206-L000019](../../tests/test_sqlite_backup_restore.py#L19) | 19 | `"    )"` | — |
+| [SRC-1C0D3D1206-L000020](../../tests/test_sqlite_backup_restore.py#L20) | 20 | `"    second, created_second = source.add("` | — |
+| [SRC-1C0D3D1206-L000021](../../tests/test_sqlite_backup_restore.py#L21) | 21 | `"        \"محتاج شقة للإيجار الشهر القادم\","` | — |
+| [SRC-1C0D3D1206-L000022](../../tests/test_sqlite_backup_restore.py#L22) | 22 | `"        \"https://example.com/posts/2\","` | — |
+| [SRC-1C0D3D1206-L000023](../../tests/test_sqlite_backup_restore.py#L23) | 23 | `"        platform=\"manual\","` | — |
+| [SRC-1C0D3D1206-L000024](../../tests/test_sqlite_backup_restore.py#L24) | 24 | `"        note=\"سجل اختبار ثان\","` | — |
+| [SRC-1C0D3D1206-L000025](../../tests/test_sqlite_backup_restore.py#L25) | 25 | `"    )"` | — |
+| [SRC-1C0D3D1206-L000026](../../tests/test_sqlite_backup_restore.py#L26) | 26 | `"    assert created_first and created_second"` | — |
+| [SRC-1C0D3D1206-L000027](../../tests/test_sqlite_backup_restore.py#L27) | 27 | `"    source.update_status(first[\"id\"], \"qualified\")"` | — |
+| [SRC-1C0D3D1206-L000028](../../tests/test_sqlite_backup_restore.py#L28) | 28 | `""` | — |
+| [SRC-1C0D3D1206-L000029](../../tests/test_sqlite_backup_restore.py#L29) | 29 | `"    snapshot_path = tmp_path / \"backups\" / \"snapshot.sqlite3\""` | — |
+| [SRC-1C0D3D1206-L000030](../../tests/test_sqlite_backup_restore.py#L30) | 30 | `"    backup_report = backup_database(source_path, snapshot_path)"` | — |
+| [SRC-1C0D3D1206-L000031](../../tests/test_sqlite_backup_restore.py#L31) | 31 | `"    assert backup_report[\"result\"] == \"passed\""` | — |
+| [SRC-1C0D3D1206-L000032](../../tests/test_sqlite_backup_restore.py#L32) | 32 | `"    assert backup_report[\"integrity_check\"] == \"ok\""` | — |
+| [SRC-1C0D3D1206-L000033](../../tests/test_sqlite_backup_restore.py#L33) | 33 | `"    assert backup_report[\"lead_count\"] == 2"` | — |
+| [SRC-1C0D3D1206-L000034](../../tests/test_sqlite_backup_restore.py#L34) | 34 | `"    assert backup_report[\"overwrite\"] is False"` | — |
+| [SRC-1C0D3D1206-L000035](../../tests/test_sqlite_backup_restore.py#L35) | 35 | `""` | — |
+| [SRC-1C0D3D1206-L000036](../../tests/test_sqlite_backup_restore.py#L36) | 36 | `"    restored_path = tmp_path / \"restored\" / \"restored.sqlite3\""` | — |
+| [SRC-1C0D3D1206-L000037](../../tests/test_sqlite_backup_restore.py#L37) | 37 | `"    restore_report = restore_database(snapshot_path, restored_path)"` | — |
+| [SRC-1C0D3D1206-L000038](../../tests/test_sqlite_backup_restore.py#L38) | 38 | `"    assert restore_report[\"result\"] == \"passed\""` | — |
+| [SRC-1C0D3D1206-L000039](../../tests/test_sqlite_backup_restore.py#L39) | 39 | `"    assert restore_report[\"integrity_check\"] == \"ok\""` | — |
+| [SRC-1C0D3D1206-L000040](../../tests/test_sqlite_backup_restore.py#L40) | 40 | `"    assert restore_report[\"lead_count\"] == 2"` | — |
+| [SRC-1C0D3D1206-L000041](../../tests/test_sqlite_backup_restore.py#L41) | 41 | `""` | — |
+| [SRC-1C0D3D1206-L000042](../../tests/test_sqlite_backup_restore.py#L42) | 42 | `"    restored = LeadStore(restored_path)"` | — |
+| [SRC-1C0D3D1206-L000043](../../tests/test_sqlite_backup_restore.py#L43) | 43 | `"    original_rows = {row[\"id\"]: row for row in source.list(limit=500)}"` | — |
+| [SRC-1C0D3D1206-L000044](../../tests/test_sqlite_backup_restore.py#L44) | 44 | `"    restored_rows = {row[\"id\"]: row for row in restored.list(limit=500)}"` | — |
+| [SRC-1C0D3D1206-L000045](../../tests/test_sqlite_backup_restore.py#L45) | 45 | `"    assert restored_rows == original_rows"` | — |
+| [SRC-1C0D3D1206-L000046](../../tests/test_sqlite_backup_restore.py#L46) | 46 | `"    assert restored_rows[first[\"id\"]][\"status\"] == \"qualified\""` | — |
+| [SRC-1C0D3D1206-L000047](../../tests/test_sqlite_backup_restore.py#L47) | 47 | `"    assert second[\"id\"] in restored_rows"` | — |
+| [SRC-1C0D3D1206-L000048](../../tests/test_sqlite_backup_restore.py#L48) | 48 | `""` | — |
+| [SRC-1C0D3D1206-L000049](../../tests/test_sqlite_backup_restore.py#L49) | 49 | `""` | — |
+| [SRC-1C0D3D1206-L000050](../../tests/test_sqlite_backup_restore.py#L50) | 50 | `"def test_backup_never_overwrites_an_existing_destination(tmp_path):"` | — |
+| [SRC-1C0D3D1206-L000051](../../tests/test_sqlite_backup_restore.py#L51) | 51 | `"    source_path = tmp_path / \"source.sqlite3\""` | — |
+| [SRC-1C0D3D1206-L000052](../../tests/test_sqlite_backup_restore.py#L52) | 52 | `"    LeadStore(source_path)"` | — |
+| [SRC-1C0D3D1206-L000053](../../tests/test_sqlite_backup_restore.py#L53) | 53 | `"    destination = tmp_path / \"keep-me.txt\""` | — |
+| [SRC-1C0D3D1206-L000054](../../tests/test_sqlite_backup_restore.py#L54) | 54 | `"    destination.write_text(\"do not overwrite\", encoding=\"utf-8\")"` | — |
+| [SRC-1C0D3D1206-L000055](../../tests/test_sqlite_backup_restore.py#L55) | 55 | `""` | — |
+| [SRC-1C0D3D1206-L000056](../../tests/test_sqlite_backup_restore.py#L56) | 56 | `"    with pytest.raises(FileExistsError):"` | — |
+| [SRC-1C0D3D1206-L000057](../../tests/test_sqlite_backup_restore.py#L57) | 57 | `"        backup_database(source_path, destination)"` | — |
+| [SRC-1C0D3D1206-L000058](../../tests/test_sqlite_backup_restore.py#L58) | 58 | `""` | — |
+| [SRC-1C0D3D1206-L000059](../../tests/test_sqlite_backup_restore.py#L59) | 59 | `"    assert destination.read_text(encoding=\"utf-8\") == \"do not overwrite\""` | — |
+| [SRC-1C0D3D1206-L000060](../../tests/test_sqlite_backup_restore.py#L60) | 60 | `""` | — |
+| [SRC-1C0D3D1206-L000061](../../tests/test_sqlite_backup_restore.py#L61) | 61 | `""` | — |
+| [SRC-1C0D3D1206-L000062](../../tests/test_sqlite_backup_restore.py#L62) | 62 | `"def test_backup_rejects_non_omarai_sqlite_database_without_leaving_destination(tmp_path):"` | — |
+| [SRC-1C0D3D1206-L000063](../../tests/test_sqlite_backup_restore.py#L63) | 63 | `"    source_path = tmp_path / \"unrelated.sqlite3\""` | — |
+| [SRC-1C0D3D1206-L000064](../../tests/test_sqlite_backup_restore.py#L64) | 64 | `"    with sqlite3.connect(source_path) as db:"` | — |
+| [SRC-1C0D3D1206-L000065](../../tests/test_sqlite_backup_restore.py#L65) | 65 | `"        db.execute(\"CREATE TABLE unrelated (value TEXT)\")"` | — |
+| [SRC-1C0D3D1206-L000066](../../tests/test_sqlite_backup_restore.py#L66) | 66 | `""` | — |
+| [SRC-1C0D3D1206-L000067](../../tests/test_sqlite_backup_restore.py#L67) | 67 | `"    destination = tmp_path / \"should-not-exist.sqlite3\""` | — |
+| [SRC-1C0D3D1206-L000068](../../tests/test_sqlite_backup_restore.py#L68) | 68 | `"    with pytest.raises(BackupError, match=\"not an Omarai leads database\"):"` | — |
+| [SRC-1C0D3D1206-L000069](../../tests/test_sqlite_backup_restore.py#L69) | 69 | `"        backup_database(source_path, destination)"` | — |
+| [SRC-1C0D3D1206-L000070](../../tests/test_sqlite_backup_restore.py#L70) | 70 | `""` | — |
+| [SRC-1C0D3D1206-L000071](../../tests/test_sqlite_backup_restore.py#L71) | 71 | `"    assert not destination.exists()"` | — |
 | [SRC-1C0D3D1206-L000072](../../tests/test_sqlite_backup_restore.py#L72) | 72 | `""` | — |
 | [SRC-1C0D3D1206-L000073](../../tests/test_sqlite_backup_restore.py#L73) | 73 | `""` | — |
 | [SRC-1C0D3D1206-L000074](../../tests/test_sqlite_backup_restore.py#L74) | 74 | `"def test_backup_rejects_same_source_and_destination(tmp_path):"` | — |
@@ -690,147 +843,3 @@
 | [SRC-AFEDC2645A-L000542](../../tests/test_task_understanding.py#L542) | 542 | `"@pytest.mark.parametrize("` | — |
 | [SRC-AFEDC2645A-L000543](../../tests/test_task_understanding.py#L543) | 543 | `"    (\"location\", \"seed_query\", \"location_alias\"),"` | — |
 | [SRC-AFEDC2645A-L000544](../../tests/test_task_understanding.py#L544) | 544 | `"    ["` | — |
-| [SRC-AFEDC2645A-L000545](../../tests/test_task_understanding.py#L545) | 545 | `"        (\"مصر\", \"industrial fire alarm system buyers in Egypt\", \"egypt\"),"` | — |
-| [SRC-AFEDC2645A-L000546](../../tests/test_task_understanding.py#L546) | 546 | `"        (\"الإسكندرية\", \"best work laptop options in Alexandria\", \"alexandria\"),"` | — |
-| [SRC-AFEDC2645A-L000547](../../tests/test_task_understanding.py#L547) | 547 | `"    ],"` | — |
-| [SRC-AFEDC2645A-L000548](../../tests/test_task_understanding.py#L548) | 548 | `")"` | — |
-| [SRC-AFEDC2645A-L000549](../../tests/test_task_understanding.py#L549) | 549 | `"def test_query_strategy_matrix_does_not_duplicate_location_in_another_language("` | — |
-| [SRC-AFEDC2645A-L000550](../../tests/test_task_understanding.py#L550) | 550 | `"    location, seed_query, location_alias"` | — |
-| [SRC-AFEDC2645A-L000551](../../tests/test_task_understanding.py#L551) | 551 | `"):"` | — |
-| [SRC-AFEDC2645A-L000552](../../tests/test_task_understanding.py#L552) | 552 | `"    context = {"` | — |
-| [SRC-AFEDC2645A-L000553](../../tests/test_task_understanding.py#L553) | 553 | `"        \"resolved_question\": f\"رشح لي منتجًا مناسبًا في {location}\","` | — |
-| [SRC-AFEDC2645A-L000554](../../tests/test_task_understanding.py#L554) | 554 | `"        \"topic\": \"ترشيح منتج\","` | — |
-| [SRC-AFEDC2645A-L000555](../../tests/test_task_understanding.py#L555) | 555 | `"        \"entities\": [\"منتج\"],"` | — |
-| [SRC-AFEDC2645A-L000556](../../tests/test_task_understanding.py#L556) | 556 | `"        \"slots\": {\"location\": location},"` | — |
-| [SRC-AFEDC2645A-L000557](../../tests/test_task_understanding.py#L557) | 557 | `"        \"changed_slots\": [\"location\"],"` | — |
-| [SRC-AFEDC2645A-L000558](../../tests/test_task_understanding.py#L558) | 558 | `"        \"is_follow_up\": True,"` | — |
-| [SRC-AFEDC2645A-L000559](../../tests/test_task_understanding.py#L559) | 559 | `"        \"topic_shift\": False,"` | — |
-| [SRC-AFEDC2645A-L000560](../../tests/test_task_understanding.py#L560) | 560 | `"        \"needs_clarification\": False,"` | — |
-| [SRC-AFEDC2645A-L000561](../../tests/test_task_understanding.py#L561) | 561 | `"    }"` | — |
-| [SRC-AFEDC2645A-L000562](../../tests/test_task_understanding.py#L562) | 562 | `"    spec = build_task_spec("` | — |
-| [SRC-AFEDC2645A-L000563](../../tests/test_task_understanding.py#L563) | 563 | `"        \"رشح لي أفضل لابتوب للعمل\","` | — |
-| [SRC-AFEDC2645A-L000564](../../tests/test_task_understanding.py#L564) | 564 | `"        mode=\"deep\","` | — |
-| [SRC-AFEDC2645A-L000565](../../tests/test_task_understanding.py#L565) | 565 | `"        intent_route=\"WEB_DEEP\","` | — |
-| [SRC-AFEDC2645A-L000566](../../tests/test_task_understanding.py#L566) | 566 | `"        dialogue_context=context,"` | — |
-| [SRC-AFEDC2645A-L000567](../../tests/test_task_understanding.py#L567) | 567 | `"    )"` | — |
-| [SRC-AFEDC2645A-L000568](../../tests/test_task_understanding.py#L568) | 568 | `""` | — |
-| [SRC-AFEDC2645A-L000569](../../tests/test_task_understanding.py#L569) | 569 | `"    rows = build_query_strategy_matrix("` | — |
-| [SRC-AFEDC2645A-L000570](../../tests/test_task_understanding.py#L570) | 570 | `"        \"رشح لي أفضل لابتوب للعمل\","` | — |
-| [SRC-AFEDC2645A-L000571](../../tests/test_task_understanding.py#L571) | 571 | `"        spec,"` | — |
-| [SRC-AFEDC2645A-L000572](../../tests/test_task_understanding.py#L572) | 572 | `"        [seed_query],"` | — |
-| [SRC-AFEDC2645A-L000573](../../tests/test_task_understanding.py#L573) | 573 | `"        limit=8,"` | — |
-| [SRC-AFEDC2645A-L000574](../../tests/test_task_understanding.py#L574) | 574 | `"    )"` | — |
-| [SRC-AFEDC2645A-L000575](../../tests/test_task_understanding.py#L575) | 575 | `""` | — |
-| [SRC-AFEDC2645A-L000576](../../tests/test_task_understanding.py#L576) | 576 | `"    assert len(rows) >= 2"` | — |
-| [SRC-AFEDC2645A-L000577](../../tests/test_task_understanding.py#L577) | 577 | `"    assert all(location_alias in row[\"query\"].casefold() for row in rows)"` | — |
-| [SRC-AFEDC2645A-L000578](../../tests/test_task_understanding.py#L578) | 578 | `"    assert all(location not in row[\"query\"] for row in rows)"` | — |
-| [SRC-AFEDC2645A-L000579](../../tests/test_task_understanding.py#L579) | 579 | `""` | — |
-| [SRC-AFEDC2645A-L000580](../../tests/test_task_understanding.py#L580) | 580 | `""` | — |
-| [SRC-AFEDC2645A-L000581](../../tests/test_task_understanding.py#L581) | 581 | `"def test_long_query_reserves_space_for_inherited_location_and_budget():"` | — |
-| [SRC-AFEDC2645A-L000582](../../tests/test_task_understanding.py#L582) | 582 | `"    question = \"رشح لي أفضل لابتوب للعمل \" + (\"مقارنة المواصفات والأداء والاستخدامات \" * 12)"` | — |
-| [SRC-AFEDC2645A-L000583](../../tests/test_task_understanding.py#L583) | 583 | `"    context = {"` | — |
-| [SRC-AFEDC2645A-L000584](../../tests/test_task_understanding.py#L584) | 584 | `"        \"resolved_question\": question,"` | — |
-| [SRC-AFEDC2645A-L000585](../../tests/test_task_understanding.py#L585) | 585 | `"        \"topic\": \"لابتوب للعمل\","` | — |
-| [SRC-AFEDC2645A-L000586](../../tests/test_task_understanding.py#L586) | 586 | `"        \"entities\": [\"لابتوب\"],"` | — |
-| [SRC-AFEDC2645A-L000587](../../tests/test_task_understanding.py#L587) | 587 | `"        \"slots\": {"` | — |
-| [SRC-AFEDC2645A-L000588](../../tests/test_task_understanding.py#L588) | 588 | `"            \"location\": \"الإسكندرية\","` | — |
-| [SRC-AFEDC2645A-L000589](../../tests/test_task_understanding.py#L589) | 589 | `"            \"budget\": \"أقل من 20000 جنيه\","` | — |
-| [SRC-AFEDC2645A-L000590](../../tests/test_task_understanding.py#L590) | 590 | `"        },"` | — |
-| [SRC-AFEDC2645A-L000591](../../tests/test_task_understanding.py#L591) | 591 | `"        \"changed_slots\": [],"` | — |
-| [SRC-AFEDC2645A-L000592](../../tests/test_task_understanding.py#L592) | 592 | `"        \"is_follow_up\": True,"` | — |
-| [SRC-AFEDC2645A-L000593](../../tests/test_task_understanding.py#L593) | 593 | `"        \"topic_shift\": False,"` | — |
-| [SRC-AFEDC2645A-L000594](../../tests/test_task_understanding.py#L594) | 594 | `"        \"needs_clarification\": False,"` | — |
-| [SRC-AFEDC2645A-L000595](../../tests/test_task_understanding.py#L595) | 595 | `"    }"` | — |
-| [SRC-AFEDC2645A-L000596](../../tests/test_task_understanding.py#L596) | 596 | `"    spec = build_task_spec("` | — |
-| [SRC-AFEDC2645A-L000597](../../tests/test_task_understanding.py#L597) | 597 | `"        question,"` | — |
-| [SRC-AFEDC2645A-L000598](../../tests/test_task_understanding.py#L598) | 598 | `"        mode=\"deep\","` | — |
-| [SRC-AFEDC2645A-L000599](../../tests/test_task_understanding.py#L599) | 599 | `"        intent_route=\"WEB_DEEP\","` | — |
-| [SRC-AFEDC2645A-L000600](../../tests/test_task_understanding.py#L600) | 600 | `"        dialogue_context=context,"` | — |
-| [SRC-AFEDC2645A-L000601](../../tests/test_task_understanding.py#L601) | 601 | `"    )"` | — |
-| [SRC-AFEDC2645A-L000602](../../tests/test_task_understanding.py#L602) | 602 | `""` | — |
-| [SRC-AFEDC2645A-L000603](../../tests/test_task_understanding.py#L603) | 603 | `"    rows = build_query_strategy_matrix(question, spec, [question], limit=8)"` | — |
-| [SRC-AFEDC2645A-L000604](../../tests/test_task_understanding.py#L604) | 604 | `""` | — |
-| [SRC-AFEDC2645A-L000605](../../tests/test_task_understanding.py#L605) | 605 | `"    assert len(rows) >= 2"` | — |
-| [SRC-AFEDC2645A-L000606](../../tests/test_task_understanding.py#L606) | 606 | `"    assert all(len(row[\"query\"]) <= 240 for row in rows)"` | — |
-| [SRC-AFEDC2645A-L000607](../../tests/test_task_understanding.py#L607) | 607 | `"    assert all(\"الإسكندرية\" in row[\"query\"] for row in rows)"` | — |
-| [SRC-AFEDC2645A-L000608](../../tests/test_task_understanding.py#L608) | 608 | `"    assert all(\"أقل من 20000 جنيه\" in row[\"query\"] for row in rows)"` | — |
-| [SRC-AFEDC2645A-L000609](../../tests/test_task_understanding.py#L609) | 609 | `""` | — |
-| [SRC-AFEDC2645A-L000610](../../tests/test_task_understanding.py#L610) | 610 | `""` | — |
-| [SRC-AFEDC2645A-L000611](../../tests/test_task_understanding.py#L611) | 611 | `"def test_long_query_keeps_location_and_budget_that_appear_only_in_truncated_tail():"` | — |
-| [SRC-AFEDC2645A-L000612](../../tests/test_task_understanding.py#L612) | 612 | `"    question = ("` | — |
-| [SRC-AFEDC2645A-L000613](../../tests/test_task_understanding.py#L613) | 613 | `"        \"رشح لي أفضل لابتوب للعمل \""` | — |
-| [SRC-AFEDC2645A-L000614](../../tests/test_task_understanding.py#L614) | 614 | `"        + (\"مقارنة المواصفات والأداء والاستخدامات \" * 10)"` | — |
-| [SRC-AFEDC2645A-L000615](../../tests/test_task_understanding.py#L615) | 615 | `"        + \"في الإسكندرية بميزانية أقل من 20000 جنيه\""` | — |
-| [SRC-AFEDC2645A-L000616](../../tests/test_task_understanding.py#L616) | 616 | `"    )"` | — |
-| [SRC-AFEDC2645A-L000617](../../tests/test_task_understanding.py#L617) | 617 | `"    context = {"` | — |
-| [SRC-AFEDC2645A-L000618](../../tests/test_task_understanding.py#L618) | 618 | `"        \"resolved_question\": question,"` | — |
-| [SRC-AFEDC2645A-L000619](../../tests/test_task_understanding.py#L619) | 619 | `"        \"topic\": \"لابتوب للعمل\","` | — |
-| [SRC-AFEDC2645A-L000620](../../tests/test_task_understanding.py#L620) | 620 | `"        \"entities\": [\"لابتوب\"],"` | — |
-| [SRC-AFEDC2645A-L000621](../../tests/test_task_understanding.py#L621) | 621 | `"        \"slots\": {"` | — |
-| [SRC-AFEDC2645A-L000622](../../tests/test_task_understanding.py#L622) | 622 | `"            \"location\": \"الإسكندرية\","` | — |
-| [SRC-AFEDC2645A-L000623](../../tests/test_task_understanding.py#L623) | 623 | `"            \"budget\": \"أقل من 20000 جنيه\","` | — |
-| [SRC-AFEDC2645A-L000624](../../tests/test_task_understanding.py#L624) | 624 | `"        },"` | — |
-| [SRC-AFEDC2645A-L000625](../../tests/test_task_understanding.py#L625) | 625 | `"        \"changed_slots\": [],"` | — |
-| [SRC-AFEDC2645A-L000626](../../tests/test_task_understanding.py#L626) | 626 | `"        \"is_follow_up\": True,"` | — |
-| [SRC-AFEDC2645A-L000627](../../tests/test_task_understanding.py#L627) | 627 | `"        \"topic_shift\": False,"` | — |
-| [SRC-AFEDC2645A-L000628](../../tests/test_task_understanding.py#L628) | 628 | `"        \"needs_clarification\": False,"` | — |
-| [SRC-AFEDC2645A-L000629](../../tests/test_task_understanding.py#L629) | 629 | `"    }"` | — |
-| [SRC-AFEDC2645A-L000630](../../tests/test_task_understanding.py#L630) | 630 | `"    spec = build_task_spec("` | — |
-| [SRC-AFEDC2645A-L000631](../../tests/test_task_understanding.py#L631) | 631 | `"        question,"` | — |
-| [SRC-AFEDC2645A-L000632](../../tests/test_task_understanding.py#L632) | 632 | `"        mode=\"deep\","` | — |
-| [SRC-AFEDC2645A-L000633](../../tests/test_task_understanding.py#L633) | 633 | `"        intent_route=\"WEB_DEEP\","` | — |
-| [SRC-AFEDC2645A-L000634](../../tests/test_task_understanding.py#L634) | 634 | `"        dialogue_context=context,"` | — |
-| [SRC-AFEDC2645A-L000635](../../tests/test_task_understanding.py#L635) | 635 | `"    )"` | — |
-| [SRC-AFEDC2645A-L000636](../../tests/test_task_understanding.py#L636) | 636 | `""` | — |
-| [SRC-AFEDC2645A-L000637](../../tests/test_task_understanding.py#L637) | 637 | `"    rows = build_query_strategy_matrix(question, spec, [question], limit=8)"` | — |
-| [SRC-AFEDC2645A-L000638](../../tests/test_task_understanding.py#L638) | 638 | `""` | — |
-| [SRC-AFEDC2645A-L000639](../../tests/test_task_understanding.py#L639) | 639 | `"    assert rows"` | — |
-| [SRC-AFEDC2645A-L000640](../../tests/test_task_understanding.py#L640) | 640 | `"    assert all(len(row[\"query\"]) <= 240 for row in rows)"` | — |
-| [SRC-AFEDC2645A-L000641](../../tests/test_task_understanding.py#L641) | 641 | `"    assert all(\"الإسكندرية\" in row[\"query\"] for row in rows)"` | — |
-| [SRC-AFEDC2645A-L000642](../../tests/test_task_understanding.py#L642) | 642 | `"    assert all(\"أقل من 20000 جنيه\" in row[\"query\"] for row in rows)"` | — |
-| [SRC-AFEDC2645A-L000643](../../tests/test_task_understanding.py#L643) | 643 | `""` | — |
-| [SRC-AFEDC2645A-L000644](../../tests/test_task_understanding.py#L644) | 644 | `""` | — |
-| [SRC-AFEDC2645A-L000645](../../tests/test_task_understanding.py#L645) | 645 | `"def test_query_strategy_matrix_carries_confirmed_currency_capacity_and_aspect_slots():"` | — |
-| [SRC-AFEDC2645A-L000646](../../tests/test_task_understanding.py#L646) | 646 | `"    question = \"سعره؟\""` | — |
-| [SRC-AFEDC2645A-L000647](../../tests/test_task_understanding.py#L647) | 647 | `"    context = {"` | — |
-| [SRC-AFEDC2645A-L000648](../../tests/test_task_understanding.py#L648) | 648 | `"        \"resolved_question\": \"ما سعر iPhone 17 سعة 256 جيجابايت باليورو مع الضمان؟\","` | — |
-| [SRC-AFEDC2645A-L000649](../../tests/test_task_understanding.py#L649) | 649 | `"        \"topic\": \"سعر iPhone 17\","` | — |
-| [SRC-AFEDC2645A-L000650](../../tests/test_task_understanding.py#L650) | 650 | `"        \"entities\": [\"iPhone 17\"],"` | — |
-| [SRC-AFEDC2645A-L000651](../../tests/test_task_understanding.py#L651) | 651 | `"        \"slots\": {"` | — |
-| [SRC-AFEDC2645A-L000652](../../tests/test_task_understanding.py#L652) | 652 | `"            \"product\": \"iPhone 17\","` | — |
-| [SRC-AFEDC2645A-L000653](../../tests/test_task_understanding.py#L653) | 653 | `"            \"capacity\": \"256 جيجابايت\","` | — |
-| [SRC-AFEDC2645A-L000654](../../tests/test_task_understanding.py#L654) | 654 | `"            \"currency\": \"اليورو\","` | — |
-| [SRC-AFEDC2645A-L000655](../../tests/test_task_understanding.py#L655) | 655 | `"            \"aspect\": \"الضمان\","` | — |
-| [SRC-AFEDC2645A-L000656](../../tests/test_task_understanding.py#L656) | 656 | `"        },"` | — |
-| [SRC-AFEDC2645A-L000657](../../tests/test_task_understanding.py#L657) | 657 | `"        \"changed_slots\": [\"currency\", \"aspect\"],"` | — |
-| [SRC-AFEDC2645A-L000658](../../tests/test_task_understanding.py#L658) | 658 | `"        \"is_follow_up\": True,"` | — |
-| [SRC-AFEDC2645A-L000659](../../tests/test_task_understanding.py#L659) | 659 | `"        \"topic_shift\": False,"` | — |
-| [SRC-AFEDC2645A-L000660](../../tests/test_task_understanding.py#L660) | 660 | `"        \"needs_clarification\": False,"` | — |
-| [SRC-AFEDC2645A-L000661](../../tests/test_task_understanding.py#L661) | 661 | `"    }"` | — |
-| [SRC-AFEDC2645A-L000662](../../tests/test_task_understanding.py#L662) | 662 | `"    spec = build_task_spec("` | — |
-| [SRC-AFEDC2645A-L000663](../../tests/test_task_understanding.py#L663) | 663 | `"        question,"` | — |
-| [SRC-AFEDC2645A-L000664](../../tests/test_task_understanding.py#L664) | 664 | `"        mode=\"auto\","` | — |
-| [SRC-AFEDC2645A-L000665](../../tests/test_task_understanding.py#L665) | 665 | `"        intent_route=\"WEB_SIMPLE\","` | — |
-| [SRC-AFEDC2645A-L000666](../../tests/test_task_understanding.py#L666) | 666 | `"        dialogue_context=context,"` | — |
-| [SRC-AFEDC2645A-L000667](../../tests/test_task_understanding.py#L667) | 667 | `"    )"` | — |
-| [SRC-AFEDC2645A-L000668](../../tests/test_task_understanding.py#L668) | 668 | `""` | — |
-| [SRC-AFEDC2645A-L000669](../../tests/test_task_understanding.py#L669) | 669 | `"    rows = build_query_strategy_matrix("` | — |
-| [SRC-AFEDC2645A-L000670](../../tests/test_task_understanding.py#L670) | 670 | `"        question,"` | — |
-| [SRC-AFEDC2645A-L000671](../../tests/test_task_understanding.py#L671) | 671 | `"        spec,"` | — |
-| [SRC-AFEDC2645A-L000672](../../tests/test_task_understanding.py#L672) | 672 | `"        [\"iPhone 17 price\"],"` | — |
-| [SRC-AFEDC2645A-L000673](../../tests/test_task_understanding.py#L673) | 673 | `"        limit=8,"` | — |
-| [SRC-AFEDC2645A-L000674](../../tests/test_task_understanding.py#L674) | 674 | `"    )"` | — |
-| [SRC-AFEDC2645A-L000675](../../tests/test_task_understanding.py#L675) | 675 | `""` | — |
-| [SRC-AFEDC2645A-L000676](../../tests/test_task_understanding.py#L676) | 676 | `"    assert len(rows) >= 2"` | — |
-| [SRC-AFEDC2645A-L000677](../../tests/test_task_understanding.py#L677) | 677 | `"    assert all(\"256 جيجابايت\" in row[\"query\"] for row in rows)"` | — |
-| [SRC-AFEDC2645A-L000678](../../tests/test_task_understanding.py#L678) | 678 | `"    assert all(\"اليورو\" in row[\"query\"] for row in rows)"` | — |
-| [SRC-AFEDC2645A-L000679](../../tests/test_task_understanding.py#L679) | 679 | `"    assert all(\"الضمان\" in row[\"query\"] for row in rows)"` | — |
-| [SRC-AFEDC2645A-L000680](../../tests/test_task_understanding.py#L680) | 680 | `""` | — |
-| [SRC-AFEDC2645A-L000681](../../tests/test_task_understanding.py#L681) | 681 | `""` | — |
-| [SRC-AFEDC2645A-L000682](../../tests/test_task_understanding.py#L682) | 682 | `"def test_query_strategy_matrix_recognizes_currency_capacity_and_aspect_aliases():"` | — |
-| [SRC-AFEDC2645A-L000683](../../tests/test_task_understanding.py#L683) | 683 | `"    question = \"سعره؟\""` | — |
-| [SRC-AFEDC2645A-L000684](../../tests/test_task_understanding.py#L684) | 684 | `"    context = {"` | — |
-| [SRC-AFEDC2645A-L000685](../../tests/test_task_understanding.py#L685) | 685 | `"        \"resolved_question\": \"ما سعر iPhone 17 سعة 256 جيجابايت باليورو مع الضمان؟\","` | — |
-| [SRC-AFEDC2645A-L000686](../../tests/test_task_understanding.py#L686) | 686 | `"        \"topic\": \"سعر iPhone 17\","` | — |
-| [SRC-AFEDC2645A-L000687](../../tests/test_task_understanding.py#L687) | 687 | `"        \"entities\": [\"iPhone 17\"],"` | — |
-| [SRC-AFEDC2645A-L000688](../../tests/test_task_understanding.py#L688) | 688 | `"        \"slots\": {"` | — |

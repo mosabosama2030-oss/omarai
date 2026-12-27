@@ -8,14 +8,14 @@
 
 ## ملخص الفهرسة
 
-- ملفات المستودع في الجرد: **154**
-- ملفات Python المحللة: **92**
-- تعريفات Python المفهرسة: **2195**
+- ملفات المستودع في الجرد: **155**
+- ملفات Python المحللة: **93**
+- تعريفات Python المفهرسة: **2209**
 - تعريفات Python موثقة بوجود Docstring: **315**
-- تعريفات Python بلا Docstring: **1454**
-- تعريفات لا ينطبق عليها Docstring: **426**
-- الرموز الساكنة الإضافية: **3135**
-- الأسطر النصية المفهرسة حرفيًا: **55383**
+- تعريفات Python بلا Docstring: **1467**
+- تعريفات لا ينطبق عليها Docstring: **427**
+- الرموز الساكنة الإضافية: **3147**
+- الأسطر النصية المفهرسة حرفيًا: **55573**
 - وسوم المراجعة/الإصلاح المسجلة: **0**
 
 - فهرس الأسطر الكامل: [SOURCE LINES INDEX](SOURCE_LINES_INDEX.md)
@@ -53,7 +53,7 @@
 | FILE-8D00DCEC0D | الوكيل والمنطق | [agents/sales_domain.py](../agents/sales_domain.py#L1) | Python | 22371 | 612 | جرد الملف + AST Python |
 | FILE-6E58A660BC | الوكيل والمنطق | [agents/search_connectors.py](../agents/search_connectors.py#L1) | Python | 10484 | 239 | جرد الملف + AST Python |
 | FILE-08D2AA671D | الوكيل والمنطق | [agents/search_meta_tail.py](../agents/search_meta_tail.py#L1) | Python | 1682 | 44 | جرد الملف + AST Python |
-| FILE-086D574B4E | الوكيل والمنطق | [agents/semantic_claim_verifier.py](../agents/semantic_claim_verifier.py#L1) | Python | 18785 | 390 | جرد الملف + AST Python |
+| FILE-086D574B4E | الوكيل والمنطق | [agents/semantic_claim_verifier.py](../agents/semantic_claim_verifier.py#L1) | Python | 19042 | 398 | جرد الملف + AST Python |
 | FILE-686F71AA50 | الوكيل والمنطق | [agents/task_understanding.py](../agents/task_understanding.py#L1) | Python | 108684 | 2046 | جرد الملف + AST Python |
 | FILE-FC84E5B115 | الوكيل والمنطق | [agents/text_normalization.py](../agents/text_normalization.py#L1) | Python | 1779 | 41 | جرد الملف + AST Python |
 | FILE-0799EEEB02 | الوكيل والمنطق | [agents/tool_execution_status.py](../agents/tool_execution_status.py#L1) | Python | 12163 | 311 | جرد الملف + AST Python |
@@ -86,7 +86,7 @@
 | FILE-9A0DFA994E | وثائق وفهرسة | [docs/OMARAI_NATURAL_LANGUAGE_UNDERSTANDING_AR.md](OMARAI_NATURAL_LANGUAGE_UNDERSTANDING_AR.md#L1) | Markdown | 21086 | 146 | جرد الملف + عناوين Markdown |
 | FILE-B2C95EAEE1 | وثائق وفهرسة | [docs/OMARAI_POST_MERGE_VERIFICATION_2026-10-21_AR.md](OMARAI_POST_MERGE_VERIFICATION_2026-10-21_AR.md#L1) | Markdown | 15555 | 118 | جرد الملف + عناوين Markdown |
 | FILE-8872CF2B16 | وثائق وفهرسة | [docs/OMARAI_PROJECT_STATUS_AND_DECISIONS_AR.md](OMARAI_PROJECT_STATUS_AND_DECISIONS_AR.md#L1) | Markdown | 16979 | 137 | جرد الملف + عناوين Markdown |
-| FILE-62CE5126F9 | وثائق وفهرسة | [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L1) | Markdown | 132207 | 697 | جرد الملف + عناوين Markdown |
+| FILE-62CE5126F9 | وثائق وفهرسة | [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L1) | Markdown | 133594 | 699 | جرد الملف + عناوين Markdown |
 | FILE-B9C3015420 | وثائق وفهرسة | [docs/OMARAI_REQUIREMENTS_REGISTER.md](OMARAI_REQUIREMENTS_REGISTER.md#L1) | Markdown | 81138 | 292 | جرد الملف + عناوين Markdown |
 | FILE-65551FB29F | وثائق وفهرسة | [docs/OMARAI_REQUIREMENTS_TRACEABILITY_AND_MATURITY_MODEL_AR.md](OMARAI_REQUIREMENTS_TRACEABILITY_AND_MATURITY_MODEL_AR.md#L1) | Markdown | 48903 | 575 | جرد الملف + عناوين Markdown |
 | FILE-41EDB66D3C | وثائق وفهرسة | [docs/OMARAI_SALES_INTELLIGENCE_ARCHITECTURE_AR.md](OMARAI_SALES_INTELLIGENCE_ARCHITECTURE_AR.md#L1) | Markdown | 51887 | 546 | جرد الملف + عناوين Markdown |
@@ -155,6 +155,7 @@
 | FILE-44CDA52D01 | اختبارات | [tests/test_omarai.py](../tests/test_omarai.py#L1) | Python | 7479 | 206 | جرد الملف + AST Python |
 | FILE-851E7A87D6 | اختبارات | [tests/test_postgres_store.py](../tests/test_postgres_store.py#L1) | Python | 9537 | 243 | جرد الملف + AST Python |
 | FILE-8AC00E92F4 | اختبارات | [tests/test_prospects_dashboard.py](../tests/test_prospects_dashboard.py#L1) | Python | 1769 | 48 | جرد الملف + AST Python |
+| FILE-3F58489BE1 | اختبارات | [tests/test_prospects_ui_regressions.py](../tests/test_prospects_ui_regressions.py#L1) | Python | 3773 | 92 | جرد الملف + AST Python |
 | FILE-B106ADC5EF | اختبارات | [tests/test_proxy_origin.py](../tests/test_proxy_origin.py#L1) | Python | 3600 | 86 | جرد الملف + AST Python |
 | FILE-3D0DE98F65 | اختبارات | [tests/test_question_requirement_loop.py](../tests/test_question_requirement_loop.py#L1) | Python | 8804 | 215 | جرد الملف + AST Python |
 | FILE-C353AAAC10 | اختبارات | [tests/test_request_budget.py](../tests/test_request_budget.py#L1) | Python | 6732 | 191 | جرد الملف + AST Python |
@@ -168,7 +169,7 @@
 | FILE-2614DCB6FB | اختبارات | [tests/test_search_code.py](../tests/test_search_code.py#L1) | Python | 4919 | 133 | جرد الملف + AST Python |
 | FILE-888168CDEB | اختبارات | [tests/test_search_connector_boundaries.py](../tests/test_search_connector_boundaries.py#L1) | Python | 3783 | 127 | جرد الملف + AST Python |
 | FILE-86913A3106 | اختبارات | [tests/test_search_relevance_mixed_results.py](../tests/test_search_relevance_mixed_results.py#L1) | Python | 10911 | 302 | جرد الملف + AST Python |
-| FILE-AC9D8384E8 | اختبارات | [tests/test_semantic_claim_verifier.py](../tests/test_semantic_claim_verifier.py#L1) | Python | 12088 | 331 | جرد الملف + AST Python |
+| FILE-AC9D8384E8 | اختبارات | [tests/test_semantic_claim_verifier.py](../tests/test_semantic_claim_verifier.py#L1) | Python | 13758 | 373 | جرد الملف + AST Python |
 | FILE-D033B34F41 | اختبارات | [tests/test_source_metadata_audit.py](../tests/test_source_metadata_audit.py#L1) | Python | 3687 | 89 | جرد الملف + AST Python |
 | FILE-1C0D3D1206 | اختبارات | [tests/test_sqlite_backup_restore.py](../tests/test_sqlite_backup_restore.py#L1) | Python | 3820 | 105 | جرد الملف + AST Python |
 | FILE-8FDC8527E5 | اختبارات | [tests/test_storage_restart.py](../tests/test_storage_restart.py#L1) | Python | 2830 | 78 | جرد الملف + AST Python |
@@ -177,10 +178,10 @@
 | FILE-F725E90B2A | اختبارات | [tests/test_web_agent.py](../tests/test_web_agent.py#L1) | Python | 180243 | 4599 | جرد الملف + AST Python |
 | FILE-8C13B81AB4 | اختبارات | [tests/test_web_agent_nlu_integration.py](../tests/test_web_agent_nlu_integration.py#L1) | Python | 6092 | 143 | جرد الملف + AST Python |
 | FILE-E3EEC2014A | اختبارات | [tests/test_workspace_discovery.py](../tests/test_workspace_discovery.py#L1) | Python | 11134 | 270 | جرد الملف + AST Python |
-| FILE-F7BF7F2B46 | اختبارات | [tests/test_workspace_ui_regressions.py](../tests/test_workspace_ui_regressions.py#L1) | Python | 4375 | 100 | جرد الملف + AST Python |
-| FILE-DE7EABE998 | واجهة الويب | [web/agent.html](../web/agent.html#L1) | HTML | 72004 | 529 | جرد الملف + معرفات HTML والرموز داخل script/style |
+| FILE-F7BF7F2B46 | اختبارات | [tests/test_workspace_ui_regressions.py](../tests/test_workspace_ui_regressions.py#L1) | Python | 5503 | 123 | جرد الملف + AST Python |
+| FILE-DE7EABE998 | واجهة الويب | [web/agent.html](../web/agent.html#L1) | HTML | 72574 | 550 | جرد الملف + معرفات HTML والرموز داخل script/style |
 | FILE-A16FA6D4B5 | واجهة الويب | [web/dashboard.html](../web/dashboard.html#L1) | HTML | 17812 | 74 | جرد الملف + معرفات HTML والرموز داخل script/style |
-| FILE-C2504176C5 | واجهة الويب | [web/prospects.html](../web/prospects.html#L1) | HTML | 21730 | 65 | جرد الملف + معرفات HTML والرموز داخل script/style |
+| FILE-C2504176C5 | واجهة الويب | [web/prospects.html](../web/prospects.html#L1) | HTML | 24459 | 67 | جرد الملف + معرفات HTML والرموز داخل script/style |
 | FILE-2C8F288796 | واجهة الويب | [web/workspace.html](../web/workspace.html#L1) | HTML | 85609 | 1093 | جرد الملف + معرفات HTML والرموز داخل script/style |
 
 ## تعريفات Python من AST
@@ -601,7 +602,7 @@
 | [agents/semantic_claim_verifier.py](../agents/semantic_claim_verifier.py#L47) | دالة | _not_verifiable | لا توجد Docstring. | ناقص | 47 | [SRC-086D574B4E-L000047](../agents/semantic_claim_verifier.py#L47) |
 | [agents/semantic_claim_verifier.py](../agents/semantic_claim_verifier.py#L64) | دالة | build_semantic_verification_request | Build a bounded, injection-aware request with exact cited-source indexes. | موثق | 64 | [SRC-086D574B4E-L000064](../agents/semantic_claim_verifier.py#L64) |
 | [agents/semantic_claim_verifier.py](../agents/semantic_claim_verifier.py#L220) | دالة | deterministic_claim_screen | Apply conservative numeric and claim-specific provenance gates before model review. | موثق | 220 | [SRC-086D574B4E-L000220](../agents/semantic_claim_verifier.py#L220) |
-| [agents/semantic_claim_verifier.py](../agents/semantic_claim_verifier.py#L253) | دالة | parse_semantic_verification_response | Parse and validate a strict one-row-per-claim assessment; fail closed. | موثق | 253 | [SRC-086D574B4E-L000253](../agents/semantic_claim_verifier.py#L253) |
+| [agents/semantic_claim_verifier.py](../agents/semantic_claim_verifier.py#L261) | دالة | parse_semantic_verification_response | Parse and validate a strict one-row-per-claim assessment; fail closed. | موثق | 261 | [SRC-086D574B4E-L000261](../agents/semantic_claim_verifier.py#L261) |
 | [agents/task_understanding.py](../agents/task_understanding.py#L14) | متغير/ثابت Python | MAX_TASK_CHARS | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 14 | [SRC-686F71AA50-L000014](../agents/task_understanding.py#L14) |
 | [agents/task_understanding.py](../agents/task_understanding.py#L15) | متغير/ثابت Python | MAX_TASK_ASPECTS | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 15 | [SRC-686F71AA50-L000015](../agents/task_understanding.py#L15) |
 | [agents/task_understanding.py](../agents/task_understanding.py#L16) | متغير/ثابت Python | MAX_STRATEGY_QUERIES | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 16 | [SRC-686F71AA50-L000016](../agents/task_understanding.py#L16) |
@@ -1757,6 +1758,16 @@
 | [tests/test_postgres_store.py](../tests/test_postgres_store.py#L174) | دالة | test_postgres_records_survive_a_new_python_process | لا توجد Docstring. | ناقص | 174 | [SRC-851E7A87D6-L000174](../tests/test_postgres_store.py#L174) |
 | [tests/test_prospects_dashboard.py](../tests/test_prospects_dashboard.py#L16) | دالة | prospects_api | لا توجد Docstring. | ناقص | 16 | [SRC-8AC00E92F4-L000016](../tests/test_prospects_dashboard.py#L16) |
 | [tests/test_prospects_dashboard.py](../tests/test_prospects_dashboard.py#L39) | دالة | test_prospects_dashboard_is_served_by_the_application | لا توجد Docstring. | ناقص | 39 | [SRC-8AC00E92F4-L000039](../tests/test_prospects_dashboard.py#L39) |
+| [tests/test_prospects_ui_regressions.py](../tests/test_prospects_ui_regressions.py#L7) | متغير/ثابت Python | ROOT | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 7 | [SRC-3F58489BE1-L000007](../tests/test_prospects_ui_regressions.py#L7) |
+| [tests/test_prospects_ui_regressions.py](../tests/test_prospects_ui_regressions.py#L10) | دالة | inline_script | لا توجد Docstring. | ناقص | 10 | [SRC-3F58489BE1-L000010](../tests/test_prospects_ui_regressions.py#L10) |
+| [tests/test_prospects_ui_regressions.py](../tests/test_prospects_ui_regressions.py#L17) | دالة | function_source | لا توجد Docstring. | ناقص | 17 | [SRC-3F58489BE1-L000017](../tests/test_prospects_ui_regressions.py#L17) |
+| [tests/test_prospects_ui_regressions.py](../tests/test_prospects_ui_regressions.py#L30) | دالة | test_prospects_api_discards_responses_from_an_expired_session | لا توجد Docstring. | ناقص | 30 | [SRC-3F58489BE1-L000030](../tests/test_prospects_ui_regressions.py#L30) |
+| [tests/test_prospects_ui_regressions.py](../tests/test_prospects_ui_regressions.py#L37) | دالة | test_session_invalidation_clears_tenant_scoped_ui_state_and_detail | لا توجد Docstring. | ناقص | 37 | [SRC-3F58489BE1-L000037](../tests/test_prospects_ui_regressions.py#L37) |
+| [tests/test_prospects_ui_regressions.py](../tests/test_prospects_ui_regressions.py#L54) | دالة | test_prospects_load_does_not_apply_or_surface_a_stale_session_failure | لا توجد Docstring. | ناقص | 54 | [SRC-3F58489BE1-L000054](../tests/test_prospects_ui_regressions.py#L54) |
+| [tests/test_prospects_ui_regressions.py](../tests/test_prospects_ui_regressions.py#L63) | دالة | test_prospects_session_reset_invalidates_in_flight_loads | لا توجد Docstring. | ناقص | 63 | [SRC-3F58489BE1-L000063](../tests/test_prospects_ui_regressions.py#L63) |
+| [tests/test_prospects_ui_regressions.py](../tests/test_prospects_ui_regressions.py#L70) | دالة | test_prospects_login_invalidates_pending_requests_before_authenticating | لا توجد Docstring. | ناقص | 70 | [SRC-3F58489BE1-L000070](../tests/test_prospects_ui_regressions.py#L70) |
+| [tests/test_prospects_ui_regressions.py](../tests/test_prospects_ui_regressions.py#L78) | دالة | test_prospects_dashboard_exposes_server_side_logout_and_clears_local_data | لا توجد Docstring. | ناقص | 78 | [SRC-3F58489BE1-L000078](../tests/test_prospects_ui_regressions.py#L78) |
+| [tests/test_prospects_ui_regressions.py](../tests/test_prospects_ui_regressions.py#L87) | دالة | test_prospects_dashboard_never_injects_lead_text_as_html_and_opens_links_safely | لا توجد Docstring. | ناقص | 87 | [SRC-3F58489BE1-L000087](../tests/test_prospects_ui_regressions.py#L87) |
 | [tests/test_proxy_origin.py](../tests/test_proxy_origin.py#L10) | متغير/ثابت Python | TOKEN | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 10 | [SRC-B106ADC5EF-L000010](../tests/test_proxy_origin.py#L10) |
 | [tests/test_proxy_origin.py](../tests/test_proxy_origin.py#L11) | متغير/ثابت Python | PUBLIC_NAME | تعريف على مستوى الوحدة أو الكلاس. | لا ينطبق | 11 | [SRC-B106ADC5EF-L000011](../tests/test_proxy_origin.py#L11) |
 | [tests/test_proxy_origin.py](../tests/test_proxy_origin.py#L14) | دالة | port | لا توجد Docstring. | ناقص | 14 | [SRC-B106ADC5EF-L000014](../tests/test_proxy_origin.py#L14) |
@@ -1986,6 +1997,8 @@
 | [tests/test_semantic_claim_verifier.py](../tests/test_semantic_claim_verifier.py#L300) | دالة | test_extremely_large_citation_index_fails_closed_without_integer_conversion | لا توجد Docstring. | ناقص | 300 | [SRC-AC9D8384E8-L000300](../tests/test_semantic_claim_verifier.py#L300) |
 | [tests/test_semantic_claim_verifier.py](../tests/test_semantic_claim_verifier.py#L308) | دالة | test_invalid_source_record_cannot_shift_citation_indexes | لا توجد Docstring. | ناقص | 308 | [SRC-AC9D8384E8-L000308](../tests/test_semantic_claim_verifier.py#L308) |
 | [tests/test_semantic_claim_verifier.py](../tests/test_semantic_claim_verifier.py#L321) | دالة | test_model_cannot_reclassify_an_uncited_factual_sentence_as_non_factual | لا توجد Docstring. | ناقص | 321 | [SRC-AC9D8384E8-L000321](../tests/test_semantic_claim_verifier.py#L321) |
+| [tests/test_semantic_claim_verifier.py](../tests/test_semantic_claim_verifier.py#L335) | دالة | test_injected_question_and_source_text_remain_confined_to_user_json_payload | لا توجد Docstring. | ناقص | 335 | [SRC-AC9D8384E8-L000335](../tests/test_semantic_claim_verifier.py#L335) |
+| [tests/test_semantic_claim_verifier.py](../tests/test_semantic_claim_verifier.py#L366) | دالة | test_deterministic_screen_fails_closed_on_malformed_numeric_integrity_count | لا توجد Docstring. | ناقص | 366 | [SRC-AC9D8384E8-L000366](../tests/test_semantic_claim_verifier.py#L366) |
 | [tests/test_source_metadata_audit.py](../tests/test_source_metadata_audit.py#L6) | دالة | test_population_question_reports_missing_url_publication_date_period_and_scope | لا توجد Docstring. | ناقص | 6 | [SRC-D033B34F41-L000006](../tests/test_source_metadata_audit.py#L6) |
 | [tests/test_source_metadata_audit.py](../tests/test_source_metadata_audit.py#L29) | دالة | test_population_source_metadata_presence_does_not_claim_truth_verification | لا توجد Docstring. | ناقص | 29 | [SRC-D033B34F41-L000029](../tests/test_source_metadata_audit.py#L29) |
 | [tests/test_source_metadata_audit.py](../tests/test_source_metadata_audit.py#L57) | دالة | test_zero_sources_are_not_reported_as_metadata_complete | لا توجد Docstring. | ناقص | 57 | [SRC-D033B34F41-L000057](../tests/test_source_metadata_audit.py#L57) |
@@ -2384,6 +2397,8 @@
 | [tests/test_workspace_ui_regressions.py](../tests/test_workspace_ui_regressions.py#L79) | دالة | test_discovery_signal_save_distinguishes_saved_from_refresh_failure | لا توجد Docstring. | ناقص | 79 | [SRC-F7BF7F2B46-L000079](../tests/test_workspace_ui_regressions.py#L79) |
 | [tests/test_workspace_ui_regressions.py](../tests/test_workspace_ui_regressions.py#L85) | دالة | test_discovery_history_refresh_failure_keeps_the_saved_run_visible | لا توجد Docstring. | ناقص | 85 | [SRC-F7BF7F2B46-L000085](../tests/test_workspace_ui_regressions.py#L85) |
 | [tests/test_workspace_ui_regressions.py](../tests/test_workspace_ui_regressions.py#L92) | دالة | test_workspace_chat_links_each_inline_citation_to_its_exact_source_index | لا توجد Docstring. | ناقص | 92 | [SRC-F7BF7F2B46-L000092](../tests/test_workspace_ui_regressions.py#L92) |
+| [tests/test_workspace_ui_regressions.py](../tests/test_workspace_ui_regressions.py#L103) | دالة | test_legacy_agent_clear_aborts_inflight_search_and_invalidates_its_result | لا توجد Docstring. | ناقص | 103 | [SRC-F7BF7F2B46-L000103](../tests/test_workspace_ui_regressions.py#L103) |
+| [tests/test_workspace_ui_regressions.py](../tests/test_workspace_ui_regressions.py#L119) | دالة | test_legacy_agent_stale_request_cannot_clear_a_new_requests_busy_state | لا توجد Docstring. | ناقص | 119 | [SRC-F7BF7F2B46-L000119](../tests/test_workspace_ui_regressions.py#L119) |
 
 ## الرموز الساكنة الإضافية
 
@@ -3377,105 +3392,105 @@
 | [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L29) | عنوان Markdown (H2) | تسوية ملفات PR ونواة P0 — 1 نوفمبر 2026 | 29 | [SRC-62CE5126F9-L000029](OMARAI_REMEDIATION_REGISTER_AR.md#L29) |
 | [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L35) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_DB_PATH | 35 | [SRC-62CE5126F9-L000035](OMARAI_REMEDIATION_REGISTER_AR.md#L35) |
 | [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L39) | عنوان Markdown (H2) | تحديث P0 — بوابة التحقق الهجين من دعم الادعاءات — 1 نوفمبر 2026 | 39 | [SRC-62CE5126F9-L000039](OMARAI_REMEDIATION_REGISTER_AR.md#L39) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L53) | عنوان Markdown (H2) | تحديث نواة HTTP ingress وحدود الذاكرة — 30 أكتوبر 2026 | 53 | [SRC-62CE5126F9-L000053](OMARAI_REMEDIATION_REGISTER_AR.md#L53) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L56) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | NOT_DEPLOYED | 56 | [SRC-62CE5126F9-L000056](OMARAI_REMEDIATION_REGISTER_AR.md#L56) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L57) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_MAX_CONCURRENT_HTTP_CONNECTIONS | 57 | [SRC-62CE5126F9-L000057](OMARAI_REMEDIATION_REGISTER_AR.md#L57) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L61) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | NOT_RUN | 61 | [SRC-62CE5126F9-L000061](OMARAI_REMEDIATION_REGISTER_AR.md#L61) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L64) | عنوان Markdown (H2) | تحديث تنفيذي — حواجز ساعات الخدمات الحكومية وحالة إكمال البحث — 28 أكتوبر 2026 | 64 | [SRC-62CE5126F9-L000064](OMARAI_REMEDIATION_REGISTER_AR.md#L64) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L74) | عنوان Markdown (H1) | سجل الإغلاق الهندسي المركزي لمشروع Omarai | 74 | [SRC-62CE5126F9-L000074](OMARAI_REMEDIATION_REGISTER_AR.md#L74) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L76) | عنوان Markdown (H2) | إصلاح فهم السياق والمتابعة وتخطيط البحث — 27 أكتوبر 2026 | 76 | [SRC-62CE5126F9-L000076](OMARAI_REMEDIATION_REGISTER_AR.md#L76) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L92) | عنوان Markdown (H2) | تحديث تشخيص البحث المعمّق — 27 أكتوبر 2026 | 92 | [SRC-62CE5126F9-L000092](OMARAI_REMEDIATION_REGISTER_AR.md#L92) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L95) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | HOSTED_RETEST_PENDING | 95 | [SRC-62CE5126F9-L000095](OMARAI_REMEDIATION_REGISTER_AR.md#L95) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L105) | عنوان Markdown (H2) | تحديث قبول الاستضافة — 27 أكتوبر 2026، تشغيل متصفح محفوظ | 105 | [SRC-62CE5126F9-L000105](OMARAI_REMEDIATION_REGISTER_AR.md#L105) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L112) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | HOST_CONFIGURATION_PENDING | 112 | [SRC-62CE5126F9-L000112](OMARAI_REMEDIATION_REGISTER_AR.md#L112) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L112) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | PUBLIC_OMARAI_BUILD_SHA | 112 | [SRC-62CE5126F9-L000112](OMARAI_REMEDIATION_REGISTER_AR.md#L112) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L117) | عنوان Markdown (H2) | تحديث تنفيذي — 27 أكتوبر 2026: إصلاح مسار هوية البناء على SnapDeploy | 117 | [SRC-62CE5126F9-L000117](OMARAI_REMEDIATION_REGISTER_AR.md#L117) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L120) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_BUILD_SHA | 120 | [SRC-62CE5126F9-L000120](OMARAI_REMEDIATION_REGISTER_AR.md#L120) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L126) | عنوان Markdown (H2) | تحديث تنفيذي — 27 أكتوبر 2026، بعد دمج PR #95 وإعادة فحص الاستضافة | 126 | [SRC-62CE5126F9-L000126](OMARAI_REMEDIATION_REGISTER_AR.md#L126) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L128) | عنوان Markdown (H3) | الحالة المثبتة بعد الإغلاق | 128 | [SRC-62CE5126F9-L000128](OMARAI_REMEDIATION_REGISTER_AR.md#L128) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L134) | عنوان Markdown (H3) | نتيجة القبول الحي المحدود | 134 | [SRC-62CE5126F9-L000134](OMARAI_REMEDIATION_REGISTER_AR.md#L134) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L140) | عنوان Markdown (H3) | إجراء الإغلاق التالي | 140 | [SRC-62CE5126F9-L000140](OMARAI_REMEDIATION_REGISTER_AR.md#L140) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L145) | عنوان Markdown (H2) | تحديث تنفيذي — 26 أكتوبر 2026، بعد دمج PR #92 والتحقق من CI | 145 | [SRC-62CE5126F9-L000145](OMARAI_REMEDIATION_REGISTER_AR.md#L145) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L147) | عنوان Markdown (H3) | خط الأساس والحالة المثبتة | 147 | [SRC-62CE5126F9-L000147](OMARAI_REMEDIATION_REGISTER_AR.md#L147) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L153) | عنوان Markdown (H3) | نتائج المعالجة | 153 | [SRC-62CE5126F9-L000153](OMARAI_REMEDIATION_REGISTER_AR.md#L153) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L160) | عنوان Markdown (H3) | حدود الدليل والبوابات المفتوحة | 160 | [SRC-62CE5126F9-L000160](OMARAI_REMEDIATION_REGISTER_AR.md#L160) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L168) | عنوان Markdown (H2) | الحالة المرجعية بعد الجلسة 1 — 23 أكتوبر 2026 | 168 | [SRC-62CE5126F9-L000168](OMARAI_REMEDIATION_REGISTER_AR.md#L168) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L175) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | NOT_CONFIRMED | 175 | [SRC-62CE5126F9-L000175](OMARAI_REMEDIATION_REGISTER_AR.md#L175) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L186) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_POST_MERGE_VERIFICATION_2026 | 186 | [SRC-62CE5126F9-L000186](OMARAI_REMEDIATION_REGISTER_AR.md#L186) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L187) | عنوان Markdown (H2) | الحالة المرجعية بعد PR #81 — 23 أكتوبر 2026 | 187 | [SRC-62CE5126F9-L000187](OMARAI_REMEDIATION_REGISTER_AR.md#L187) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L205) | عنوان Markdown (H2) | دليل الاختبارات وحالة رأس PR — لقطة تاريخية قبل الدمج | 205 | [SRC-62CE5126F9-L000205](OMARAI_REMEDIATION_REGISTER_AR.md#L205) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L209) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | GITHUB_SHA | 209 | [SRC-62CE5126F9-L000209](OMARAI_REMEDIATION_REGISTER_AR.md#L209) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L213) | عنوان Markdown (H2) | معاني الحالات | 213 | [SRC-62CE5126F9-L000213](OMARAI_REMEDIATION_REGISTER_AR.md#L213) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L221) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | NOT_REQUIRED | 221 | [SRC-62CE5126F9-L000221](OMARAI_REMEDIATION_REGISTER_AR.md#L221) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L222) | عنوان Markdown (H2) | A. سجل الأخطاء والجذور | 222 | [SRC-62CE5126F9-L000222](OMARAI_REMEDIATION_REGISTER_AR.md#L222) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L235) | عنوان Markdown (H2) | B. العيوب الأمنية والتشغيلية | 235 | [SRC-62CE5126F9-L000235](OMARAI_REMEDIATION_REGISTER_AR.md#L235) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L244) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | DOCUMENTED_IN | 244 | [SRC-62CE5126F9-L000244](OMARAI_REMEDIATION_REGISTER_AR.md#L244) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L250) | عنوان Markdown (H2) | C. فجوات الاختبار والجودة | 250 | [SRC-62CE5126F9-L000250](OMARAI_REMEDIATION_REGISTER_AR.md#L250) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L264) | عنوان Markdown (H2) | D. التداخلات والفروع | 264 | [SRC-62CE5126F9-L000264](OMARAI_REMEDIATION_REGISTER_AR.md#L264) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L269) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | CLOSED_AS_SUPERSEDED | 269 | [SRC-62CE5126F9-L000269](OMARAI_REMEDIATION_REGISTER_AR.md#L269) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L274) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | FIXED_PROCESS | 274 | [SRC-62CE5126F9-L000274](OMARAI_REMEDIATION_REGISTER_AR.md#L274) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L276) | عنوان Markdown (H3) | سجل مختصر لحالة طلبات الدمج ذات الصلة — 23 أكتوبر 2026 | 276 | [SRC-62CE5126F9-L000276](OMARAI_REMEDIATION_REGISTER_AR.md#L276) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L286) | عنوان Markdown (H2) | E. الوثائق والمكونات غير الضرورية | 286 | [SRC-62CE5126F9-L000286](OMARAI_REMEDIATION_REGISTER_AR.md#L286) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L291) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_TEST_EVIDENCE_MATRIX_AR | 291 | [SRC-62CE5126F9-L000291](OMARAI_REMEDIATION_REGISTER_AR.md#L291) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L292) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | UPDATED_IN | 292 | [SRC-62CE5126F9-L000292](OMARAI_REMEDIATION_REGISTER_AR.md#L292) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L295) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_GITHUB_REF | 295 | [SRC-62CE5126F9-L000295](OMARAI_REMEDIATION_REGISTER_AR.md#L295) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L296) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | GITHUB_BLOB_BASE | 296 | [SRC-62CE5126F9-L000296](OMARAI_REMEDIATION_REGISTER_AR.md#L296) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L299) | عنوان Markdown (H2) | E1. حالة واجهة الاستخدام المستقلة | 299 | [SRC-62CE5126F9-L000299](OMARAI_REMEDIATION_REGISTER_AR.md#L299) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L305) | عنوان Markdown (H2) | F. ملخص بوابات الإغلاق | 305 | [SRC-62CE5126F9-L000305](OMARAI_REMEDIATION_REGISTER_AR.md#L305) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L307) | عنوان Markdown (H3) | مغلق ومختبر على main | 307 | [SRC-62CE5126F9-L000307](OMARAI_REMEDIATION_REGISTER_AR.md#L307) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L312) | عنوان Markdown (H3) | مدمج ومختبر آليًا عبر PR #76 | 312 | [SRC-62CE5126F9-L000312](OMARAI_REMEDIATION_REGISTER_AR.md#L312) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L323) | عنوان Markdown (H3) | ما يتطلب بيئة فعلية ولا يمكن إغلاقه من الكود وحده | 323 | [SRC-62CE5126F9-L000323](OMARAI_REMEDIATION_REGISTER_AR.md#L323) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L334) | عنوان Markdown (H2) | G. قاعدة عدم الإغلاق الشكلي | 334 | [SRC-62CE5126F9-L000334](OMARAI_REMEDIATION_REGISTER_AR.md#L334) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L339) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | HOSTED_SMOKE | 339 | [SRC-62CE5126F9-L000339](OMARAI_REMEDIATION_REGISTER_AR.md#L339) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L340) | عنوان Markdown (H2) | H. نتائج اختبار البحث الحي — 26 أكتوبر 2026 | 340 | [SRC-62CE5126F9-L000340](OMARAI_REMEDIATION_REGISTER_AR.md#L340) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L346) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | HOSTED_RETEST_NOT_RUN | 346 | [SRC-62CE5126F9-L000346](OMARAI_REMEDIATION_REGISTER_AR.md#L346) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L349) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | HOSTED_TEST_FAILED | 349 | [SRC-62CE5126F9-L000349](OMARAI_REMEDIATION_REGISTER_AR.md#L349) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L357) | عنوان Markdown (H2) | تحديث تنفيذي — 28 أكتوبر 2026: الاسترجاع الموجّه وسجل تتبع الاستشهادات | 357 | [SRC-62CE5126F9-L000357](OMARAI_REMEDIATION_REGISTER_AR.md#L357) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L361) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | CI_PENDING | 361 | [SRC-62CE5126F9-L000361](OMARAI_REMEDIATION_REGISTER_AR.md#L361) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L361) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | CODE_ADDED | 361 | [SRC-62CE5126F9-L000361](OMARAI_REMEDIATION_REGISTER_AR.md#L361) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L365) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | NOT_ESTABLISHED | 365 | [SRC-62CE5126F9-L000365](OMARAI_REMEDIATION_REGISTER_AR.md#L365) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L367) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_AGENTIC_RAG_ROADMAP_AR | 367 | [SRC-62CE5126F9-L000367](OMARAI_REMEDIATION_REGISTER_AR.md#L367) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L374) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | NOT_TESTED | 374 | [SRC-62CE5126F9-L000374](OMARAI_REMEDIATION_REGISTER_AR.md#L374) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L378) | عنوان Markdown (H2) | تحديث تنفيذي — 28 أكتوبر 2026: حواجز قبول الأدلة الخاصة بالمهمة | 378 | [SRC-62CE5126F9-L000378](OMARAI_REMEDIATION_REGISTER_AR.md#L378) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L395) | عنوان Markdown (H2) | تحديث تنفيذي — 28 أكتوبر 2026: فهم الطلب والسياق وتخطيط الأدوات | 395 | [SRC-62CE5126F9-L000395](OMARAI_REMEDIATION_REGISTER_AR.md#L395) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L408) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_NATURAL_LANGUAGE_UNDERSTANDING_AR | 408 | [SRC-62CE5126F9-L000408](OMARAI_REMEDIATION_REGISTER_AR.md#L408) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L409) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | HOSTED_ACCEPTANCE | 409 | [SRC-62CE5126F9-L000409](OMARAI_REMEDIATION_REGISTER_AR.md#L409) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L414) | عنوان Markdown (H2) | تحديث تنفيذي — 28 أكتوبر 2026: مصفوفة الاستدلال وتشخيص تنفيذ الأدوات | 414 | [SRC-62CE5126F9-L000414](OMARAI_REMEDIATION_REGISTER_AR.md#L414) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L428) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | MASTER_INDEX | 428 | [SRC-62CE5126F9-L000428](OMARAI_REMEDIATION_REGISTER_AR.md#L428) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L428) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | SOURCE_LINES_007 | 428 | [SRC-62CE5126F9-L000428](OMARAI_REMEDIATION_REGISTER_AR.md#L428) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L434) | عنوان Markdown (H2) | تحديث تنفيذ — 29 أكتوبر 2026: القياس الكمي والمقارنة بخط أساس | 434 | [SRC-62CE5126F9-L000434](OMARAI_REMEDIATION_REGISTER_AR.md#L434) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L452) | عنوان Markdown (H2) | متابعة إغلاق OMR-EVAL — 29 أكتوبر 2026 (تحديث الدليل بعد CI) | 452 | [SRC-62CE5126F9-L000452](OMARAI_REMEDIATION_REGISTER_AR.md#L452) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L465) | عنوان Markdown (H2) | OMR-LIVE-EVAL-001 — حجب قبول التشغيل الحي — 29 أكتوبر 2026 | 465 | [SRC-62CE5126F9-L000465](OMARAI_REMEDIATION_REGISTER_AR.md#L465) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L472) | عنوان Markdown (H2) | تحديث التحقق على PR #125 — 29 أكتوبر 2026 | 472 | [SRC-62CE5126F9-L000472](OMARAI_REMEDIATION_REGISTER_AR.md#L472) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L482) | عنوان Markdown (H2) | تصحيح حالة التقييم بعد دمج PR #125 — 29 أكتوبر 2026 | 482 | [SRC-62CE5126F9-L000482](OMARAI_REMEDIATION_REGISTER_AR.md#L482) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L489) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | NOT_MEASURED | 489 | [SRC-62CE5126F9-L000489](OMARAI_REMEDIATION_REGISTER_AR.md#L489) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L492) | عنوان Markdown (H2) | تحديث حاكم — تحقق حي بعد دمج مجموعة التقييم — 29 أكتوبر 2026 | 492 | [SRC-62CE5126F9-L000492](OMARAI_REMEDIATION_REGISTER_AR.md#L492) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L508) | عنوان Markdown (H2) | مصالحة حاكمة لحالة المشروع والاتفاقات — 6 نوفمبر 2026 | 508 | [SRC-62CE5126F9-L000508](OMARAI_REMEDIATION_REGISTER_AR.md#L508) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L512) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_PROJECT_STATUS_AND_DECISIONS_AR | 512 | [SRC-62CE5126F9-L000512](OMARAI_REMEDIATION_REGISTER_AR.md#L512) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L513) | عنوان Markdown (H3) | قرارات المنتج التي يجب ألا تنحرف عنها الإصلاحات | 513 | [SRC-62CE5126F9-L000513](OMARAI_REMEDIATION_REGISTER_AR.md#L513) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L520) | عنوان Markdown (H3) | ما دخل main | 520 | [SRC-62CE5126F9-L000520](OMARAI_REMEDIATION_REGISTER_AR.md#L520) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L527) | عنوان Markdown (H3) | التغييرات المفتوحة وغير المنسوبة إلى main | 527 | [SRC-62CE5126F9-L000527](OMARAI_REMEDIATION_REGISTER_AR.md#L527) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L534) | عنوان Markdown (H3) | المخاطر والقبول المعلق | 534 | [SRC-62CE5126F9-L000534](OMARAI_REMEDIATION_REGISTER_AR.md#L534) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L540) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | NOT_IMPLEMENTED | 540 | [SRC-62CE5126F9-L000540](OMARAI_REMEDIATION_REGISTER_AR.md#L540) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L546) | عنوان Markdown (H2) | OMR-SEARCH-002 — هوية موفري البحث الأكاديمي ومصادقة OpenAlex — 8 نوفمبر 2026 | 546 | [SRC-62CE5126F9-L000546](OMARAI_REMEDIATION_REGISTER_AR.md#L546) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L553) | عنوان Markdown (H3) | العيب المثبت | 553 | [SRC-62CE5126F9-L000553](OMARAI_REMEDIATION_REGISTER_AR.md#L553) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L557) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OPENALEX_API_KEY | 557 | [SRC-62CE5126F9-L000557](OMARAI_REMEDIATION_REGISTER_AR.md#L557) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L559) | عنوان Markdown (H3) | المعالجة | 559 | [SRC-62CE5126F9-L000559](OMARAI_REMEDIATION_REGISTER_AR.md#L559) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L564) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OPENALEX_MAILTO | 564 | [SRC-62CE5126F9-L000564](OMARAI_REMEDIATION_REGISTER_AR.md#L564) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L566) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | CROSSREF_MAILTO | 566 | [SRC-62CE5126F9-L000566](OMARAI_REMEDIATION_REGISTER_AR.md#L566) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L567) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | RESEARCH_CONNECTORS_AR | 567 | [SRC-62CE5126F9-L000567](OMARAI_REMEDIATION_REGISTER_AR.md#L567) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L568) | عنوان Markdown (H3) | دليل الاختبار | 568 | [SRC-62CE5126F9-L000568](OMARAI_REMEDIATION_REGISTER_AR.md#L568) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L578) | عنوان Markdown (H3) | الحدود والمتبقي | 578 | [SRC-62CE5126F9-L000578](OMARAI_REMEDIATION_REGISTER_AR.md#L578) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L590) | عنوان Markdown (H2) | OMR-SEARCH-003 — متانة تحليل موجز arXiv Atom — 8 نوفمبر 2026 | 590 | [SRC-62CE5126F9-L000590](OMARAI_REMEDIATION_REGISTER_AR.md#L590) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L631) | عنوان Markdown (H2) | OMR-SEARCH-004 — توجيه سؤال القدرة الذي يتضمن طلب بحث فعلي — 8 نوفمبر 2026 | 631 | [SRC-62CE5126F9-L000631](OMARAI_REMEDIATION_REGISTER_AR.md#L631) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L637) | عنوان Markdown (H3) | العيب المثبت والمعالجة | 637 | [SRC-62CE5126F9-L000637](OMARAI_REMEDIATION_REGISTER_AR.md#L637) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L643) | عنوان Markdown (H3) | دليل الاختبار والحدود | 643 | [SRC-62CE5126F9-L000643](OMARAI_REMEDIATION_REGISTER_AR.md#L643) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L650) | عنوان Markdown (H2) | OMR-SEARCH-005 — الفصل بين الموقع الجغرافي وطلب رابط موقع ويب — 8 نوفمبر 2026 | 650 | [SRC-62CE5126F9-L000650](OMARAI_REMEDIATION_REGISTER_AR.md#L650) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L670) | عنوان Markdown (H2) | SEARCH-QUALITY-002 — سلامة موصلات البحث وحفظ اتفاق المزودين — 8 نوفمبر 2026 | 670 | [SRC-62CE5126F9-L000670](OMARAI_REMEDIATION_REGISTER_AR.md#L670) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L674) | عنوان Markdown (H3) | العيوب المثبتة | 674 | [SRC-62CE5126F9-L000674](OMARAI_REMEDIATION_REGISTER_AR.md#L674) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L680) | عنوان Markdown (H3) | الإصلاح | 680 | [SRC-62CE5126F9-L000680](OMARAI_REMEDIATION_REGISTER_AR.md#L680) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L689) | عنوان Markdown (H3) | الاختبارات والتحقق | 689 | [SRC-62CE5126F9-L000689](OMARAI_REMEDIATION_REGISTER_AR.md#L689) |
-| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L695) | عنوان Markdown (H3) | الحدود | 695 | [SRC-62CE5126F9-L000695](OMARAI_REMEDIATION_REGISTER_AR.md#L695) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L55) | عنوان Markdown (H2) | تحديث نواة HTTP ingress وحدود الذاكرة — 30 أكتوبر 2026 | 55 | [SRC-62CE5126F9-L000055](OMARAI_REMEDIATION_REGISTER_AR.md#L55) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L58) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | NOT_DEPLOYED | 58 | [SRC-62CE5126F9-L000058](OMARAI_REMEDIATION_REGISTER_AR.md#L58) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L59) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_MAX_CONCURRENT_HTTP_CONNECTIONS | 59 | [SRC-62CE5126F9-L000059](OMARAI_REMEDIATION_REGISTER_AR.md#L59) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L63) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | NOT_RUN | 63 | [SRC-62CE5126F9-L000063](OMARAI_REMEDIATION_REGISTER_AR.md#L63) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L66) | عنوان Markdown (H2) | تحديث تنفيذي — حواجز ساعات الخدمات الحكومية وحالة إكمال البحث — 28 أكتوبر 2026 | 66 | [SRC-62CE5126F9-L000066](OMARAI_REMEDIATION_REGISTER_AR.md#L66) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L76) | عنوان Markdown (H1) | سجل الإغلاق الهندسي المركزي لمشروع Omarai | 76 | [SRC-62CE5126F9-L000076](OMARAI_REMEDIATION_REGISTER_AR.md#L76) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L78) | عنوان Markdown (H2) | إصلاح فهم السياق والمتابعة وتخطيط البحث — 27 أكتوبر 2026 | 78 | [SRC-62CE5126F9-L000078](OMARAI_REMEDIATION_REGISTER_AR.md#L78) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L94) | عنوان Markdown (H2) | تحديث تشخيص البحث المعمّق — 27 أكتوبر 2026 | 94 | [SRC-62CE5126F9-L000094](OMARAI_REMEDIATION_REGISTER_AR.md#L94) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L97) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | HOSTED_RETEST_PENDING | 97 | [SRC-62CE5126F9-L000097](OMARAI_REMEDIATION_REGISTER_AR.md#L97) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L107) | عنوان Markdown (H2) | تحديث قبول الاستضافة — 27 أكتوبر 2026، تشغيل متصفح محفوظ | 107 | [SRC-62CE5126F9-L000107](OMARAI_REMEDIATION_REGISTER_AR.md#L107) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L114) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | HOST_CONFIGURATION_PENDING | 114 | [SRC-62CE5126F9-L000114](OMARAI_REMEDIATION_REGISTER_AR.md#L114) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L114) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | PUBLIC_OMARAI_BUILD_SHA | 114 | [SRC-62CE5126F9-L000114](OMARAI_REMEDIATION_REGISTER_AR.md#L114) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L119) | عنوان Markdown (H2) | تحديث تنفيذي — 27 أكتوبر 2026: إصلاح مسار هوية البناء على SnapDeploy | 119 | [SRC-62CE5126F9-L000119](OMARAI_REMEDIATION_REGISTER_AR.md#L119) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L122) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_BUILD_SHA | 122 | [SRC-62CE5126F9-L000122](OMARAI_REMEDIATION_REGISTER_AR.md#L122) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L128) | عنوان Markdown (H2) | تحديث تنفيذي — 27 أكتوبر 2026، بعد دمج PR #95 وإعادة فحص الاستضافة | 128 | [SRC-62CE5126F9-L000128](OMARAI_REMEDIATION_REGISTER_AR.md#L128) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L130) | عنوان Markdown (H3) | الحالة المثبتة بعد الإغلاق | 130 | [SRC-62CE5126F9-L000130](OMARAI_REMEDIATION_REGISTER_AR.md#L130) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L136) | عنوان Markdown (H3) | نتيجة القبول الحي المحدود | 136 | [SRC-62CE5126F9-L000136](OMARAI_REMEDIATION_REGISTER_AR.md#L136) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L142) | عنوان Markdown (H3) | إجراء الإغلاق التالي | 142 | [SRC-62CE5126F9-L000142](OMARAI_REMEDIATION_REGISTER_AR.md#L142) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L147) | عنوان Markdown (H2) | تحديث تنفيذي — 26 أكتوبر 2026، بعد دمج PR #92 والتحقق من CI | 147 | [SRC-62CE5126F9-L000147](OMARAI_REMEDIATION_REGISTER_AR.md#L147) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L149) | عنوان Markdown (H3) | خط الأساس والحالة المثبتة | 149 | [SRC-62CE5126F9-L000149](OMARAI_REMEDIATION_REGISTER_AR.md#L149) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L155) | عنوان Markdown (H3) | نتائج المعالجة | 155 | [SRC-62CE5126F9-L000155](OMARAI_REMEDIATION_REGISTER_AR.md#L155) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L162) | عنوان Markdown (H3) | حدود الدليل والبوابات المفتوحة | 162 | [SRC-62CE5126F9-L000162](OMARAI_REMEDIATION_REGISTER_AR.md#L162) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L170) | عنوان Markdown (H2) | الحالة المرجعية بعد الجلسة 1 — 23 أكتوبر 2026 | 170 | [SRC-62CE5126F9-L000170](OMARAI_REMEDIATION_REGISTER_AR.md#L170) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L177) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | NOT_CONFIRMED | 177 | [SRC-62CE5126F9-L000177](OMARAI_REMEDIATION_REGISTER_AR.md#L177) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L188) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_POST_MERGE_VERIFICATION_2026 | 188 | [SRC-62CE5126F9-L000188](OMARAI_REMEDIATION_REGISTER_AR.md#L188) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L189) | عنوان Markdown (H2) | الحالة المرجعية بعد PR #81 — 23 أكتوبر 2026 | 189 | [SRC-62CE5126F9-L000189](OMARAI_REMEDIATION_REGISTER_AR.md#L189) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L207) | عنوان Markdown (H2) | دليل الاختبارات وحالة رأس PR — لقطة تاريخية قبل الدمج | 207 | [SRC-62CE5126F9-L000207](OMARAI_REMEDIATION_REGISTER_AR.md#L207) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L211) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | GITHUB_SHA | 211 | [SRC-62CE5126F9-L000211](OMARAI_REMEDIATION_REGISTER_AR.md#L211) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L215) | عنوان Markdown (H2) | معاني الحالات | 215 | [SRC-62CE5126F9-L000215](OMARAI_REMEDIATION_REGISTER_AR.md#L215) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L223) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | NOT_REQUIRED | 223 | [SRC-62CE5126F9-L000223](OMARAI_REMEDIATION_REGISTER_AR.md#L223) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L224) | عنوان Markdown (H2) | A. سجل الأخطاء والجذور | 224 | [SRC-62CE5126F9-L000224](OMARAI_REMEDIATION_REGISTER_AR.md#L224) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L237) | عنوان Markdown (H2) | B. العيوب الأمنية والتشغيلية | 237 | [SRC-62CE5126F9-L000237](OMARAI_REMEDIATION_REGISTER_AR.md#L237) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L246) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | DOCUMENTED_IN | 246 | [SRC-62CE5126F9-L000246](OMARAI_REMEDIATION_REGISTER_AR.md#L246) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L252) | عنوان Markdown (H2) | C. فجوات الاختبار والجودة | 252 | [SRC-62CE5126F9-L000252](OMARAI_REMEDIATION_REGISTER_AR.md#L252) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L266) | عنوان Markdown (H2) | D. التداخلات والفروع | 266 | [SRC-62CE5126F9-L000266](OMARAI_REMEDIATION_REGISTER_AR.md#L266) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L271) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | CLOSED_AS_SUPERSEDED | 271 | [SRC-62CE5126F9-L000271](OMARAI_REMEDIATION_REGISTER_AR.md#L271) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L276) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | FIXED_PROCESS | 276 | [SRC-62CE5126F9-L000276](OMARAI_REMEDIATION_REGISTER_AR.md#L276) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L278) | عنوان Markdown (H3) | سجل مختصر لحالة طلبات الدمج ذات الصلة — 23 أكتوبر 2026 | 278 | [SRC-62CE5126F9-L000278](OMARAI_REMEDIATION_REGISTER_AR.md#L278) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L288) | عنوان Markdown (H2) | E. الوثائق والمكونات غير الضرورية | 288 | [SRC-62CE5126F9-L000288](OMARAI_REMEDIATION_REGISTER_AR.md#L288) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L293) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_TEST_EVIDENCE_MATRIX_AR | 293 | [SRC-62CE5126F9-L000293](OMARAI_REMEDIATION_REGISTER_AR.md#L293) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L294) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | UPDATED_IN | 294 | [SRC-62CE5126F9-L000294](OMARAI_REMEDIATION_REGISTER_AR.md#L294) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L297) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_GITHUB_REF | 297 | [SRC-62CE5126F9-L000297](OMARAI_REMEDIATION_REGISTER_AR.md#L297) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L298) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | GITHUB_BLOB_BASE | 298 | [SRC-62CE5126F9-L000298](OMARAI_REMEDIATION_REGISTER_AR.md#L298) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L301) | عنوان Markdown (H2) | E1. حالة واجهة الاستخدام المستقلة | 301 | [SRC-62CE5126F9-L000301](OMARAI_REMEDIATION_REGISTER_AR.md#L301) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L307) | عنوان Markdown (H2) | F. ملخص بوابات الإغلاق | 307 | [SRC-62CE5126F9-L000307](OMARAI_REMEDIATION_REGISTER_AR.md#L307) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L309) | عنوان Markdown (H3) | مغلق ومختبر على main | 309 | [SRC-62CE5126F9-L000309](OMARAI_REMEDIATION_REGISTER_AR.md#L309) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L314) | عنوان Markdown (H3) | مدمج ومختبر آليًا عبر PR #76 | 314 | [SRC-62CE5126F9-L000314](OMARAI_REMEDIATION_REGISTER_AR.md#L314) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L325) | عنوان Markdown (H3) | ما يتطلب بيئة فعلية ولا يمكن إغلاقه من الكود وحده | 325 | [SRC-62CE5126F9-L000325](OMARAI_REMEDIATION_REGISTER_AR.md#L325) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L336) | عنوان Markdown (H2) | G. قاعدة عدم الإغلاق الشكلي | 336 | [SRC-62CE5126F9-L000336](OMARAI_REMEDIATION_REGISTER_AR.md#L336) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L341) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | HOSTED_SMOKE | 341 | [SRC-62CE5126F9-L000341](OMARAI_REMEDIATION_REGISTER_AR.md#L341) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L342) | عنوان Markdown (H2) | H. نتائج اختبار البحث الحي — 26 أكتوبر 2026 | 342 | [SRC-62CE5126F9-L000342](OMARAI_REMEDIATION_REGISTER_AR.md#L342) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L348) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | HOSTED_RETEST_NOT_RUN | 348 | [SRC-62CE5126F9-L000348](OMARAI_REMEDIATION_REGISTER_AR.md#L348) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L351) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | HOSTED_TEST_FAILED | 351 | [SRC-62CE5126F9-L000351](OMARAI_REMEDIATION_REGISTER_AR.md#L351) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L359) | عنوان Markdown (H2) | تحديث تنفيذي — 28 أكتوبر 2026: الاسترجاع الموجّه وسجل تتبع الاستشهادات | 359 | [SRC-62CE5126F9-L000359](OMARAI_REMEDIATION_REGISTER_AR.md#L359) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L363) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | CI_PENDING | 363 | [SRC-62CE5126F9-L000363](OMARAI_REMEDIATION_REGISTER_AR.md#L363) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L363) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | CODE_ADDED | 363 | [SRC-62CE5126F9-L000363](OMARAI_REMEDIATION_REGISTER_AR.md#L363) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L367) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | NOT_ESTABLISHED | 367 | [SRC-62CE5126F9-L000367](OMARAI_REMEDIATION_REGISTER_AR.md#L367) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L369) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_AGENTIC_RAG_ROADMAP_AR | 369 | [SRC-62CE5126F9-L000369](OMARAI_REMEDIATION_REGISTER_AR.md#L369) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L376) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | NOT_TESTED | 376 | [SRC-62CE5126F9-L000376](OMARAI_REMEDIATION_REGISTER_AR.md#L376) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L380) | عنوان Markdown (H2) | تحديث تنفيذي — 28 أكتوبر 2026: حواجز قبول الأدلة الخاصة بالمهمة | 380 | [SRC-62CE5126F9-L000380](OMARAI_REMEDIATION_REGISTER_AR.md#L380) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L397) | عنوان Markdown (H2) | تحديث تنفيذي — 28 أكتوبر 2026: فهم الطلب والسياق وتخطيط الأدوات | 397 | [SRC-62CE5126F9-L000397](OMARAI_REMEDIATION_REGISTER_AR.md#L397) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L410) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_NATURAL_LANGUAGE_UNDERSTANDING_AR | 410 | [SRC-62CE5126F9-L000410](OMARAI_REMEDIATION_REGISTER_AR.md#L410) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L411) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | HOSTED_ACCEPTANCE | 411 | [SRC-62CE5126F9-L000411](OMARAI_REMEDIATION_REGISTER_AR.md#L411) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L416) | عنوان Markdown (H2) | تحديث تنفيذي — 28 أكتوبر 2026: مصفوفة الاستدلال وتشخيص تنفيذ الأدوات | 416 | [SRC-62CE5126F9-L000416](OMARAI_REMEDIATION_REGISTER_AR.md#L416) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L430) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | MASTER_INDEX | 430 | [SRC-62CE5126F9-L000430](OMARAI_REMEDIATION_REGISTER_AR.md#L430) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L430) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | SOURCE_LINES_007 | 430 | [SRC-62CE5126F9-L000430](OMARAI_REMEDIATION_REGISTER_AR.md#L430) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L436) | عنوان Markdown (H2) | تحديث تنفيذ — 29 أكتوبر 2026: القياس الكمي والمقارنة بخط أساس | 436 | [SRC-62CE5126F9-L000436](OMARAI_REMEDIATION_REGISTER_AR.md#L436) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L454) | عنوان Markdown (H2) | متابعة إغلاق OMR-EVAL — 29 أكتوبر 2026 (تحديث الدليل بعد CI) | 454 | [SRC-62CE5126F9-L000454](OMARAI_REMEDIATION_REGISTER_AR.md#L454) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L467) | عنوان Markdown (H2) | OMR-LIVE-EVAL-001 — حجب قبول التشغيل الحي — 29 أكتوبر 2026 | 467 | [SRC-62CE5126F9-L000467](OMARAI_REMEDIATION_REGISTER_AR.md#L467) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L474) | عنوان Markdown (H2) | تحديث التحقق على PR #125 — 29 أكتوبر 2026 | 474 | [SRC-62CE5126F9-L000474](OMARAI_REMEDIATION_REGISTER_AR.md#L474) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L484) | عنوان Markdown (H2) | تصحيح حالة التقييم بعد دمج PR #125 — 29 أكتوبر 2026 | 484 | [SRC-62CE5126F9-L000484](OMARAI_REMEDIATION_REGISTER_AR.md#L484) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L491) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | NOT_MEASURED | 491 | [SRC-62CE5126F9-L000491](OMARAI_REMEDIATION_REGISTER_AR.md#L491) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L494) | عنوان Markdown (H2) | تحديث حاكم — تحقق حي بعد دمج مجموعة التقييم — 29 أكتوبر 2026 | 494 | [SRC-62CE5126F9-L000494](OMARAI_REMEDIATION_REGISTER_AR.md#L494) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L510) | عنوان Markdown (H2) | مصالحة حاكمة لحالة المشروع والاتفاقات — 6 نوفمبر 2026 | 510 | [SRC-62CE5126F9-L000510](OMARAI_REMEDIATION_REGISTER_AR.md#L510) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L514) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_PROJECT_STATUS_AND_DECISIONS_AR | 514 | [SRC-62CE5126F9-L000514](OMARAI_REMEDIATION_REGISTER_AR.md#L514) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L515) | عنوان Markdown (H3) | قرارات المنتج التي يجب ألا تنحرف عنها الإصلاحات | 515 | [SRC-62CE5126F9-L000515](OMARAI_REMEDIATION_REGISTER_AR.md#L515) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L522) | عنوان Markdown (H3) | ما دخل main | 522 | [SRC-62CE5126F9-L000522](OMARAI_REMEDIATION_REGISTER_AR.md#L522) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L529) | عنوان Markdown (H3) | التغييرات المفتوحة وغير المنسوبة إلى main | 529 | [SRC-62CE5126F9-L000529](OMARAI_REMEDIATION_REGISTER_AR.md#L529) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L536) | عنوان Markdown (H3) | المخاطر والقبول المعلق | 536 | [SRC-62CE5126F9-L000536](OMARAI_REMEDIATION_REGISTER_AR.md#L536) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L542) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | NOT_IMPLEMENTED | 542 | [SRC-62CE5126F9-L000542](OMARAI_REMEDIATION_REGISTER_AR.md#L542) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L548) | عنوان Markdown (H2) | OMR-SEARCH-002 — هوية موفري البحث الأكاديمي ومصادقة OpenAlex — 8 نوفمبر 2026 | 548 | [SRC-62CE5126F9-L000548](OMARAI_REMEDIATION_REGISTER_AR.md#L548) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L555) | عنوان Markdown (H3) | العيب المثبت | 555 | [SRC-62CE5126F9-L000555](OMARAI_REMEDIATION_REGISTER_AR.md#L555) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L559) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OPENALEX_API_KEY | 559 | [SRC-62CE5126F9-L000559](OMARAI_REMEDIATION_REGISTER_AR.md#L559) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L561) | عنوان Markdown (H3) | المعالجة | 561 | [SRC-62CE5126F9-L000561](OMARAI_REMEDIATION_REGISTER_AR.md#L561) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L566) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OPENALEX_MAILTO | 566 | [SRC-62CE5126F9-L000566](OMARAI_REMEDIATION_REGISTER_AR.md#L566) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L568) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | CROSSREF_MAILTO | 568 | [SRC-62CE5126F9-L000568](OMARAI_REMEDIATION_REGISTER_AR.md#L568) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L569) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | RESEARCH_CONNECTORS_AR | 569 | [SRC-62CE5126F9-L000569](OMARAI_REMEDIATION_REGISTER_AR.md#L569) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L570) | عنوان Markdown (H3) | دليل الاختبار | 570 | [SRC-62CE5126F9-L000570](OMARAI_REMEDIATION_REGISTER_AR.md#L570) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L580) | عنوان Markdown (H3) | الحدود والمتبقي | 580 | [SRC-62CE5126F9-L000580](OMARAI_REMEDIATION_REGISTER_AR.md#L580) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L592) | عنوان Markdown (H2) | OMR-SEARCH-003 — متانة تحليل موجز arXiv Atom — 8 نوفمبر 2026 | 592 | [SRC-62CE5126F9-L000592](OMARAI_REMEDIATION_REGISTER_AR.md#L592) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L633) | عنوان Markdown (H2) | OMR-SEARCH-004 — توجيه سؤال القدرة الذي يتضمن طلب بحث فعلي — 8 نوفمبر 2026 | 633 | [SRC-62CE5126F9-L000633](OMARAI_REMEDIATION_REGISTER_AR.md#L633) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L639) | عنوان Markdown (H3) | العيب المثبت والمعالجة | 639 | [SRC-62CE5126F9-L000639](OMARAI_REMEDIATION_REGISTER_AR.md#L639) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L645) | عنوان Markdown (H3) | دليل الاختبار والحدود | 645 | [SRC-62CE5126F9-L000645](OMARAI_REMEDIATION_REGISTER_AR.md#L645) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L652) | عنوان Markdown (H2) | OMR-SEARCH-005 — الفصل بين الموقع الجغرافي وطلب رابط موقع ويب — 8 نوفمبر 2026 | 652 | [SRC-62CE5126F9-L000652](OMARAI_REMEDIATION_REGISTER_AR.md#L652) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L672) | عنوان Markdown (H2) | SEARCH-QUALITY-002 — سلامة موصلات البحث وحفظ اتفاق المزودين — 8 نوفمبر 2026 | 672 | [SRC-62CE5126F9-L000672](OMARAI_REMEDIATION_REGISTER_AR.md#L672) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L676) | عنوان Markdown (H3) | العيوب المثبتة | 676 | [SRC-62CE5126F9-L000676](OMARAI_REMEDIATION_REGISTER_AR.md#L676) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L682) | عنوان Markdown (H3) | الإصلاح | 682 | [SRC-62CE5126F9-L000682](OMARAI_REMEDIATION_REGISTER_AR.md#L682) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L691) | عنوان Markdown (H3) | الاختبارات والتحقق | 691 | [SRC-62CE5126F9-L000691](OMARAI_REMEDIATION_REGISTER_AR.md#L691) |
+| [docs/OMARAI_REMEDIATION_REGISTER_AR.md](OMARAI_REMEDIATION_REGISTER_AR.md#L697) | عنوان Markdown (H3) | الحدود | 697 | [SRC-62CE5126F9-L000697](OMARAI_REMEDIATION_REGISTER_AR.md#L697) |
 | [docs/OMARAI_REQUIREMENTS_REGISTER.md](OMARAI_REQUIREMENTS_REGISTER.md#L1) | عنوان Markdown (H1) | Omarai — سجل المتطلبات الأساسية الأولي | 1 | [SRC-B9C3015420-L000001](OMARAI_REQUIREMENTS_REGISTER.md#L1) |
 | [docs/OMARAI_REQUIREMENTS_REGISTER.md](OMARAI_REQUIREMENTS_REGISTER.md#L6) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_SKILL_WORKFLOW_AGENT_ARCHITECTURE_AR | 6 | [SRC-B9C3015420-L000006](OMARAI_REQUIREMENTS_REGISTER.md#L6) |
 | [docs/OMARAI_REQUIREMENTS_REGISTER.md](OMARAI_REQUIREMENTS_REGISTER.md#L7) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_POST_MERGE_VERIFICATION_2026 | 7 | [SRC-B9C3015420-L000007](OMARAI_REQUIREMENTS_REGISTER.md#L7) |
@@ -4536,6 +4551,7 @@
 | [tests/test_postgres_store.py](../tests/test_postgres_store.py#L3) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_TEST_DATABASE_URL | 3 | [SRC-851E7A87D6-L000003](../tests/test_postgres_store.py#L3) |
 | [tests/test_prospects_dashboard.py](../tests/test_prospects_dashboard.py#L17) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_ALLOW_LOOPBACK_AUTH | 17 | [SRC-8AC00E92F4-L000017](../tests/test_prospects_dashboard.py#L17) |
 | [tests/test_prospects_dashboard.py](../tests/test_prospects_dashboard.py#L18) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_PUBLIC_DEPLOYMENT | 18 | [SRC-8AC00E92F4-L000018](../tests/test_prospects_dashboard.py#L18) |
+| [tests/test_prospects_ui_regressions.py](../tests/test_prospects_ui_regressions.py#L81) | مسار API/واجهة محتمل | /api/session/logout | 81 | [SRC-3F58489BE1-L000081](../tests/test_prospects_ui_regressions.py#L81) |
 | [tests/test_proxy_origin.py](../tests/test_proxy_origin.py#L11) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | PUBLIC_NAME | 11 | [SRC-B106ADC5EF-L000011](../tests/test_proxy_origin.py#L11) |
 | [tests/test_proxy_origin.py](../tests/test_proxy_origin.py#L15) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_PUBLIC_DEPLOYMENT | 15 | [SRC-B106ADC5EF-L000015](../tests/test_proxy_origin.py#L15) |
 | [tests/test_proxy_origin.py](../tests/test_proxy_origin.py#L16) | اسم ثابت/إعداد بصيغة UPPER_SNAKE_CASE | OMARAI_ACCESS_TOKEN | 16 | [SRC-B106ADC5EF-L000016](../tests/test_proxy_origin.py#L16) |
@@ -4741,147 +4757,151 @@
 | [web/agent.html](../web/agent.html#L102) | دالة JavaScript/TypeScript | apiHeaders | 102 | [SRC-DE7EABE998-L000102](../web/agent.html#L102) |
 | [web/agent.html](../web/agent.html#L103) | متغير JavaScript/TypeScript | history | 103 | [SRC-DE7EABE998-L000103](../web/agent.html#L103) |
 | [web/agent.html](../web/agent.html#L104) | متغير JavaScript/TypeScript | busy | 104 | [SRC-DE7EABE998-L000104](../web/agent.html#L104) |
-| [web/agent.html](../web/agent.html#L105) | متغير JavaScript/TypeScript | activeMode | 105 | [SRC-DE7EABE998-L000105](../web/agent.html#L105) |
-| [web/agent.html](../web/agent.html#L106) | متغير JavaScript/TypeScript | modeLabels | 106 | [SRC-DE7EABE998-L000106](../web/agent.html#L106) |
-| [web/agent.html](../web/agent.html#L107) | دالة JavaScript/TypeScript | escapeHtml | 107 | [SRC-DE7EABE998-L000107](../web/agent.html#L107) |
-| [web/agent.html](../web/agent.html#L108) | دالة JavaScript/TypeScript | answerMarkup | 108 | [SRC-DE7EABE998-L000108](../web/agent.html#L108) |
-| [web/agent.html](../web/agent.html#L109) | متغير JavaScript/TypeScript | escaped | 109 | [SRC-DE7EABE998-L000109](../web/agent.html#L109) |
-| [web/agent.html](../web/agent.html#L119) | دالة JavaScript/TypeScript | setStatus | 119 | [SRC-DE7EABE998-L000119](../web/agent.html#L119) |
-| [web/agent.html](../web/agent.html#L120) | دالة JavaScript/TypeScript | modeName | 120 | [SRC-DE7EABE998-L000120](../web/agent.html#L120) |
-| [web/agent.html](../web/agent.html#L121) | دالة JavaScript/TypeScript | safeSourceUrl | 121 | [SRC-DE7EABE998-L000121](../web/agent.html#L121) |
-| [web/agent.html](../web/agent.html#L123) | متغير JavaScript/TypeScript | parsed | 123 | [SRC-DE7EABE998-L000123](../web/agent.html#L123) |
-| [web/agent.html](../web/agent.html#L128) | دالة JavaScript/TypeScript | renderSource | 128 | [SRC-DE7EABE998-L000128](../web/agent.html#L128) |
-| [web/agent.html](../web/agent.html#L130) | متغير JavaScript/TypeScript | url | 130 | [SRC-DE7EABE998-L000130](../web/agent.html#L130) |
-| [web/agent.html](../web/agent.html#L131) | متغير JavaScript/TypeScript | title | 131 | [SRC-DE7EABE998-L000131](../web/agent.html#L131) |
-| [web/agent.html](../web/agent.html#L132) | متغير JavaScript/TypeScript | tags | 132 | [SRC-DE7EABE998-L000132](../web/agent.html#L132) |
-| [web/agent.html](../web/agent.html#L134) | متغير JavaScript/TypeScript | fetchStatus | 134 | [SRC-DE7EABE998-L000134](../web/agent.html#L134) |
-| [web/agent.html](../web/agent.html#L151) | متغير JavaScript/TypeScript | providers | 151 | [SRC-DE7EABE998-L000151](../web/agent.html#L151) |
-| [web/agent.html](../web/agent.html#L157) | متغير JavaScript/TypeScript | demandType | 157 | [SRC-DE7EABE998-L000157](../web/agent.html#L157) |
-| [web/agent.html](../web/agent.html#L158) | متغير JavaScript/TypeScript | demandLabels | 158 | [SRC-DE7EABE998-L000158](../web/agent.html#L158) |
-| [web/agent.html](../web/agent.html#L159) | متغير JavaScript/TypeScript | demandLabel | 159 | [SRC-DE7EABE998-L000159](../web/agent.html#L159) |
-| [web/agent.html](../web/agent.html#L162) | متغير JavaScript/TypeScript | heading | 162 | [SRC-DE7EABE998-L000162](../web/agent.html#L162) |
-| [web/agent.html](../web/agent.html#L165) | دالة JavaScript/TypeScript | renderReport | 165 | [SRC-DE7EABE998-L000165](../web/agent.html#L165) |
-| [web/agent.html](../web/agent.html#L166) | متغير JavaScript/TypeScript | r | 166 | [SRC-DE7EABE998-L000166](../web/agent.html#L166) |
-| [web/agent.html](../web/agent.html#L167) | متغير JavaScript/TypeScript | completion | 167 | [SRC-DE7EABE998-L000167](../web/agent.html#L167) |
-| [web/agent.html](../web/agent.html#L169) | متغير JavaScript/TypeScript | completionStatusLabels | 169 | [SRC-DE7EABE998-L000169](../web/agent.html#L169) |
-| [web/agent.html](../web/agent.html#L183) | متغير JavaScript/TypeScript | completionPhaseLabels | 183 | [SRC-DE7EABE998-L000183](../web/agent.html#L183) |
-| [web/agent.html](../web/agent.html#L188) | متغير JavaScript/TypeScript | completionStateLabels | 188 | [SRC-DE7EABE998-L000188](../web/agent.html#L188) |
-| [web/agent.html](../web/agent.html#L202) | متغير JavaScript/TypeScript | completionSummary | 202 | [SRC-DE7EABE998-L000202](../web/agent.html#L202) |
-| [web/agent.html](../web/agent.html#L205) | متغير JavaScript/TypeScript | completionPhaseRows | 205 | [SRC-DE7EABE998-L000205](../web/agent.html#L205) |
-| [web/agent.html](../web/agent.html#L208) | متغير JavaScript/TypeScript | completionCounters | 208 | [SRC-DE7EABE998-L000208](../web/agent.html#L208) |
-| [web/agent.html](../web/agent.html#L209) | متغير JavaScript/TypeScript | completionCounterRows | 209 | [SRC-DE7EABE998-L000209](../web/agent.html#L209) |
-| [web/agent.html](../web/agent.html#L224) | متغير JavaScript/TypeScript | completionCounterHtml | 224 | [SRC-DE7EABE998-L000224](../web/agent.html#L224) |
-| [web/agent.html](../web/agent.html#L225) | متغير JavaScript/TypeScript | consistency | 225 | [SRC-DE7EABE998-L000225](../web/agent.html#L225) |
-| [web/agent.html](../web/agent.html#L226) | متغير JavaScript/TypeScript | consistencyLabels | 226 | [SRC-DE7EABE998-L000226](../web/agent.html#L226) |
-| [web/agent.html](../web/agent.html#L227) | متغير JavaScript/TypeScript | consistencyHtml | 227 | [SRC-DE7EABE998-L000227](../web/agent.html#L227) |
-| [web/agent.html](../web/agent.html#L228) | متغير JavaScript/TypeScript | completionDetailsHtml | 228 | [SRC-DE7EABE998-L000228](../web/agent.html#L228) |
-| [web/agent.html](../web/agent.html#L231) | متغير JavaScript/TypeScript | e | 231 | [SRC-DE7EABE998-L000231](../web/agent.html#L231) |
-| [web/agent.html](../web/agent.html#L232) | متغير JavaScript/TypeScript | sources | 232 | [SRC-DE7EABE998-L000232](../web/agent.html#L232) |
-| [web/agent.html](../web/agent.html#L233) | متغير JavaScript/TypeScript | researchErrorOutcome | 233 | [SRC-DE7EABE998-L000233](../web/agent.html#L233) |
-| [web/agent.html](../web/agent.html#L234) | متغير JavaScript/TypeScript | lead | 234 | [SRC-DE7EABE998-L000234](../web/agent.html#L234) |
-| [web/agent.html](../web/agent.html#L235) | متغير JavaScript/TypeScript | leadResearchIncomplete | 235 | [SRC-DE7EABE998-L000235](../web/agent.html#L235) |
-| [web/agent.html](../web/agent.html#L236) | متغير JavaScript/TypeScript | leadSignalCount | 236 | [SRC-DE7EABE998-L000236](../web/agent.html#L236) |
-| [web/agent.html](../web/agent.html#L237) | متغير JavaScript/TypeScript | noQualifiedLeads | 237 | [SRC-DE7EABE998-L000237](../web/agent.html#L237) |
-| [web/agent.html](../web/agent.html#L238) | متغير JavaScript/TypeScript | scoreLabel | 238 | [SRC-DE7EABE998-L000238](../web/agent.html#L238) |
-| [web/agent.html](../web/agent.html#L239) | متغير JavaScript/TypeScript | metrics | 239 | [SRC-DE7EABE998-L000239](../web/agent.html#L239) |
-| [web/agent.html](../web/agent.html#L250) | متغير JavaScript/TypeScript | metricHtml | 250 | [SRC-DE7EABE998-L000250](../web/agent.html#L250) |
-| [web/agent.html](../web/agent.html#L251) | متغير JavaScript/TypeScript | operationalMetrics | 251 | [SRC-DE7EABE998-L000251](../web/agent.html#L251) |
-| [web/agent.html](../web/agent.html#L262) | متغير JavaScript/TypeScript | operationalHtml | 262 | [SRC-DE7EABE998-L000262](../web/agent.html#L262) |
-| [web/agent.html](../web/agent.html#L263) | متغير JavaScript/TypeScript | connectors | 263 | [SRC-DE7EABE998-L000263](../web/agent.html#L263) |
-| [web/agent.html](../web/agent.html#L264) | متغير JavaScript/TypeScript | connectorDetails | 264 | [SRC-DE7EABE998-L000264](../web/agent.html#L264) |
-| [web/agent.html](../web/agent.html#L265) | متغير JavaScript/TypeScript | integrity | 265 | [SRC-DE7EABE998-L000265](../web/agent.html#L265) |
-| [web/agent.html](../web/agent.html#L266) | متغير JavaScript/TypeScript | integrityNumbers | 266 | [SRC-DE7EABE998-L000266](../web/agent.html#L266) |
-| [web/agent.html](../web/agent.html#L267) | متغير JavaScript/TypeScript | integrityTargets | 267 | [SRC-DE7EABE998-L000267](../web/agent.html#L267) |
-| [web/agent.html](../web/agent.html#L268) | متغير JavaScript/TypeScript | requirementEvidence | 268 | [SRC-DE7EABE998-L000268](../web/agent.html#L268) |
-| [web/agent.html](../web/agent.html#L269) | متغير JavaScript/TypeScript | ids | 269 | [SRC-DE7EABE998-L000269](../web/agent.html#L269) |
-| [web/agent.html](../web/agent.html#L269) | متغير JavaScript/TypeScript | qids | 269 | [SRC-DE7EABE998-L000269](../web/agent.html#L269) |
-| [web/agent.html](../web/agent.html#L269) | متغير JavaScript/TypeScript | requirementEvidenceHtml | 269 | [SRC-DE7EABE998-L000269](../web/agent.html#L269) |
-| [web/agent.html](../web/agent.html#L269) | متغير JavaScript/TypeScript | statusText | 269 | [SRC-DE7EABE998-L000269](../web/agent.html#L269) |
-| [web/agent.html](../web/agent.html#L270) | متغير JavaScript/TypeScript | citationNumericSupport | 270 | [SRC-DE7EABE998-L000270](../web/agent.html#L270) |
-| [web/agent.html](../web/agent.html#L271) | متغير JavaScript/TypeScript | citedNumberIssues | 271 | [SRC-DE7EABE998-L000271](../web/agent.html#L271) |
-| [web/agent.html](../web/agent.html#L272) | متغير JavaScript/TypeScript | citedNumberHtml | 272 | [SRC-DE7EABE998-L000272](../web/agent.html#L272) |
-| [web/agent.html](../web/agent.html#L273) | متغير JavaScript/TypeScript | valueDiscrepancies | 273 | [SRC-DE7EABE998-L000273](../web/agent.html#L273) |
-| [web/agent.html](../web/agent.html#L274) | متغير JavaScript/TypeScript | valueDimensionLabels | 274 | [SRC-DE7EABE998-L000274](../web/agent.html#L274) |
-| [web/agent.html](../web/agent.html#L275) | متغير JavaScript/TypeScript | valueDiscrepancyHtml | 275 | [SRC-DE7EABE998-L000275](../web/agent.html#L275) |
-| [web/agent.html](../web/agent.html#L276) | متغير JavaScript/TypeScript | citationAlignment | 276 | [SRC-DE7EABE998-L000276](../web/agent.html#L276) |
-| [web/agent.html](../web/agent.html#L277) | متغير JavaScript/TypeScript | weakCitationAlignment | 277 | [SRC-DE7EABE998-L000277](../web/agent.html#L277) |
-| [web/agent.html](../web/agent.html#L278) | متغير JavaScript/TypeScript | citationAlignmentHtml | 278 | [SRC-DE7EABE998-L000278](../web/agent.html#L278) |
-| [web/agent.html](../web/agent.html#L279) | متغير JavaScript/TypeScript | integrityScope | 279 | [SRC-DE7EABE998-L000279](../web/agent.html#L279) |
-| [web/agent.html](../web/agent.html#L280) | متغير JavaScript/TypeScript | integritySummary | 280 | [SRC-DE7EABE998-L000280](../web/agent.html#L280) |
-| [web/agent.html](../web/agent.html#L281) | متغير JavaScript/TypeScript | taskFulfillmentStatus | 281 | [SRC-DE7EABE998-L000281](../web/agent.html#L281) |
-| [web/agent.html](../web/agent.html#L282) | متغير JavaScript/TypeScript | taskFulfillmentText | 282 | [SRC-DE7EABE998-L000282](../web/agent.html#L282) |
-| [web/agent.html](../web/agent.html#L289) | متغير JavaScript/TypeScript | taskFulfillmentHtml | 289 | [SRC-DE7EABE998-L000289](../web/agent.html#L289) |
-| [web/agent.html](../web/agent.html#L290) | متغير JavaScript/TypeScript | coverageRepairStatus | 290 | [SRC-DE7EABE998-L000290](../web/agent.html#L290) |
-| [web/agent.html](../web/agent.html#L291) | متغير JavaScript/TypeScript | coverageRepairMessages | 291 | [SRC-DE7EABE998-L000291](../web/agent.html#L291) |
-| [web/agent.html](../web/agent.html#L301) | متغير JavaScript/TypeScript | coverageRepairHtml | 301 | [SRC-DE7EABE998-L000301](../web/agent.html#L301) |
-| [web/agent.html](../web/agent.html#L302) | متغير JavaScript/TypeScript | criterionGapResearch | 302 | [SRC-DE7EABE998-L000302](../web/agent.html#L302) |
-| [web/agent.html](../web/agent.html#L303) | متغير JavaScript/TypeScript | criterionGapResearchStatus | 303 | [SRC-DE7EABE998-L000303](../web/agent.html#L303) |
-| [web/agent.html](../web/agent.html#L304) | متغير JavaScript/TypeScript | criterionGapResearchMessages | 304 | [SRC-DE7EABE998-L000304](../web/agent.html#L304) |
-| [web/agent.html](../web/agent.html#L316) | متغير JavaScript/TypeScript | criterionGapResearchHtml | 316 | [SRC-DE7EABE998-L000316](../web/agent.html#L316) |
-| [web/agent.html](../web/agent.html#L317) | متغير JavaScript/TypeScript | claimLedger | 317 | [SRC-DE7EABE998-L000317](../web/agent.html#L317) |
-| [web/agent.html](../web/agent.html#L318) | متغير JavaScript/TypeScript | claimSegments | 318 | [SRC-DE7EABE998-L000318](../web/agent.html#L318) |
-| [web/agent.html](../web/agent.html#L319) | متغير JavaScript/TypeScript | claimSummary | 319 | [SRC-DE7EABE998-L000319](../web/agent.html#L319) |
-| [web/agent.html](../web/agent.html#L320) | متغير JavaScript/TypeScript | claimEvidenceHtml | 320 | [SRC-DE7EABE998-L000320](../web/agent.html#L320) |
-| [web/agent.html](../web/agent.html#L321) | متغير JavaScript/TypeScript | integrityHtml | 321 | [SRC-DE7EABE998-L000321](../web/agent.html#L321) |
-| [web/agent.html](../web/agent.html#L322) | متغير JavaScript/TypeScript | providerCounts | 322 | [SRC-DE7EABE998-L000322](../web/agent.html#L322) |
-| [web/agent.html](../web/agent.html#L323) | متغير JavaScript/TypeScript | providerHtml | 323 | [SRC-DE7EABE998-L000323](../web/agent.html#L323) |
-| [web/agent.html](../web/agent.html#L324) | متغير JavaScript/TypeScript | notes | 324 | [SRC-DE7EABE998-L000324](../web/agent.html#L324) |
-| [web/agent.html](../web/agent.html#L325) | متغير JavaScript/TypeScript | queryList | 325 | [SRC-DE7EABE998-L000325](../web/agent.html#L325) |
-| [web/agent.html](../web/agent.html#L326) | متغير JavaScript/TypeScript | details | 326 | [SRC-DE7EABE998-L000326](../web/agent.html#L326) |
-| [web/agent.html](../web/agent.html#L327) | متغير JavaScript/TypeScript | coverageText | 327 | [SRC-DE7EABE998-L000327](../web/agent.html#L327) |
-| [web/agent.html](../web/agent.html#L336) | متغير JavaScript/TypeScript | usableSourceCount | 336 | [SRC-DE7EABE998-L000336](../web/agent.html#L336) |
-| [web/agent.html](../web/agent.html#L337) | متغير JavaScript/TypeScript | attemptText | 337 | [SRC-DE7EABE998-L000337](../web/agent.html#L337) |
-| [web/agent.html](../web/agent.html#L346) | متغير JavaScript/TypeScript | qualityText | 346 | [SRC-DE7EABE998-L000346](../web/agent.html#L346) |
-| [web/agent.html](../web/agent.html#L347) | متغير JavaScript/TypeScript | reviewText | 347 | [SRC-DE7EABE998-L000347](../web/agent.html#L347) |
-| [web/agent.html](../web/agent.html#L348) | متغير JavaScript/TypeScript | diversityText | 348 | [SRC-DE7EABE998-L000348](../web/agent.html#L348) |
-| [web/agent.html](../web/agent.html#L349) | متغير JavaScript/TypeScript | reportNotes | 349 | [SRC-DE7EABE998-L000349](../web/agent.html#L349) |
-| [web/agent.html](../web/agent.html#L350) | متغير JavaScript/TypeScript | review | 350 | [SRC-DE7EABE998-L000350](../web/agent.html#L350) |
-| [web/agent.html](../web/agent.html#L353) | دالة JavaScript/TypeScript | addMessage | 353 | [SRC-DE7EABE998-L000353](../web/agent.html#L353) |
-| [web/agent.html](../web/agent.html#L354) | متغير JavaScript/TypeScript | welcome | 354 | [SRC-DE7EABE998-L000354](../web/agent.html#L354) |
-| [web/agent.html](../web/agent.html#L355) | متغير JavaScript/TypeScript | box | 355 | [SRC-DE7EABE998-L000355](../web/agent.html#L355) |
-| [web/agent.html](../web/agent.html#L356) | متغير JavaScript/TypeScript | who | 356 | [SRC-DE7EABE998-L000356](../web/agent.html#L356) |
-| [web/agent.html](../web/agent.html#L359) | متغير JavaScript/TypeScript | linkedQuestion | 359 | [SRC-DE7EABE998-L000359](../web/agent.html#L359) |
-| [web/agent.html](../web/agent.html#L361) | متغير JavaScript/TypeScript | context | 361 | [SRC-DE7EABE998-L000361](../web/agent.html#L361) |
-| [web/agent.html](../web/agent.html#L364) | متغير JavaScript/TypeScript | bubble | 364 | [SRC-DE7EABE998-L000364](../web/agent.html#L364) |
-| [web/agent.html](../web/agent.html#L366) | متغير JavaScript/TypeScript | notice | 366 | [SRC-DE7EABE998-L000366](../web/agent.html#L366) |
-| [web/agent.html](../web/agent.html#L376) | متغير JavaScript/TypeScript | report | 376 | [SRC-DE7EABE998-L000376](../web/agent.html#L376) |
-| [web/agent.html](../web/agent.html#L379) | متغير JavaScript/TypeScript | warning | 379 | [SRC-DE7EABE998-L000379](../web/agent.html#L379) |
-| [web/agent.html](../web/agent.html#L382) | متغير JavaScript/TypeScript | rawSources | 382 | [SRC-DE7EABE998-L000382](../web/agent.html#L382) |
-| [web/agent.html](../web/agent.html#L383) | متغير JavaScript/TypeScript | usableSources | 383 | [SRC-DE7EABE998-L000383](../web/agent.html#L383) |
-| [web/agent.html](../web/agent.html#L388) | متغير JavaScript/TypeScript | no | 388 | [SRC-DE7EABE998-L000388](../web/agent.html#L388) |
-| [web/agent.html](../web/agent.html#L395) | دالة JavaScript/TypeScript | setBusy | 395 | [SRC-DE7EABE998-L000395](../web/agent.html#L395) |
-| [web/agent.html](../web/agent.html#L396) | دالة JavaScript/TypeScript | ask | 396 | [SRC-DE7EABE998-L000396](../web/agent.html#L396) |
-| [web/agent.html](../web/agent.html#L397) | متغير JavaScript/TypeScript | q | 397 | [SRC-DE7EABE998-L000397](../web/agent.html#L397) |
-| [web/agent.html](../web/agent.html#L400) | متغير JavaScript/TypeScript | pending | 400 | [SRC-DE7EABE998-L000400](../web/agent.html#L400) |
-| [web/agent.html](../web/agent.html#L403) | متغير JavaScript/TypeScript | controller | 403 | [SRC-DE7EABE998-L000403](../web/agent.html#L403) |
-| [web/agent.html](../web/agent.html#L404) | متغير JavaScript/TypeScript | requestTimedOut | 404 | [SRC-DE7EABE998-L000404](../web/agent.html#L404) |
-| [web/agent.html](../web/agent.html#L405) | متغير JavaScript/TypeScript | timeoutId | 405 | [SRC-DE7EABE998-L000405](../web/agent.html#L405) |
-| [web/agent.html](../web/agent.html#L407) | متغير JavaScript/TypeScript | response | 407 | [SRC-DE7EABE998-L000407](../web/agent.html#L407) |
-| [web/agent.html](../web/agent.html#L407) | مسار API/واجهة محتمل | /api/agent | 407 | [SRC-DE7EABE998-L000407](../web/agent.html#L407) |
-| [web/agent.html](../web/agent.html#L408) | متغير JavaScript/TypeScript | data | 408 | [SRC-DE7EABE998-L000408](../web/agent.html#L408) |
-| [web/agent.html](../web/agent.html#L431) | متغير JavaScript/TypeScript | timedOut | 431 | [SRC-DE7EABE998-L000431](../web/agent.html#L431) |
-| [web/agent.html](../web/agent.html#L432) | متغير JavaScript/TypeScript | safeMessage | 432 | [SRC-DE7EABE998-L000432](../web/agent.html#L432) |
-| [web/agent.html](../web/agent.html#L436) | متغير JavaScript/TypeScript | actions | 436 | [SRC-DE7EABE998-L000436](../web/agent.html#L436) |
-| [web/agent.html](../web/agent.html#L437) | متغير JavaScript/TypeScript | retry | 437 | [SRC-DE7EABE998-L000437](../web/agent.html#L437) |
-| [web/agent.html](../web/agent.html#L447) | دالة JavaScript/TypeScript | runDiagnostics | 447 | [SRC-DE7EABE998-L000447](../web/agent.html#L447) |
-| [web/agent.html](../web/agent.html#L448) | متغير JavaScript/TypeScript | button | 448 | [SRC-DE7EABE998-L000448](../web/agent.html#L448) |
-| [web/agent.html](../web/agent.html#L452) | مسار API/واجهة محتمل | /api/diagnostics | 452 | [SRC-DE7EABE998-L000452](../web/agent.html#L452) |
-| [web/agent.html](../web/agent.html#L454) | متغير JavaScript/TypeScript | labels | 454 | [SRC-DE7EABE998-L000454](../web/agent.html#L454) |
-| [web/agent.html](../web/agent.html#L455) | متغير JavaScript/TypeScript | lines | 455 | [SRC-DE7EABE998-L000455](../web/agent.html#L455) |
-| [web/agent.html](../web/agent.html#L457) | متغير JavaScript/TypeScript | item | 457 | [SRC-DE7EABE998-L000457](../web/agent.html#L457) |
-| [web/agent.html](../web/agent.html#L469) | دالة JavaScript/TypeScript | checkHealth | 469 | [SRC-DE7EABE998-L000469](../web/agent.html#L469) |
-| [web/agent.html](../web/agent.html#L471) | متغير JavaScript/TypeScript | a | 471 | [SRC-DE7EABE998-L000471](../web/agent.html#L471) |
-| [web/agent.html](../web/agent.html#L471) | متغير JavaScript/TypeScript | d | 471 | [SRC-DE7EABE998-L000471](../web/agent.html#L471) |
-| [web/agent.html](../web/agent.html#L471) | مسار API/واجهة محتمل | /api/health | 471 | [SRC-DE7EABE998-L000471](../web/agent.html#L471) |
-| [web/agent.html](../web/agent.html#L472) | متغير JavaScript/TypeScript | configured | 472 | [SRC-DE7EABE998-L000472](../web/agent.html#L472) |
-| [web/agent.html](../web/agent.html#L480) | متغير JavaScript/TypeScript | model | 480 | [SRC-DE7EABE998-L000480](../web/agent.html#L480) |
-| [web/agent.html](../web/agent.html#L488) | متغير JavaScript/TypeScript | active | 488 | [SRC-DE7EABE998-L000488](../web/agent.html#L488) |
-| [web/agent.html](../web/agent.html#L494) | دالة JavaScript/TypeScript | loginBrowserSession | 494 | [SRC-DE7EABE998-L000494](../web/agent.html#L494) |
-| [web/agent.html](../web/agent.html#L495) | متغير JavaScript/TypeScript | token | 495 | [SRC-DE7EABE998-L000495](../web/agent.html#L495) |
-| [web/agent.html](../web/agent.html#L498) | مسار API/واجهة محتمل | /api/session | 498 | [SRC-DE7EABE998-L000498](../web/agent.html#L498) |
-| [web/agent.html](../web/agent.html#L506) | دالة JavaScript/TypeScript | logoutBrowserSession | 506 | [SRC-DE7EABE998-L000506](../web/agent.html#L506) |
-| [web/agent.html](../web/agent.html#L508) | مسار API/واجهة محتمل | /api/session/logout | 508 | [SRC-DE7EABE998-L000508](../web/agent.html#L508) |
-| [web/agent.html](../web/agent.html#L515) | دالة JavaScript/TypeScript | checkBrowserSession | 515 | [SRC-DE7EABE998-L000515](../web/agent.html#L515) |
+| [web/agent.html](../web/agent.html#L105) | متغير JavaScript/TypeScript | chatGeneration | 105 | [SRC-DE7EABE998-L000105](../web/agent.html#L105) |
+| [web/agent.html](../web/agent.html#L106) | متغير JavaScript/TypeScript | activeAskController | 106 | [SRC-DE7EABE998-L000106](../web/agent.html#L106) |
+| [web/agent.html](../web/agent.html#L107) | متغير JavaScript/TypeScript | activeMode | 107 | [SRC-DE7EABE998-L000107](../web/agent.html#L107) |
+| [web/agent.html](../web/agent.html#L108) | متغير JavaScript/TypeScript | modeLabels | 108 | [SRC-DE7EABE998-L000108](../web/agent.html#L108) |
+| [web/agent.html](../web/agent.html#L109) | دالة JavaScript/TypeScript | escapeHtml | 109 | [SRC-DE7EABE998-L000109](../web/agent.html#L109) |
+| [web/agent.html](../web/agent.html#L110) | دالة JavaScript/TypeScript | answerMarkup | 110 | [SRC-DE7EABE998-L000110](../web/agent.html#L110) |
+| [web/agent.html](../web/agent.html#L111) | متغير JavaScript/TypeScript | escaped | 111 | [SRC-DE7EABE998-L000111](../web/agent.html#L111) |
+| [web/agent.html](../web/agent.html#L121) | دالة JavaScript/TypeScript | setStatus | 121 | [SRC-DE7EABE998-L000121](../web/agent.html#L121) |
+| [web/agent.html](../web/agent.html#L122) | دالة JavaScript/TypeScript | modeName | 122 | [SRC-DE7EABE998-L000122](../web/agent.html#L122) |
+| [web/agent.html](../web/agent.html#L123) | دالة JavaScript/TypeScript | safeSourceUrl | 123 | [SRC-DE7EABE998-L000123](../web/agent.html#L123) |
+| [web/agent.html](../web/agent.html#L125) | متغير JavaScript/TypeScript | parsed | 125 | [SRC-DE7EABE998-L000125](../web/agent.html#L125) |
+| [web/agent.html](../web/agent.html#L130) | دالة JavaScript/TypeScript | renderSource | 130 | [SRC-DE7EABE998-L000130](../web/agent.html#L130) |
+| [web/agent.html](../web/agent.html#L132) | متغير JavaScript/TypeScript | url | 132 | [SRC-DE7EABE998-L000132](../web/agent.html#L132) |
+| [web/agent.html](../web/agent.html#L133) | متغير JavaScript/TypeScript | title | 133 | [SRC-DE7EABE998-L000133](../web/agent.html#L133) |
+| [web/agent.html](../web/agent.html#L134) | متغير JavaScript/TypeScript | tags | 134 | [SRC-DE7EABE998-L000134](../web/agent.html#L134) |
+| [web/agent.html](../web/agent.html#L136) | متغير JavaScript/TypeScript | fetchStatus | 136 | [SRC-DE7EABE998-L000136](../web/agent.html#L136) |
+| [web/agent.html](../web/agent.html#L153) | متغير JavaScript/TypeScript | providers | 153 | [SRC-DE7EABE998-L000153](../web/agent.html#L153) |
+| [web/agent.html](../web/agent.html#L159) | متغير JavaScript/TypeScript | demandType | 159 | [SRC-DE7EABE998-L000159](../web/agent.html#L159) |
+| [web/agent.html](../web/agent.html#L160) | متغير JavaScript/TypeScript | demandLabels | 160 | [SRC-DE7EABE998-L000160](../web/agent.html#L160) |
+| [web/agent.html](../web/agent.html#L161) | متغير JavaScript/TypeScript | demandLabel | 161 | [SRC-DE7EABE998-L000161](../web/agent.html#L161) |
+| [web/agent.html](../web/agent.html#L164) | متغير JavaScript/TypeScript | heading | 164 | [SRC-DE7EABE998-L000164](../web/agent.html#L164) |
+| [web/agent.html](../web/agent.html#L167) | دالة JavaScript/TypeScript | renderReport | 167 | [SRC-DE7EABE998-L000167](../web/agent.html#L167) |
+| [web/agent.html](../web/agent.html#L168) | متغير JavaScript/TypeScript | r | 168 | [SRC-DE7EABE998-L000168](../web/agent.html#L168) |
+| [web/agent.html](../web/agent.html#L169) | متغير JavaScript/TypeScript | completion | 169 | [SRC-DE7EABE998-L000169](../web/agent.html#L169) |
+| [web/agent.html](../web/agent.html#L171) | متغير JavaScript/TypeScript | completionStatusLabels | 171 | [SRC-DE7EABE998-L000171](../web/agent.html#L171) |
+| [web/agent.html](../web/agent.html#L185) | متغير JavaScript/TypeScript | completionPhaseLabels | 185 | [SRC-DE7EABE998-L000185](../web/agent.html#L185) |
+| [web/agent.html](../web/agent.html#L190) | متغير JavaScript/TypeScript | completionStateLabels | 190 | [SRC-DE7EABE998-L000190](../web/agent.html#L190) |
+| [web/agent.html](../web/agent.html#L204) | متغير JavaScript/TypeScript | completionSummary | 204 | [SRC-DE7EABE998-L000204](../web/agent.html#L204) |
+| [web/agent.html](../web/agent.html#L207) | متغير JavaScript/TypeScript | completionPhaseRows | 207 | [SRC-DE7EABE998-L000207](../web/agent.html#L207) |
+| [web/agent.html](../web/agent.html#L210) | متغير JavaScript/TypeScript | completionCounters | 210 | [SRC-DE7EABE998-L000210](../web/agent.html#L210) |
+| [web/agent.html](../web/agent.html#L211) | متغير JavaScript/TypeScript | completionCounterRows | 211 | [SRC-DE7EABE998-L000211](../web/agent.html#L211) |
+| [web/agent.html](../web/agent.html#L226) | متغير JavaScript/TypeScript | completionCounterHtml | 226 | [SRC-DE7EABE998-L000226](../web/agent.html#L226) |
+| [web/agent.html](../web/agent.html#L227) | متغير JavaScript/TypeScript | consistency | 227 | [SRC-DE7EABE998-L000227](../web/agent.html#L227) |
+| [web/agent.html](../web/agent.html#L228) | متغير JavaScript/TypeScript | consistencyLabels | 228 | [SRC-DE7EABE998-L000228](../web/agent.html#L228) |
+| [web/agent.html](../web/agent.html#L229) | متغير JavaScript/TypeScript | consistencyHtml | 229 | [SRC-DE7EABE998-L000229](../web/agent.html#L229) |
+| [web/agent.html](../web/agent.html#L230) | متغير JavaScript/TypeScript | completionDetailsHtml | 230 | [SRC-DE7EABE998-L000230](../web/agent.html#L230) |
+| [web/agent.html](../web/agent.html#L233) | متغير JavaScript/TypeScript | e | 233 | [SRC-DE7EABE998-L000233](../web/agent.html#L233) |
+| [web/agent.html](../web/agent.html#L234) | متغير JavaScript/TypeScript | sources | 234 | [SRC-DE7EABE998-L000234](../web/agent.html#L234) |
+| [web/agent.html](../web/agent.html#L235) | متغير JavaScript/TypeScript | researchErrorOutcome | 235 | [SRC-DE7EABE998-L000235](../web/agent.html#L235) |
+| [web/agent.html](../web/agent.html#L236) | متغير JavaScript/TypeScript | lead | 236 | [SRC-DE7EABE998-L000236](../web/agent.html#L236) |
+| [web/agent.html](../web/agent.html#L237) | متغير JavaScript/TypeScript | leadResearchIncomplete | 237 | [SRC-DE7EABE998-L000237](../web/agent.html#L237) |
+| [web/agent.html](../web/agent.html#L238) | متغير JavaScript/TypeScript | leadSignalCount | 238 | [SRC-DE7EABE998-L000238](../web/agent.html#L238) |
+| [web/agent.html](../web/agent.html#L239) | متغير JavaScript/TypeScript | noQualifiedLeads | 239 | [SRC-DE7EABE998-L000239](../web/agent.html#L239) |
+| [web/agent.html](../web/agent.html#L240) | متغير JavaScript/TypeScript | scoreLabel | 240 | [SRC-DE7EABE998-L000240](../web/agent.html#L240) |
+| [web/agent.html](../web/agent.html#L241) | متغير JavaScript/TypeScript | metrics | 241 | [SRC-DE7EABE998-L000241](../web/agent.html#L241) |
+| [web/agent.html](../web/agent.html#L252) | متغير JavaScript/TypeScript | metricHtml | 252 | [SRC-DE7EABE998-L000252](../web/agent.html#L252) |
+| [web/agent.html](../web/agent.html#L253) | متغير JavaScript/TypeScript | operationalMetrics | 253 | [SRC-DE7EABE998-L000253](../web/agent.html#L253) |
+| [web/agent.html](../web/agent.html#L264) | متغير JavaScript/TypeScript | operationalHtml | 264 | [SRC-DE7EABE998-L000264](../web/agent.html#L264) |
+| [web/agent.html](../web/agent.html#L265) | متغير JavaScript/TypeScript | connectors | 265 | [SRC-DE7EABE998-L000265](../web/agent.html#L265) |
+| [web/agent.html](../web/agent.html#L266) | متغير JavaScript/TypeScript | connectorDetails | 266 | [SRC-DE7EABE998-L000266](../web/agent.html#L266) |
+| [web/agent.html](../web/agent.html#L267) | متغير JavaScript/TypeScript | integrity | 267 | [SRC-DE7EABE998-L000267](../web/agent.html#L267) |
+| [web/agent.html](../web/agent.html#L268) | متغير JavaScript/TypeScript | integrityNumbers | 268 | [SRC-DE7EABE998-L000268](../web/agent.html#L268) |
+| [web/agent.html](../web/agent.html#L269) | متغير JavaScript/TypeScript | integrityTargets | 269 | [SRC-DE7EABE998-L000269](../web/agent.html#L269) |
+| [web/agent.html](../web/agent.html#L270) | متغير JavaScript/TypeScript | requirementEvidence | 270 | [SRC-DE7EABE998-L000270](../web/agent.html#L270) |
+| [web/agent.html](../web/agent.html#L271) | متغير JavaScript/TypeScript | ids | 271 | [SRC-DE7EABE998-L000271](../web/agent.html#L271) |
+| [web/agent.html](../web/agent.html#L271) | متغير JavaScript/TypeScript | qids | 271 | [SRC-DE7EABE998-L000271](../web/agent.html#L271) |
+| [web/agent.html](../web/agent.html#L271) | متغير JavaScript/TypeScript | requirementEvidenceHtml | 271 | [SRC-DE7EABE998-L000271](../web/agent.html#L271) |
+| [web/agent.html](../web/agent.html#L271) | متغير JavaScript/TypeScript | statusText | 271 | [SRC-DE7EABE998-L000271](../web/agent.html#L271) |
+| [web/agent.html](../web/agent.html#L272) | متغير JavaScript/TypeScript | citationNumericSupport | 272 | [SRC-DE7EABE998-L000272](../web/agent.html#L272) |
+| [web/agent.html](../web/agent.html#L273) | متغير JavaScript/TypeScript | citedNumberIssues | 273 | [SRC-DE7EABE998-L000273](../web/agent.html#L273) |
+| [web/agent.html](../web/agent.html#L274) | متغير JavaScript/TypeScript | citedNumberHtml | 274 | [SRC-DE7EABE998-L000274](../web/agent.html#L274) |
+| [web/agent.html](../web/agent.html#L275) | متغير JavaScript/TypeScript | valueDiscrepancies | 275 | [SRC-DE7EABE998-L000275](../web/agent.html#L275) |
+| [web/agent.html](../web/agent.html#L276) | متغير JavaScript/TypeScript | valueDimensionLabels | 276 | [SRC-DE7EABE998-L000276](../web/agent.html#L276) |
+| [web/agent.html](../web/agent.html#L277) | متغير JavaScript/TypeScript | valueDiscrepancyHtml | 277 | [SRC-DE7EABE998-L000277](../web/agent.html#L277) |
+| [web/agent.html](../web/agent.html#L278) | متغير JavaScript/TypeScript | citationAlignment | 278 | [SRC-DE7EABE998-L000278](../web/agent.html#L278) |
+| [web/agent.html](../web/agent.html#L279) | متغير JavaScript/TypeScript | weakCitationAlignment | 279 | [SRC-DE7EABE998-L000279](../web/agent.html#L279) |
+| [web/agent.html](../web/agent.html#L280) | متغير JavaScript/TypeScript | citationAlignmentHtml | 280 | [SRC-DE7EABE998-L000280](../web/agent.html#L280) |
+| [web/agent.html](../web/agent.html#L281) | متغير JavaScript/TypeScript | integrityScope | 281 | [SRC-DE7EABE998-L000281](../web/agent.html#L281) |
+| [web/agent.html](../web/agent.html#L282) | متغير JavaScript/TypeScript | integritySummary | 282 | [SRC-DE7EABE998-L000282](../web/agent.html#L282) |
+| [web/agent.html](../web/agent.html#L283) | متغير JavaScript/TypeScript | taskFulfillmentStatus | 283 | [SRC-DE7EABE998-L000283](../web/agent.html#L283) |
+| [web/agent.html](../web/agent.html#L284) | متغير JavaScript/TypeScript | taskFulfillmentText | 284 | [SRC-DE7EABE998-L000284](../web/agent.html#L284) |
+| [web/agent.html](../web/agent.html#L291) | متغير JavaScript/TypeScript | taskFulfillmentHtml | 291 | [SRC-DE7EABE998-L000291](../web/agent.html#L291) |
+| [web/agent.html](../web/agent.html#L292) | متغير JavaScript/TypeScript | coverageRepairStatus | 292 | [SRC-DE7EABE998-L000292](../web/agent.html#L292) |
+| [web/agent.html](../web/agent.html#L293) | متغير JavaScript/TypeScript | coverageRepairMessages | 293 | [SRC-DE7EABE998-L000293](../web/agent.html#L293) |
+| [web/agent.html](../web/agent.html#L303) | متغير JavaScript/TypeScript | coverageRepairHtml | 303 | [SRC-DE7EABE998-L000303](../web/agent.html#L303) |
+| [web/agent.html](../web/agent.html#L304) | متغير JavaScript/TypeScript | criterionGapResearch | 304 | [SRC-DE7EABE998-L000304](../web/agent.html#L304) |
+| [web/agent.html](../web/agent.html#L305) | متغير JavaScript/TypeScript | criterionGapResearchStatus | 305 | [SRC-DE7EABE998-L000305](../web/agent.html#L305) |
+| [web/agent.html](../web/agent.html#L306) | متغير JavaScript/TypeScript | criterionGapResearchMessages | 306 | [SRC-DE7EABE998-L000306](../web/agent.html#L306) |
+| [web/agent.html](../web/agent.html#L318) | متغير JavaScript/TypeScript | criterionGapResearchHtml | 318 | [SRC-DE7EABE998-L000318](../web/agent.html#L318) |
+| [web/agent.html](../web/agent.html#L319) | متغير JavaScript/TypeScript | claimLedger | 319 | [SRC-DE7EABE998-L000319](../web/agent.html#L319) |
+| [web/agent.html](../web/agent.html#L320) | متغير JavaScript/TypeScript | claimSegments | 320 | [SRC-DE7EABE998-L000320](../web/agent.html#L320) |
+| [web/agent.html](../web/agent.html#L321) | متغير JavaScript/TypeScript | claimSummary | 321 | [SRC-DE7EABE998-L000321](../web/agent.html#L321) |
+| [web/agent.html](../web/agent.html#L322) | متغير JavaScript/TypeScript | claimEvidenceHtml | 322 | [SRC-DE7EABE998-L000322](../web/agent.html#L322) |
+| [web/agent.html](../web/agent.html#L323) | متغير JavaScript/TypeScript | integrityHtml | 323 | [SRC-DE7EABE998-L000323](../web/agent.html#L323) |
+| [web/agent.html](../web/agent.html#L324) | متغير JavaScript/TypeScript | providerCounts | 324 | [SRC-DE7EABE998-L000324](../web/agent.html#L324) |
+| [web/agent.html](../web/agent.html#L325) | متغير JavaScript/TypeScript | providerHtml | 325 | [SRC-DE7EABE998-L000325](../web/agent.html#L325) |
+| [web/agent.html](../web/agent.html#L326) | متغير JavaScript/TypeScript | notes | 326 | [SRC-DE7EABE998-L000326](../web/agent.html#L326) |
+| [web/agent.html](../web/agent.html#L327) | متغير JavaScript/TypeScript | queryList | 327 | [SRC-DE7EABE998-L000327](../web/agent.html#L327) |
+| [web/agent.html](../web/agent.html#L328) | متغير JavaScript/TypeScript | details | 328 | [SRC-DE7EABE998-L000328](../web/agent.html#L328) |
+| [web/agent.html](../web/agent.html#L329) | متغير JavaScript/TypeScript | coverageText | 329 | [SRC-DE7EABE998-L000329](../web/agent.html#L329) |
+| [web/agent.html](../web/agent.html#L338) | متغير JavaScript/TypeScript | usableSourceCount | 338 | [SRC-DE7EABE998-L000338](../web/agent.html#L338) |
+| [web/agent.html](../web/agent.html#L339) | متغير JavaScript/TypeScript | attemptText | 339 | [SRC-DE7EABE998-L000339](../web/agent.html#L339) |
+| [web/agent.html](../web/agent.html#L348) | متغير JavaScript/TypeScript | qualityText | 348 | [SRC-DE7EABE998-L000348](../web/agent.html#L348) |
+| [web/agent.html](../web/agent.html#L349) | متغير JavaScript/TypeScript | reviewText | 349 | [SRC-DE7EABE998-L000349](../web/agent.html#L349) |
+| [web/agent.html](../web/agent.html#L350) | متغير JavaScript/TypeScript | diversityText | 350 | [SRC-DE7EABE998-L000350](../web/agent.html#L350) |
+| [web/agent.html](../web/agent.html#L351) | متغير JavaScript/TypeScript | reportNotes | 351 | [SRC-DE7EABE998-L000351](../web/agent.html#L351) |
+| [web/agent.html](../web/agent.html#L352) | متغير JavaScript/TypeScript | review | 352 | [SRC-DE7EABE998-L000352](../web/agent.html#L352) |
+| [web/agent.html](../web/agent.html#L355) | دالة JavaScript/TypeScript | addMessage | 355 | [SRC-DE7EABE998-L000355](../web/agent.html#L355) |
+| [web/agent.html](../web/agent.html#L356) | متغير JavaScript/TypeScript | welcome | 356 | [SRC-DE7EABE998-L000356](../web/agent.html#L356) |
+| [web/agent.html](../web/agent.html#L357) | متغير JavaScript/TypeScript | box | 357 | [SRC-DE7EABE998-L000357](../web/agent.html#L357) |
+| [web/agent.html](../web/agent.html#L358) | متغير JavaScript/TypeScript | who | 358 | [SRC-DE7EABE998-L000358](../web/agent.html#L358) |
+| [web/agent.html](../web/agent.html#L361) | متغير JavaScript/TypeScript | linkedQuestion | 361 | [SRC-DE7EABE998-L000361](../web/agent.html#L361) |
+| [web/agent.html](../web/agent.html#L363) | متغير JavaScript/TypeScript | context | 363 | [SRC-DE7EABE998-L000363](../web/agent.html#L363) |
+| [web/agent.html](../web/agent.html#L366) | متغير JavaScript/TypeScript | bubble | 366 | [SRC-DE7EABE998-L000366](../web/agent.html#L366) |
+| [web/agent.html](../web/agent.html#L368) | متغير JavaScript/TypeScript | notice | 368 | [SRC-DE7EABE998-L000368](../web/agent.html#L368) |
+| [web/agent.html](../web/agent.html#L378) | متغير JavaScript/TypeScript | report | 378 | [SRC-DE7EABE998-L000378](../web/agent.html#L378) |
+| [web/agent.html](../web/agent.html#L381) | متغير JavaScript/TypeScript | warning | 381 | [SRC-DE7EABE998-L000381](../web/agent.html#L381) |
+| [web/agent.html](../web/agent.html#L384) | متغير JavaScript/TypeScript | rawSources | 384 | [SRC-DE7EABE998-L000384](../web/agent.html#L384) |
+| [web/agent.html](../web/agent.html#L385) | متغير JavaScript/TypeScript | usableSources | 385 | [SRC-DE7EABE998-L000385](../web/agent.html#L385) |
+| [web/agent.html](../web/agent.html#L390) | متغير JavaScript/TypeScript | no | 390 | [SRC-DE7EABE998-L000390](../web/agent.html#L390) |
+| [web/agent.html](../web/agent.html#L397) | دالة JavaScript/TypeScript | setBusy | 397 | [SRC-DE7EABE998-L000397](../web/agent.html#L397) |
+| [web/agent.html](../web/agent.html#L398) | دالة JavaScript/TypeScript | ask | 398 | [SRC-DE7EABE998-L000398](../web/agent.html#L398) |
+| [web/agent.html](../web/agent.html#L399) | متغير JavaScript/TypeScript | q | 399 | [SRC-DE7EABE998-L000399](../web/agent.html#L399) |
+| [web/agent.html](../web/agent.html#L400) | متغير JavaScript/TypeScript | requestGeneration | 400 | [SRC-DE7EABE998-L000400](../web/agent.html#L400) |
+| [web/agent.html](../web/agent.html#L403) | متغير JavaScript/TypeScript | pending | 403 | [SRC-DE7EABE998-L000403](../web/agent.html#L403) |
+| [web/agent.html](../web/agent.html#L406) | متغير JavaScript/TypeScript | controller | 406 | [SRC-DE7EABE998-L000406](../web/agent.html#L406) |
+| [web/agent.html](../web/agent.html#L408) | متغير JavaScript/TypeScript | requestTimedOut | 408 | [SRC-DE7EABE998-L000408](../web/agent.html#L408) |
+| [web/agent.html](../web/agent.html#L409) | متغير JavaScript/TypeScript | timeoutId | 409 | [SRC-DE7EABE998-L000409](../web/agent.html#L409) |
+| [web/agent.html](../web/agent.html#L411) | متغير JavaScript/TypeScript | response | 411 | [SRC-DE7EABE998-L000411](../web/agent.html#L411) |
+| [web/agent.html](../web/agent.html#L411) | مسار API/واجهة محتمل | /api/agent | 411 | [SRC-DE7EABE998-L000411](../web/agent.html#L411) |
+| [web/agent.html](../web/agent.html#L413) | متغير JavaScript/TypeScript | data | 413 | [SRC-DE7EABE998-L000413](../web/agent.html#L413) |
+| [web/agent.html](../web/agent.html#L438) | متغير JavaScript/TypeScript | timedOut | 438 | [SRC-DE7EABE998-L000438](../web/agent.html#L438) |
+| [web/agent.html](../web/agent.html#L439) | متغير JavaScript/TypeScript | safeMessage | 439 | [SRC-DE7EABE998-L000439](../web/agent.html#L439) |
+| [web/agent.html](../web/agent.html#L443) | متغير JavaScript/TypeScript | actions | 443 | [SRC-DE7EABE998-L000443](../web/agent.html#L443) |
+| [web/agent.html](../web/agent.html#L444) | متغير JavaScript/TypeScript | retry | 444 | [SRC-DE7EABE998-L000444](../web/agent.html#L444) |
+| [web/agent.html](../web/agent.html#L457) | دالة JavaScript/TypeScript | clearConversation | 457 | [SRC-DE7EABE998-L000457](../web/agent.html#L457) |
+| [web/agent.html](../web/agent.html#L468) | دالة JavaScript/TypeScript | runDiagnostics | 468 | [SRC-DE7EABE998-L000468](../web/agent.html#L468) |
+| [web/agent.html](../web/agent.html#L469) | متغير JavaScript/TypeScript | button | 469 | [SRC-DE7EABE998-L000469](../web/agent.html#L469) |
+| [web/agent.html](../web/agent.html#L473) | مسار API/واجهة محتمل | /api/diagnostics | 473 | [SRC-DE7EABE998-L000473](../web/agent.html#L473) |
+| [web/agent.html](../web/agent.html#L475) | متغير JavaScript/TypeScript | labels | 475 | [SRC-DE7EABE998-L000475](../web/agent.html#L475) |
+| [web/agent.html](../web/agent.html#L476) | متغير JavaScript/TypeScript | lines | 476 | [SRC-DE7EABE998-L000476](../web/agent.html#L476) |
+| [web/agent.html](../web/agent.html#L478) | متغير JavaScript/TypeScript | item | 478 | [SRC-DE7EABE998-L000478](../web/agent.html#L478) |
+| [web/agent.html](../web/agent.html#L490) | دالة JavaScript/TypeScript | checkHealth | 490 | [SRC-DE7EABE998-L000490](../web/agent.html#L490) |
+| [web/agent.html](../web/agent.html#L492) | متغير JavaScript/TypeScript | a | 492 | [SRC-DE7EABE998-L000492](../web/agent.html#L492) |
+| [web/agent.html](../web/agent.html#L492) | متغير JavaScript/TypeScript | d | 492 | [SRC-DE7EABE998-L000492](../web/agent.html#L492) |
+| [web/agent.html](../web/agent.html#L492) | مسار API/واجهة محتمل | /api/health | 492 | [SRC-DE7EABE998-L000492](../web/agent.html#L492) |
+| [web/agent.html](../web/agent.html#L493) | متغير JavaScript/TypeScript | configured | 493 | [SRC-DE7EABE998-L000493](../web/agent.html#L493) |
+| [web/agent.html](../web/agent.html#L501) | متغير JavaScript/TypeScript | model | 501 | [SRC-DE7EABE998-L000501](../web/agent.html#L501) |
+| [web/agent.html](../web/agent.html#L509) | متغير JavaScript/TypeScript | active | 509 | [SRC-DE7EABE998-L000509](../web/agent.html#L509) |
+| [web/agent.html](../web/agent.html#L515) | دالة JavaScript/TypeScript | loginBrowserSession | 515 | [SRC-DE7EABE998-L000515](../web/agent.html#L515) |
+| [web/agent.html](../web/agent.html#L516) | متغير JavaScript/TypeScript | token | 516 | [SRC-DE7EABE998-L000516](../web/agent.html#L516) |
+| [web/agent.html](../web/agent.html#L519) | مسار API/واجهة محتمل | /api/session | 519 | [SRC-DE7EABE998-L000519](../web/agent.html#L519) |
+| [web/agent.html](../web/agent.html#L527) | دالة JavaScript/TypeScript | logoutBrowserSession | 527 | [SRC-DE7EABE998-L000527](../web/agent.html#L527) |
+| [web/agent.html](../web/agent.html#L529) | مسار API/واجهة محتمل | /api/session/logout | 529 | [SRC-DE7EABE998-L000529](../web/agent.html#L529) |
+| [web/agent.html](../web/agent.html#L536) | دالة JavaScript/TypeScript | checkBrowserSession | 536 | [SRC-DE7EABE998-L000536](../web/agent.html#L536) |
 | [web/dashboard.html](../web/dashboard.html#L4) | قيمة سمة HTML (name) | viewport | 4 | [SRC-A16FA6D4B5-L000004](../web/dashboard.html#L4) |
 | [web/dashboard.html](../web/dashboard.html#L5) | قيمة سمة HTML (name) | theme-color | 5 | [SRC-A16FA6D4B5-L000005](../web/dashboard.html#L5) |
 | [web/dashboard.html](../web/dashboard.html#L7) | متغير CSS مخصص | amber | 7 | [SRC-A16FA6D4B5-L000007](../web/dashboard.html#L7) |
@@ -5058,6 +5078,7 @@
 | [web/prospects.html](../web/prospects.html#L14) | محدد id في CSS | fbfcffed | 14 | [SRC-C2504176C5-L000014](../web/prospects.html#L14) |
 | [web/prospects.html](../web/prospects.html#L14) | محدد id في CSS | fff | 14 | [SRC-C2504176C5-L000014](../web/prospects.html#L14) |
 | [web/prospects.html](../web/prospects.html#L16) | محدد id في CSS | dce4f0 | 16 | [SRC-C2504176C5-L000016](../web/prospects.html#L16) |
+| [web/prospects.html](../web/prospects.html#L24) | قيمة سمة HTML (id) | logout | 24 | [SRC-C2504176C5-L000024](../web/prospects.html#L24) |
 | [web/prospects.html](../web/prospects.html#L24) | قيمة سمة HTML (id) | roleLabel | 24 | [SRC-C2504176C5-L000024](../web/prospects.html#L24) |
 | [web/prospects.html](../web/prospects.html#L26) | قيمة سمة HTML (id) | connection | 26 | [SRC-C2504176C5-L000026](../web/prospects.html#L26) |
 | [web/prospects.html](../web/prospects.html#L26) | قيمة سمة HTML (id) | refresh | 26 | [SRC-C2504176C5-L000026](../web/prospects.html#L26) |
@@ -5102,45 +5123,51 @@
 | [web/prospects.html](../web/prospects.html#L44) | دالة JavaScript/TypeScript | cls | 44 | [SRC-C2504176C5-L000044](../web/prospects.html#L44) |
 | [web/prospects.html](../web/prospects.html#L45) | دالة JavaScript/TypeScript | safeUrl | 45 | [SRC-C2504176C5-L000045](../web/prospects.html#L45) |
 | [web/prospects.html](../web/prospects.html#L45) | متغير JavaScript/TypeScript | u | 45 | [SRC-C2504176C5-L000045](../web/prospects.html#L45) |
-| [web/prospects.html](../web/prospects.html#L46) | دالة JavaScript/TypeScript | api | 46 | [SRC-C2504176C5-L000046](../web/prospects.html#L46) |
-| [web/prospects.html](../web/prospects.html#L46) | متغير JavaScript/TypeScript | r | 46 | [SRC-C2504176C5-L000046](../web/prospects.html#L46) |
-| [web/prospects.html](../web/prospects.html#L47) | دالة JavaScript/TypeScript | connection | 47 | [SRC-C2504176C5-L000047](../web/prospects.html#L47) |
-| [web/prospects.html](../web/prospects.html#L48) | دالة JavaScript/TypeScript | render | 48 | [SRC-C2504176C5-L000048](../web/prospects.html#L48) |
-| [web/prospects.html](../web/prospects.html#L48) | متغير JavaScript/TypeScript | q | 48 | [SRC-C2504176C5-L000048](../web/prospects.html#L48) |
-| [web/prospects.html](../web/prospects.html#L50) | متغير JavaScript/TypeScript | n | 50 | [SRC-C2504176C5-L000050](../web/prospects.html#L50) |
-| [web/prospects.html](../web/prospects.html#L51) | دالة JavaScript/TypeScript | td | 51 | [SRC-C2504176C5-L000051](../web/prospects.html#L51) |
-| [web/prospects.html](../web/prospects.html#L51) | متغير JavaScript/TypeScript | aCell | 51 | [SRC-C2504176C5-L000051](../web/prospects.html#L51) |
-| [web/prospects.html](../web/prospects.html#L51) | متغير JavaScript/TypeScript | b | 51 | [SRC-C2504176C5-L000051](../web/prospects.html#L51) |
-| [web/prospects.html](../web/prospects.html#L51) | متغير JavaScript/TypeScript | dateCell | 51 | [SRC-C2504176C5-L000051](../web/prospects.html#L51) |
-| [web/prospects.html](../web/prospects.html#L51) | متغير JavaScript/TypeScript | ev | 51 | [SRC-C2504176C5-L000051](../web/prospects.html#L51) |
-| [web/prospects.html](../web/prospects.html#L51) | متغير JavaScript/TypeScript | first | 51 | [SRC-C2504176C5-L000051](../web/prospects.html#L51) |
-| [web/prospects.html](../web/prospects.html#L51) | متغير JavaScript/TypeScript | pill | 51 | [SRC-C2504176C5-L000051](../web/prospects.html#L51) |
-| [web/prospects.html](../web/prospects.html#L51) | متغير JavaScript/TypeScript | statusCell | 51 | [SRC-C2504176C5-L000051](../web/prospects.html#L51) |
-| [web/prospects.html](../web/prospects.html#L51) | متغير JavaScript/TypeScript | stCell | 51 | [SRC-C2504176C5-L000051](../web/prospects.html#L51) |
-| [web/prospects.html](../web/prospects.html#L51) | متغير JavaScript/TypeScript | sub | 51 | [SRC-C2504176C5-L000051](../web/prospects.html#L51) |
-| [web/prospects.html](../web/prospects.html#L51) | متغير JavaScript/TypeScript | tbody | 51 | [SRC-C2504176C5-L000051](../web/prospects.html#L51) |
-| [web/prospects.html](../web/prospects.html#L51) | متغير JavaScript/TypeScript | tr | 51 | [SRC-C2504176C5-L000051](../web/prospects.html#L51) |
-| [web/prospects.html](../web/prospects.html#L51) | متغير JavaScript/TypeScript | x | 51 | [SRC-C2504176C5-L000051](../web/prospects.html#L51) |
-| [web/prospects.html](../web/prospects.html#L53) | دالة JavaScript/TypeScript | renderCards | 53 | [SRC-C2504176C5-L000053](../web/prospects.html#L53) |
-| [web/prospects.html](../web/prospects.html#L53) | متغير JavaScript/TypeScript | c | 53 | [SRC-C2504176C5-L000053](../web/prospects.html#L53) |
-| [web/prospects.html](../web/prospects.html#L53) | متغير JavaScript/TypeScript | h | 53 | [SRC-C2504176C5-L000053](../web/prospects.html#L53) |
-| [web/prospects.html](../web/prospects.html#L53) | متغير JavaScript/TypeScript | p | 53 | [SRC-C2504176C5-L000053](../web/prospects.html#L53) |
-| [web/prospects.html](../web/prospects.html#L53) | متغير JavaScript/TypeScript | root | 53 | [SRC-C2504176C5-L000053](../web/prospects.html#L53) |
-| [web/prospects.html](../web/prospects.html#L54) | دالة JavaScript/TypeScript | openLead | 54 | [SRC-C2504176C5-L000054](../web/prospects.html#L54) |
-| [web/prospects.html](../web/prospects.html#L54) | متغير JavaScript/TypeScript | url | 54 | [SRC-C2504176C5-L000054](../web/prospects.html#L54) |
-| [web/prospects.html](../web/prospects.html#L55) | متغير JavaScript/TypeScript | editor | 55 | [SRC-C2504176C5-L000055](../web/prospects.html#L55) |
-| [web/prospects.html](../web/prospects.html#L55) | متغير JavaScript/TypeScript | o | 55 | [SRC-C2504176C5-L000055](../web/prospects.html#L55) |
-| [web/prospects.html](../web/prospects.html#L55) | متغير JavaScript/TypeScript | save | 55 | [SRC-C2504176C5-L000055](../web/prospects.html#L55) |
-| [web/prospects.html](../web/prospects.html#L55) | متغير JavaScript/TypeScript | sel | 55 | [SRC-C2504176C5-L000055](../web/prospects.html#L55) |
-| [web/prospects.html](../web/prospects.html#L55) | مسار API/واجهة محتمل | /api/leads/ | 55 | [SRC-C2504176C5-L000055](../web/prospects.html#L55) |
-| [web/prospects.html](../web/prospects.html#L56) | دالة JavaScript/TypeScript | load | 56 | [SRC-C2504176C5-L000056](../web/prospects.html#L56) |
-| [web/prospects.html](../web/prospects.html#L56) | متغير JavaScript/TypeScript | select | 56 | [SRC-C2504176C5-L000056](../web/prospects.html#L56) |
-| [web/prospects.html](../web/prospects.html#L56) | متغير JavaScript/TypeScript | sources | 56 | [SRC-C2504176C5-L000056](../web/prospects.html#L56) |
-| [web/prospects.html](../web/prospects.html#L57) | دالة JavaScript/TypeScript | bootstrap | 57 | [SRC-C2504176C5-L000057](../web/prospects.html#L57) |
-| [web/prospects.html](../web/prospects.html#L57) | متغير JavaScript/TypeScript | s | 57 | [SRC-C2504176C5-L000057](../web/prospects.html#L57) |
-| [web/prospects.html](../web/prospects.html#L57) | مسار API/واجهة محتمل | /api/session | 57 | [SRC-C2504176C5-L000057](../web/prospects.html#L57) |
-| [web/prospects.html](../web/prospects.html#L58) | متغير JavaScript/TypeScript | btn | 58 | [SRC-C2504176C5-L000058](../web/prospects.html#L58) |
-| [web/prospects.html](../web/prospects.html#L61) | دالة JavaScript/TypeScript | view | 61 | [SRC-C2504176C5-L000061](../web/prospects.html#L61) |
+| [web/prospects.html](../web/prospects.html#L46) | دالة JavaScript/TypeScript | clearProspectsSession | 46 | [SRC-C2504176C5-L000046](../web/prospects.html#L46) |
+| [web/prospects.html](../web/prospects.html#L47) | دالة JavaScript/TypeScript | api | 47 | [SRC-C2504176C5-L000047](../web/prospects.html#L47) |
+| [web/prospects.html](../web/prospects.html#L47) | متغير JavaScript/TypeScript | r | 47 | [SRC-C2504176C5-L000047](../web/prospects.html#L47) |
+| [web/prospects.html](../web/prospects.html#L47) | متغير JavaScript/TypeScript | requestSessionVersion | 47 | [SRC-C2504176C5-L000047](../web/prospects.html#L47) |
+| [web/prospects.html](../web/prospects.html#L48) | دالة JavaScript/TypeScript | connection | 48 | [SRC-C2504176C5-L000048](../web/prospects.html#L48) |
+| [web/prospects.html](../web/prospects.html#L49) | دالة JavaScript/TypeScript | render | 49 | [SRC-C2504176C5-L000049](../web/prospects.html#L49) |
+| [web/prospects.html](../web/prospects.html#L49) | متغير JavaScript/TypeScript | q | 49 | [SRC-C2504176C5-L000049](../web/prospects.html#L49) |
+| [web/prospects.html](../web/prospects.html#L51) | متغير JavaScript/TypeScript | n | 51 | [SRC-C2504176C5-L000051](../web/prospects.html#L51) |
+| [web/prospects.html](../web/prospects.html#L52) | دالة JavaScript/TypeScript | td | 52 | [SRC-C2504176C5-L000052](../web/prospects.html#L52) |
+| [web/prospects.html](../web/prospects.html#L52) | متغير JavaScript/TypeScript | aCell | 52 | [SRC-C2504176C5-L000052](../web/prospects.html#L52) |
+| [web/prospects.html](../web/prospects.html#L52) | متغير JavaScript/TypeScript | b | 52 | [SRC-C2504176C5-L000052](../web/prospects.html#L52) |
+| [web/prospects.html](../web/prospects.html#L52) | متغير JavaScript/TypeScript | dateCell | 52 | [SRC-C2504176C5-L000052](../web/prospects.html#L52) |
+| [web/prospects.html](../web/prospects.html#L52) | متغير JavaScript/TypeScript | ev | 52 | [SRC-C2504176C5-L000052](../web/prospects.html#L52) |
+| [web/prospects.html](../web/prospects.html#L52) | متغير JavaScript/TypeScript | first | 52 | [SRC-C2504176C5-L000052](../web/prospects.html#L52) |
+| [web/prospects.html](../web/prospects.html#L52) | متغير JavaScript/TypeScript | pill | 52 | [SRC-C2504176C5-L000052](../web/prospects.html#L52) |
+| [web/prospects.html](../web/prospects.html#L52) | متغير JavaScript/TypeScript | statusCell | 52 | [SRC-C2504176C5-L000052](../web/prospects.html#L52) |
+| [web/prospects.html](../web/prospects.html#L52) | متغير JavaScript/TypeScript | stCell | 52 | [SRC-C2504176C5-L000052](../web/prospects.html#L52) |
+| [web/prospects.html](../web/prospects.html#L52) | متغير JavaScript/TypeScript | sub | 52 | [SRC-C2504176C5-L000052](../web/prospects.html#L52) |
+| [web/prospects.html](../web/prospects.html#L52) | متغير JavaScript/TypeScript | tbody | 52 | [SRC-C2504176C5-L000052](../web/prospects.html#L52) |
+| [web/prospects.html](../web/prospects.html#L52) | متغير JavaScript/TypeScript | tr | 52 | [SRC-C2504176C5-L000052](../web/prospects.html#L52) |
+| [web/prospects.html](../web/prospects.html#L52) | متغير JavaScript/TypeScript | x | 52 | [SRC-C2504176C5-L000052](../web/prospects.html#L52) |
+| [web/prospects.html](../web/prospects.html#L54) | دالة JavaScript/TypeScript | renderCards | 54 | [SRC-C2504176C5-L000054](../web/prospects.html#L54) |
+| [web/prospects.html](../web/prospects.html#L54) | متغير JavaScript/TypeScript | c | 54 | [SRC-C2504176C5-L000054](../web/prospects.html#L54) |
+| [web/prospects.html](../web/prospects.html#L54) | متغير JavaScript/TypeScript | h | 54 | [SRC-C2504176C5-L000054](../web/prospects.html#L54) |
+| [web/prospects.html](../web/prospects.html#L54) | متغير JavaScript/TypeScript | p | 54 | [SRC-C2504176C5-L000054](../web/prospects.html#L54) |
+| [web/prospects.html](../web/prospects.html#L54) | متغير JavaScript/TypeScript | root | 54 | [SRC-C2504176C5-L000054](../web/prospects.html#L54) |
+| [web/prospects.html](../web/prospects.html#L55) | دالة JavaScript/TypeScript | openLead | 55 | [SRC-C2504176C5-L000055](../web/prospects.html#L55) |
+| [web/prospects.html](../web/prospects.html#L55) | متغير JavaScript/TypeScript | url | 55 | [SRC-C2504176C5-L000055](../web/prospects.html#L55) |
+| [web/prospects.html](../web/prospects.html#L56) | متغير JavaScript/TypeScript | editor | 56 | [SRC-C2504176C5-L000056](../web/prospects.html#L56) |
+| [web/prospects.html](../web/prospects.html#L56) | متغير JavaScript/TypeScript | o | 56 | [SRC-C2504176C5-L000056](../web/prospects.html#L56) |
+| [web/prospects.html](../web/prospects.html#L56) | متغير JavaScript/TypeScript | save | 56 | [SRC-C2504176C5-L000056](../web/prospects.html#L56) |
+| [web/prospects.html](../web/prospects.html#L56) | متغير JavaScript/TypeScript | sel | 56 | [SRC-C2504176C5-L000056](../web/prospects.html#L56) |
+| [web/prospects.html](../web/prospects.html#L56) | مسار API/واجهة محتمل | /api/leads/ | 56 | [SRC-C2504176C5-L000056](../web/prospects.html#L56) |
+| [web/prospects.html](../web/prospects.html#L57) | دالة JavaScript/TypeScript | load | 57 | [SRC-C2504176C5-L000057](../web/prospects.html#L57) |
+| [web/prospects.html](../web/prospects.html#L57) | متغير JavaScript/TypeScript | select | 57 | [SRC-C2504176C5-L000057](../web/prospects.html#L57) |
+| [web/prospects.html](../web/prospects.html#L57) | متغير JavaScript/TypeScript | sources | 57 | [SRC-C2504176C5-L000057](../web/prospects.html#L57) |
+| [web/prospects.html](../web/prospects.html#L58) | دالة JavaScript/TypeScript | bootstrap | 58 | [SRC-C2504176C5-L000058](../web/prospects.html#L58) |
+| [web/prospects.html](../web/prospects.html#L58) | متغير JavaScript/TypeScript | s | 58 | [SRC-C2504176C5-L000058](../web/prospects.html#L58) |
+| [web/prospects.html](../web/prospects.html#L58) | مسار API/واجهة محتمل | /api/session | 58 | [SRC-C2504176C5-L000058](../web/prospects.html#L58) |
+| [web/prospects.html](../web/prospects.html#L59) | دالة JavaScript/TypeScript | logout | 59 | [SRC-C2504176C5-L000059](../web/prospects.html#L59) |
+| [web/prospects.html](../web/prospects.html#L59) | متغير JavaScript/TypeScript | button | 59 | [SRC-C2504176C5-L000059](../web/prospects.html#L59) |
+| [web/prospects.html](../web/prospects.html#L59) | متغير JavaScript/TypeScript | serverConfirmed | 59 | [SRC-C2504176C5-L000059](../web/prospects.html#L59) |
+| [web/prospects.html](../web/prospects.html#L59) | مسار API/واجهة محتمل | /api/session/logout | 59 | [SRC-C2504176C5-L000059](../web/prospects.html#L59) |
+| [web/prospects.html](../web/prospects.html#L60) | متغير JavaScript/TypeScript | btn | 60 | [SRC-C2504176C5-L000060](../web/prospects.html#L60) |
+| [web/prospects.html](../web/prospects.html#L63) | دالة JavaScript/TypeScript | view | 63 | [SRC-C2504176C5-L000063](../web/prospects.html#L63) |
 | [web/workspace.html](../web/workspace.html#L5) | قيمة سمة HTML (name) | viewport | 5 | [SRC-2C8F288796-L000005](../web/workspace.html#L5) |
 | [web/workspace.html](../web/workspace.html#L6) | قيمة سمة HTML (name) | theme-color | 6 | [SRC-2C8F288796-L000006](../web/workspace.html#L6) |
 | [web/workspace.html](../web/workspace.html#L9) | متغير CSS مخصص | amber | 9 | [SRC-2C8F288796-L000009](../web/workspace.html#L9) |
