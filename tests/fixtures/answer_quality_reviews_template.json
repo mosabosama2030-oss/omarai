@@ -1,9 +1,9 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "1.1",
   "benchmark_id": "OMARAI-REDTEAM-001",
   "benchmark_version": "1.0.0",
   "template_only": true,
-  "warning": "Template only. No case has been run or reviewed; replace NOT_TESTED with REVIEWED only after applying the same explicit rubric to observed answers from the named build. Do not add metric scores to unreviewed entries.",
+  "warning": "Template only. No case has been run or reviewed. A REVIEWED case must include reviewed_build_sha, observed_response_sha256 copied from that exact run result, a pseudonymous reviewer_id, and reviewed_at_utc. Do not add metric scores or provenance to unreviewed entries.",
   "reviews": [
     {
       "case_id": "AQ-001",

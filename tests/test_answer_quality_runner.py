@@ -134,6 +134,10 @@ def test_live_records_not_tested_not_pass(monkeypatch, tmp_path, capsys):
     assert payload["results"][0]["transport_ok"] is True
     assert payload["build_sha"] == "a" * 40
     assert payload["build_sha_verification"] == "confirmed_by_api_health"
+    assert payload["results"][0]["response_sha256"] == mod._response_sha256(
+        payload["results"][0]["response"]
+    )
+    assert len(payload["results"][0]["response_sha256"]) == 64
 
 
 def test_validate_base_url_rejects_non_loopback_http():
@@ -234,6 +238,16 @@ def test_live_transport_error_still_not_pass(monkeypatch, tmp_path):
     assert payload["results"][0]["status"] == "NOT_TESTED"
     assert payload["results"][0]["transport_ok"] is False
 
+
+
+def test_response_fingerprint_is_canonical_and_payload_sensitive():
+    mod = _load_runner()
+    first = mod._response_sha256({"answer": "نتيجة", "used_web_search": False})
+    reordered = mod._response_sha256({"used_web_search": False, "answer": "نتيجة"})
+    changed = mod._response_sha256({"answer": "نتيجة أخرى", "used_web_search": False})
+    assert first == reordered
+    assert first != changed
+    assert len(first) == 64
 
 
 def test_response_metrics_separates_tool_status_from_http_success():
