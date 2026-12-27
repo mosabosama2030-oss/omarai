@@ -225,9 +225,17 @@ def deterministic_claim_screen(
     if prepared.get("status") != "ready":
         return _not_verifiable(str(prepared.get("reason") or "request_not_ready"), prepared.get("ledger"))
     integrity = answer_integrity if isinstance(answer_integrity, dict) else {}
-    unsupported_numeric = int(
-        integrity.get("potentially_unsupported_numeric_by_citation_count") or 0
+    unsupported_numeric = integrity.get(
+        "potentially_unsupported_numeric_by_citation_count", 0
     )
+    if (
+        isinstance(unsupported_numeric, bool)
+        or not isinstance(unsupported_numeric, int)
+        or unsupported_numeric < 0
+    ):
+        return _not_verifiable(
+            "invalid_numeric_integrity_metadata", prepared.get("ledger")
+        )
     if unsupported_numeric:
         return _not_verifiable("deterministic_cited_numeric_support_failed", prepared.get("ledger"))
     for claim in prepared.get("ledger", {}).get("segments", []):
